@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "completedTopics": 10,
+  "completedTopics": 20,
   "topics": [
     {
       "id": 0,
@@ -209,6 +209,212 @@
         {
           "heading": "Como isso aparece na interpretação",
           "text": "Em provas, a análise das classes gramaticais não se limita a decorar definições. Uma questão pode investigar como a escolha de um pronome retoma uma ideia, como um advérbio altera a intensidade de uma afirmação ou como uma conjunção estabelece oposição ou causa. O contexto determina a função e o efeito produzido no texto."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "sections": [
+        {
+          "heading": "Estrutura interna das palavras",
+          "text": "As palavras podem ser analisadas em partes menores que carregam significado ou informação gramatical. O radical concentra o núcleo de sentido de uma família de palavras; afixos são elementos acrescentados ao radical; desinências indicam flexões como gênero, número, pessoa, tempo e modo. Reconhecer esses elementos ajuda a compreender como as palavras são construídas e como seus sentidos se relacionam."
+        },
+        {
+          "heading": "Derivação e composição",
+          "text": "Na derivação, uma palavra é formada a partir de outra por acréscimo de prefixo, sufixo ou outros processos. Na composição, duas ou mais bases se unem para formar uma nova palavra. Também existem processos como abreviação, sigla, onomatopeia e empréstimo linguístico. A formação de palavras revela como a língua cria termos para nomear novas ideias e realidades."
+        },
+        {
+          "heading": "Sentido e contexto",
+          "text": "O significado de um elemento não deve ser analisado isoladamente. Prefixos e sufixos podem alterar o sentido ou a classe gramatical, mas o contexto determina o significado efetivo da palavra no texto. Em questões de interpretação, observar a família de palavras e a formação pode ajudar a inferir termos desconhecidos."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "sections": [
+        {
+          "heading": "Frase",
+          "text": "Frase é todo enunciado que transmite uma mensagem em uma situação de comunicação. Pode conter verbo ou não. “Silêncio!” é uma frase nominal, enquanto “A turma chegou cedo” é uma frase verbal. O que define a frase é sua capacidade de comunicar algo no contexto, e não a presença obrigatória de verbo."
+        },
+        {
+          "heading": "Oração",
+          "text": "Oração é uma estrutura organizada em torno de um verbo ou locução verbal. Cada verbo ou locução pode indicar uma oração, conforme a estrutura do período. Identificar o verbo é um passo importante para reconhecer quantas orações existem e como elas se relacionam."
+        },
+        {
+          "heading": "Período simples e composto",
+          "text": "Período é um enunciado organizado em uma ou mais orações e encerrado por uma pontuação final. O período simples contém uma oração; o período composto contém duas ou mais. Essa distinção prepara o estudo de coordenação, subordinação e pontuação, pois permite observar como as ideias são articuladas."
+        },
+        {
+          "heading": "Importância para a leitura",
+          "text": "Reconhecer frase, oração e período ajuda a entender a estrutura de textos, localizar informações e perceber relações entre ideias. Períodos longos podem reunir explicações, condições, causas e consequências; compreender seus limites evita confundir a função de cada trecho."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "sections": [
+        {
+          "heading": "Identificação do sujeito",
+          "text": "O sujeito é o termo sobre o qual se declara alguma informação ou com o qual o verbo estabelece concordância. Para identificá-lo, é útil localizar o verbo e observar quem ou o que participa da informação expressa. Nem sempre o sujeito aparece no início da frase, e a pergunta “quem?” pode ajudar, mas deve ser confirmada pela estrutura gramatical."
+        },
+        {
+          "heading": "Tipos de sujeito",
+          "text": "O sujeito pode ser simples, quando apresenta um núcleo; composto, quando apresenta mais de um núcleo; oculto ou desinencial, quando é identificado pela terminação verbal ou pelo contexto; indeterminado, quando não se identifica quem pratica a ação; e inexistente, em orações com verbos impessoais. A classificação depende da construção, não apenas do sentido geral."
+        },
+        {
+          "heading": "Predicado e núcleo",
+          "text": "Predicado é aquilo que se declara sobre o sujeito. Seu núcleo pode ser um verbo significativo, uma característica atribuída ao sujeito ou uma combinação dessas informações. Por isso, a gramática distingue predicado verbal, nominal e verbo-nominal. O verbo de ligação conecta o sujeito a uma característica chamada predicativo."
+        },
+        {
+          "heading": "Uso na interpretação",
+          "text": "A relação entre sujeito e predicado organiza quem realiza, sofre ou apresenta determinado estado. Em textos, a escolha de sujeito explícito, oculto ou indeterminado pode destacar responsabilidades, omitir agentes ou produzir efeitos de generalização."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "sections": [
+        {
+          "heading": "Estrutura básica da oração",
+          "text": "Os termos essenciais da oração são sujeito e predicado. Eles formam a estrutura central de muitas orações, mas há construções em que o sujeito não existe, como em certas orações com fenômenos da natureza ou com o verbo haver no sentido de existir. Portanto, nem toda oração apresenta um sujeito identificável."
+        },
+        {
+          "heading": "Núcleo e expansão",
+          "text": "O núcleo é a palavra mais importante de um termo sintático. No sujeito, geralmente é um substantivo ou pronome; no predicado, pode ser o verbo ou um nome que atribui característica. Outros termos podem acompanhar o núcleo, especificando, caracterizando ou completando seu sentido."
+        },
+        {
+          "heading": "Ordem dos termos",
+          "text": "A ordem mais comum em português apresenta sujeito antes do verbo, mas a língua permite inversões por razões de estilo, foco ou organização da informação. Em “Chegaram os convidados”, por exemplo, o sujeito aparece depois do verbo. A análise deve observar a concordância e a estrutura, não apenas a posição."
+        },
+        {
+          "heading": "Aplicação em provas",
+          "text": "Questões podem pedir a identificação do sujeito, a classificação do predicado ou a análise de mudanças de sentido provocadas pela reorganização da oração. Compreender os termos essenciais também facilita pontuação, concordância e interpretação de textos mais complexos."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "sections": [
+        {
+          "heading": "Função da pontuação",
+          "text": "A pontuação representa pausas, limites sintáticos, entonação e relações de sentido na escrita. Ela organiza a leitura e pode evitar ambiguidades, mas não deve ser compreendida apenas como reprodução das pausas da fala. A estrutura gramatical e a intenção comunicativa determinam o uso dos sinais."
+        },
+        {
+          "heading": "Ponto, vírgula e ponto e vírgula",
+          "text": "O ponto final encerra uma declaração; o ponto de interrogação marca pergunta direta; o ponto de exclamação pode expressar emoção ou ênfase. A vírgula separa elementos em enumerações, isola certos termos e marca deslocamentos ou intercalações, mas não deve separar sujeito e verbo nem verbo e complemento sem justificativa sintática. O ponto e vírgula separa partes maiores de uma enumeração ou orações relacionadas."
+        },
+        {
+          "heading": "Dois-pontos, travessão, aspas e parênteses",
+          "text": "Os dois-pontos podem introduzir explicação, enumeração, fala ou citação. O travessão marca falas em diálogos e pode destacar intercalações. Aspas indicam citações, títulos em certos padrões ou uso especial de uma expressão. Parênteses inserem comentários ou informações adicionais. O efeito depende do contexto."
+        },
+        {
+          "heading": "Pontuação e sentido",
+          "text": "Mudar a pontuação pode alterar a interpretação de um enunciado, destacando ou separando informações de modos diferentes. Em provas, é importante analisar o papel do sinal na construção do sentido, e não apenas memorizar regras."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "sections": [
+        {
+          "heading": "Tema e assunto",
+          "text": "O tema é o campo geral de que o texto trata. Pode ser expresso por poucas palavras, como saúde pública, mobilidade urbana ou tecnologia. Identificar o tema exige observar o texto como um todo, considerando título, introdução, desenvolvimento, imagens e conclusão, sem confundir um exemplo específico com o assunto central."
+        },
+        {
+          "heading": "Ideia principal",
+          "text": "A ideia principal é a informação ou posição que organiza o texto em torno do tema. Em textos argumentativos, costuma corresponder à tese defendida; em textos informativos, pode resumir a informação central. Nem sempre aparece em uma única frase, por isso é necessário relacionar as partes e distinguir informações centrais de detalhes."
+        },
+        {
+          "heading": "Ideias secundárias e estrutura",
+          "text": "Exemplos, dados, explicações e comparações podem apoiar a ideia principal sem substituí-la. Uma estratégia é perguntar qual afirmação reúne melhor as informações do texto e quais trechos funcionam como justificativa ou ilustração. A resposta correta deve abranger o conjunto, sem acrescentar conclusões que o texto não sustenta."
+        },
+        {
+          "heading": "Como costuma ser cobrado",
+          "text": "Questões podem pedir o assunto, o objetivo, a tese ou a síntese de um texto. Essas tarefas são próximas, mas não idênticas: o tema nomeia o assunto; a ideia principal resume o núcleo da mensagem; a tese expressa uma posição que será defendida."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "sections": [
+        {
+          "heading": "Informação explícita",
+          "text": "Uma informação explícita está apresentada diretamente no texto. Pode aparecer em uma frase, legenda, título, tabela ou fala de personagem. Para localizá-la, é importante voltar ao trecho indicado, observar o vocabulário e conferir se a alternativa mantém exatamente o sentido expresso, sem ampliar ou modificar a informação."
+        },
+        {
+          "heading": "Inferência e informação implícita",
+          "text": "Inferir é chegar a uma conclusão a partir de pistas fornecidas pelo texto e de conhecimentos pertinentes. A informação implícita não está escrita de maneira direta, mas pode ser deduzida com apoio em elementos concretos. Uma inferência válida precisa ser justificável; não é uma opinião livre nem uma suposição sem evidência."
+        },
+        {
+          "heading": "Pressupostos e subentendidos",
+          "text": "Pressupostos são informações sugeridas por certas palavras ou estruturas e tratadas como já conhecidas. Subentendidos dependem mais do contexto e da intenção comunicativa. Distinguir esses mecanismos ajuda a perceber ironias, críticas indiretas, expectativas e sentidos que não aparecem literalmente."
+        },
+        {
+          "heading": "Cuidado com extrapolações",
+          "text": "Uma alternativa pode parecer plausível no mundo real e ainda assim não ser autorizada pelo texto. Em interpretação, a evidência textual é o limite da conclusão. É preciso evitar generalizações, julgamentos pessoais e informações externas que não sejam necessárias para compreender o enunciado."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "sections": [
+        {
+          "heading": "Finalidade comunicativa",
+          "text": "Todo texto é produzido em uma situação de comunicação e busca cumprir algum objetivo: informar, explicar, convencer, orientar, criticar, divertir, sensibilizar ou solicitar algo. A finalidade pode ser identificada pela combinação entre conteúdo, linguagem, gênero textual, público e contexto de circulação."
+        },
+        {
+          "heading": "Fato e opinião",
+          "text": "Fato é uma informação que pode ser verificada por evidências, embora sua apresentação também possa exigir contextualização. Opinião expressa avaliação, interpretação ou julgamento de alguém. Um texto pode combinar fatos e opiniões; reconhecer essa mistura ajuda a avaliar argumentos e distinguir dados de posicionamentos."
+        },
+        {
+          "heading": "Marcas linguísticas de posicionamento",
+          "text": "Adjetivos avaliativos, advérbios, verbos de opinião, modalizadores e expressões como “é necessário” ou “provavelmente” revelam o grau de certeza e o posicionamento do enunciador. A ausência de primeira pessoa não significa necessariamente neutralidade: a escolha de palavras também constrói perspectivas."
+        },
+        {
+          "heading": "Leitura crítica",
+          "text": "Identificar finalidade, fato e opinião permite avaliar a confiabilidade de uma mensagem, reconhecer tentativas de persuasão e comparar diferentes fontes. Em questões, observe quem fala, para quem, em qual contexto e com que objetivo, evitando confundir a posição do autor com a de pessoas citadas."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "sections": [
+        {
+          "heading": "Elementos de um gráfico",
+          "text": "Antes de interpretar um gráfico, observe o título, a fonte, a legenda, as categorias, os eixos e as unidades. O título apresenta o tema; a legenda explica símbolos ou cores; os eixos indicam quais grandezas estão sendo comparadas; e a fonte informa de onde os dados vieram. A escala define como os valores são distribuídos visualmente."
+        },
+        {
+          "heading": "Comparação e tendência",
+          "text": "Gráficos de barras facilitam comparar categorias; gráficos de linhas mostram mudanças ao longo do tempo; gráficos de setores representam partes de um total. É necessário distinguir aumento absoluto de aumento percentual e observar se a escala começa em zero, pois escalas diferentes podem alterar a impressão visual."
+        },
+        {
+          "heading": "Integração entre texto e dados",
+          "text": "Textos curtos, infográficos e reportagens frequentemente combinam explicações verbais com números e imagens. A interpretação correta depende de relacionar as informações, verificar se o gráfico confirma o texto e perceber limites dos dados. Um gráfico não prova automaticamente uma causa: pode mostrar associação ou variação sem explicar o motivo."
+        },
+        {
+          "heading": "Erros comuns de leitura",
+          "text": "Não se deve comparar valores de unidades diferentes sem conversão, ignorar o período analisado ou tratar uma amostra como se representasse toda a população. Também é importante verificar se os dados são absolutos, proporcionais ou acumulados. Essas cautelas são úteis tanto em Matemática quanto em Ciências Humanas e da Natureza."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "sections": [
+        {
+          "heading": "Níveis de organização biológica",
+          "text": "A vida pode ser estudada em níveis que se relacionam. Moléculas formam estruturas celulares; células compõem tecidos; tecidos formam órgãos; órgãos atuam em sistemas; e sistemas integram o organismo. Acima do indivíduo, populações reúnem organismos da mesma espécie em uma área; comunidades reúnem populações de espécies diferentes; ecossistemas incluem comunidades e fatores não vivos; e a biosfera abrange as regiões da Terra onde existe vida."
+        },
+        {
+          "heading": "Fatores bióticos e abióticos",
+          "text": "Fatores bióticos são os seres vivos e suas interações. Fatores abióticos incluem luz, água, temperatura, solo, ar e outros componentes físicos e químicos. O funcionamento de um ecossistema depende das relações entre esses fatores, que influenciam distribuição, sobrevivência e reprodução dos organismos."
+        },
+        {
+          "heading": "População, comunidade e ecossistema",
+          "text": "Uma população é definida por espécie, área e período. Comunidade corresponde ao conjunto de populações que interagem em uma região. Ecossistema considera também o ambiente físico e os fluxos de energia e matéria. Essas escalas não são sinônimas e aparecem frequentemente em questões de Ecologia."
+        },
+        {
+          "heading": "Visão integrada",
+          "text": "Os níveis de organização mostram que fenômenos biológicos podem ser analisados em escalas diferentes. Uma alteração molecular pode afetar uma célula, um tecido ou o organismo; mudanças ambientais podem modificar populações e comunidades. Relacionar as escalas ajuda a compreender temas como saúde, conservação e equilíbrio ecológico."
         }
       ]
     }
