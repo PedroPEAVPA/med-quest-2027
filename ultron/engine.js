@@ -1,0 +1,23 @@
+/* ULTRON 1.0 — local assistant engine. No secrets or external calls. */
+(function(){
+"use strict";
+const KEY="ultron-v1-state";
+const defaults={profile:{tone:"balanced",explanations:"adaptive",initiative:"moderate",focus:"ENEM + EXATO + UNITINS"},history:[],studyLog:[],mistakes:[],settings:{edgeFunctionUrl:""},version:"1.0.0"};
+function load(){try{return {...defaults,...JSON.parse(localStorage.getItem(KEY)||"{}")}}catch{return {...defaults}}}
+let state=load();
+function save(){localStorage.setItem(KEY,JSON.stringify(state))}
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function addMessage(role,text){state.history.push({role,text,at:new Date().toISOString()});state.history=state.history.slice(-100);save();return {role,text}}
+function summarize(){const total=state.studyLog.reduce((a,x)=>a+(+x.minutes||0),0);const by={};state.studyLog.forEach(x=>{const k=x.subject||"Outros";by[k]=(by[k]||0)+(+x.minutes||0)});const mistakes={};state.mistakes.forEach(x=>{const k=x.topic||"Não classificado";mistakes[k]=(mistakes[k]||0)+1});return {sessions:state.studyLog.length,minutes:total,bySubject:by,mistakes,history:state.history.length}}
+function plan(){const focus=state.profile.focus||"ENEM + EXATO + UNITINS";return "Plano sugerido (ajuste à sua rotina):\n1. 50 min — Matemática: fundamentos e exercícios.\n2. 50 min — Biologia: conteúdo atual + mapa mental à mão.\n3. 30 min — Questões e correção ativa.\n4. 15 min — Revisão dos erros registrados.\nFoco selecionado: "+focus+". Registre o que realmente concluir para alimentar sua análise."}
+function weak(){const s=summarize(),entries=Object.entries(s.mistakes).sort((a,b)=>b[1]-a[1]);if(!entries.length)return "Ainda não há erros registrados no ULTRON. Use o botão Registrar erro após corrigir exercícios para construir um diagnóstico baseado em evidências.";return "Assuntos com mais erros registrados:\n"+entries.slice(0,5).map(([k,v],i)=>(i+1)+". "+k+" — "+v+" erro(s)").join("\n")+"\nIsso indica pontos para revisar, não uma medida definitiva da sua capacidade."}
+function review(){const entries=state.mistakes.slice(-8).reverse();if(!entries.length)return "Ainda não há erros para revisar. Registre assunto, questão e motivo do erro após seus exercícios.";return "Revisão ativa sugerida:\n"+entries.map((x,i)=>(i+1)+". "+x.topic+": tente explicar o conceito sem consultar. Depois confira a anotação: "+(x.note||"refaça uma questão semelhante.")).join("\n")}
+function respond(input){const q=input.toLowerCase();let answer;if(/plano|amanh|hoje|organiza/.test(q))answer=plan();else if(/dificuld|erro|fraco|desempenho/.test(q))answer=weak();else if(/revis|memória|memoria/.test(q))answer=review();else if(/progresso|horas|tempo|estudei/.test(q)){const s=summarize();answer="Seu registro local: "+s.sessions+" sessões, "+s.minutes+" minutos estudados.\n"+Object.entries(s.bySubject).map(([k,v])=>k+": "+v+" min").join("\n")};else if(/ajuda|o que você faz|comandos/.test(q))answer="Posso montar um plano, resumir seus registros, sugerir revisões e ajudar a registrar erros. Use os botões de ação ou registre uma sessão no painel. Para explicações livres e conversa contextual com IA, configure a função segura no servidor (guia em ultron/README.md).";else answer="Entendi sua solicitação: “"+input+"”. Posso executar as funções locais de plano, revisão e análise de registros. Para responder perguntas abertas com conhecimento amplo, esta versão precisa da conexão opcional com IA descrita no guia. Não vou inventar uma resposta nem afirmar que consultei provas sem uma fonte.";
+addMessage("user",input);addMessage("assistant",answer);return answer}
+function logStudy(subject,topic,minutes){if(!subject||!minutes||minutes<1)throw Error("Informe disciplina e minutos válidos.");state.studyLog.push({subject,topic:topic||"",minutes:+minutes,at:new Date().toISOString()});save();return summarize()}
+function logMistake(topic,note){if(!topic)throw Error("Informe o assunto do erro.");state.mistakes.push({topic,note:note||"",at:new Date().toISOString()});save();return weak()}
+function setProfile(profile){state.profile={...state.profile,...profile};save()}
+function setEndpoint(url){state.settings.edgeFunctionUrl=url.trim();save()}
+function getState(){return JSON.parse(JSON.stringify(state))}
+window.ULTRON={respond,summarize,logStudy,logMistake,setProfile,setEndpoint,getState,clearHistory(){state.history=[];save()},escapeHTML};
+})();
