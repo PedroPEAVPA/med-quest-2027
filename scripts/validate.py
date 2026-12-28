@@ -43,13 +43,13 @@ parser.close()
 duplicates = sorted({item for item in parser.ids if parser.ids.count(item) > 1})
 assert not duplicates, f"IDs HTML duplicados: {duplicates}"
 
-references = set(re.findall(r'getElementById\\("([^"]+)"\\)', html))
+references = set(re.findall(r'getElementById\("([^"]+)"\)', html))
 missing = sorted(references - set(parser.ids))
 assert not missing, f"getElementById sem elemento correspondente: {missing}"
 
 assert "<html" in html.lower() and "</html>" in html.lower(), "Estrutura HTML incompleta"
 assert "ULTRON.respond(value)" in html, "Integração local do ULTRON não encontrada"
-assert not re.search(r'\\bfetch\\s*\\(', html), "Chamada de rede encontrada no frontend"
+assert not re.search(r'\bfetch\s*\(', html), "Chamada de rede encontrada no frontend"
 assert not re.search(r"(?:api[_-]?key|anon[_-]?key|endpoint[_-]?url)", html, re.I), "Campo de credencial/endereço externo encontrado no frontend"
 
 with tempfile.TemporaryDirectory() as tmp:
