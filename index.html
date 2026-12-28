@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07111f">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#16080c">
 <title>MED QUEST 2027</title>
 <style>
 :root{--bg:#07111f;--panel:#0d1b2d;--panel2:#10243a;--line:#1d3852;--text:#e8f2ff;--muted:#8ea6bd;--cyan:#38d9f5;--blue:#438bff;--green:#48d6a0;--gold:#ffc86b;--red:#ff7b86}
@@ -24,6 +24,36 @@
 /* ULTRON 0.1 */
 .ultron-launch{position:fixed;right:20px;bottom:20px;z-index:50;border:1px solid #38d9f5;background:linear-gradient(120deg,#103149,#07566a);color:#eaffff;border-radius:999px;padding:13px 18px;font-weight:800;box-shadow:0 8px 35px #0008}.ultron-panel{position:fixed;z-index:49;right:20px;bottom:78px;width:min(420px,calc(100vw - 28px));max-height:min(690px,calc(100vh - 110px));display:none;flex-direction:column;background:#0b1b2c;border:1px solid #28708d;border-radius:18px;box-shadow:0 18px 60px #000b;overflow:hidden}.ultron-panel.open{display:flex}.ultron-head{padding:16px;background:linear-gradient(110deg,#102b42,#0b394b);border-bottom:1px solid #1d5268}.ultron-head strong{font-size:17px;letter-spacing:.08em;color:#8beaff}.ultron-head small{display:block;color:#a8c3d6}.ultron-body{padding:14px;overflow:auto;display:grid;gap:12px}.ultron-message{padding:12px;border:1px solid #23445c;border-radius:12px;background:#10243a;white-space:pre-wrap}.ultron-message.user{background:#103149;border-color:#28708d;margin-left:22px}.ultron-compose{display:flex;gap:8px;padding:12px;border-top:1px solid #1d3852}.ultron-compose input{min-width:0;flex:1}.ultron-actions{display:flex;flex-wrap:wrap;gap:7px}.ultron-actions button{font-size:12px;padding:7px 9px}.ultron-status{font-size:11px;color:#ffc86b}.ultron-profile{display:grid;grid-template-columns:1fr 1fr;gap:8px}.ultron-profile label{font-size:11px;color:#8ea6bd}.ultron-profile select{margin-top:4px}
 @media(max-width:480px){.ultron-launch{right:12px;bottom:12px}.ultron-panel{right:8px;bottom:68px;width:calc(100vw - 16px)}}
+
+/* ULTRON RED IDENTITY — crimson reactor palette */
+:root{--bg:#10080b;--panel:#1b0c11;--panel2:#281018;--line:#59202c;--text:#fff0f2;--muted:#c09aa1;--cyan:#ff3548;--blue:#c51e35;--green:#e05b68;--gold:#ffb2ba;--red:#ff3548}
+body{background:radial-gradient(circle at 80% 0%,#4b101c 0,transparent 34%),var(--bg)}
+.sidebar{background:#17090e}
+.logo{border-color:#b51d34;color:#ff5263;box-shadow:0 0 25px #ff263b44}
+.nav button.active,.nav button:hover{background:#35101a;border-color:#8f1b30}
+.ico,.eyebrow,.stat .symbol{color:#ff5263}
+.avatar{border-color:#a91c32;background:#35101a;color:#ff6978}
+.card{background:linear-gradient(145deg,#2a1018,#170a10);border-color:#59202c}
+.progress{background:#3a1720}
+.progress span{background:linear-gradient(90deg,#a80f2b,#ff4054)}
+.btn{border-color:#a9273c;background:#35101a;color:#ffe8eb}
+.btn:hover{background:#511523}
+.btn.primary{background:linear-gradient(100deg,#a90f2b,#ef3048);color:white}
+.tag{background:#431421;color:#ffb2ba}
+.subject,.topic{background:#1c0c12;border-color:#59202c}
+.field{background:#16090e;border-color:#59202c}
+.field:focus{border-color:#ff5263}
+.option:has(input:checked){border-color:#ff5263;background:#35101a}
+.feedback{background:#2b1118;border-color:#8f293a}
+.feedback.wrong{background:#351018;border-color:#b73b4c}
+.ultron-launch{border-color:#ff3548;background:linear-gradient(120deg,#8d1027,#e32943);color:#fff;border-radius:14px;box-shadow:0 8px 35px #ff1c3544}
+.ultron-panel{background:#16090e;border-color:#b32139;box-shadow:0 18px 60px #000d,0 0 28px #ff263b22}
+.ultron-head{background:linear-gradient(110deg,#3a0e19,#761426);border-bottom-color:#8d2033}
+.ultron-head strong{color:#fff0f2}
+.ultron-message{border-color:#59202c;background:#281018}
+.ultron-message.user{background:#48121f;border-color:#b32940}
+.ultron-compose{border-top-color:#59202c}
+.ultron-status{color:#ffb2ba}
 </style></head>
 <body><div class="app">
 <aside class="sidebar">
@@ -147,7 +177,7 @@
 <div class="footer">MED QUEST 2027 · ULTRON 2.0 · Base de provas em expansão</div>
 </main></div>
 
-<button class="ultron-launch" id="ultronLaunch" aria-expanded="false">✧ ULTRON</button><aside class="ultron-panel" id="ultronPanel" aria-label="Painel do ULTRON"><div class="ultron-head"><div class="row"><div><strong>ULTRON</strong><small>MED QUEST 2027 · Assistente 0.1</small></div><button class="btn" id="ultronClose" aria-label="Fechar">✕</button></div></div><div class="ultron-body" id="ultronMessages"><div class="ultron-message"><b>Olá. Sou o ULTRON.</b><br>Estou aqui para pensar junto com você, organizar ideias e ajudar a encontrar caminhos. Vou manter uma postura tranquila, estratégica e honesta. A conversa generativa ainda não está ativada; neste momento, o modo local oferece funções limitadas.</div><div class="ultron-status">Personalidade 2.0 · modo local limitado</div></div><form class="ultron-compose" id="ultronForm"><input class="field" id="ultronInput" placeholder="Escreva ou fale..." autocomplete="off"><button class="btn" id="ultronMic" type="button" aria-label="Iniciar conversa por voz">🎙️</button><button class="btn primary" type="submit">Enviar</button></form><div id="voiceStatus" class="ultron-status" role="status" aria-live="polite" style="padding:0 12px 10px">Voz desligada · toque no microfone para falar</div></aside>
+<button class="ultron-launch" id="ultronLaunch" aria-expanded="false">◉ ULTRON</button><aside class="ultron-panel" id="ultronPanel" aria-label="Painel do ULTRON"><div class="ultron-head"><div class="row"><div><strong>ULTRON</strong><small>MED QUEST 2027 · INTELIGÊNCIA 2.0</small></div><button class="btn" id="ultronClose" aria-label="Fechar">✕</button></div></div><div class="ultron-body" id="ultronMessages"><div class="ultron-message"><b>Olá. Sou o ULTRON.</b><br>Estou aqui para pensar junto com você, organizar ideias e ajudar a encontrar caminhos. Vou manter uma postura tranquila, estratégica e honesta. A conversa generativa ainda não está ativada; neste momento, o modo local oferece funções limitadas.</div><div class="ultron-status">Personalidade 2.0 · modo local limitado</div></div><form class="ultron-compose" id="ultronForm"><input class="field" id="ultronInput" placeholder="Escreva ou fale..." autocomplete="off"><button class="btn" id="ultronMic" type="button" aria-label="Iniciar conversa por voz">🎙️</button><button class="btn primary" type="submit">Enviar</button></form><div id="voiceStatus" class="ultron-status" role="status" aria-live="polite" style="padding:0 12px 10px">Voz desligada · toque no microfone para falar</div></aside>
 <script src="ultron/engine.js"></script><script src="ultron/voice.js"></script>
 <script>
 const pages={ultron:"ULTRON",home:"Visão geral",contents:"Conteúdos por texto",practice:"Exercícios",analysis:"Análise de provas",bank:"Banco de provas",simulado:"Simulados",essay:"Redação",subjects:"Disciplinas"};
@@ -167,7 +197,7 @@ try{essay.value=localStorage.getItem("mq-essay")||"";document.getElementById("es
 document.getElementById("saveEssay").addEventListener("click",()=>{localStorage.setItem("mq-essay",essay.value);localStorage.setItem("mq-theme",document.getElementById("essayTheme").value);document.getElementById("essayStatus").textContent="Redação salva neste dispositivo."});
 render();
 
-// ULTRON 0.1: perfil e histórico locais; sem alegar conexão com IA.
+// ULTRON 2.0: identidade visual vermelha; personalidade configurável e histórico local.
 const up=document.getElementById("ultronPanel"),ul=document.getElementById("ultronLaunch"),um=document.getElementById("ultronMessages");
 function toggleUltron(open){up.classList.toggle("open",open);ul.setAttribute("aria-expanded",String(open));}
 ul.addEventListener("click",()=>toggleUltron(!up.classList.contains("open")));document.getElementById("ultronClose").addEventListener("click",()=>toggleUltron(false));

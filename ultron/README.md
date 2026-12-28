@@ -1,36 +1,39 @@
-# ULTRON 2.0 — MED QUEST 2027
+# ULTRON — MED QUEST 2027
 
-## Identidade
-A personalidade oficial está documentada em `ultron/personality.md` e estruturada em `ultron/profile.json`. A essência é técnica, profissional, estratégica e analítica, com comunicação tranquila, acessível e adaptável.
+## Identidade e visual
+- Interface em tema escuro com identidade vermelha/carmesim.
+- Personalidade: técnica, profissional, estratégica e analítica; tranquila, acessível e adaptável.
+- Perfil estruturado em `profile.json`, com princípios de adaptação controlável ao estilo de comunicação e às preferências explicitadas pelo usuário.
 
-## O que foi preparado nesta etapa
-- Perfil 2.0 com identidade consistente, continuidade de contexto e iniciativa moderada.
-- Instruções completas de personalidade para o modelo generativo.
-- Proxy server-side preparado para conversas com histórico, com validação de papéis e limites de tamanho.
-- O proxy aceita apenas turnos `user` e `assistant`; mensagens de sistema enviadas pelo navegador são rejeitadas.
-- Nenhuma chave privada é colocada no frontend ou no repositório.
+## O que existe hoje
+- Motor local determinístico para plano, registros de estudo, erros e revisões.
+- Preferências e histórico locais no navegador.
+- Reconhecimento de fala e síntese de voz fornecidos pelo navegador, quando compatíveis.
+- Proxy server-side preparado para um provedor compatível, mas não implantado nem configurado.
 
-## O que ainda NÃO está ativo
-- O proxy ainda não foi implantado nesta etapa.
-- Não há chave de provedor de IA configurada.
-- A interface atual continua usando o motor local determinístico.
-- A voz atual usa recursos de fala do navegador; não é áudio bidirecional em tempo real.
-- Portanto, a conversa generativa natural ainda não está disponível no site.
+## O que ainda não existe
+- Não há modelo generativo conectado ou ativo.
+- Não há conversa natural de IA no site neste momento.
+- A voz atual não é uma sessão de áudio bidirecional em tempo real.
+- Não existe consciência artificial, emoções humanas ou autonomia como a ficção cinematográfica.
 
-## Próxima etapa para ativação real
-Um responsável deve revisar os termos do provedor, privacidade, requisitos de idade e preços. Depois disso, será necessário:
-1. Escolher e autorizar um provedor de IA compatível.
-2. Configurar a chave somente nos secrets do servidor.
-3. Implantar a Edge Function `ultron-chat`.
-4. Conectar o frontend com autenticação, limites de uso e proteção contra abuso.
-5. Implementar voz em tempo real ou turn-taking confiável, com indicação clara de quando o microfone está ativo.
-6. Testar histórico, interrupção de fala, erros, privacidade e consumo antes de liberar.
+## Caminho para um assistente avançado
+1. Um responsável revisa termos, privacidade, idade mínima e custos do provedor escolhido.
+2. O responsável autoriza a conta e o uso do serviço, se permitido pelos termos.
+3. A chave é configurada exclusivamente como secret no servidor; nunca no frontend ou no GitHub.
+4. Implantar e proteger a função de IA com autenticação, limites de uso, controle de custos e proteção contra abuso.
+5. Integrar o chat ao frontend enviando apenas o contexto necessário e mantendo o histórico de forma transparente.
+6. Escolher uma solução de voz em tempo real, com consentimento explícito para microfone, indicador de gravação e opção clara de encerrar.
+7. Adicionar memória editável e controlável pelo usuário, com retenção mínima e possibilidade de apagar os dados locais/servidor.
+8. Testar segurança, privacidade, acessibilidade, falhas e custos antes de liberar.
 
-Não há promessa de uso ilimitado ou gratuito. Não ative serviços pagos sem autorização explícita do responsável e sem conferir os preços atuais.
+## Autorização e custos
+Nenhuma autorização de provedor, verificação de idade, contratação ou cobrança pode ser concluída por este repositório ou pelo assistente. Como o usuário é menor de idade, um responsável deve conduzir e aprovar essas etapas diretamente com o provedor. Não há garantia de uso gratuito ou ilimitado.
 
-## Segurança e privacidade
-- Nunca coloque chaves privadas em `index.html`, JavaScript público, GitHub ou localStorage.
-- O contexto enviado ao modelo deve ser mínimo e necessário.
-- Antes de enviar conversas a um provedor externo, informe claramente o que será compartilhado e obtenha as autorizações necessárias.
-- Não registre senhas ou dados sensíveis.
-- A versão local mantém dados no navegador e não sincroniza automaticamente entre aparelhos.
+## Privacidade e segurança
+- Não inserir chaves privadas em arquivos públicos, código frontend, GitHub ou localStorage.
+- Não pedir senhas ao usuário.
+- Informar claramente quando mensagens ou áudio forem enviados a um serviço externo.
+- Enviar somente o contexto necessário.
+- Preferências devem ser controláveis e corrigíveis pelo usuário.
+- Não inferir características pessoais sensíveis nem alegar conhecer a personalidade completa do usuário.
