@@ -3,40 +3,61 @@
 .visual-panel{margin:24px 0 30px;border:1px solid #713044;border-radius:16px;overflow:hidden;background:linear-gradient(145deg,#251019,#160b10);box-shadow:0 12px 35px #0005}
 .visual-head{padding:14px 17px;border-bottom:1px solid #59202c;display:flex;align-items:center;justify-content:space-between;gap:10px}
 .visual-head strong{color:#ff8294;font-size:14px}.visual-head span{color:#c5aeb4;font-size:11px}
-.visual-media{padding:18px;background:radial-gradient(ellipse at center,#28111a,#10090d 75%)}
-.illustration{display:grid;place-items:center;min-height:190px;width:100%;overflow:hidden}.illustration svg{width:min(100%,560px);height:auto;max-height:330px}
+.visual-media{padding:14px;background:#10090d;display:grid;place-items:center;min-height:150px}
+.visual-media img{display:block;max-width:100%;max-height:480px;object-fit:contain;border-radius:7px}
 .visual-caption{padding:12px 16px;color:#d8c1c6;font-size:13px;border-top:1px solid #59202c}
-.mindmap{padding:18px;background:#10090d;border-top:1px solid #59202c}
-.mindmap-title{font-size:12px;letter-spacing:.12em;color:#ff8294;font-weight:800;margin:0 0 14px}
-.mindmap-center{width:fit-content;max-width:100%;margin:0 auto 20px;padding:12px 18px;text-align:center;border:1px solid #f05270;background:linear-gradient(135deg,#541729,#2a101a);border-radius:14px;color:#fff;font-weight:750;box-shadow:0 0 24px #e3264530}
-.mindmap-branches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;position:relative}
-.mindmap-branch{position:relative;border:1px solid #713044;border-radius:12px;padding:13px;background:linear-gradient(145deg,#28121b,#1a0d13);color:#f8e8ec;font-size:14px;text-align:center;min-height:62px;display:grid;place-items:center}
-.mindmap-branch:before{content:"";position:absolute;width:1px;height:12px;background:#e34b68;top:-13px;left:50%}
-.mindmap-empty{color:#c5aeb4;text-align:center;font-size:13px;padding:18px}
-@media(max-width:520px){.mindmap-branches{grid-template-columns:1fr}.mindmap-branch{min-height:48px}}
-</style></head>
+.visual-caption a{color:#ff9aaa}
+.visual-loading{color:#c5aeb4;font-size:13px;padding:28px;text-align:center}
+.visual-empty{color:#c5aeb4;font-size:13px;padding:24px;text-align:center}
+.visual-empty a{color:#ff9aaa}</style></head>
 <body><header><div class="brand">MED QUEST 2027 · BIBLIOTECA DE CONTEÚDOS</div></header><main id="article"><p>Carregando explicação...</p></main>
 <script>
 const params=new URLSearchParams(location.search);const id=Number(params.get("id"));const root=document.getElementById("article");
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-function illustrationFor(subject){
- const s=(subject||"").toLowerCase();
- const common='stroke="#ff8294" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"';
- if(s.includes("biologia")) return '<svg viewBox="0 0 560 280" role="img" aria-label="Ilustração conceitual de biologia"><g '+common+'><circle cx="280" cy="140" r="94" fill="#5a1b30" fill-opacity=".35"/><circle cx="280" cy="140" r="36" fill="#e34b68" fill-opacity=".35"/><ellipse cx="280" cy="140" rx="145" ry="66" transform="rotate(-28 280 140)" stroke="#ffb1bf"/><ellipse cx="280" cy="140" rx="145" ry="66" transform="rotate(35 280 140)" stroke="#c45a78"/><circle cx="175" cy="85" r="12" fill="#ff8294"/><circle cx="370" cy="92" r="9" fill="#ffb1bf"/><circle cx="355" cy="190" r="13" fill="#e34b68"/><circle cx="208" cy="202" r="8" fill="#ffb1bf"/></g></svg>';
- if(s.includes("química")||s.includes("quimica")) return '<svg viewBox="0 0 560 280" role="img" aria-label="Ilustração conceitual de química"><g '+common+'><ellipse cx="280" cy="140" rx="170" ry="62"/><ellipse cx="280" cy="140" rx="170" ry="62" transform="rotate(60 280 140)"/><ellipse cx="280" cy="140" rx="170" ry="62" transform="rotate(120 280 140)"/><circle cx="280" cy="140" r="22" fill="#e34b68"/><circle cx="450" cy="140" r="10" fill="#ffb1bf"/><circle cx="195" cy="48" r="10" fill="#ff8294"/><circle cx="198" cy="233" r="10" fill="#ffb1bf"/></g></svg>';
- if(s.includes("física")||s.includes("fisica")) return '<svg viewBox="0 0 560 280" role="img" aria-label="Ilustração conceitual de física"><g '+common+'><path d="M35 140 C85 35 135 35 185 140 S285 245 335 140 S435 35 525 140" stroke-width="7"/><path d="M35 220 H525" stroke="#713044"/><circle cx="185" cy="140" r="13" fill="#e34b68"/><circle cx="335" cy="140" r="13" fill="#ffb1bf"/></g></svg>';
- if(s.includes("matemática")||s.includes("matematica")) return '<svg viewBox="0 0 560 280" role="img" aria-label="Ilustração conceitual de matemática"><g '+common+'><path d="M105 220 L280 35 L455 220 Z" fill="#5a1b30" fill-opacity=".25"/><circle cx="280" cy="150" r="72"/><path d="M105 220 H455 M280 35 V220" stroke="#ffb1bf"/><circle cx="280" cy="150" r="8" fill="#e34b68"/></g></svg>';
- if(s.includes("geografia")) return '<svg viewBox="0 0 560 280" role="img" aria-label="Ilustração conceitual de geografia"><g '+common+'><circle cx="280" cy="140" r="105" fill="#5a1b30" fill-opacity=".25"/><ellipse cx="280" cy="140" rx="48" ry="105"/><ellipse cx="280" cy="140" rx="105" ry="38"/><path d="M175 140 H385 M280 35 V245" stroke="#ffb1bf"/><path d="M215 80 Q260 55 300 85 T350 115 M205 180 Q260 150 300 185 T355 205" stroke="#e34b68"/></g></svg>';
- if(s.includes("história")||s.includes("historia")) return '<svg viewBox="0 0 560 280" role="img" aria-label="Ilustração conceitual de história"><g '+common+'><path d="M55 145 H505" stroke-width="6"/><circle cx="105" cy="145" r="18" fill="#e34b68"/><circle cx="220" cy="145" r="18" fill="#ffb1bf"/><circle cx="340" cy="145" r="18" fill="#e34b68"/><circle cx="455" cy="145" r="18" fill="#ffb1bf"/><path d="M105 145 V75 M220 145 V210 M340 145 V75 M455 145 V210"/></g></svg>';
- return '<svg viewBox="0 0 560 280" role="img" aria-label="Ilustração conceitual do conteúdo"><g '+common+'><path d="M105 205 Q190 55 280 140 T455 75" stroke-width="7"/><circle cx="105" cy="205" r="19" fill="#e34b68"/><circle cx="280" cy="140" r="19" fill="#ffb1bf"/><circle cx="455" cy="75" r="19" fill="#e34b68"/><path d="M75 245 H485" stroke="#713044"/></g></svg>';
+function cleanMeta(value){
+ const el=document.createElement("div");el.innerHTML=String(value||"");return (el.textContent||"").replace(/\s+/g," ").trim();
 }
-function renderTopicVisuals(topic,article){
- const box=document.getElementById("topic-visual"),credit=document.getElementById("visual-credit"),map=document.getElementById("topic-mindmap");
- box.innerHTML='<div class="illustration">'+illustrationFor(topic.subject)+'</div>';
- credit.textContent="Ilustração vetorial conceitual, sem frases ou palavras dentro da imagem.";
- const headings=(article?.sections||[]).slice(0,6).map(x=>x.heading).filter(Boolean);
- const branches=headings.length?headings.map(h=>'<div class="mindmap-branch">'+esc(h)+'</div>').join(""):'<div class="mindmap-empty">Os conceitos deste tópico estão organizados na explicação abaixo.</div>';
- map.innerHTML='<div class="mindmap-title">MAPA MENTAL</div><div class="mindmap-center">'+esc(topic.title)+'</div><div class="mindmap-branches">'+branches+'</div>';
+function setEmpty(containerId,captionId,message,searchUrl){
+ const box=document.getElementById(containerId),caption=document.getElementById(captionId);
+ box.innerHTML='<div class="visual-empty">'+esc(message)+'</div>';
+ caption.innerHTML=searchUrl?'Fonte consultada: <a href="'+esc(searchUrl)+'" target="_blank" rel="noopener">pesquisar no Wikimedia Commons</a>.':'';
 }
-async function load(){try{const [c,d]=await Promise.all([fetch("data/curriculum.json"),fetch("data/topic-explanations.json")]);if(!c.ok)throw Error("Matriz curricular indisponível");const curriculum=await c.json();const details=d.ok?await d.json():{topics:[]};const topic=curriculum.topics[id];if(!topic)throw Error("Conteúdo não encontrado.");const article=(details.topics||[]).find(x=>x.id===id);root.innerHTML='<div class="meta">'+esc(topic.phase)+' · '+esc(topic.subject)+'</div><h1 class="title">'+esc(topic.title)+'</h1><div class="lead">'+esc(topic.explanation)+'</div><figure class="visual-panel" aria-label="Ilustração do conteúdo"><div class="visual-head"><strong>ILUSTRAÇÃO</strong><span>Visual sem texto incorporado</span></div><div class="visual-media" id="topic-visual"></div><figcaption class="visual-caption" id="visual-credit">Ilustração conceitual do tema.</figcaption></figure><section class="visual-panel mindmap" id="topic-mindmap" aria-label="Mapa mental do conteúdo"></section>'+(article?article.sections.map(s=>'<section><h2>'+esc(s.heading)+'</h2><p>'+esc(s.text)+'</p></section>').join(""):'<section><h2>Explicação do conteúdo</h2><p>'+esc(topic.explanation)+'</p></section><div class="notice">A explicação ampliada deste tópico ainda está sendo incorporada à biblioteca. O texto acima é a descrição curricular inicial; não representa ainda o material aprofundado final.</div>')+'<a class="back" href="index.html">← Voltar à biblioteca</a>';renderTopicVisuals(topic,article);}catch(e){root.innerHTML='<p class="error">'+esc(e.message)+'</p><a class="back" href="index.html">Voltar</a>';}}load();
+async function loadCommonsAsset(topic,kind,containerId,captionId){
+ const query=kind==="mindmap"
+  ? '"'+topic.title+'" ("mind map" OR "mapa mental" OR "concept map")'
+  : '"'+topic.title+'" '+topic.subject+' (diagram OR photograph OR illustration)';
+ const searchUrl='https://commons.wikimedia.org/w/index.php?search='+encodeURIComponent(query);
+ const box=document.getElementById(containerId),caption=document.getElementById(captionId);
+ box.innerHTML='<div class="visual-loading">Procurando '+(kind==="mindmap"?"um mapa mental já publicado":"uma imagem real relacionada ao conteúdo")+'...</div>';
+ try{
+  const api=new URL('https://commons.wikimedia.org/w/api.php');
+  api.search=new URLSearchParams({action:'query',format:'json',origin:'*',generator:'search',gsrsearch:query,gsrnamespace:'6',gsrlimit:'12',prop:'imageinfo',iiprop:'url|extmetadata',iiurlwidth:'1200'}).toString();
+  const response=await fetch(api.toString());
+  if(!response.ok)throw new Error('Falha ao consultar o Wikimedia Commons');
+  const data=await response.json();
+  const pages=Object.values(data.query?.pages||{});
+  const candidates=pages.filter(p=>p.imageinfo&&p.imageinfo[0]&&(p.imageinfo[0].thumburl||p.imageinfo[0].url));
+  if(!candidates.length){
+   setEmpty(containerId,captionId,kind==="mindmap"?"Não encontrei um mapa mental já publicado e claramente relacionado a este tópico. Não vou criar um mapa falso no lugar dele.":"Não encontrei uma imagem adequada para este tópico.",searchUrl);
+   return;
+  }
+  const page=candidates[0],info=page.imageinfo[0],meta=info.extmetadata||{};
+  const image=document.createElement('img');
+  image.src=info.thumburl||info.url;image.alt=page.title.replace(/^File:/,"");image.loading='lazy';image.referrerPolicy='no-referrer';
+  box.replaceChildren(image);
+  const author=cleanMeta(meta.Artist?.value)||"Autor não informado";
+  const license=cleanMeta(meta.LicenseShortName?.value)||"Licença indicada na página de origem";
+  const source=document.createElement('a');source.href=info.descriptionurl;source.target='_blank';source.rel='noopener';source.textContent='ver arquivo original';
+  const licenseText=meta.LicenseUrl?.value?'<a href="'+esc(meta.LicenseUrl.value)+'" target="_blank" rel="noopener">'+esc(license)+'</a>':esc(license);
+  caption.innerHTML='Imagem: '+esc(page.title.replace(/^File:/,""))+' · Autor: '+esc(author)+' · Licença: '+licenseText+' · ';
+  caption.appendChild(source);
+ }catch(error){
+  setEmpty(containerId,captionId,"Não foi possível carregar a imagem agora. Verifique sua conexão e tente novamente.",searchUrl);
+ }
+}
+function renderTopicVisuals(topic){
+ loadCommonsAsset(topic,"image","topic-image","image-credit");
+ loadCommonsAsset(topic,"mindmap","topic-mindmap-image","mindmap-credit");
+}
+async function load(){try{const [c,d]=await Promise.all([fetch("data/curriculum.json"),fetch("data/topic-explanations.json")]);if(!c.ok)throw Error("Matriz curricular indisponível");const curriculum=await c.json();const details=d.ok?await d.json():{topics:[]};const topic=curriculum.topics[id];if(!topic)throw Error("Conteúdo não encontrado.");const article=(details.topics||[]).find(x=>x.id===id);root.innerHTML='<div class="meta">'+esc(topic.phase)+' · '+esc(topic.subject)+'</div><h1 class="title">'+esc(topic.title)+'</h1><div class="lead">'+esc(topic.explanation)+'</div><figure class="visual-panel" aria-label="Imagem real relacionada ao conteúdo"><div class="visual-head"><strong>IMAGEM REAL</strong><span>Fonte externa identificada</span></div><div class="visual-media" id="topic-image"><div class="visual-loading">Carregando imagem...</div></div><figcaption class="visual-caption" id="image-credit"></figcaption></figure><figure class="visual-panel" aria-label="Mapa mental já publicado"><div class="visual-head"><strong>MAPA MENTAL EXISTENTE</strong><span>Material já publicado</span></div><div class="visual-media" id="topic-mindmap-image"><div class="visual-loading">Procurando mapa mental...</div></div><figcaption class="visual-caption" id="mindmap-credit"></figcaption></figure>'+(article?article.sections.map(s=>'<section><h2>'+esc(s.heading)+'</h2><p>'+esc(s.text)+'</p></section>').join(""):'<section><h2>Explicação do conteúdo</h2><p>'+esc(topic.explanation)+'</p></section><div class="notice">A explicação ampliada deste tópico ainda está sendo incorporada à biblioteca. O texto acima é a descrição curricular inicial; não representa ainda o material aprofundado final.</div>')+'<a class="back" href="index.html">← Voltar à biblioteca</a>';renderTopicVisuals(topic);}catch(e){root.innerHTML='<p class="error">'+esc(e.message)+'</p><a class="back" href="index.html">Voltar</a>';}}load();
 </script></body></html>
