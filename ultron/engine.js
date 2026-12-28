@@ -2,7 +2,7 @@
 (function(){
 "use strict";
 const KEY="ultron-v1-state";
-const defaults={profile:{tone:"balanced",explanations:"adaptive",initiative:"moderate",focus:"ENEM + EXATO + UNITINS"},history:[],studyLog:[],mistakes:[],settings:{edgeFunctionUrl:""},version:"1.0.0"};
+const defaults={profile:{tone:"balanced",explanations:"adaptive",initiative:"moderate",focus:"ENEM + EXATO + UNITINS"},history:[],studyLog:[],mistakes:[],settings:{edgeFunctionUrl:"",anonKey:""},version:"1.0.0"};
 function load(){try{return {...defaults,...JSON.parse(localStorage.getItem(KEY)||"{}")}}catch{return {...defaults}}}
 let state=load();
 function save(){localStorage.setItem(KEY,JSON.stringify(state))}
@@ -17,7 +17,7 @@ addMessage("user",input);addMessage("assistant",answer);return answer}
 function logStudy(subject,topic,minutes){if(!subject||!minutes||minutes<1)throw Error("Informe disciplina e minutos válidos.");state.studyLog.push({subject,topic:topic||"",minutes:+minutes,at:new Date().toISOString()});save();return summarize()}
 function logMistake(topic,note){if(!topic)throw Error("Informe o assunto do erro.");state.mistakes.push({topic,note:note||"",at:new Date().toISOString()});save();return weak()}
 function setProfile(profile){state.profile={...state.profile,...profile};save()}
-function setEndpoint(url){state.settings.edgeFunctionUrl=url.trim();save()}
+function setEndpoint(url,anonKey){state.settings.edgeFunctionUrl=url.trim();state.settings.anonKey=(anonKey||"").trim();save()}
 function getState(){return JSON.parse(JSON.stringify(state))}
 window.ULTRON={respond,summarize,logStudy,logMistake,setProfile,setEndpoint,getState,clearHistory(){state.history=[];save()},escapeHTML};
 })();
