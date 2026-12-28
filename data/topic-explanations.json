@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "completedTopics": 30,
+  "completedTopics": 60,
   "topics": [
     {
       "id": 0,
@@ -625,6 +625,516 @@
         {
           "heading": "Projeções e distorções",
           "text": "Como a Terra é aproximadamente esférica e o mapa é plano, toda projeção cartográfica produz algum tipo de distorção em área, forma, distância ou direção. Projeções diferentes são adequadas a objetivos diferentes. A leitura crítica considera que mapas não são imagens neutras: escolhas de projeção, escala e símbolos influenciam a percepção do espaço."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "sections": [
+        {
+          "heading": "Dinâmica demográfica",
+          "text": "A população de um território é estudada considerando seu tamanho, distribuição, composição e mudanças ao longo do tempo. A demografia utiliza dados de censos, registros e pesquisas para compreender quantas pessoas vivem em determinado lugar, como se distribuem por idade e sexo e quais fatores explicam seu crescimento ou redução."
+        },
+        {
+          "heading": "Natalidade, mortalidade e crescimento",
+          "text": "A taxa de natalidade relaciona os nascimentos à população; a taxa de mortalidade relaciona os óbitos à população. O crescimento vegetativo corresponde à diferença entre essas taxas. O crescimento total também considera o saldo migratório, isto é, a diferença entre entradas e saídas de pessoas. Esses indicadores ajudam a explicar por que populações crescem em ritmos diferentes."
+        },
+        {
+          "heading": "Transição demográfica e estrutura etária",
+          "text": "A transição demográfica descreve mudanças históricas nas taxas de natalidade e mortalidade, geralmente acompanhadas por transformações econômicas, sanitárias e sociais. Pirâmides etárias representam a composição da população por idade e sexo. Uma base larga costuma indicar maior participação de jovens; um topo mais largo revela maior presença de idosos. O envelhecimento populacional exige mudanças em políticas de saúde, previdência, mobilidade e cuidado."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "sections": [
+        {
+          "heading": "O nascimento da atitude filosófica",
+          "text": "Filosofar é investigar racionalmente questões fundamentais sobre a realidade, o conhecimento, a existência, a justiça e os valores. A atitude filosófica começa quando explicações aparentemente óbvias são questionadas e argumentos passam a ser examinados. Em vez de aceitar uma afirmação apenas pela tradição ou autoridade, a Filosofia procura razões, conceitos e consequências."
+        },
+        {
+          "heading": "Mito, razão e investigação",
+          "text": "Narrativas míticas explicam o mundo por meio de histórias simbólicas, enquanto a investigação filosófica desenvolve argumentos e busca relações racionais. A passagem do mito ao logos na Grécia antiga não significa que os mitos desapareceram, mas que surgiram novas formas de perguntar e justificar ideias. A Filosofia também dialoga com ciência, arte, religião e experiência cotidiana."
+        },
+        {
+          "heading": "Problemas e áreas da Filosofia",
+          "text": "A metafísica investiga questões sobre o ser e a realidade; a epistemologia estuda o conhecimento; a ética examina ações e valores; a política discute poder, justiça e organização coletiva; a lógica analisa formas válidas de raciocínio; e a estética investiga arte e experiência do belo. Essas áreas se cruzam quando problemas concretos exigem reflexão conceitual."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "sections": [
+        {
+          "heading": "O olhar sociológico",
+          "text": "A Sociologia estuda relações sociais, instituições, grupos, desigualdades e transformações coletivas. Seu olhar procura compreender como comportamentos individuais se relacionam com estruturas sociais, normas, valores e condições históricas. Um fenômeno que parece apenas pessoal pode estar ligado a oportunidades, regras e recursos distribuídos de maneira desigual na sociedade."
+        },
+        {
+          "heading": "Indivíduo e sociedade",
+          "text": "A vida social é construída por interações entre indivíduos e grupos. A socialização é o processo pelo qual pessoas aprendem linguagens, normas, valores e modos de convivência. Família, escola, meios de comunicação, grupos de convivência e instituições participam desse processo. A sociedade influencia escolhas individuais, mas as pessoas também reproduzem, negociam e transformam práticas sociais."
+        },
+        {
+          "heading": "Métodos e conceitos iniciais",
+          "text": "A pesquisa sociológica utiliza observação, entrevistas, questionários, estatísticas, documentos e comparação histórica. Conceitos como cultura, classe social, poder, instituição, identidade e estratificação ajudam a organizar a análise. O objetivo não é julgar pessoas, mas explicar padrões coletivos com evidências e reconhecer a diversidade de experiências sociais."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "sections": [
+        {
+          "heading": "Potências como multiplicação de fatores",
+          "text": "Potenciação é uma forma abreviada de representar multiplicações de fatores iguais. Em aⁿ, a é a base e n é o expoente, que indica quantas vezes a base aparece como fator quando o expoente é natural. Por exemplo, 3⁴ representa 3 × 3 × 3 × 3. Potências permitem expressar números grandes ou pequenos de maneira compacta."
+        },
+        {
+          "heading": "Propriedades das potências",
+          "text": "Na multiplicação de potências de mesma base, somam-se os expoentes; na divisão, subtraem-se, desde que a base seja não nula. Potência de potência exige multiplicar os expoentes. Potência de produto pode ser distribuída aos fatores, e potência de quociente pode ser distribuída ao numerador e denominador, quando as expressões estão definidas. Expoente zero resulta em 1 para base não nula; expoente negativo representa o inverso da potência correspondente."
+        },
+        {
+          "heading": "Notação científica e aplicações",
+          "text": "A notação científica escreve um número como produto de um valor entre 1 e 10 por uma potência de dez. Ela é útil em medidas astronômicas, microscópicas, científicas e tecnológicas. Ao operar números nessa forma, é importante tratar separadamente os coeficientes e as potências de dez e conferir se a ordem de grandeza do resultado é plausível."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "sections": [
+        {
+          "heading": "Raiz como operação inversa",
+          "text": "Radiciação procura um número que, elevado a determinado expoente, produz o radicando. Na raiz quadrada, busca-se um número cujo quadrado seja o valor dentro do radical. O índice indica a ordem da raiz e o radicando é a expressão submetida à operação. Nos números reais, raízes de índice par exigem radicando não negativo."
+        },
+        {
+          "heading": "Propriedades dos radicais",
+          "text": "A raiz de um produto pode ser separada em produto de raízes, e a raiz de um quociente pode ser separada em quociente de raízes, respeitando as condições de existência. Fatores que formam potências perfeitas podem sair do radical. Simplificar um radical significa reescrevê-lo de forma equivalente e mais simples, sem alterar seu valor."
+        },
+        {
+          "heading": "Relação com potências e aplicações",
+          "text": "Uma raiz pode ser expressa como potência de expoente fracionário: a raiz de índice n de a corresponde a a elevado a 1/n, quando definida. Essa relação permite aplicar propriedades de potências em expressões com radicais. Radiciação aparece em geometria, escalas, fórmulas físicas e problemas que envolvem medidas ou relações quadráticas."
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "sections": [
+        {
+          "heading": "Como ler expressões numéricas",
+          "text": "Expressões numéricas combinam números, sinais de operação e símbolos de agrupamento. Para resolvê-las corretamente, é necessário identificar a estrutura antes de calcular. Parênteses, colchetes e chaves determinam agrupamentos; potências e raízes têm prioridade sobre multiplicações e divisões, que são resolvidas antes de adições e subtrações."
+        },
+        {
+          "heading": "Hierarquia e operações de mesma prioridade",
+          "text": "A ordem convencional é: agrupamentos, potências e raízes, multiplicações e divisões, adições e subtrações. Operações de mesma prioridade são realizadas da esquerda para a direita. Portanto, divisão não tem prioridade automática sobre multiplicação, e subtração não tem prioridade automática sobre adição. Essa convenção torna o resultado único."
+        },
+        {
+          "heading": "Sinais e verificação",
+          "text": "Sinais negativos exigem atenção especial, pois o sinal de um número e o sinal de uma operação têm funções diferentes. Parênteses podem indicar que o sinal pertence ao número inteiro. Após calcular, é útil estimar o resultado e verificar se a ordem de grandeza faz sentido. Em problemas contextualizados, a expressão deve representar corretamente as relações descritas no texto."
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "sections": [
+        {
+          "heading": "Porcentagem de uma quantidade",
+          "text": "Porcentagem representa uma razão sobre cem. Para calcular uma taxa de um valor, pode-se converter a porcentagem em fração de denominador 100 ou em número decimal e multiplicar pela base. O valor-base é essencial: 15% de 200 e 15% de 500 representam quantidades diferentes, embora a taxa seja a mesma."
+        },
+        {
+          "heading": "Variações percentuais",
+          "text": "A variação percentual compara a diferença entre valor final e inicial com o valor inicial, que funciona como referência. O resultado pode indicar aumento ou redução. Em variações sucessivas, cada percentual incide sobre a base atualizada, por isso aumentos e descontos de mesma taxa não se anulam necessariamente."
+        },
+        {
+          "heading": "Taxas, índices e leitura crítica",
+          "text": "Taxas percentuais aparecem em inflação, juros, pesquisas, indicadores de saúde e economia. É importante distinguir pontos percentuais de variação percentual. Uma mudança de 20% para 25% corresponde a 5 pontos percentuais, mas o aumento relativo da taxa é de 25%. Interpretar corretamente a base evita conclusões enganosas."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "sections": [
+        {
+          "heading": "Proporcionalidade com várias grandezas",
+          "text": "A regra de três composta é utilizada quando uma quantidade depende de três ou mais grandezas e as relações entre elas são proporcionais. Antes de montar o cálculo, é necessário identificar a grandeza procurada e analisar como cada uma das demais influencia o resultado. A relação pode ser direta ou inversa, dependendo das condições do problema."
+        },
+        {
+          "heading": "Organização da tabela",
+          "text": "Os dados são organizados em linhas ou colunas, mantendo cada grandeza alinhada aos valores correspondentes. Compara-se cada grandeza com a grandeza desconhecida, mantendo as outras como referência. Se o aumento de uma grandeza aumenta o resultado procurado, a relação é direta; se o reduz, é inversa. Essa análise deve ser feita pelo significado da situação."
+        },
+        {
+          "heading": "Condições e limites",
+          "text": "A regra de três composta só é adequada quando as relações envolvidas podem ser consideradas proporcionais. Problemas com taxas variáveis, custos fixos, produtividade diferente ou mudanças simultâneas de condições podem não obedecer a essa hipótese. Em questões, explicitar as relações e verificar a unidade do resultado é tão importante quanto executar a conta."
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "sections": [
+        {
+          "heading": "Média aritmética",
+          "text": "A média aritmética simples é obtida pela soma dos valores dividida pela quantidade de valores. Ela representa um ponto de equilíbrio numérico do conjunto, mas pode ser influenciada por valores muito altos ou muito baixos. Por isso, uma média isolada nem sempre descreve bem a distribuição dos dados."
+        },
+        {
+          "heading": "Média ponderada",
+          "text": "Na média ponderada, cada valor recebe um peso que representa sua importância ou frequência. Multiplicam-se os valores por seus pesos, somam-se os produtos e divide-se pela soma dos pesos. Esse procedimento é comum em notas com diferentes pesos, índices e cálculos que atribuem importâncias distintas às observações."
+        },
+        {
+          "heading": "Escolha e interpretação da média",
+          "text": "A média deve ser interpretada junto ao contexto e à distribuição. Em conjuntos assimétricos ou com valores extremos, mediana pode representar melhor o centro. Em provas, é importante observar se os dados são simples ou ponderados, se há frequências e qual medida de tendência central é solicitada."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "sections": [
+        {
+          "heading": "Grandezas e unidades",
+          "text": "Uma grandeza física ou matemática é uma propriedade que pode ser medida ou quantificada, como comprimento, massa, tempo, área, volume, velocidade ou temperatura. Toda medida deve ser acompanhada de uma unidade adequada. A unidade permite interpretar o valor e compará-lo com outras medidas da mesma natureza."
+        },
+        {
+          "heading": "Conversão de unidades",
+          "text": "Converter uma unidade significa expressar a mesma quantidade em outra unidade equivalente. No sistema métrico, múltiplos e submúltiplos se relacionam por potências de dez. Em medidas de área, o fator de conversão é elevado ao quadrado; em volume, ao cubo. Em tempo, ângulos e unidades não decimais, é necessário utilizar as relações próprias."
+        },
+        {
+          "heading": "Coerência dimensional",
+          "text": "Em cálculos, as unidades devem ser tratadas como parte da expressão. Não se pode somar diretamente grandezas de naturezas diferentes, como metros e segundos. Antes de comparar ou operar medidas, converta-as para unidades compatíveis. Conferir a unidade final é uma forma importante de detectar erros de interpretação e cálculo."
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "sections": [
+        {
+          "heading": "Substantivo",
+          "text": "Substantivo é a classe de palavras que nomeia seres, objetos, lugares, sentimentos, ações e ideias. Pode ser comum ou próprio, concreto ou abstrato, simples ou composto, primitivo ou derivado. O substantivo costuma funcionar como núcleo de grupos nominais e pode ser acompanhado por determinantes e caracterizadores."
+        },
+        {
+          "heading": "Adjetivo",
+          "text": "Adjetivo atribui característica, estado, qualidade ou relação ao substantivo. Pode variar em gênero e número e participar de construções comparativas e superlativas. A posição do adjetivo e a escolha de determinada forma podem alterar o foco ou produzir efeitos de sentido, como avaliação, intensidade ou distinção."
+        },
+        {
+          "heading": "Artigo e determinação",
+          "text": "Artigos definidos e indefinidos acompanham substantivos e contribuem para determinar se o referente é apresentado como conhecido, específico ou não identificado. O uso ou a ausência do artigo pode modificar a interpretação. Em textos, a escolha entre “um”, “o” ou nenhum artigo pode indicar introdução, retomada ou generalização de uma informação."
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "sections": [
+        {
+          "heading": "Pronomes e referência",
+          "text": "Pronomes podem acompanhar ou substituir nomes e expressões, evitando repetições e organizando a coesão textual. Pronomes pessoais, possessivos, demonstrativos, indefinidos, interrogativos e relativos desempenham funções diferentes. Para interpretar um pronome, é necessário identificar a que termo ou ideia ele se refere no contexto."
+        },
+        {
+          "heading": "Verbos e flexão",
+          "text": "Verbos expressam ações, estados, fenômenos ou processos e variam em pessoa, número, tempo, modo e voz. O tempo localiza a situação em relação ao momento da fala; o modo apresenta a atitude do enunciador, como fato, hipótese ou ordem; e a pessoa e o número estabelecem concordância com o sujeito."
+        },
+        {
+          "heading": "Tempos, modos e efeitos de sentido",
+          "text": "A escolha verbal pode apresentar um acontecimento como concluído, habitual, futuro, possível ou desejado. O subjuntivo costuma aparecer em contextos de hipótese, dúvida ou desejo; o imperativo pode expressar ordem, pedido ou orientação. Em textos, tempos e modos verbais contribuem para construir sequência temporal, certeza, distanciamento e posicionamento."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "sections": [
+        {
+          "heading": "Advérbios",
+          "text": "Advérbios modificam verbos, adjetivos, outros advérbios ou enunciados inteiros, acrescentando circunstâncias como tempo, lugar, modo, intensidade, afirmação, negação e dúvida. Sua posição pode influenciar o foco da frase. Expressões formadas por mais de uma palavra também podem exercer função adverbial."
+        },
+        {
+          "heading": "Preposições",
+          "text": "Preposições conectam palavras e estabelecem relações de sentido, como origem, destino, causa, finalidade, posse, meio e assunto. A mesma preposição pode assumir sentidos diferentes conforme o contexto. A regência de nomes e verbos determina quais preposições são exigidas em muitas construções da norma-padrão."
+        },
+        {
+          "heading": "Conjunções e relações lógicas",
+          "text": "Conjunções ligam termos ou orações e estabelecem relações como adição, oposição, escolha, explicação, conclusão, causa, consequência, condição, concessão, finalidade e tempo. Reconhecer a relação lógica ajuda a compreender a argumentação e a sequência de ideias. A substituição de um conectivo por outro pode alterar o sentido do período."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "sections": [
+        {
+          "heading": "Objeto direto e indireto",
+          "text": "Complementos verbais completam o sentido de verbos que não apresentam significado suficiente sozinhos. Objeto direto liga-se ao verbo sem preposição obrigatória; objeto indireto é introduzido por preposição exigida pelo verbo. A identificação depende da regência verbal e da estrutura da oração, não apenas da presença de preposição."
+        },
+        {
+          "heading": "Complemento nominal e agente da passiva",
+          "text": "Complemento nominal completa o sentido de um nome, como substantivo, adjetivo ou advérbio, geralmente com preposição. Agente da passiva indica quem pratica a ação em uma oração na voz passiva analítica, frequentemente introduzido por “por” ou “de”. Esses termos não devem ser confundidos com adjuntos, que acrescentam circunstâncias ou características."
+        },
+        {
+          "heading": "Importância sintática e semântica",
+          "text": "Os termos integrantes esclarecem quem recebe uma ação, a que se refere uma característica ou quem realiza uma ação expressa na voz passiva. Em interpretação, mudanças na escolha verbal ou nominal podem alterar a relação entre os participantes e a informação destacada. A análise sintática ajuda a perceber essas relações."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "sections": [
+        {
+          "heading": "Concordância nominal",
+          "text": "Concordância nominal é a relação de flexão entre substantivos e palavras que os acompanham ou caracterizam, como artigos, adjetivos, numerais e pronomes. Em geral, essas palavras concordam em gênero e número com o substantivo a que se referem. Construções especiais exigem atenção ao contexto e à posição dos termos."
+        },
+        {
+          "heading": "Concordância verbal",
+          "text": "Concordância verbal é a relação entre o verbo e seu sujeito em pessoa e número. O verbo normalmente concorda com o núcleo do sujeito, mesmo quando há palavras entre eles. Em sujeitos compostos, expressões partitivas, porcentagens e pronomes relativos, a concordância pode depender da estrutura específica."
+        },
+        {
+          "heading": "Norma-padrão e uso",
+          "text": "A concordância da norma-padrão é frequentemente cobrada em contextos formais, mas a língua apresenta variedades legítimas em diferentes situações sociais. É importante distinguir descrição do uso linguístico e exigência normativa de um gênero formal. Em questões, a análise deve considerar o contexto e o efeito da construção."
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "sections": [
+        {
+          "heading": "Características do texto dissertativo-argumentativo",
+          "text": "O texto dissertativo-argumentativo apresenta um tema, desenvolve uma posição sobre ele e utiliza argumentos para sustentar essa posição. No ENEM, espera-se um texto em modalidade escrita formal, organizado em parágrafos e orientado por uma proposta temática. A argumentação deve ser coerente, relevante e relacionada ao problema apresentado."
+        },
+        {
+          "heading": "Tese e desenvolvimento",
+          "text": "A tese expressa o ponto de vista central defendido pelo autor. Os parágrafos de desenvolvimento explicam e sustentam essa posição por meio de argumentos, exemplos, dados, relações históricas ou referências pertinentes. Cada argumento precisa contribuir para a defesa da tese, evitando ideias soltas ou repetição do mesmo raciocínio."
+        },
+        {
+          "heading": "Adequação ao tema e autoria",
+          "text": "A redação deve responder ao recorte temático proposto, sem tangenciar o assunto ou reproduzir fórmulas genéricas. A autoria aparece na seleção e articulação das ideias, na explicação das relações entre causas e consequências e na construção de um raciocínio próprio. Repertórios devem ser pertinentes e efetivamente relacionados ao argumento."
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "sections": [
+        {
+          "heading": "Construção da tese",
+          "text": "A tese é a ideia central que orienta o texto argumentativo. Ela deve responder ao problema proposto e apresentar uma posição que possa ser defendida ao longo da redação. Uma tese clara evita que o texto se transforme em uma sequência de comentários sem direção."
+        },
+        {
+          "heading": "Projeto de texto",
+          "text": "O projeto de texto organiza antecipadamente o percurso argumentativo. Ele define a tese, os argumentos que serão desenvolvidos, a função de cada parágrafo e a relação entre as ideias. Um planejamento simples pode prever dois eixos argumentativos complementares, evitando repetição e garantindo progressão."
+        },
+        {
+          "heading": "Coerência entre as partes",
+          "text": "Introdução, desenvolvimento e conclusão precisam manter relação lógica. A introdução apresenta o problema e a tese; o desenvolvimento explica os argumentos; a conclusão retoma o raciocínio e apresenta encaminhamento compatível com a discussão. Um bom projeto permite avaliar se cada trecho cumpre sua função e se a conclusão decorre do que foi defendido."
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "sections": [
+        {
+          "heading": "O que é repertório sociocultural",
+          "text": "Repertório sociocultural é o conjunto de conhecimentos de áreas como História, Filosofia, Sociologia, ciência, literatura, artes e atualidades que pode ajudar a explicar um tema. Na redação, uma referência é produtiva quando esclarece o problema e fortalece um argumento, e não quando aparece apenas como citação decorativa."
+        },
+        {
+          "heading": "Pertinência e legitimidade",
+          "text": "Uma referência deve ser correta, compreendida e relacionada ao recorte temático. Podem ser utilizados conceitos, fatos históricos, obras, pesquisas, leis e acontecimentos, desde que o autor explique sua conexão com a tese. Informações vagas ou atribuições incorretas podem enfraquecer a credibilidade do texto."
+        },
+        {
+          "heading": "Uso crítico do repertório",
+          "text": "O repertório não substitui a argumentação. Depois de apresentar uma referência, é necessário explicar o que ela demonstra e como se conecta à realidade discutida. A diversidade de conhecimentos ajuda a evitar fórmulas repetidas e permite construir respostas mais específicas ao tema."
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "sections": [
+        {
+          "heading": "Função da introdução",
+          "text": "A introdução apresenta o tema e delimita o problema que será discutido. Ela deve conduzir o leitor à tese, deixando claro qual posição será defendida. Contextualizações históricas, culturais ou sociais podem abrir o texto, desde que sejam pertinentes e não ocupem espaço sem contribuir para a argumentação."
+        },
+        {
+          "heading": "Desenvolvimento argumentativo",
+          "text": "Cada parágrafo de desenvolvimento deve apresentar uma ideia central e explicá-la com raciocínio, evidências ou exemplos. É importante mostrar relações de causa, consequência, comparação ou contraste, em vez de apenas afirmar que um problema existe. A análise deve avançar a discussão e permanecer conectada à tese."
+        },
+        {
+          "heading": "Progressão e equilíbrio",
+          "text": "A introdução não deve antecipar todos os detalhes, e o desenvolvimento não deve repetir a mesma ideia com palavras diferentes. A distribuição dos argumentos precisa ser equilibrada, com explicações suficientes para que o leitor compreenda a lógica. Conectivos ajudam a marcar relações, mas não substituem a coerência entre as ideias."
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "sections": [
+        {
+          "heading": "Função da conclusão",
+          "text": "A conclusão encerra o percurso argumentativo, retoma o problema e apresenta uma resposta coerente com a tese. No modelo do ENEM, é necessário elaborar uma proposta de intervenção para o problema discutido, respeitando os direitos humanos. A conclusão não deve introduzir um argumento central totalmente novo."
+        },
+        {
+          "heading": "Elementos da proposta de intervenção",
+          "text": "Uma proposta consistente pode indicar agente responsável, ação, meio ou modo de execução, finalidade ou efeito esperado e detalhamento. Esses elementos precisam ser articulados e viáveis dentro do contexto. Não basta citar genericamente que “o governo deve resolver”: é preciso especificar quem fará o quê e como."
+        },
+        {
+          "heading": "Coerência, viabilidade e direitos humanos",
+          "text": "A intervenção deve enfrentar uma causa ou dimensão do problema analisado e respeitar a dignidade das pessoas. A escolha do agente deve corresponder à sua competência, e a ação precisa ser explicada com clareza. Uma conclusão forte decorre dos argumentos anteriores e demonstra que o projeto de texto foi mantido até o fim."
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "sections": [
+        {
+          "heading": "Estrutura da membrana plasmática",
+          "text": "A membrana plasmática delimita a célula e controla a passagem de substâncias entre o meio interno e o externo. É formada principalmente por uma bicamada de fosfolipídios, com proteínas associadas, colesterol em muitas células animais e carboidratos na superfície. O modelo do mosaico fluido descreve a membrana como estrutura dinâmica, na qual componentes podem se movimentar."
+        },
+        {
+          "heading": "Permeabilidade seletiva e transporte",
+          "text": "A membrana apresenta permeabilidade seletiva: algumas substâncias atravessam com facilidade, enquanto outras dependem de proteínas ou energia. Transporte passivo ocorre sem gasto direto de energia, seguindo gradientes; inclui difusão simples, difusão facilitada e osmose. Transporte ativo utiliza energia para mover substâncias contra gradientes, como ocorre em bombas iônicas."
+        },
+        {
+          "heading": "Endocitose, exocitose e equilíbrio",
+          "text": "Endocitose incorpora materiais por formação de vesículas; exocitose libera substâncias para o exterior. Esses processos permitem transportar partículas grandes, secreções e componentes celulares. A membrana também participa do reconhecimento e da comunicação entre células, mantendo condições internas adequadas ao funcionamento celular."
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "sections": [
+        {
+          "heading": "Organelas e compartimentalização",
+          "text": "Organelas são estruturas celulares especializadas que realizam funções específicas. Nas células eucariontes, a compartimentalização permite que processos diferentes ocorram em regiões apropriadas, aumentando a organização e a eficiência. O núcleo armazena a maior parte do DNA; ribossomos produzem proteínas; e o retículo endoplasmático participa da síntese e do processamento de moléculas."
+        },
+        {
+          "heading": "Energia e digestão intracelular",
+          "text": "Mitocôndrias participam da respiração celular e da produção de ATP. Cloroplastos realizam fotossíntese em células de plantas e algas. Lisossomos contêm enzimas digestivas e atuam na degradação de materiais; peroxissomos participam de reações de oxidação. O complexo golgiense modifica, organiza e direciona substâncias para diferentes destinos."
+        },
+        {
+          "heading": "Integração entre estruturas",
+          "text": "As organelas não atuam isoladamente. Uma proteína pode ser produzida por ribossomos, processada no retículo endoplasmático, modificada no complexo golgiense e encaminhada em vesículas. Mitocôndrias fornecem energia para processos celulares, enquanto o citoesqueleto contribui para forma, movimento e transporte interno. A função da célula depende da integração dessas estruturas."
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "sections": [
+        {
+          "heading": "Metabolismo celular",
+          "text": "Metabolismo é o conjunto de reações químicas que ocorre nas células. Reações anabólicas constroem moléculas complexas a partir de moléculas menores e geralmente requerem energia; reações catabólicas degradam moléculas e podem liberar energia. O metabolismo mantém a organização celular, permite crescimento, reparo e resposta às condições ambientais."
+        },
+        {
+          "heading": "ATP e enzimas",
+          "text": "ATP é uma molécula que funciona como intermediária no fornecimento de energia para atividades celulares. Sua hidrólise pode acoplar reações que exigem energia. Enzimas são catalisadores biológicos, geralmente proteínas, que aceleram reações ao reduzir a energia de ativação. Sua atividade depende de fatores como temperatura, pH e concentração de substrato."
+        },
+        {
+          "heading": "Respiração e fermentação",
+          "text": "Na respiração celular aeróbia, moléculas orgânicas são degradadas com participação do oxigênio como aceptor final de elétrons, gerando ATP. A glicólise ocorre no citoplasma; etapas posteriores acontecem em estruturas específicas das células eucariontes. Fermentação permite obter energia sem utilizar oxigênio como aceptor final, mas produz menos ATP por molécula de glicose."
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "sections": [
+        {
+          "heading": "Composição do átomo",
+          "text": "O átomo possui um núcleo com prótons, de carga positiva, e nêutrons, sem carga elétrica; elétrons, de carga negativa, ocupam regiões ao redor do núcleo. O número de prótons define o número atômico e identifica o elemento químico. Em um átomo neutro, o número de elétrons é igual ao de prótons."
+        },
+        {
+          "heading": "Número de massa e íons",
+          "text": "O número de massa corresponde à soma de prótons e nêutrons. Isótopos são átomos do mesmo elemento que possuem igual número de prótons e diferentes números de nêutrons. Íons são formados quando átomos ou grupos de átomos perdem ou ganham elétrons: cátions têm carga positiva e ânions têm carga negativa."
+        },
+        {
+          "heading": "Modelos atômicos",
+          "text": "Os modelos atômicos foram sendo modificados conforme novas evidências experimentais surgiram. Dalton propôs átomos como unidades da matéria; Thomson identificou elétrons; Rutherford evidenciou um núcleo pequeno e positivo; Bohr introduziu níveis de energia quantizados. O modelo quântico atual descreve regiões de probabilidade para encontrar elétrons, e não órbitas planetárias fixas."
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "sections": [
+        {
+          "heading": "Organização da tabela periódica",
+          "text": "A tabela periódica organiza os elementos em ordem crescente de número atômico. As linhas são chamadas períodos e indicam a distribuição dos elétrons em níveis principais; as colunas são grupos ou famílias, que reúnem elementos com propriedades químicas semelhantes. A posição de um elemento ajuda a prever características e comportamento químico."
+        },
+        {
+          "heading": "Famílias e propriedades periódicas",
+          "text": "Metais, ametais, gases nobres e outros grupos apresentam tendências próprias. Raio atômico, energia de ionização, afinidade eletrônica e eletronegatividade variam de modo periódico, relacionados à carga nuclear efetiva e à distribuição eletrônica. Essas tendências permitem comparar elementos e antecipar como participam de ligações e reações."
+        },
+        {
+          "heading": "Configuração eletrônica e aplicações",
+          "text": "A distribuição dos elétrons em níveis e subníveis ajuda a explicar a posição do elemento e suas propriedades. Elementos do mesmo grupo frequentemente possuem configurações de valência semelhantes, o que contribui para comportamentos químicos parecidos. A tabela periódica é uma ferramenta de organização e previsão, não apenas uma lista para memorizar."
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "sections": [
+        {
+          "heading": "Movimento e referencial",
+          "text": "Movimento é a mudança da posição de um corpo em relação a um referencial ao longo do tempo. Um objeto pode estar em repouso em relação a um observador e em movimento em relação a outro. Por isso, descrever movimento exige indicar o referencial adotado e como a posição varia."
+        },
+        {
+          "heading": "Trajetória, posição e deslocamento",
+          "text": "Trajetória é o conjunto de posições ocupadas por um corpo. Posição indica sua localização em relação à origem escolhida. Deslocamento é a diferença entre posição final e inicial, considerando direção e sentido; distância percorrida corresponde ao comprimento total do caminho. Em trajetórias com retorno, distância e módulo do deslocamento podem ser diferentes."
+        },
+        {
+          "heading": "Movimento uniforme e leitura temporal",
+          "text": "No movimento uniforme, a velocidade permanece constante e o móvel percorre deslocamentos iguais em intervalos de tempo iguais. A posição varia linearmente com o tempo. Gráficos de posição por tempo ajudam a reconhecer repouso, movimento progressivo ou retrógrado e comparar velocidades pela inclinação da reta."
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "sections": [
+        {
+          "heading": "Velocidade média",
+          "text": "Velocidade média relaciona deslocamento e intervalo de tempo. Quando se utiliza distância total percorrida, obtém-se rapidez média, uma grandeza escalar. A velocidade é vetorial e inclui direção e sentido. Em trajetos com diferentes trechos, não se deve calcular a média aritmética simples das velocidades sem considerar os tempos ou distâncias envolvidos."
+        },
+        {
+          "heading": "Aceleração",
+          "text": "Aceleração média mede a variação da velocidade por unidade de tempo. Ela pode ocorrer quando o módulo da velocidade muda, quando a direção muda ou quando ambos mudam. Um corpo em movimento circular uniforme, por exemplo, possui aceleração mesmo mantendo o módulo da velocidade constante, porque a direção do vetor velocidade varia."
+        },
+        {
+          "heading": "Movimento uniformemente variado",
+          "text": "No movimento com aceleração constante, a velocidade muda de maneira uniforme ao longo do tempo e a posição pode ser descrita por uma função quadrática do tempo. Gráficos de velocidade por tempo apresentam inclinação relacionada à aceleração. Interpretar sinais e unidades permite distinguir aceleração positiva ou negativa conforme o eixo escolhido."
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "sections": [
+        {
+          "heading": "Formação da sociedade medieval europeia",
+          "text": "A Idade Média europeia é convencionalmente situada entre a desagregação do Império Romano do Ocidente e as transformações que marcaram o início da modernidade. O período reuniu experiências diversas, com reinos, cidades, impérios e comunidades rurais. A sociedade medieval não foi estática: passou por mudanças econômicas, políticas, culturais e religiosas."
+        },
+        {
+          "heading": "Feudalismo e relações sociais",
+          "text": "Em muitas regiões da Europa ocidental, a organização feudal envolveu poder local, vínculos de dependência, posse da terra e obrigações entre grupos sociais. A economia era majoritariamente agrária, mas comércio e cidades não desapareceram. A sociedade apresentava hierarquias e formas variadas de servidão, trabalho e autoridade."
+        },
+        {
+          "heading": "Igreja, cultura e transformações",
+          "text": "A Igreja cristã ocidental teve grande influência religiosa, política, cultural e educacional, embora coexistisse com outras tradições e poderes. Mosteiros preservaram e produziram conhecimentos; universidades surgiram em centros urbanos; e contatos comerciais, guerras e cruzadas ampliaram intercâmbios. A partir do século XI, crescimento agrícola, urbano e comercial modificou estruturas medievais."
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "sections": [
+        {
+          "heading": "Expansão marítima e mudanças econômicas",
+          "text": "A expansão marítima europeia, iniciada no século XV, esteve ligada à busca por rotas comerciais, metais, territórios e influência política. Estados monárquicos, comerciantes, tecnologias náuticas e conhecimentos geográficos participaram do processo. A expansão conectou regiões em escala crescente, mas também envolveu conquista, escravização e violência colonial."
+        },
+        {
+          "heading": "Renascimento e Reforma",
+          "text": "O Renascimento valorizou novas formas de investigação artística e intelectual, dialogando com referências clássicas e transformações urbanas. A Reforma Protestante questionou práticas e autoridades da Igreja católica e originou diferentes tradições cristãs. A Reforma Católica respondeu por meio de mudanças institucionais e reafirmação doutrinária. Esses processos alteraram relações entre religião, política e cultura."
+        },
+        {
+          "heading": "Absolutismo e mercantilismo",
+          "text": "Em diversos Estados europeus, monarquias ampliaram mecanismos de centralização administrativa e militar, processo associado ao absolutismo. Políticas mercantilistas buscavam fortalecer o Estado por meio do controle do comércio, da arrecadação e da acumulação de metais, com variações entre países. Esses fenômenos acompanharam a expansão colonial e a formação de economias atlânticas."
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "sections": [
+        {
+          "heading": "Tempo e clima",
+          "text": "Tempo atmosférico descreve as condições da atmosfera em um momento ou período curto, como chuva, temperatura e vento. Clima corresponde ao comportamento médio e à variabilidade dessas condições observados por longos períodos. Um dia frio não contradiz necessariamente uma tendência de aquecimento climático, pois tempo e clima operam em escalas diferentes."
+        },
+        {
+          "heading": "Elementos e fatores climáticos",
+          "text": "Temperatura, umidade, pressão atmosférica, precipitação e ventos são elementos do clima. Latitude, altitude, relevo, maritimidade, continentalidade, vegetação e correntes marítimas são fatores que influenciam sua distribuição. A combinação desses elementos e fatores produz diferentes tipos climáticos e microclimas."
+        },
+        {
+          "heading": "Circulação atmosférica e mudanças climáticas",
+          "text": "A circulação de massas de ar e sistemas de pressão transporta calor e umidade, influenciando chuvas e temperaturas. O clima também é afetado por fatores naturais e por atividades humanas, especialmente a emissão de gases de efeito estufa. A análise climática exige séries longas de dados e distingue variabilidade natural de tendências persistentes."
         }
       ]
     }
