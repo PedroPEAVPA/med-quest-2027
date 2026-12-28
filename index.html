@@ -193,7 +193,7 @@ function renderCurriculum(){
  const query=document.getElementById("topicSearch").value.trim().toLocaleLowerCase("pt-BR");
  const filtered=curriculumTopics.filter(item=>(subject==="all"||item.subject===subject)&&(!query||[item.title,item.subject,item.phase,item.explanation].join(" ").toLocaleLowerCase("pt-BR").includes(query)));
  document.getElementById("topicCount").textContent=filtered.length+" de "+curriculumTopics.length+" conteúdos";
- document.getElementById("topicList").innerHTML=filtered.length?filtered.map(item=>'<article class="topic"><span class="tag">'+escapeHTML(item.phase)+' · '+escapeHTML(item.subject)+'</span><h3>'+escapeHTML(item.title)+'</h3><p>'+escapeHTML(item.explanation)+'</p></article>').join(""):'<p class="muted">Nenhum conteúdo encontrado com esses filtros.</p>';
+ document.getElementById("topicList").innerHTML=filtered.length?filtered.map(item=>'<article class="topic"><span class="tag">'+escapeHTML(item.phase)+' · '+escapeHTML(item.subject)+'</span><h3>'+escapeHTML(item.title)+'</h3><p>'+escapeHTML(item.explanation)+'</p><a class="btn primary" href="content.html?id='+curriculumTopics.indexOf(item)+'" target="_blank" rel="noopener">Abrir explicação em nova aba ↗</a></article>').join(""):'<p class="muted">Nenhum conteúdo encontrado com esses filtros.</p>';
 }
 async function loadCurriculum(){
  try{

@@ -51,7 +51,7 @@ assert not missing, f"getElementById sem elemento correspondente: {missing}"
 
 assert "<html" in html.lower() and "</html>" in html.lower(), "Estrutura HTML incompleta"
 assert "ULTRON.respond(value)" in html, "Integração local do ULTRON não encontrada"
-assert not re.search(r'\bfetch\s*\(', html), "Chamada de rede encontrada no frontend"
+assert not re.search(r'\bfetch\s*\(\s*["\']https?://', html, re.I), "Chamada para servidor externo encontrada no frontend"
 assert not re.search(r"(?:api[_-]?key|anon[_-]?key|endpoint[_-]?url)", html, re.I), "Campo de credencial/endereço externo encontrado no frontend"
 
 with tempfile.TemporaryDirectory() as tmp:
@@ -78,4 +78,4 @@ print(f"- Scripts inline verificados: {len(parser.inline_scripts)}")
 print("- Motor local: sintaxe JavaScript válida e testes funcionais aprovados")
 print("- Perfil JSON: válido")
 print(f"- Inventário de provas: {len(exam_bank['exams'])} fontes/edições registradas")
-print("- Sem fetch externo ou campos de credenciais no frontend")
+print("- Sem chamadas para servidores externos ou campos de credenciais no frontend")

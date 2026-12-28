@@ -1,0 +1,632 @@
+{
+  "schemaVersion": "1.0.0",
+  "completedTopics": 30,
+  "topics": [
+    {
+      "id": 0,
+      "sections": [
+        {
+          "heading": "O que são as quatro operações",
+          "text": "A adição reúne quantidades; a subtração compara ou retira; a multiplicação representa parcelas iguais ou uma combinação de fatores; e a divisão reparte uma quantidade ou mede quantas vezes uma parte cabe em um total. Essas operações são a base de praticamente todos os cálculos matemáticos. Em uma expressão, cada operação tem uma função própria: por exemplo, somar valores de compras, calcular a diferença entre duas medidas, determinar o total de grupos iguais ou repartir um valor entre pessoas."
+        },
+        {
+          "heading": "Ordem das operações",
+          "text": "Quando uma expressão apresenta várias operações, é necessário seguir uma convenção para que todos obtenham o mesmo resultado. Primeiro resolvem-se os agrupamentos entre parênteses; depois, potências e raízes; em seguida, multiplicações e divisões, na ordem em que aparecem da esquerda para a direita; por fim, adições e subtrações, também da esquerda para a direita. A multiplicação não tem prioridade sobre a divisão, assim como a adição não tem prioridade sobre a subtração."
+        },
+        {
+          "heading": "Por que os agrupamentos importam",
+          "text": "Parênteses, colchetes e chaves indicam quais partes devem ser resolvidas antes das demais. Eles podem mudar completamente o resultado porque determinam como os números estão relacionados. Por isso, é importante identificar a estrutura da expressão antes de calcular, em vez de simplesmente resolver tudo na ordem em que os símbolos aparecem."
+        },
+        {
+          "heading": "Aplicação e interpretação",
+          "text": "Em problemas contextualizados, a principal dificuldade costuma ser transformar o texto em operações. Expressões como “ao todo” podem indicar adição, “a diferença” pode indicar subtração, “grupos com a mesma quantidade” pode indicar multiplicação e “repartir igualmente” pode indicar divisão. Essas palavras são pistas, não regras automáticas: o sentido completo da situação deve orientar a escolha da operação."
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "sections": [
+        {
+          "heading": "Conjunto dos números inteiros",
+          "text": "Os números inteiros são formados pelos números negativos, pelo zero e pelos números positivos. Eles ampliam a representação numérica para situações em que uma quantidade pode ficar abaixo de uma referência, como temperaturas abaixo de zero, saldos devedores, andares subterrâneos ou altitudes em relação ao nível do mar. O zero funciona como referência e não é positivo nem negativo."
+        },
+        {
+          "heading": "Reta numérica e comparação",
+          "text": "Na reta numérica, os valores aumentam da esquerda para a direita. Assim, todo número localizado mais à direita é maior. Entre números positivos, o maior é o que tem maior valor; entre negativos, aquele mais próximo do zero é o maior. Por exemplo, −2 é maior que −7, pois está mais à direita na reta."
+        },
+        {
+          "heading": "Adição e subtração com sinais",
+          "text": "Ao somar números de mesmo sinal, somam-se os módulos e conserva-se o sinal. Quando os sinais são diferentes, subtraem-se os módulos e conserva-se o sinal do número de maior módulo. Subtrair um número equivale a somar seu oposto. Essa interpretação evita decorar regras sem compreender o que acontece com as quantidades."
+        },
+        {
+          "heading": "Multiplicação, divisão e aplicações",
+          "text": "Na multiplicação e na divisão, sinais iguais produzem resultado positivo e sinais diferentes produzem resultado negativo, desde que a divisão seja possível. O produto de dois inteiros é inteiro; já a divisão nem sempre resulta em inteiro. Em problemas, o sinal deve ser interpretado de acordo com a referência adotada: uma variação negativa pode representar queda, dívida ou deslocamento em sentido contrário."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "sections": [
+        {
+          "heading": "Significado de uma fração",
+          "text": "Uma fração representa uma ou mais partes de uma unidade dividida em partes iguais, mas também pode representar uma divisão ou uma razão. Ela é escrita como a/b: o número de cima, chamado numerador, indica quantas partes são consideradas; o número de baixo, chamado denominador, indica em quantas partes iguais a unidade foi dividida. O denominador não pode ser zero, porque não existe divisão por zero."
+        },
+        {
+          "heading": "Frações equivalentes e simplificação",
+          "text": "Frações diferentes podem representar a mesma quantidade. Isso acontece quando numerador e denominador são multiplicados ou divididos pelo mesmo número diferente de zero. Simplificar uma fração significa escrever uma forma equivalente com números menores, geralmente dividindo ambos pelo máximo divisor comum. A forma simplificada facilita comparações e cálculos sem alterar o valor representado."
+        },
+        {
+          "heading": "Comparação e operações",
+          "text": "Para comparar frações com o mesmo denominador, basta comparar os numeradores. Com denominadores diferentes, é possível obter denominadores comuns ou comparar os produtos cruzados, observando que os denominadores devem ser positivos nesse procedimento. Na adição e subtração, é necessário usar denominadores iguais; na multiplicação, multiplicam-se numeradores entre si e denominadores entre si; na divisão, multiplica-se a primeira fração pelo inverso da segunda, que não pode ser nula."
+        },
+        {
+          "heading": "Frações no cotidiano e em provas",
+          "text": "Frações aparecem em receitas, escalas, probabilidades, repartições, pesquisas e relações entre grandezas. Uma fração também pode ser convertida em número decimal por meio da divisão do numerador pelo denominador, ou em porcentagem quando expressa uma razão sobre 100. Em questões contextualizadas, é importante identificar qual é o todo considerado: a mesma parte pode representar frações diferentes se o total mudar."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "sections": [
+        {
+          "heading": "Valor posicional e casas decimais",
+          "text": "Nos números decimais, cada posição à direita da vírgula representa uma parte da unidade: décimos, centésimos, milésimos e assim por diante. O valor de um algarismo depende da posição que ocupa. Por isso, 0,5 corresponde a cinco décimos, enquanto 0,05 corresponde a cinco centésimos; o zero muda a posição e, consequentemente, o valor."
+        },
+        {
+          "heading": "Comparação e operações",
+          "text": "Para comparar decimais, alinham-se as vírgulas e observam-se as casas correspondentes, acrescentando zeros à direita quando necessário. Na adição e subtração, as vírgulas devem ficar alinhadas. Na multiplicação, calcula-se inicialmente como se não houvesse vírgulas e depois se posiciona a vírgula contando o total de casas decimais dos fatores. Na divisão, pode-se multiplicar dividendo e divisor por uma potência de dez para tornar o divisor inteiro."
+        },
+        {
+          "heading": "Relação com frações e porcentagens",
+          "text": "Um decimal finito pode ser escrito como fração com denominador 10, 100, 1.000 e assim por diante, conforme a quantidade de casas decimais. Por exemplo, 0,25 representa 25 centésimos e equivale a 1/4. Para transformar um decimal em porcentagem, multiplica-se por 100; para transformar porcentagem em decimal, divide-se por 100."
+        },
+        {
+          "heading": "Uso em situações reais",
+          "text": "Medidas, valores monetários, massas, comprimentos e resultados estatísticos frequentemente usam números decimais. A leitura correta depende da unidade e da precisão apresentada. Em cálculos, arredondamentos devem ser feitos apenas quando a questão pedir ou quando forem necessários para apresentar o resultado, pois arredondar cedo demais pode acumular diferenças."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "sections": [
+        {
+          "heading": "Múltiplos",
+          "text": "Um número é múltiplo de outro quando pode ser obtido pela multiplicação desse outro número por um inteiro. Os múltiplos de 4, por exemplo, incluem 0, 4, 8, 12, 16 e assim sucessivamente. Todo número inteiro é múltiplo de 1, e zero é múltiplo de qualquer inteiro não nulo."
+        },
+        {
+          "heading": "Divisores e divisibilidade",
+          "text": "Um número é divisor de outro quando a divisão é exata, isto é, quando o resto é zero. Os divisores positivos de 12 são 1, 2, 3, 4, 6 e 12. Critérios de divisibilidade ajudam a verificar alguns casos sem efetuar a divisão completa: números terminados em algarismo par são divisíveis por 2; números cuja soma dos algarismos é múltipla de 3 são divisíveis por 3; e números terminados em 0 ou 5 são divisíveis por 5."
+        },
+        {
+          "heading": "Números primos e compostos",
+          "text": "Um número primo possui exatamente dois divisores positivos: 1 e ele mesmo. Um número composto possui mais de dois divisores positivos. O número 1 não é primo nem composto. A decomposição em fatores primos escreve um número como produto de números primos e serve de base para encontrar o MMC e o MDC."
+        },
+        {
+          "heading": "Aplicações",
+          "text": "Múltiplos aparecem em situações de repetição periódica, como eventos que se repetem em intervalos regulares. Divisores aparecem em repartições em grupos iguais sem sobras. Reconhecer se o problema trata de repetição, agrupamento ou divisão exata ajuda a decidir qual conceito utilizar."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "sections": [
+        {
+          "heading": "Mínimo múltiplo comum",
+          "text": "O mínimo múltiplo comum (MMC) de dois ou mais números é o menor múltiplo positivo que todos têm em comum. Uma forma sistemática de encontrá-lo é decompor os números em fatores primos e selecionar cada fator com o maior expoente que aparece nas decomposições. O MMC é especialmente útil para somar ou subtrair frações com denominadores diferentes."
+        },
+        {
+          "heading": "Máximo divisor comum",
+          "text": "O máximo divisor comum (MDC) é o maior número inteiro positivo que divide todos os números considerados sem deixar resto. Na decomposição em fatores primos, selecionam-se apenas os fatores comuns, cada um com o menor expoente. O MDC é útil para dividir objetos ou quantidades em grupos iguais do maior tamanho possível, sem sobras."
+        },
+        {
+          "heading": "Como distinguir os dois",
+          "text": "O MMC costuma responder a situações em que ciclos ou acontecimentos precisam coincidir novamente, ou em que frações precisam de denominador comum. O MDC costuma aparecer quando se deseja repartir ou cortar quantidades em partes iguais, tão grandes quanto possível. A escolha não deve ser feita apenas por palavras-chave: é necessário entender o que o problema pede."
+        },
+        {
+          "heading": "Relação entre MMC e MDC",
+          "text": "Para dois números naturais positivos, o produto entre eles é igual ao produto do MMC pelo MDC. Essa relação pode ajudar a conferir resultados ou encontrar uma das grandezas quando as outras são conhecidas. Ainda assim, compreender as definições é mais importante do que depender apenas de uma fórmula."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "sections": [
+        {
+          "heading": "Razão",
+          "text": "Razão é uma comparação entre duas grandezas por meio de uma divisão. Se uma sala possui 12 estudantes de um grupo e 18 de outro, a razão entre as quantidades pode ser escrita como 12/18 e simplificada para 2/3. A ordem importa: comparar a primeira quantidade com a segunda não é necessariamente o mesmo que inverter a comparação."
+        },
+        {
+          "heading": "Proporção",
+          "text": "Uma proporção é uma igualdade entre duas razões. Quando a/b = c/d, com denominadores diferentes de zero, os produtos cruzados são iguais: a·d = b·c. Essa propriedade permite descobrir valores desconhecidos em situações proporcionais, desde que a relação entre as grandezas realmente seja proporcional."
+        },
+        {
+          "heading": "Grandezas diretamente proporcionais",
+          "text": "Duas grandezas são diretamente proporcionais quando, mantendo as condições do problema, multiplicar uma por determinado fator também multiplica a outra pelo mesmo fator. O quociente entre elas permanece constante. Um exemplo é o preço de unidades idênticas vendidas pelo mesmo preço unitário, sem taxas adicionais."
+        },
+        {
+          "heading": "Grandezas inversamente proporcionais e aplicações",
+          "text": "Duas grandezas são inversamente proporcionais quando o aumento de uma corresponde à diminuição da outra de forma que o produto permaneça constante. Isso pode ocorrer, por exemplo, com o tempo necessário para realizar uma tarefa fixa quando a quantidade de trabalhadores aumenta, desde que todos tenham o mesmo ritmo e as demais condições permaneçam iguais. Em provas, é essencial verificar as hipóteses antes de aplicar a proporção."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "sections": [
+        {
+          "heading": "Organização dos dados",
+          "text": "A regra de três simples é uma forma de encontrar um valor desconhecido quando duas grandezas apresentam uma relação proporcional. Primeiro, identificam-se as grandezas, registram-se os pares de valores correspondentes e verifica-se se a relação é direta ou inversa. Organizar os dados em uma tabela ajuda a evitar que valores de grandezas diferentes sejam comparados incorretamente."
+        },
+        {
+          "heading": "Regra de três direta",
+          "text": "Se as grandezas são diretamente proporcionais, quando uma aumenta a outra também aumenta na mesma razão, ou quando uma diminui a outra também diminui. A igualdade entre razões pode ser montada mantendo a correspondência entre os valores. É importante conferir se a resposta faz sentido: se a quantidade comprada aumenta, por exemplo, o custo total tende a aumentar quando o preço por unidade é fixo."
+        },
+        {
+          "heading": "Regra de três inversa",
+          "text": "Se as grandezas são inversamente proporcionais, quando uma aumenta a outra diminui na proporção correspondente. Nesse caso, a montagem deve considerar a relação inversa, ou seja, o produto entre os valores correspondentes permanece constante. Uma verificação intuitiva ajuda: mais trabalhadores, sob as mesmas condições, tendem a reduzir o tempo necessário para concluir uma tarefa fixa."
+        },
+        {
+          "heading": "Limites do método",
+          "text": "A regra de três não deve ser aplicada automaticamente a qualquer par de grandezas. Algumas relações não são proporcionais, podem incluir valores fixos ou depender de mais fatores. Em questões de vestibular, a interpretação do contexto vem antes da conta: é preciso justificar por que a relação é direta ou inversa e observar as unidades."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "sections": [
+        {
+          "heading": "Significado de porcentagem",
+          "text": "Porcentagem é uma razão cujo denominador é 100. Assim, 25% significa 25 em cada 100, o que também pode ser escrito como 25/100, 0,25 ou 1/4. A porcentagem facilita comparar partes de um todo, desde que se saiba qual é o total usado como referência."
+        },
+        {
+          "heading": "Cálculo de uma porcentagem",
+          "text": "Para encontrar uma porcentagem de uma quantidade, converte-se a taxa em número decimal ou fração e multiplica-se pelo valor de referência. Por exemplo, 20% de 150 corresponde a 0,20 × 150. Também é possível usar proporcionalidade: 20 em cada 100 corresponde a uma parte proporcional de 150."
+        },
+        {
+          "heading": "Aumentos e descontos",
+          "text": "Um aumento percentual é calculado sobre um valor de referência e somado a ele; um desconto é calculado sobre o valor de referência e subtraído dele. Um aumento de 10% seguido de um desconto de 10% não retorna, em geral, ao valor inicial, porque a segunda taxa incide sobre uma base diferente. Esse detalhe é frequente em problemas de variação sucessiva."
+        },
+        {
+          "heading": "Interpretação de dados",
+          "text": "Porcentagens aparecem em pesquisas, gráficos, indicadores sociais, resultados escolares e notícias. Ao interpretar uma taxa, é necessário identificar o total, o período e a população a que ela se refere. Comparar porcentagens sem observar as bases pode levar a conclusões equivocadas."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "sections": [
+        {
+          "heading": "O que são classes gramaticais",
+          "text": "As classes de palavras agrupam termos de acordo com suas características e funções na língua. Na classificação tradicional, incluem substantivo, adjetivo, artigo, numeral, pronome, verbo, advérbio, preposição, conjunção e interjeição. A classe de uma palavra deve ser identificada considerando como ela funciona no enunciado, pois uma mesma forma pode assumir funções diferentes em contextos distintos."
+        },
+        {
+          "heading": "Classes variáveis e invariáveis",
+          "text": "Substantivos, adjetivos, artigos, numerais, pronomes e verbos podem apresentar flexões, como gênero, número, pessoa, tempo ou modo. Advérbios, preposições, conjunções e interjeições são geralmente invariáveis. Essa distinção ajuda a compreender concordância, organização sintática e efeitos de sentido."
+        },
+        {
+          "heading": "Funções gerais",
+          "text": "Substantivos nomeiam seres, objetos, lugares, sentimentos e ideias; adjetivos caracterizam; artigos acompanham substantivos e contribuem para sua determinação; pronomes acompanham ou substituem nomes; numerais expressam quantidade ou ordem; verbos indicam ações, estados ou processos. Advérbios modificam verbos, adjetivos ou outros advérbios; preposições estabelecem relações; conjunções conectam termos ou orações; interjeições expressam reações."
+        },
+        {
+          "heading": "Como isso aparece na interpretação",
+          "text": "Em provas, a análise das classes gramaticais não se limita a decorar definições. Uma questão pode investigar como a escolha de um pronome retoma uma ideia, como um advérbio altera a intensidade de uma afirmação ou como uma conjunção estabelece oposição ou causa. O contexto determina a função e o efeito produzido no texto."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "sections": [
+        {
+          "heading": "Estrutura interna das palavras",
+          "text": "As palavras podem ser analisadas em partes menores que carregam significado ou informação gramatical. O radical concentra o núcleo de sentido de uma família de palavras; afixos são elementos acrescentados ao radical; desinências indicam flexões como gênero, número, pessoa, tempo e modo. Reconhecer esses elementos ajuda a compreender como as palavras são construídas e como seus sentidos se relacionam."
+        },
+        {
+          "heading": "Derivação e composição",
+          "text": "Na derivação, uma palavra é formada a partir de outra por acréscimo de prefixo, sufixo ou outros processos. Na composição, duas ou mais bases se unem para formar uma nova palavra. Também existem processos como abreviação, sigla, onomatopeia e empréstimo linguístico. A formação de palavras revela como a língua cria termos para nomear novas ideias e realidades."
+        },
+        {
+          "heading": "Sentido e contexto",
+          "text": "O significado de um elemento não deve ser analisado isoladamente. Prefixos e sufixos podem alterar o sentido ou a classe gramatical, mas o contexto determina o significado efetivo da palavra no texto. Em questões de interpretação, observar a família de palavras e a formação pode ajudar a inferir termos desconhecidos."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "sections": [
+        {
+          "heading": "Frase",
+          "text": "Frase é todo enunciado que transmite uma mensagem em uma situação de comunicação. Pode conter verbo ou não. “Silêncio!” é uma frase nominal, enquanto “A turma chegou cedo” é uma frase verbal. O que define a frase é sua capacidade de comunicar algo no contexto, e não a presença obrigatória de verbo."
+        },
+        {
+          "heading": "Oração",
+          "text": "Oração é uma estrutura organizada em torno de um verbo ou locução verbal. Cada verbo ou locução pode indicar uma oração, conforme a estrutura do período. Identificar o verbo é um passo importante para reconhecer quantas orações existem e como elas se relacionam."
+        },
+        {
+          "heading": "Período simples e composto",
+          "text": "Período é um enunciado organizado em uma ou mais orações e encerrado por uma pontuação final. O período simples contém uma oração; o período composto contém duas ou mais. Essa distinção prepara o estudo de coordenação, subordinação e pontuação, pois permite observar como as ideias são articuladas."
+        },
+        {
+          "heading": "Importância para a leitura",
+          "text": "Reconhecer frase, oração e período ajuda a entender a estrutura de textos, localizar informações e perceber relações entre ideias. Períodos longos podem reunir explicações, condições, causas e consequências; compreender seus limites evita confundir a função de cada trecho."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "sections": [
+        {
+          "heading": "Identificação do sujeito",
+          "text": "O sujeito é o termo sobre o qual se declara alguma informação ou com o qual o verbo estabelece concordância. Para identificá-lo, é útil localizar o verbo e observar quem ou o que participa da informação expressa. Nem sempre o sujeito aparece no início da frase, e a pergunta “quem?” pode ajudar, mas deve ser confirmada pela estrutura gramatical."
+        },
+        {
+          "heading": "Tipos de sujeito",
+          "text": "O sujeito pode ser simples, quando apresenta um núcleo; composto, quando apresenta mais de um núcleo; oculto ou desinencial, quando é identificado pela terminação verbal ou pelo contexto; indeterminado, quando não se identifica quem pratica a ação; e inexistente, em orações com verbos impessoais. A classificação depende da construção, não apenas do sentido geral."
+        },
+        {
+          "heading": "Predicado e núcleo",
+          "text": "Predicado é aquilo que se declara sobre o sujeito. Seu núcleo pode ser um verbo significativo, uma característica atribuída ao sujeito ou uma combinação dessas informações. Por isso, a gramática distingue predicado verbal, nominal e verbo-nominal. O verbo de ligação conecta o sujeito a uma característica chamada predicativo."
+        },
+        {
+          "heading": "Uso na interpretação",
+          "text": "A relação entre sujeito e predicado organiza quem realiza, sofre ou apresenta determinado estado. Em textos, a escolha de sujeito explícito, oculto ou indeterminado pode destacar responsabilidades, omitir agentes ou produzir efeitos de generalização."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "sections": [
+        {
+          "heading": "Estrutura básica da oração",
+          "text": "Os termos essenciais da oração são sujeito e predicado. Eles formam a estrutura central de muitas orações, mas há construções em que o sujeito não existe, como em certas orações com fenômenos da natureza ou com o verbo haver no sentido de existir. Portanto, nem toda oração apresenta um sujeito identificável."
+        },
+        {
+          "heading": "Núcleo e expansão",
+          "text": "O núcleo é a palavra mais importante de um termo sintático. No sujeito, geralmente é um substantivo ou pronome; no predicado, pode ser o verbo ou um nome que atribui característica. Outros termos podem acompanhar o núcleo, especificando, caracterizando ou completando seu sentido."
+        },
+        {
+          "heading": "Ordem dos termos",
+          "text": "A ordem mais comum em português apresenta sujeito antes do verbo, mas a língua permite inversões por razões de estilo, foco ou organização da informação. Em “Chegaram os convidados”, por exemplo, o sujeito aparece depois do verbo. A análise deve observar a concordância e a estrutura, não apenas a posição."
+        },
+        {
+          "heading": "Aplicação em provas",
+          "text": "Questões podem pedir a identificação do sujeito, a classificação do predicado ou a análise de mudanças de sentido provocadas pela reorganização da oração. Compreender os termos essenciais também facilita pontuação, concordância e interpretação de textos mais complexos."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "sections": [
+        {
+          "heading": "Função da pontuação",
+          "text": "A pontuação representa pausas, limites sintáticos, entonação e relações de sentido na escrita. Ela organiza a leitura e pode evitar ambiguidades, mas não deve ser compreendida apenas como reprodução das pausas da fala. A estrutura gramatical e a intenção comunicativa determinam o uso dos sinais."
+        },
+        {
+          "heading": "Ponto, vírgula e ponto e vírgula",
+          "text": "O ponto final encerra uma declaração; o ponto de interrogação marca pergunta direta; o ponto de exclamação pode expressar emoção ou ênfase. A vírgula separa elementos em enumerações, isola certos termos e marca deslocamentos ou intercalações, mas não deve separar sujeito e verbo nem verbo e complemento sem justificativa sintática. O ponto e vírgula separa partes maiores de uma enumeração ou orações relacionadas."
+        },
+        {
+          "heading": "Dois-pontos, travessão, aspas e parênteses",
+          "text": "Os dois-pontos podem introduzir explicação, enumeração, fala ou citação. O travessão marca falas em diálogos e pode destacar intercalações. Aspas indicam citações, títulos em certos padrões ou uso especial de uma expressão. Parênteses inserem comentários ou informações adicionais. O efeito depende do contexto."
+        },
+        {
+          "heading": "Pontuação e sentido",
+          "text": "Mudar a pontuação pode alterar a interpretação de um enunciado, destacando ou separando informações de modos diferentes. Em provas, é importante analisar o papel do sinal na construção do sentido, e não apenas memorizar regras."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "sections": [
+        {
+          "heading": "Tema e assunto",
+          "text": "O tema é o campo geral de que o texto trata. Pode ser expresso por poucas palavras, como saúde pública, mobilidade urbana ou tecnologia. Identificar o tema exige observar o texto como um todo, considerando título, introdução, desenvolvimento, imagens e conclusão, sem confundir um exemplo específico com o assunto central."
+        },
+        {
+          "heading": "Ideia principal",
+          "text": "A ideia principal é a informação ou posição que organiza o texto em torno do tema. Em textos argumentativos, costuma corresponder à tese defendida; em textos informativos, pode resumir a informação central. Nem sempre aparece em uma única frase, por isso é necessário relacionar as partes e distinguir informações centrais de detalhes."
+        },
+        {
+          "heading": "Ideias secundárias e estrutura",
+          "text": "Exemplos, dados, explicações e comparações podem apoiar a ideia principal sem substituí-la. Uma estratégia é perguntar qual afirmação reúne melhor as informações do texto e quais trechos funcionam como justificativa ou ilustração. A resposta correta deve abranger o conjunto, sem acrescentar conclusões que o texto não sustenta."
+        },
+        {
+          "heading": "Como costuma ser cobrado",
+          "text": "Questões podem pedir o assunto, o objetivo, a tese ou a síntese de um texto. Essas tarefas são próximas, mas não idênticas: o tema nomeia o assunto; a ideia principal resume o núcleo da mensagem; a tese expressa uma posição que será defendida."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "sections": [
+        {
+          "heading": "Informação explícita",
+          "text": "Uma informação explícita está apresentada diretamente no texto. Pode aparecer em uma frase, legenda, título, tabela ou fala de personagem. Para localizá-la, é importante voltar ao trecho indicado, observar o vocabulário e conferir se a alternativa mantém exatamente o sentido expresso, sem ampliar ou modificar a informação."
+        },
+        {
+          "heading": "Inferência e informação implícita",
+          "text": "Inferir é chegar a uma conclusão a partir de pistas fornecidas pelo texto e de conhecimentos pertinentes. A informação implícita não está escrita de maneira direta, mas pode ser deduzida com apoio em elementos concretos. Uma inferência válida precisa ser justificável; não é uma opinião livre nem uma suposição sem evidência."
+        },
+        {
+          "heading": "Pressupostos e subentendidos",
+          "text": "Pressupostos são informações sugeridas por certas palavras ou estruturas e tratadas como já conhecidas. Subentendidos dependem mais do contexto e da intenção comunicativa. Distinguir esses mecanismos ajuda a perceber ironias, críticas indiretas, expectativas e sentidos que não aparecem literalmente."
+        },
+        {
+          "heading": "Cuidado com extrapolações",
+          "text": "Uma alternativa pode parecer plausível no mundo real e ainda assim não ser autorizada pelo texto. Em interpretação, a evidência textual é o limite da conclusão. É preciso evitar generalizações, julgamentos pessoais e informações externas que não sejam necessárias para compreender o enunciado."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "sections": [
+        {
+          "heading": "Finalidade comunicativa",
+          "text": "Todo texto é produzido em uma situação de comunicação e busca cumprir algum objetivo: informar, explicar, convencer, orientar, criticar, divertir, sensibilizar ou solicitar algo. A finalidade pode ser identificada pela combinação entre conteúdo, linguagem, gênero textual, público e contexto de circulação."
+        },
+        {
+          "heading": "Fato e opinião",
+          "text": "Fato é uma informação que pode ser verificada por evidências, embora sua apresentação também possa exigir contextualização. Opinião expressa avaliação, interpretação ou julgamento de alguém. Um texto pode combinar fatos e opiniões; reconhecer essa mistura ajuda a avaliar argumentos e distinguir dados de posicionamentos."
+        },
+        {
+          "heading": "Marcas linguísticas de posicionamento",
+          "text": "Adjetivos avaliativos, advérbios, verbos de opinião, modalizadores e expressões como “é necessário” ou “provavelmente” revelam o grau de certeza e o posicionamento do enunciador. A ausência de primeira pessoa não significa necessariamente neutralidade: a escolha de palavras também constrói perspectivas."
+        },
+        {
+          "heading": "Leitura crítica",
+          "text": "Identificar finalidade, fato e opinião permite avaliar a confiabilidade de uma mensagem, reconhecer tentativas de persuasão e comparar diferentes fontes. Em questões, observe quem fala, para quem, em qual contexto e com que objetivo, evitando confundir a posição do autor com a de pessoas citadas."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "sections": [
+        {
+          "heading": "Elementos de um gráfico",
+          "text": "Antes de interpretar um gráfico, observe o título, a fonte, a legenda, as categorias, os eixos e as unidades. O título apresenta o tema; a legenda explica símbolos ou cores; os eixos indicam quais grandezas estão sendo comparadas; e a fonte informa de onde os dados vieram. A escala define como os valores são distribuídos visualmente."
+        },
+        {
+          "heading": "Comparação e tendência",
+          "text": "Gráficos de barras facilitam comparar categorias; gráficos de linhas mostram mudanças ao longo do tempo; gráficos de setores representam partes de um total. É necessário distinguir aumento absoluto de aumento percentual e observar se a escala começa em zero, pois escalas diferentes podem alterar a impressão visual."
+        },
+        {
+          "heading": "Integração entre texto e dados",
+          "text": "Textos curtos, infográficos e reportagens frequentemente combinam explicações verbais com números e imagens. A interpretação correta depende de relacionar as informações, verificar se o gráfico confirma o texto e perceber limites dos dados. Um gráfico não prova automaticamente uma causa: pode mostrar associação ou variação sem explicar o motivo."
+        },
+        {
+          "heading": "Erros comuns de leitura",
+          "text": "Não se deve comparar valores de unidades diferentes sem conversão, ignorar o período analisado ou tratar uma amostra como se representasse toda a população. Também é importante verificar se os dados são absolutos, proporcionais ou acumulados. Essas cautelas são úteis tanto em Matemática quanto em Ciências Humanas e da Natureza."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "sections": [
+        {
+          "heading": "Níveis de organização biológica",
+          "text": "A vida pode ser estudada em níveis que se relacionam. Moléculas formam estruturas celulares; células compõem tecidos; tecidos formam órgãos; órgãos atuam em sistemas; e sistemas integram o organismo. Acima do indivíduo, populações reúnem organismos da mesma espécie em uma área; comunidades reúnem populações de espécies diferentes; ecossistemas incluem comunidades e fatores não vivos; e a biosfera abrange as regiões da Terra onde existe vida."
+        },
+        {
+          "heading": "Fatores bióticos e abióticos",
+          "text": "Fatores bióticos são os seres vivos e suas interações. Fatores abióticos incluem luz, água, temperatura, solo, ar e outros componentes físicos e químicos. O funcionamento de um ecossistema depende das relações entre esses fatores, que influenciam distribuição, sobrevivência e reprodução dos organismos."
+        },
+        {
+          "heading": "População, comunidade e ecossistema",
+          "text": "Uma população é definida por espécie, área e período. Comunidade corresponde ao conjunto de populações que interagem em uma região. Ecossistema considera também o ambiente físico e os fluxos de energia e matéria. Essas escalas não são sinônimas e aparecem frequentemente em questões de Ecologia."
+        },
+        {
+          "heading": "Visão integrada",
+          "text": "Os níveis de organização mostram que fenômenos biológicos podem ser analisados em escalas diferentes. Uma alteração molecular pode afetar uma célula, um tecido ou o organismo; mudanças ambientais podem modificar populações e comunidades. Relacionar as escalas ajuda a compreender temas como saúde, conservação e equilíbrio ecológico."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "sections": [
+        {
+          "heading": "O que é citologia",
+          "text": "Citologia é a área da Biologia que estuda as células, suas estruturas, seu funcionamento e suas relações com o organismo. A célula é considerada a unidade estrutural e funcional dos seres vivos: estrutural porque os organismos são formados por uma ou mais células, e funcional porque nelas ocorrem processos essenciais à vida, como metabolismo, troca de substâncias e reprodução celular."
+        },
+        {
+          "heading": "Teoria celular",
+          "text": "A teoria celular estabelece que os seres vivos são constituídos por células, que a célula é a unidade básica da vida e que novas células surgem de células preexistentes. Esses princípios conectam a organização dos organismos à continuidade da vida e ajudam a explicar crescimento, renovação de tecidos e reprodução."
+        },
+        {
+          "heading": "Procariontes e eucariontes",
+          "text": "Células procariontes não possuem núcleo delimitado por membrana; seu material genético fica em uma região do citoplasma. Células eucariontes possuem núcleo organizado e diversas organelas membranosas. Bactérias e arqueias são procariontes; animais, plantas, fungos e protistas são formados por células eucariontes."
+        },
+        {
+          "heading": "Células animais e vegetais",
+          "text": "Células animais e vegetais são eucariontes, mas apresentam diferenças. Células vegetais possuem parede celular de celulose, plastídios como cloroplastos em tecidos fotossintetizantes e geralmente um grande vacúolo central. Células animais não possuem parede celular nem cloroplastos e apresentam outras particularidades estruturais. As diferenças estão relacionadas às funções e ao modo de vida de cada organismo."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "sections": [
+        {
+          "heading": "Conceito de matéria",
+          "text": "Matéria é tudo aquilo que possui massa e ocupa lugar no espaço. Ela pode se apresentar em diferentes estados físicos e ser formada por substâncias puras ou misturas. A Química investiga a composição, as propriedades e as transformações da matéria, relacionando o que observamos macroscopicamente ao comportamento de partículas como átomos, moléculas e íons."
+        },
+        {
+          "heading": "Propriedades gerais e específicas",
+          "text": "Propriedades gerais são comuns a diferentes tipos de matéria, como massa, volume, inércia e impenetrabilidade. Propriedades específicas ajudam a caracterizar ou diferenciar materiais, como densidade, temperatura de fusão, temperatura de ebulição, solubilidade e condutividade. Algumas propriedades são físicas e podem ser observadas sem alterar a composição; outras são químicas e se manifestam em transformações."
+        },
+        {
+          "heading": "Densidade",
+          "text": "Densidade relaciona massa e volume de uma amostra. Para um material homogêneo, pode ser calculada pela divisão da massa pelo volume. A comparação de densidades ajuda a compreender flutuação, separação de materiais e identificação de substâncias, mas depende de condições como temperatura e pressão."
+        },
+        {
+          "heading": "Transformações físicas e químicas",
+          "text": "Em uma transformação física, a composição química da substância permanece a mesma, como ocorre em mudanças de estado. Em uma transformação química, formam-se substâncias diferentes, com novas propriedades. Mudança de cor, formação de gás, precipitado ou liberação/absorção de energia podem indicar reação, mas a identificação exige analisar o conjunto de evidências."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "sections": [
+        {
+          "heading": "Modelo de partículas",
+          "text": "Os estados físicos podem ser explicados pela organização, distância e mobilidade das partículas. Em sólidos, as partículas permanecem próximas e organizadas, vibrando em posições relativamente fixas; em líquidos, continuam próximas, mas deslizam umas em relação às outras; em gases, ficam muito afastadas e se movimentam com maior liberdade."
+        },
+        {
+          "heading": "Mudanças de estado",
+          "text": "Fusão é a passagem do sólido para o líquido; solidificação é o processo inverso; vaporização transforma líquido em gás; condensação transforma gás em líquido; e sublimação é a passagem direta entre sólido e gás. A vaporização pode ocorrer por evaporação, ebulição ou calefação, conforme as condições e a rapidez do processo."
+        },
+        {
+          "heading": "Energia e temperatura",
+          "text": "Mudanças de estado envolvem troca de energia. Durante uma mudança de estado de uma substância pura sob pressão constante, a temperatura pode permanecer constante enquanto a energia é utilizada para alterar a organização das partículas. Fora desse intervalo, o aquecimento ou resfriamento costuma alterar a temperatura."
+        },
+        {
+          "heading": "Diagramas e cotidiano",
+          "text": "Curvas de aquecimento e resfriamento mostram como a temperatura varia durante o fornecimento ou retirada de energia. Patamares podem representar mudanças de estado. Esses conceitos explicam fenômenos cotidianos como secagem de roupas, formação de gelo, ebulição da água e funcionamento de sistemas de refrigeração."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "sections": [
+        {
+          "heading": "Por que separar misturas",
+          "text": "Misturas reúnem duas ou mais substâncias sem que necessariamente ocorra reação química entre elas. Seus componentes podem ser separados aproveitando diferenças de tamanho de partículas, densidade, solubilidade, magnetismo ou temperaturas de ebulição. A escolha do método depende do tipo de mistura e da propriedade que diferencia os componentes."
+        },
+        {
+          "heading": "Misturas heterogêneas",
+          "text": "Filtração retém partículas sólidas em um filtro enquanto o fluido passa. Decantação utiliza a diferença de densidade e a ação da gravidade para separar fases. Peneiração separa sólidos de tamanhos diferentes; separação magnética utiliza a atração por um ímã; centrifugação acelera a separação de componentes com densidades diferentes."
+        },
+        {
+          "heading": "Misturas homogêneas",
+          "text": "Evaporação pode recuperar um sólido dissolvido quando o solvente é removido. Destilação simples pode separar um líquido de um soluto não volátil; destilação fracionada separa líquidos com temperaturas de ebulição diferentes. A cristalização permite obter sólidos dissolvidos por formação de cristais."
+        },
+        {
+          "heading": "Aplicações e escolha do método",
+          "text": "Tratamento de água, produção de sal, reciclagem, indústria de alimentos e análises laboratoriais utilizam técnicas de separação. Em questões, primeiro classifique a mistura como homogênea ou heterogênea e identifique qual propriedade física permite separar os componentes."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "sections": [
+        {
+          "heading": "O que é uma grandeza física",
+          "text": "Grandeza física é uma propriedade que pode ser medida, como comprimento, massa, tempo, temperatura, velocidade ou energia. Uma medida é expressa por um valor numérico acompanhado de uma unidade. Dizer apenas “5” é incompleto quando não se sabe se a grandeza é 5 metros, 5 segundos ou 5 quilogramas."
+        },
+        {
+          "heading": "Sistema Internacional de Unidades",
+          "text": "O Sistema Internacional padroniza unidades para que medições possam ser comparadas. Entre as unidades básicas estão metro para comprimento, quilograma para massa, segundo para tempo, ampere para corrente elétrica, kelvin para temperatura termodinâmica, mol para quantidade de substância e candela para intensidade luminosa. Outras unidades são derivadas dessas unidades básicas."
+        },
+        {
+          "heading": "Múltiplos, submúltiplos e conversões",
+          "text": "Prefixos como quilo, centi e mili representam potências de dez e facilitam a escrita de medidas muito grandes ou pequenas. Converter unidades exige observar a relação entre elas e a dimensão da grandeza. Em áreas, o fator de conversão é elevado ao quadrado; em volumes, ao cubo."
+        },
+        {
+          "heading": "Algarismos significativos e precisão",
+          "text": "Toda medição possui limitações relacionadas ao instrumento e ao método utilizado. Algarismos significativos comunicam a precisão de um valor medido. Em cálculos, o resultado deve respeitar a precisão dos dados e manter unidades coerentes, evitando apresentar uma quantidade de casas decimais que a medição não justifica."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "sections": [
+        {
+          "heading": "Elementos de um gráfico físico",
+          "text": "Gráficos físicos representam a relação entre grandezas, como posição e tempo, velocidade e tempo ou temperatura e tempo. Antes de interpretar, observe o que cada eixo representa, as unidades, a escala e as condições do experimento. O eixo horizontal costuma representar a variável independente, mas isso deve ser confirmado pelo contexto."
+        },
+        {
+          "heading": "Inclinação e variação",
+          "text": "A inclinação de um gráfico indica como uma grandeza varia em relação à outra. Em um gráfico de posição por tempo, a inclinação está relacionada à velocidade; em um gráfico de velocidade por tempo, a inclinação está relacionada à aceleração. A interpretação depende das grandezas escolhidas nos eixos."
+        },
+        {
+          "heading": "Área sob a curva",
+          "text": "Em alguns gráficos, a área entre a curva e o eixo horizontal representa uma grandeza física. Em um gráfico de velocidade pelo tempo, a área algébrica pode representar o deslocamento; em um gráfico de força pelo deslocamento, pode representar o trabalho. É necessário conhecer o significado físico da relação antes de calcular a área."
+        },
+        {
+          "heading": "Leitura crítica",
+          "text": "Um gráfico pode ser crescente, decrescente, constante ou apresentar mudanças de comportamento. É importante não confundir valor alto com taxa de crescimento alta, nem concluir causalidade apenas pela presença de uma relação visual. Questões podem exigir combinar leitura gráfica, unidades e conceitos físicos."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "sections": [
+        {
+          "heading": "Tempo histórico",
+          "text": "O tempo histórico estuda como sociedades e grupos humanos se transformam e também preservam características ao longo do tempo. Diferentes sociedades organizam calendários e marcos temporais de formas diversas. O trabalho do historiador não consiste apenas em memorizar datas, mas em compreender processos, ritmos, causas, consequências e permanências."
+        },
+        {
+          "heading": "Fontes históricas",
+          "text": "Fontes históricas são vestígios utilizados para investigar o passado. Podem ser escritas, orais, materiais, visuais, sonoras ou digitais. Uma fonte não fala por si só: precisa ser contextualizada, comparada com outras evidências e analisada considerando quem a produziu, quando, com qual finalidade e em quais condições."
+        },
+        {
+          "heading": "Cronologia e periodização",
+          "text": "Cronologia organiza acontecimentos em sequência temporal. Periodização divide a história em períodos para facilitar o estudo, mas essas divisões são escolhas interpretativas e não fronteiras naturais. A divisão tradicional em Antiguidade, Idade Média, Idade Moderna e Idade Contemporânea foi construída a partir de referências europeias e não descreve igualmente todas as sociedades."
+        },
+        {
+          "heading": "Interpretação histórica",
+          "text": "A análise histórica considera diferentes perspectivas, grupos sociais e tipos de evidência. Um mesmo processo pode ser interpretado de modos distintos quando novas fontes são encontradas ou quando perguntas diferentes são formuladas. Comparar fontes e reconhecer seus limites é essencial para evitar anacronismos e simplificações."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "sections": [
+        {
+          "heading": "Civilizações antigas",
+          "text": "A Antiguidade reúne sociedades diversas que se desenvolveram em diferentes regiões, com formas próprias de organização política, econômica, religiosa e cultural. Entre elas estão sociedades mesopotâmicas, egípcias, gregas, romanas, persas, indianas e chinesas. Não existiu uma única experiência antiga: cada sociedade respondeu de modo particular às condições ambientais, aos conflitos e às relações comerciais."
+        },
+        {
+          "heading": "Mesopotâmia e Egito",
+          "text": "Na Mesopotâmia, cidades e reinos desenvolveram sistemas de escrita, administração, agricultura irrigada e leis. No Egito antigo, o poder faraônico articulava religião, administração e controle territorial, com destaque para o rio Nilo na agricultura e no transporte. Em ambas as regiões, a produção agrícola e a organização do trabalho sustentavam estruturas políticas complexas."
+        },
+        {
+          "heading": "Grécia e Roma",
+          "text": "As sociedades gregas apresentaram diferentes formas de organização, incluindo a pólis, com experiências políticas distintas entre cidades como Atenas e Esparta. Roma passou por monarquia, república e império, expandindo seu domínio pelo Mediterrâneo. Suas instituições, conflitos sociais, formas de cidadania e sistemas jurídicos influenciaram sociedades posteriores."
+        },
+        {
+          "heading": "Legados e limites da ideia de Antiguidade",
+          "text": "A Antiguidade deixou contribuições em escrita, filosofia, direito, arquitetura, ciência e formas de governo. Entretanto, é importante evitar tratar esses legados como uma herança exclusiva de uma única civilização ou ignorar desigualdades, escravidão, conflitos e a diversidade de povos que participaram desses processos."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "sections": [
+        {
+          "heading": "Conceito de espaço geográfico",
+          "text": "Espaço geográfico é o espaço produzido e transformado pelas relações entre sociedade e natureza ao longo do tempo. Nele estão presentes elementos naturais, construções, redes de transporte, atividades econômicas, técnicas, símbolos e relações de poder. A paisagem é uma dimensão visível desse espaço, mas não revela sozinha todos os processos que o produziram."
+        },
+        {
+          "heading": "Paisagem, lugar, região e território",
+          "text": "Paisagem corresponde ao conjunto de elementos percebidos em determinado espaço. Lugar envolve experiências, vínculos e significados construídos no cotidiano. Região é uma área delimitada por critérios físicos, econômicos, culturais ou políticos. Território envolve apropriação, controle e relações de poder sobre uma área."
+        },
+        {
+          "heading": "Sociedade e natureza",
+          "text": "As sociedades utilizam recursos naturais, transformam ambientes e são condicionadas por processos naturais. Técnicas, formas de produção, políticas públicas e desigualdades influenciam como os recursos são distribuídos e como os impactos ambientais são vividos por diferentes grupos."
+        },
+        {
+          "heading": "Escalas de análise",
+          "text": "Fenômenos geográficos podem ser estudados em escalas local, regional, nacional e global. Uma questão local pode estar conectada a cadeias produtivas internacionais, mudanças climáticas ou decisões políticas nacionais. Escolher a escala adequada permite compreender melhor as relações envolvidas."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "sections": [
+        {
+          "heading": "Para que servem os mapas",
+          "text": "Mapas são representações reduzidas e seletivas do espaço geográfico. Eles permitem localizar fenômenos, comparar áreas, planejar deslocamentos e analisar relações espaciais. Todo mapa é construído com um objetivo e seleciona informações; por isso, é importante observar título, fonte, data, legenda, orientação e projeção."
+        },
+        {
+          "heading": "Escala cartográfica",
+          "text": "A escala relaciona uma distância representada no mapa à distância correspondente no terreno. Pode ser numérica, como uma razão, ou gráfica, apresentada por uma barra graduada. Quanto maior a escala cartográfica, maior o nível de detalhe e menor a área representada; quanto menor a escala, maior a área e menor o detalhamento."
+        },
+        {
+          "heading": "Orientação, coordenadas e legenda",
+          "text": "A orientação indica direções, frequentemente por meio dos pontos cardeais. Coordenadas geográficas utilizam latitude e longitude para localizar pontos na superfície terrestre. A legenda explica símbolos, cores e padrões utilizados para representar elementos como rios, rodovias, limites e altitudes."
+        },
+        {
+          "heading": "Projeções e distorções",
+          "text": "Como a Terra é aproximadamente esférica e o mapa é plano, toda projeção cartográfica produz algum tipo de distorção em área, forma, distância ou direção. Projeções diferentes são adequadas a objetivos diferentes. A leitura crítica considera que mapas não são imagens neutras: escolhas de projeção, escala e símbolos influenciam a percepção do espaço."
+        }
+      ]
+    }
+  ]
+}
