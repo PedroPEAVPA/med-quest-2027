@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 HTML = ROOT / "index.html"
 ENGINE = ROOT / "ultron" / "engine.js"
 PROFILE = ROOT / "ultron" / "profile.json"
+TESTS = ROOT / "scripts" / "test_ultron.js"
 
 class AuditParser(HTMLParser):
     def __init__(self):
@@ -59,6 +60,7 @@ with tempfile.TemporaryDirectory() as tmp:
             path.write_text(source, encoding="utf-8")
             subprocess.run(["node", "--check", str(path)], check=True)
     subprocess.run(["node", "--check", str(ENGINE)], check=True)
+    subprocess.run(["node", str(TESTS)], check=True)
 
 profile = json.loads(PROFILE.read_text(encoding="utf-8"))
 assert profile.get("name") == "ULTRON", "Perfil ULTRON inválido"
@@ -67,6 +69,6 @@ print("VALIDAÇÃO CONCLUÍDA")
 print(f"- IDs HTML: {len(parser.ids)}; duplicados: 0")
 print(f"- Referências getElementById: {len(references)}; ausentes: 0")
 print(f"- Scripts inline verificados: {len(parser.inline_scripts)}")
-print("- Motor local: sintaxe JavaScript válida")
+print("- Motor local: sintaxe JavaScript válida e testes funcionais aprovados")
 print("- Perfil JSON: válido")
 print("- Sem fetch externo ou campos de credenciais no frontend")

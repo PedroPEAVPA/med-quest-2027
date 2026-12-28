@@ -206,6 +206,8 @@ function drawUMemories(){if(!window.ULTRON)return;const box=document.getElementB
 document.getElementById("ultronSaveMemory").addEventListener("click",()=>{const input=document.getElementById("ultronMemoryInput");try{ULTRON.remember(input.value);input.value="";drawUMemories();}catch(err){document.getElementById("ultronMemoryList").textContent=err.message;}});
 document.getElementById("ultronClearMemory").addEventListener("click",()=>{if(confirm("Apagar todas as memórias locais do ULTRON?")){ULTRON.clearMemories();drawUMemories();}});
 drawUMemories();
+function restoreUHistory(){if(!window.ULTRON)return;const history=ULTRON.getState().history||[];if(!history.length)return;um.innerHTML="";history.forEach(message=>{const item=document.createElement("div");item.className="ultron-message "+(message.role==="user"?"user":"");item.textContent=message.text;um.appendChild(item);});um.scrollTop=um.scrollHeight;}
+restoreUHistory();
 
 function handleUCommand(value){addUMessage(value,"user");let reply;if(window.ULTRON){reply=ULTRON.respond(value);}else{reply="Motor local indisponível. Atualize a página e tente novamente.";}addUMessage(reply);if(window.ULTRONVoice)ULTRONVoice.speak(reply);}
 document.getElementById("ultronForm").addEventListener("submit",e=>{e.preventDefault();const i=document.getElementById("ultronInput"),v=i.value.trim();if(!v)return;handleUCommand(v);i.value="";});document.querySelectorAll("[data-ucommand]").forEach(b=>b.addEventListener("click",()=>{handleUCommand(b.dataset.ucommand);toggleUltron(true)}));
