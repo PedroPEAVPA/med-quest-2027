@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "completedTopics": 120,
+  "completedTopics": 150,
   "topics": [
     {
       "id": 0,
@@ -2155,6 +2155,516 @@
         {
           "heading": "Aplicações geométricas",
           "text": "Ângulos são fundamentais para estudar polígonos, triângulos, circunferências, orientação e trigonometria. A soma dos ângulos internos de um triângulo é 180 graus na geometria euclidiana. Em problemas, desenhar uma figura e marcar relações conhecidas ajuda a organizar a resolução."
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "sections": [
+        {
+          "heading": "Elementos e classificação dos triângulos",
+          "text": "Triângulos são polígonos com três lados, três vértices e três ângulos internos. Podem ser classificados pelos lados em equiláteros, isósceles e escalenos; pelos ângulos em acutângulos, retângulos e obtusângulos. Essas classificações podem ser combinadas para descrever um mesmo triângulo."
+        },
+        {
+          "heading": "Soma dos ângulos e propriedades",
+          "text": "A soma dos ângulos internos de um triângulo plano é 180 graus. Em um triângulo isósceles, os ângulos da base são iguais; em um equilátero, todos os lados e ângulos são iguais. Um ângulo externo corresponde à soma dos dois ângulos internos não adjacentes."
+        },
+        {
+          "heading": "Aplicações e relações métricas",
+          "text": "Triângulos são usados em estruturas, medições indiretas, mapas e problemas de distância. Em triângulos retângulos, relações como Pitágoras e razões trigonométricas conectam lados e ângulos. Em outros triângulos, congruência e semelhança permitem comparar formas e determinar medidas desconhecidas."
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "sections": [
+        {
+          "heading": "Conceito de semelhança",
+          "text": "Duas figuras são semelhantes quando possuem a mesma forma, com ângulos correspondentes iguais e lados correspondentes proporcionais. Elas podem ter tamanhos diferentes. A razão entre lados correspondentes é chamada razão de semelhança e permite relacionar medidas lineares."
+        },
+        {
+          "heading": "Semelhança de triângulos",
+          "text": "Triângulos podem ser reconhecidos como semelhantes por critérios como ângulo-ângulo, lado-ângulo-lado proporcional e lado-lado-lado proporcional. Uma vez estabelecida a semelhança, lados correspondentes mantêm a mesma razão. A correspondência correta entre vértices é essencial para montar proporções."
+        },
+        {
+          "heading": "Escalas e aplicações",
+          "text": "Semelhança aparece em mapas, maquetes, fotografias, sombras e cálculos de alturas inacessíveis. Em figuras semelhantes, perímetros variam pela razão linear, enquanto áreas variam pelo quadrado dessa razão. Em sólidos semelhantes, volumes variam pelo cubo da razão linear."
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "sections": [
+        {
+          "heading": "Relação de Pitágoras",
+          "text": "O teorema de Pitágoras afirma que, em um triângulo retângulo, o quadrado da hipotenusa é igual à soma dos quadrados dos catetos. A hipotenusa é o lado oposto ao ângulo reto e possui o maior comprimento. O teorema relaciona os três lados independentemente da orientação do triângulo."
+        },
+        {
+          "heading": "Aplicações em medidas",
+          "text": "A relação permite calcular um lado desconhecido quando os outros dois são conhecidos. Também aparece em diagonais de retângulos, distâncias no plano cartesiano, alturas e trajetórias. É importante verificar se o triângulo é retângulo antes de aplicar a fórmula."
+        },
+        {
+          "heading": "Recíproca e trios pitagóricos",
+          "text": "A recíproca permite concluir que um triângulo é retângulo se o quadrado do maior lado for igual à soma dos quadrados dos outros dois. Alguns conjuntos inteiros, como 3, 4 e 5, satisfazem essa relação e são chamados trios pitagóricos. Eles facilitam cálculos, mas não substituem a compreensão do teorema."
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "sections": [
+        {
+          "heading": "Perímetro e área",
+          "text": "Perímetro é o comprimento do contorno de uma figura plana, obtido pela soma das medidas dos lados. Área mede a extensão da superfície ocupada. São grandezas diferentes: perímetro é expresso em unidades lineares e área em unidades quadradas."
+        },
+        {
+          "heading": "Fórmulas e decomposição",
+          "text": "A área de retângulos é calculada pelo produto de base e altura; a de triângulos corresponde à metade desse produto; paralelogramos usam base e altura perpendicular; e trapézios utilizam a média das bases multiplicada pela altura. Figuras complexas podem ser decompostas em formas conhecidas."
+        },
+        {
+          "heading": "Escala e aplicações",
+          "text": "Em ampliações e reduções, o perímetro muda na mesma proporção linear, enquanto a área muda pelo quadrado do fator de escala. Problemas de pisos, terrenos, cercas, pinturas e plantas arquitetônicas exigem identificar qual medida está sendo solicitada e utilizar unidades compatíveis."
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "sections": [
+        {
+          "heading": "Polígonos",
+          "text": "Polígono é uma figura plana fechada formada por segmentos de reta que se encontram apenas nas extremidades. O número de lados determina sua classificação: triângulo, quadrilátero, pentágono, hexágono e assim por diante. Polígonos regulares possuem lados e ângulos internos iguais."
+        },
+        {
+          "heading": "Ângulos internos e externos",
+          "text": "A soma dos ângulos internos de um polígono convexo de n lados é dada por (n−2) vezes 180 graus. Em um polígono regular, cada ângulo interno tem a mesma medida. A soma dos ângulos externos, tomando um por vértice e no mesmo sentido, é 360 graus."
+        },
+        {
+          "heading": "Diagonais, perímetro e área",
+          "text": "Diagonal liga vértices não consecutivos. O número de diagonais de um polígono convexo depende da quantidade de vértices. Perímetro soma os lados; a área de polígonos regulares pode ser relacionada ao perímetro e ao apótema. Decompor a figura em triângulos ajuda a compreender essas relações."
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "sections": [
+        {
+          "heading": "Circunferência e círculo",
+          "text": "Circunferência é a linha curva fechada cujos pontos estão à mesma distância de um centro. Círculo é a região plana limitada pela circunferência. Raio liga o centro a um ponto da circunferência; diâmetro passa pelo centro e mede o dobro do raio."
+        },
+        {
+          "heading": "Comprimento e área",
+          "text": "O comprimento da circunferência é proporcional ao diâmetro, com constante π. A área do círculo depende de π e do quadrado do raio. Como a área cresce com o quadrado do raio, duplicar o raio quadruplica a área, enquanto o comprimento apenas dobra."
+        },
+        {
+          "heading": "Arcos, setores e aplicações",
+          "text": "Arco é uma parte da circunferência e setor circular é a região delimitada por dois raios e um arco. Suas medidas podem ser relacionadas à fração do ângulo central em relação a uma volta completa. Essas ideias aparecem em rodas, engrenagens, relógios, áreas de terrenos e problemas de movimento circular."
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "sections": [
+        {
+          "heading": "Sistema digestório",
+          "text": "O sistema digestório transforma alimentos em moléculas que podem ser absorvidas e utilizadas pelo organismo. A digestão envolve processos mecânicos e químicos ao longo do tubo digestório, com participação de secreções produzidas por glândulas. Nutrientes são absorvidos principalmente no intestino delgado, enquanto o intestino grosso participa da absorção de água e da formação das fezes."
+        },
+        {
+          "heading": "Sistema respiratório",
+          "text": "O sistema respiratório conduz o ar até regiões onde ocorre a troca de gases. Nos alvéolos pulmonares, oxigênio difunde-se para o sangue e dióxido de carbono passa do sangue para o ar, seguindo diferenças de pressão parcial. Ventilação pulmonar depende de movimentos do diafragma e dos músculos intercostais."
+        },
+        {
+          "heading": "Integração entre digestão e respiração",
+          "text": "O sistema digestório fornece nutrientes que podem ser utilizados na produção de energia, enquanto o respiratório fornece oxigênio e elimina parte do dióxido de carbono produzido no metabolismo. O sangue integra esses sistemas ao transportar substâncias entre órgãos e tecidos. Hábitos, ambiente e condições de saúde influenciam o funcionamento conjunto."
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "sections": [
+        {
+          "heading": "Organização do sistema circulatório",
+          "text": "O sistema circulatório humano é fechado e inclui coração, vasos sanguíneos e sangue. O coração atua como bomba, artérias conduzem sangue para fora dele, veias retornam o sangue e capilares permitem trocas entre sangue e tecidos. A circulação pulmonar conecta coração e pulmões; a sistêmica conecta coração e demais tecidos."
+        },
+        {
+          "heading": "Coração e fluxo sanguíneo",
+          "text": "O coração possui quatro câmaras: dois átrios e dois ventrículos. Válvulas ajudam a manter o fluxo em sentido adequado. O lado direito envia sangue aos pulmões, enquanto o lado esquerdo bombeia sangue para o corpo. O ciclo cardíaco alterna contração e relaxamento das câmaras."
+        },
+        {
+          "heading": "Sangue e transporte",
+          "text": "O sangue contém plasma, hemácias, leucócitos e plaquetas. Hemácias transportam principalmente oxigênio por meio da hemoglobina; leucócitos participam da defesa; plaquetas atuam na coagulação; e o plasma transporta nutrientes, hormônios, resíduos e outras substâncias. O sistema circulatório também contribui para regulação térmica e equilíbrio interno."
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "sections": [
+        {
+          "heading": "Função do sistema excretor",
+          "text": "O sistema urinário contribui para eliminar resíduos do metabolismo e regular água, sais e equilíbrio ácido-base. É formado por rins, ureteres, bexiga e uretra. Os rins filtram o sangue e ajustam a composição da urina, mantendo condições internas compatíveis com o funcionamento celular."
+        },
+        {
+          "heading": "Néfron e formação da urina",
+          "text": "O néfron é a unidade funcional do rim. A formação da urina envolve filtração glomerular, reabsorção de substâncias úteis e secreção de determinadas substâncias para o túbulo. O filtrado é modificado ao longo dos segmentos tubulares, e a urina final segue para os ductos coletores e vias urinárias."
+        },
+        {
+          "heading": "Regulação e homeostase",
+          "text": "Hormônios como ADH e aldosterona participam do controle de água e sais, ajustando o volume e a concentração da urina. Os rins também contribuem para controle da pressão arterial, equilíbrio do pH e produção de substâncias relacionadas à formação de hemácias. O sistema excretor atua integrado aos sistemas circulatório e endócrino."
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "sections": [
+        {
+          "heading": "Sistema nervoso",
+          "text": "O sistema nervoso recebe estímulos, processa informações e coordena respostas. O sistema nervoso central inclui encéfalo e medula espinal; o periférico reúne nervos e gânglios. Neurônios transmitem sinais por impulsos elétricos e comunicação química nas sinapses, enquanto células da glia oferecem suporte e outras funções."
+        },
+        {
+          "heading": "Sistema endócrino",
+          "text": "O sistema endócrino é formado por glândulas e tecidos que liberam hormônios no sangue. Hormônios atuam em células-alvo que possuem receptores específicos e regulam crescimento, metabolismo, reprodução, resposta ao estresse e equilíbrio interno. A intensidade da resposta depende da concentração hormonal e da sensibilidade dos tecidos."
+        },
+        {
+          "heading": "Integração neuroendócrina",
+          "text": "Sistema nervoso e endócrino atuam de forma integrada, especialmente por meio do hipotálamo e da hipófise. Mecanismos de feedback, principalmente negativo, ajudam a manter níveis hormonais dentro de faixas adequadas. Essa integração permite respostas rápidas e ajustes duradouros às mudanças do organismo e do ambiente."
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "sections": [
+        {
+          "heading": "O que é uma solução",
+          "text": "Solução é uma mistura homogênea formada por um ou mais solutos dissolvidos em um solvente. O solvente é geralmente o componente em maior proporção, mas a definição depende do sistema. Soluções podem ser gasosas, líquidas ou sólidas, como ligas metálicas."
+        },
+        {
+          "heading": "Solubilidade e saturação",
+          "text": "Solubilidade é a quantidade máxima de soluto que pode se dissolver em determinada quantidade de solvente sob condições específicas de temperatura e pressão. Uma solução insaturada ainda pode dissolver mais soluto; saturada está no limite de equilíbrio; supersaturada contém quantidade acima do equilíbrio e pode ser instável."
+        },
+        {
+          "heading": "Fatores e aplicações",
+          "text": "Temperatura, pressão e natureza das substâncias influenciam a solubilidade. Em geral, aumento de temperatura favorece a dissolução de muitos sólidos em líquidos, enquanto a solubilidade de gases costuma diminuir. Soluções aparecem em medicamentos, alimentos, água natural, processos industriais e sistemas biológicos."
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "sections": [
+        {
+          "heading": "Concentração de soluções",
+          "text": "Concentração expressa a quantidade de soluto em relação a uma quantidade de solução ou solvente. Pode ser apresentada em massa por volume, porcentagem, quantidade de matéria por volume ou outras unidades. É fundamental identificar qual definição está sendo usada antes de realizar cálculos."
+        },
+        {
+          "heading": "Diluição",
+          "text": "Diluir uma solução significa adicionar solvente e reduzir sua concentração, mantendo a quantidade de soluto constante. A relação entre concentração inicial, volume inicial, concentração final e volume final permite calcular diluições quando não há perda de soluto e o volume é tratado de forma adequada."
+        },
+        {
+          "heading": "Mistura e preparo",
+          "text": "Ao misturar soluções, a quantidade total de soluto pode ser conservada, desde que não ocorra reação ou perda. Para calcular a concentração final, somam-se as quantidades de soluto e considera-se o volume final. Aplicações incluem preparo de soluções laboratoriais, controle de qualidade e interpretação de rótulos."
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "sections": [
+        {
+          "heading": "Energia nas reações químicas",
+          "text": "Termoquímica estuda o calor envolvido em processos físicos e reações químicas. Reações exotérmicas liberam energia térmica para o ambiente; endotérmicas absorvem. A variação de entalpia, representada por ΔH em condições apropriadas, indica a diferença energética entre produtos e reagentes."
+        },
+        {
+          "heading": "Entalpia e diagramas",
+          "text": "Em uma reação exotérmica, a entalpia dos produtos é menor que a dos reagentes e ΔH é negativo. Em uma reação endotérmica, os produtos possuem entalpia maior e ΔH é positivo. Diagramas de energia representam essas diferenças e podem mostrar energia de ativação."
+        },
+        {
+          "heading": "Lei de Hess e aplicações",
+          "text": "A lei de Hess afirma que a variação de entalpia depende apenas dos estados inicial e final, não do caminho percorrido. Assim, equações termoquímicas podem ser combinadas para determinar ΔH de uma reação. O conceito é aplicado em combustíveis, alimentos, metabolismo e processos industriais."
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "sections": [
+        {
+          "heading": "Quantidade de movimento",
+          "text": "Quantidade de movimento, ou momento linear, é uma grandeza vetorial definida pelo produto da massa pela velocidade. Sua direção e sentido acompanham o vetor velocidade. Um corpo mais massivo ou mais veloz possui maior quantidade de movimento em módulo."
+        },
+        {
+          "heading": "Conservação do momento",
+          "text": "Em um sistema isolado, a quantidade de movimento total permanece constante. Forças internas podem alterar o movimento de cada parte, mas os efeitos se compensam no total do sistema. A conservação é especialmente útil em colisões e separações rápidas, quando forças externas podem ser desprezadas durante o intervalo analisado."
+        },
+        {
+          "heading": "Colisões",
+          "text": "Colisões podem ser elásticas, quando a energia cinética total se conserva, ou inelásticas, quando parte dela se transforma em outras formas. Em todas as colisões de um sistema isolado, a quantidade de movimento total se conserva. A análise exige definir o sistema, escolher um eixo e considerar os sentidos das velocidades."
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "sections": [
+        {
+          "heading": "Impulso de uma força",
+          "text": "Impulso é a grandeza vetorial associada à ação de uma força durante determinado intervalo de tempo. Para força constante, corresponde ao produto entre força e duração da interação; para força variável, relaciona-se à área sob o gráfico força-tempo."
+        },
+        {
+          "heading": "Teorema do impulso",
+          "text": "O impulso da força resultante é igual à variação da quantidade de movimento do corpo. Essa relação conecta força, tempo e mudança de movimento. Uma mesma variação de momento pode ocorrer com força maior em intervalo menor ou força menor em intervalo maior."
+        },
+        {
+          "heading": "Aplicações e interpretação",
+          "text": "Airbags, capacetes, colchões e sistemas de amortecimento aumentam o tempo de interação em determinadas situações, reduzindo a força média para uma mesma variação de quantidade de movimento. Em problemas, é importante identificar o intervalo de interação e considerar o sentido vetorial do impulso."
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "sections": [
+        {
+          "heading": "Pressão e densidade dos fluidos",
+          "text": "Hidrostática estuda fluidos em repouso. Pressão é a força perpendicular distribuída por unidade de área; em um fluido, depende da profundidade, densidade e gravidade. Densidade relaciona massa e volume e influencia a pressão exercida por uma coluna de líquido."
+        },
+        {
+          "heading": "Princípio de Pascal",
+          "text": "O princípio de Pascal afirma que uma variação de pressão aplicada a um fluido confinado é transmitida integralmente aos demais pontos do fluido e às paredes do recipiente, em condições ideais. Prensas e elevadores hidráulicos utilizam essa propriedade para multiplicar forças por meio de áreas diferentes."
+        },
+        {
+          "heading": "Empuxo e flutuação",
+          "text": "O princípio de Arquimedes estabelece que um corpo imerso em fluido recebe empuxo vertical para cima igual ao peso do fluido deslocado. A relação entre peso e empuxo determina se o corpo afunda, flutua ou permanece em equilíbrio. A flutuação depende da densidade média do corpo e do fluido."
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "sections": [
+        {
+          "heading": "Análise sintática e estrutura do período",
+          "text": "Análise sintática identifica funções que palavras e orações desempenham dentro de uma construção. Além de sujeito e predicado, examina objetos, complementos, adjuntos, predicativos, aposto, vocativo e orações subordinadas. A função depende da relação estabelecida no período, não apenas da classe gramatical isolada."
+        },
+        {
+          "heading": "Adjuntos, aposto e vocativo",
+          "text": "Adjunto adnominal caracteriza ou determina um substantivo; adjunto adverbial expressa circunstância; aposto explica, resume ou especifica outro termo; vocativo chama ou interpela o interlocutor e não integra a estrutura de sujeito e predicado. Distinguir esses termos ajuda a interpretar pontuação e organização da informação."
+        },
+        {
+          "heading": "Sintaxe e efeitos de sentido",
+          "text": "A ordem dos termos, a escolha da voz verbal e a presença de orações subordinadas podem alterar o foco e a ênfase do enunciado. Em textos, a sintaxe contribui para apresentar agentes, ocultar participantes, destacar circunstâncias e organizar argumentos. A análise deve sempre considerar o sentido global."
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "sections": [
+        {
+          "heading": "Concordância em construções complexas",
+          "text": "Em textos formais, concordância nominal e verbal precisa considerar núcleos, expressões partitivas, sujeitos compostos, porcentagens, pronomes relativos e estruturas com verbos impessoais. A proximidade entre palavras pode induzir a erro: a concordância deve ser determinada pela função sintática e pelas regras aplicáveis."
+        },
+        {
+          "heading": "Regência em contexto",
+          "text": "A regência depende do sentido do verbo, nome ou adjetivo e da relação que estabelece com o complemento. Um mesmo verbo pode admitir construções diferentes conforme o significado. O uso de preposição influencia a correção formal e pode alterar o sentido do enunciado."
+        },
+        {
+          "heading": "Revisão e adequação",
+          "text": "Em questões de reescrita, concordância e regência devem ser analisadas sem perder o sentido original. A norma-padrão é exigida em contextos formais, mas o estudo também reconhece variações de uso. A melhor análise identifica a estrutura, a regra pertinente e o efeito de uma possível alteração."
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "sections": [
+        {
+          "heading": "Vírgula e estrutura sintática",
+          "text": "A vírgula organiza enumerações, intercalações, vocativos, apostos e orações deslocadas ou coordenadas em determinadas condições. Não deve separar sujeito e predicado nem verbo e complemento apenas porque existe uma pausa na fala. A pontuação depende da estrutura e do sentido."
+        },
+        {
+          "heading": "Pontuação em períodos compostos",
+          "text": "Orações coordenadas podem ser separadas por vírgula ou outros sinais conforme a relação e a extensão. Orações subordinadas adverbiais deslocadas frequentemente são isoladas por vírgula; orações adjetivas explicativas são separadas, enquanto restritivas não recebem a mesma pontuação. O sinal pode alterar o alcance de uma informação."
+        },
+        {
+          "heading": "Efeitos expressivos",
+          "text": "Dois-pontos, travessões, parênteses e aspas podem introduzir explicações, comentários, citações ou destaques. A pontuação também organiza ritmo e ênfase em textos literários e jornalísticos. Em provas, é importante explicar o efeito do sinal e não apenas nomear sua regra."
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "sections": [
+        {
+          "heading": "Contexto do golpe de 1964",
+          "text": "O golpe de 1964 depôs o presidente João Goulart em contexto de polarização política, mobilização social, conflitos sobre reformas e atuação de setores civis e militares. A ditadura que se estabeleceu restringiu direitos políticos e liberdades, reorganizando instituições e ampliando mecanismos de repressão."
+        },
+        {
+          "heading": "Autoritarismo e resistência",
+          "text": "O regime militar utilizou censura, perseguição política, prisões e violência estatal, especialmente após o AI-5 de 1968. Ao mesmo tempo, houve resistência de movimentos estudantis, trabalhadores, artistas, organizações políticas, setores religiosos e grupos de defesa dos direitos humanos. A sociedade não foi homogênea diante do regime."
+        },
+        {
+          "heading": "Economia e abertura política",
+          "text": "O período combinou crescimento econômico acelerado em parte dos anos 1970 com concentração de renda, endividamento e crises posteriores. A abertura política foi gradual e marcada por disputas. Mobilizações pela anistia, reorganização partidária e campanha das Diretas Já contribuíram para a transição, que culminou no fim do regime em 1985."
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "sections": [
+        {
+          "heading": "Transição democrática",
+          "text": "A redemocratização brasileira envolveu o fim gradual do regime militar e a reconstrução de instituições democráticas. A eleição indireta de Tancredo Neves em 1985 marcou a transição civil, embora ele não tenha assumido; José Sarney iniciou o governo. A abertura ocorreu em meio a desafios econômicos e disputas políticas."
+        },
+        {
+          "heading": "Constituição de 1988",
+          "text": "A Constituição de 1988 ampliou direitos civis, políticos e sociais, fortaleceu mecanismos de participação e reorganizou relações entre União, estados e municípios. Ficou conhecida como Constituição Cidadã por reconhecer direitos e garantias fundamentais. Sua implementação, porém, depende de políticas, recursos e instituições."
+        },
+        {
+          "heading": "Desafios democráticos",
+          "text": "A democracia brasileira passou a conviver com eleições competitivas, pluralismo e liberdade de organização, mas também com desigualdades, crises institucionais e disputas sobre direitos. Estudar a redemocratização exige relacionar mobilização social, negociação política, memória da ditadura e consolidação de mecanismos de controle do poder."
+        }
+      ]
+    },
+    {
+      "id": 141,
+      "sections": [
+        {
+          "heading": "Migrações e mobilidade",
+          "text": "Migração é o deslocamento de pessoas entre áreas, podendo ocorrer dentro de um país ou entre países. Pode ser temporária ou permanente, voluntária ou forçada, individual ou coletiva. As causas incluem trabalho, estudo, conflitos, perseguições, desastres, redes familiares e mudanças ambientais."
+        },
+        {
+          "heading": "Tipos e fluxos migratórios",
+          "text": "Migração interna inclui deslocamentos entre regiões, estados, cidades ou áreas rurais e urbanas. Migração internacional atravessa fronteiras nacionais. Êxodo rural, migração pendular, retorno e deslocamentos forçados são categorias usadas para compreender padrões distintos. Os fluxos mudam conforme oportunidades, políticas e condições de vida."
+        },
+        {
+          "heading": "Impactos e direitos",
+          "text": "Migrações transformam tanto áreas de origem quanto de destino, influenciando trabalho, cultura, demografia e serviços públicos. Migrantes podem enfrentar barreiras legais, discriminação e vulnerabilidade, mas também contribuem para redes econômicas e culturais. A análise deve considerar direitos humanos, integração e causas estruturais dos deslocamentos."
+        }
+      ]
+    },
+    {
+      "id": 142,
+      "sections": [
+        {
+          "heading": "Problemas socioambientais",
+          "text": "Problemas socioambientais surgem da relação entre processos ecológicos, atividades econômicas, desigualdades e decisões políticas. Poluição, desmatamento, enchentes, escassez hídrica, contaminação do solo e perda de biodiversidade afetam grupos de maneira desigual, conforme exposição e capacidade de proteção."
+        },
+        {
+          "heading": "Risco, vulnerabilidade e justiça ambiental",
+          "text": "Risco ambiental combina a possibilidade de ocorrência de um evento e seus impactos; vulnerabilidade depende de condições sociais, infraestrutura e capacidade de resposta. Justiça ambiental investiga por que certos grupos suportam maior parcela dos danos e têm menor acesso aos benefícios do desenvolvimento."
+        },
+        {
+          "heading": "Prevenção e gestão",
+          "text": "Prevenção envolve planejamento territorial, saneamento, conservação, fiscalização, sistemas de alerta e participação comunitária. Adaptação e mitigação são estratégias complementares diante das mudanças climáticas. Soluções precisam considerar conhecimento científico, saberes locais, direitos e distribuição justa dos recursos."
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "sections": [
+        {
+          "heading": "Estatística descritiva",
+          "text": "Estatística descritiva reúne métodos para organizar, resumir e apresentar dados. Tabelas, gráficos e medidas numéricas ajudam a identificar padrões e comparar grupos. Antes de analisar, é necessário conhecer a população, a amostra, a variável estudada e a forma como os dados foram coletados."
+        },
+        {
+          "heading": "Distribuição e dispersão",
+          "text": "Uma distribuição mostra como os valores se espalham. Medidas de dispersão, como amplitude, variância e desvio padrão, indicam o quanto os dados variam em torno de um centro. Dois conjuntos podem ter a mesma média e distribuições muito diferentes."
+        },
+        {
+          "heading": "Amostragem e interpretação",
+          "text": "Amostras devem representar adequadamente a população para que conclusões sejam confiáveis. Viés de seleção, tamanho reduzido e perguntas mal formuladas podem distorcer resultados. Estatística descritiva apresenta o que foi observado, mas não demonstra sozinha relações causais."
+        }
+      ]
+    },
+    {
+      "id": 144,
+      "sections": [
+        {
+          "heading": "Média, mediana e moda",
+          "text": "Média é a soma dos valores dividida pela quantidade; mediana é o valor central após ordenar os dados; moda é o valor mais frequente. Cada medida resume o centro de uma distribuição de maneira diferente e pode ser mais adequada conforme a forma dos dados."
+        },
+        {
+          "heading": "Efeito de valores extremos",
+          "text": "A média é sensível a valores muito altos ou baixos, enquanto a mediana costuma ser mais resistente. A moda pode ser útil em dados categóricos ou para identificar valores frequentes, mas pode não existir uma única moda. A escolha depende da pergunta e da distribuição observada."
+        },
+        {
+          "heading": "Interpretação em contextos reais",
+          "text": "Indicadores de renda, salários, notas e tempos de espera podem apresentar assimetria. Nesses casos, a mediana pode descrever melhor o valor típico. Em provas, observe a unidade, a quantidade de dados, frequências e presença de valores extremos antes de interpretar uma medida."
+        }
+      ]
+    },
+    {
+      "id": 145,
+      "sections": [
+        {
+          "heading": "Tabelas e organização",
+          "text": "Tabelas organizam dados em linhas e colunas para facilitar leitura e comparação. Tabelas simples apresentam valores por categoria; tabelas de frequência mostram quantas vezes cada valor ou intervalo ocorre. Título, cabeçalhos, unidades, fonte e período são elementos essenciais para interpretar corretamente."
+        },
+        {
+          "heading": "Tipos de gráficos",
+          "text": "Gráficos de barras comparam categorias; histogramas representam distribuições de dados contínuos agrupados em intervalos; linhas mostram evolução temporal; setores representam partes de um total. A escolha deve corresponder ao tipo de variável e à mensagem que se deseja comunicar."
+        },
+        {
+          "heading": "Leitura crítica de dados",
+          "text": "Escalas, recortes, unidades e ausência de contexto podem produzir interpretações equivocadas. Uma barra truncada pode exagerar diferenças; percentuais podem ocultar tamanhos absolutos; e uma correlação não prova causalidade. A leitura crítica verifica fonte, método, amostra e o que está efetivamente representado."
+        }
+      ]
+    },
+    {
+      "id": 146,
+      "sections": [
+        {
+          "heading": "Conceito de probabilidade",
+          "text": "Probabilidade mede a chance de ocorrência de um evento em um experimento aleatório. Em espaços amostrais equiprováveis, é calculada pela razão entre casos favoráveis e casos possíveis. O valor varia de zero, para evento impossível, a um, para evento certo."
+        },
+        {
+          "heading": "Eventos e operações",
+          "text": "Eventos podem ser simples ou compostos. O complementar reúne resultados em que o evento não ocorre. A união representa ocorrência de pelo menos um dos eventos; a interseção representa ocorrência simultânea. A regra da adição deve considerar se há resultados em comum, evitando contagem dupla."
+        },
+        {
+          "heading": "Independência e probabilidade condicional",
+          "text": "Eventos independentes não alteram a probabilidade um do outro; em eventos dependentes, a ocorrência de um modifica a chance do outro. Probabilidade condicional considera que determinada informação já é conhecida. Diagramas, tabelas e árvores ajudam a organizar situações de sorteios, testes e decisões."
+        }
+      ]
+    },
+    {
+      "id": 147,
+      "sections": [
+        {
+          "heading": "Princípio multiplicativo",
+          "text": "O princípio fundamental da contagem afirma que, quando uma escolha ocorre em etapas sucessivas, o total de possibilidades é o produto do número de opções em cada etapa, desde que as condições sejam respeitadas. Ele é a base de muitos problemas de análise combinatória."
+        },
+        {
+          "heading": "Permutações e arranjos",
+          "text": "Permutação organiza todos os elementos de um conjunto e considera a ordem; arranjo seleciona e ordena parte dos elementos. Quando há elementos repetidos, a contagem precisa descontar repetições. A distinção central é verificar se trocar a ordem produz um resultado diferente."
+        },
+        {
+          "heading": "Combinações e aplicações",
+          "text": "Combinação seleciona elementos sem considerar a ordem. É utilizada em formação de grupos, comissões e escolhas em que a composição importa, mas a sequência não. Em qualquer problema, identifique se há repetição, se todos os elementos são usados e se a ordem altera o resultado."
+        }
+      ]
+    },
+    {
+      "id": 148,
+      "sections": [
+        {
+          "heading": "Sólidos geométricos",
+          "text": "Geometria espacial estuda figuras tridimensionais, como prismas, pirâmides, cilindros, cones e esferas. Esses sólidos possuem elementos como faces, arestas, vértices, bases, altura e raio, dependendo de sua estrutura. A visualização espacial ajuda a interpretar objetos e embalagens do cotidiano."
+        },
+        {
+          "heading": "Área e volume",
+          "text": "Área total mede a superfície externa de um sólido; volume mede o espaço ocupado. Fórmulas variam conforme o sólido e dependem de medidas lineares compatíveis. Ao ampliar um sólido por fator k, áreas variam por k² e volumes por k³, relação importante em escalas e semelhança."
+        },
+        {
+          "heading": "Planificações e aplicações",
+          "text": "Planificação representa a superfície de um sólido aberta em um plano. Ela ajuda a calcular áreas e compreender a montagem de embalagens. Problemas de capacidade, armazenamento e construção exigem distinguir volume interno, área de material e dimensões externas, além de converter unidades corretamente."
+        }
+      ]
+    },
+    {
+      "id": 149,
+      "sections": [
+        {
+          "heading": "Sistema locomotor",
+          "text": "O sistema locomotor permite sustentação, postura e movimento e envolve ossos, articulações, músculos, tendões e ligamentos. O esqueleto protege órgãos, serve de apoio e participa da produção de células sanguíneas e do armazenamento de minerais. Músculos produzem força, enquanto articulações permitem diferentes amplitudes de movimento."
+        },
+        {
+          "heading": "Contração muscular e movimento",
+          "text": "A contração do músculo esquelético depende da interação entre proteínas contráteis actina e miosina, regulada por cálcio e energia fornecida pelo ATP. Tendões transmitem a força muscular aos ossos. Movimentos coordenados exigem integração entre músculos agonistas, antagonistas e controle nervoso."
+        },
+        {
+          "heading": "Saúde e integração corporal",
+          "text": "O funcionamento locomotor depende de alimentação adequada, desenvolvimento, atividade física compatível, descanso e prevenção de lesões. O sistema nervoso coordena movimentos, enquanto sistemas circulatório e respiratório fornecem oxigênio e nutrientes. Alterações em ossos, articulações ou músculos podem afetar mobilidade e autonomia."
         }
       ]
     }
