@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "completedTopics": 90,
+  "completedTopics": 120,
   "topics": [
     {
       "id": 0,
@@ -1645,6 +1645,516 @@
         {
           "heading": "Impactos e reestruturação",
           "text": "A industrialização pode gerar empregos, inovação e aumento da produção, mas também poluição, desigualdades territoriais e mudanças nas condições de trabalho. Reestruturação produtiva, automação e cadeias globais alteram profissões e localização das atividades. A análise geográfica considera tanto ganhos econômicos quanto custos sociais e ambientais."
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "sections": [
+        {
+          "heading": "Economia e organização do território",
+          "text": "As atividades econômicas organizam o território por meio da localização de empresas, infraestrutura, redes de transporte e circulação de mercadorias. Setores primário, secundário e terciário reúnem atividades distintas, mas interdependentes. A distribuição espacial dessas atividades reflete recursos naturais, tecnologia, políticas públicas, mercado e relações de poder."
+        },
+        {
+          "heading": "Divisão territorial do trabalho",
+          "text": "A divisão territorial do trabalho distribui etapas produtivas e funções econômicas entre lugares diferentes. Algumas regiões concentram pesquisa, finanças e gestão; outras abrigam produção industrial, extração ou atividades agrícolas. Essa organização pode gerar especialização, dependência e desigualdades entre regiões."
+        },
+        {
+          "heading": "Fluxos e desigualdades",
+          "text": "Fluxos de capital, informação, pessoas e produtos conectam territórios em escalas local, nacional e global. A integração econômica não beneficia todos os lugares da mesma maneira: infraestrutura, qualificação, poder político e posição nas cadeias produtivas influenciam a distribuição de oportunidades e custos."
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "sections": [
+        {
+          "heading": "O que é conhecimento",
+          "text": "A teoria do conhecimento investiga como os seres humanos conhecem, quais são os limites do saber e o que permite considerar uma crença justificada. Ela discute a relação entre sujeito e objeto, experiência, razão, linguagem, evidência e verdade. Essas questões também aparecem em debates científicos e cotidianos."
+        },
+        {
+          "heading": "Racionalismo e empirismo",
+          "text": "O racionalismo destaca o papel da razão na construção do conhecimento, enquanto o empirismo enfatiza a experiência sensível. Filósofos de diferentes tradições desenvolveram versões variadas dessas posições e também tentaram conciliá-las. O debate ajuda a compreender como conceitos, observações e métodos participam da produção do saber."
+        },
+        {
+          "heading": "Ceticismo e justificação",
+          "text": "O ceticismo questiona se podemos alcançar conhecimento seguro em determinadas situações. A justificação examina as razões e evidências que sustentam uma crença. Na ciência, hipóteses são confrontadas com observações, métodos e crítica pública; isso não significa certeza absoluta, mas produção de conhecimento revisável e fundamentado."
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "sections": [
+        {
+          "heading": "Trabalho como atividade humana",
+          "text": "Trabalho é uma atividade por meio da qual seres humanos transformam a natureza, produzem bens e serviços e organizam a vida social. Além da dimensão econômica, envolve identidade, aprendizagem, relações de poder e reconhecimento. As formas de trabalho variam historicamente conforme tecnologia, propriedade e organização da sociedade."
+        },
+        {
+          "heading": "Divisão do trabalho e desigualdade",
+          "text": "A divisão do trabalho distribui tarefas e funções entre pessoas, grupos e territórios. Ela pode aumentar a produtividade, mas também criar hierarquias, alienação e desigualdade no controle dos recursos e dos resultados. As condições de trabalho dependem de legislação, negociação coletiva, tecnologia e relações entre empregadores e trabalhadores."
+        },
+        {
+          "heading": "Transformações contemporâneas",
+          "text": "Automação, plataformas digitais, terceirização e novas formas de organização produtiva alteram ocupações e vínculos de trabalho. Essas mudanças podem criar oportunidades e flexibilidade, mas também ampliar insegurança e desigualdade. A análise sociológica considera quem controla os meios de produção, como os riscos são distribuídos e quais direitos são garantidos."
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "sections": [
+        {
+          "heading": "Desigualdade social",
+          "text": "Desigualdade social é a distribuição desigual de renda, riqueza, oportunidades, direitos, poder e reconhecimento entre pessoas e grupos. Ela pode se manifestar em acesso à educação, saúde, moradia, trabalho, segurança e participação política. Não é explicada apenas por escolhas individuais, pois envolve estruturas e condições históricas."
+        },
+        {
+          "heading": "Estratificação e mobilidade",
+          "text": "Estratificação social organiza grupos em posições hierarquizadas segundo critérios como classe, renda, ocupação, prestígio e poder. Mobilidade social refere-se à mudança de posição de indivíduos ou grupos ao longo do tempo. As possibilidades de mobilidade são influenciadas por educação, mercado de trabalho, políticas públicas, discriminação e herança de recursos."
+        },
+        {
+          "heading": "Desigualdades e políticas públicas",
+          "text": "Desigualdades podem se combinar e produzir experiências distintas conforme território, gênero, raça, idade e outras condições sociais. Políticas de redistribuição, educação, saúde, proteção social e combate à discriminação podem reduzir barreiras, mas seus efeitos dependem de desenho, financiamento, implementação e participação social."
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "sections": [
+        {
+          "heading": "Plano cartesiano",
+          "text": "O plano cartesiano é formado por dois eixos perpendiculares: eixo horizontal x e eixo vertical y. O ponto de encontro é a origem, de coordenadas (0,0). Cada ponto é identificado por um par ordenado, em que o primeiro número indica a posição horizontal e o segundo a vertical."
+        },
+        {
+          "heading": "Quadrantes e localização",
+          "text": "Os eixos dividem o plano em quatro quadrantes. Os sinais das coordenadas permitem identificar em qual região o ponto está: no primeiro quadrante ambas são positivas; no segundo x é negativo e y positivo; no terceiro ambas são negativas; e no quarto x é positivo e y negativo."
+        },
+        {
+          "heading": "Distância e aplicações",
+          "text": "O plano cartesiano permite representar relações entre grandezas, trajetórias e dados. A distância entre pontos pode ser calculada usando o teorema de Pitágoras aplicado às diferenças horizontal e vertical. Gráficos de funções, mapas simplificados e modelos geométricos utilizam essa representação."
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "sections": [
+        {
+          "heading": "Conceito de função",
+          "text": "Função é uma relação que associa cada elemento de um conjunto de partida a exatamente um elemento de um conjunto de chegada. O domínio reúne os valores permitidos para a variável independente; o contradomínio é o conjunto de chegada; e a imagem reúne os valores efetivamente produzidos."
+        },
+        {
+          "heading": "Representações de uma função",
+          "text": "Uma função pode ser apresentada por fórmula, tabela, gráfico, diagrama ou descrição verbal. Cada representação destaca aspectos diferentes: a fórmula permite calcular valores, a tabela organiza pares, o gráfico mostra comportamento e a descrição contextualiza a relação. Saber transitar entre elas é essencial para interpretar problemas."
+        },
+        {
+          "heading": "Domínio, imagem e interpretação",
+          "text": "O domínio depende das condições matemáticas e do contexto. Em uma situação real, pode haver restrições como tempo não negativo, quantidade inteira ou capacidade máxima. A imagem corresponde aos resultados possíveis. Interpretar uma função exige identificar o significado das variáveis e o intervalo em que o modelo é válido."
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "sections": [
+        {
+          "heading": "Função afim",
+          "text": "Função afim é representada por f(x)=ax+b, em que a e b são constantes reais. Seu gráfico é uma reta. O coeficiente a determina a inclinação e indica a taxa de variação; b representa o valor da função quando x é zero, isto é, a interseção com o eixo vertical."
+        },
+        {
+          "heading": "Crescimento e raiz",
+          "text": "Se a é positivo, a função é crescente; se a é negativo, é decrescente; se a é zero, é constante. A raiz é o valor de x para o qual f(x)=0, correspondente ao ponto em que a reta cruza o eixo horizontal, quando existe. O sinal da função pode ser analisado em relação a essa raiz."
+        },
+        {
+          "heading": "Modelagem linear",
+          "text": "Funções afins descrevem situações em que uma quantidade inicial recebe acréscimos ou reduções constantes por unidade. Exemplos incluem tarifas com parcela fixa e custo variável, distância em movimento uniforme e conversões lineares. O modelo só é adequado quando a taxa de variação pode ser considerada constante no intervalo analisado."
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "sections": [
+        {
+          "heading": "Função quadrática",
+          "text": "Função quadrática tem a forma f(x)=ax²+bx+c, com a diferente de zero. Seu gráfico é uma parábola. O sinal do coeficiente a determina a concavidade: positiva para cima e negativa para baixo. O termo c indica a interseção com o eixo vertical."
+        },
+        {
+          "heading": "Raízes e vértice",
+          "text": "As raízes são os valores de x que tornam a função igual a zero e podem ser determinadas por fatoração ou fórmula resolutiva. O vértice é o ponto de máximo ou mínimo da parábola, conforme sua concavidade. Ele permite identificar o maior ou menor valor da função em muitos problemas."
+        },
+        {
+          "heading": "Aplicações e interpretação",
+          "text": "Funções quadráticas modelam trajetórias idealizadas, áreas, lucros e situações em que a taxa de variação não é constante. A interpretação exige observar domínio, unidades e restrições do contexto. Nem sempre toda a parábola representa uma situação física ou econômica possível."
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "sections": [
+        {
+          "heading": "Leitura de gráficos de funções",
+          "text": "O gráfico de uma função mostra visualmente como os valores de saída variam conforme a entrada. É importante observar os eixos, as escalas, os intervalos e as unidades. Cada ponto representa um par ordenado que relaciona um valor de x a seu correspondente valor de y."
+        },
+        {
+          "heading": "Comportamento e características",
+          "text": "Um gráfico pode apresentar intervalos crescentes, decrescentes ou constantes. Interseções com os eixos indicam raízes e valor inicial; máximos e mínimos mostram extremos; descontinuidades podem representar mudanças ou restrições no modelo. A simetria e a curvatura também ajudam a reconhecer o tipo de função."
+        },
+        {
+          "heading": "Interpretação contextual",
+          "text": "Em problemas, o gráfico pode representar distância, temperatura, custos, população ou outra grandeza. A leitura deve responder o que cada eixo significa e em qual intervalo o modelo vale. Não se deve extrapolar automaticamente tendências para além dos dados ou do domínio informado."
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "sections": [
+        {
+          "heading": "Denotação e conotação",
+          "text": "Denotação é o sentido mais literal ou convencional de uma palavra em determinado contexto. Conotação envolve sentidos figurados, simbólicos ou associados a experiências culturais. Uma mesma palavra pode ser usada de forma denotativa em um texto informativo e conotativa em um poema ou anúncio."
+        },
+        {
+          "heading": "Polissemia, ambiguidade e contexto",
+          "text": "Polissemia ocorre quando uma palavra apresenta sentidos relacionados diferentes. Ambiguidade surge quando uma expressão permite mais de uma interpretação. O contexto, a situação comunicativa e as relações entre palavras ajudam a identificar o sentido pretendido. Em textos literários, a multiplicidade de sentidos pode ser intencional."
+        },
+        {
+          "heading": "Relações semânticas",
+          "text": "Sinonímia aproxima palavras em determinados contextos; antonímia estabelece oposição; hiperonímia e hiponímia organizam relações entre categorias gerais e específicas. Essas relações contribuem para coesão, precisão e variedade lexical. A substituição por sinônimo deve preservar o sentido e o registro do texto."
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "sections": [
+        {
+          "heading": "Figuras de linguagem",
+          "text": "Figuras de linguagem são recursos expressivos que exploram sentidos, sons, estruturas e relações entre palavras para produzir efeitos. Elas podem intensificar uma ideia, criar imagens, provocar humor, sugerir críticas ou tornar uma mensagem mais memorável. Sua interpretação depende do contexto e da intenção comunicativa."
+        },
+        {
+          "heading": "Figuras de palavra e pensamento",
+          "text": "Metáfora estabelece uma associação implícita entre elementos; comparação explicita a aproximação; metonímia substitui um termo por outro relacionado; personificação atribui características humanas a seres não humanos; hipérbole exagera; e ironia sugere sentido diferente ou contrário ao literal."
+        },
+        {
+          "heading": "Figuras de construção e som",
+          "text": "Antítese aproxima ideias opostas; paradoxo reúne elementos aparentemente contraditórios; eufemismo suaviza uma expressão; anáfora repete termos no início de segmentos; elipse omite elemento recuperável; aliteração repete sons consonantais. Identificar a figura é apenas o início: a questão geralmente exige explicar seu efeito no texto."
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "sections": [
+        {
+          "heading": "Variação linguística",
+          "text": "As línguas apresentam variações regionais, sociais, históricas e situacionais. Pronúncia, vocabulário, gramática e formas de tratamento podem mudar conforme lugar, grupo, idade, contexto e época. A diversidade linguística é parte natural do funcionamento de uma língua viva."
+        },
+        {
+          "heading": "Norma-padrão e adequação",
+          "text": "Norma-padrão é uma referência de uso formal ensinada em instituições e exigida em determinados gêneros. Adequação linguística significa escolher formas compatíveis com a situação, o público e o objetivo. Uma variedade informal não é automaticamente inferior; o que muda é sua adequação a cada contexto comunicativo."
+        },
+        {
+          "heading": "Preconceito linguístico",
+          "text": "Preconceito linguístico ocorre quando variedades são desvalorizadas e seus falantes sofrem discriminação. Julgamentos sobre fala frequentemente refletem desigualdades sociais, regionais e econômicas. O estudo da variação permite compreender a língua sem confundir diferenças linguísticas com capacidade intelectual ou valor social das pessoas."
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "sections": [
+        {
+          "heading": "Elementos da comunicação",
+          "text": "A comunicação envolve emissor, receptor, mensagem, código, canal e contexto ou referente. Esses elementos ajudam a compreender como uma mensagem é produzida, transmitida e interpretada. Uma comunicação pode apresentar ruídos, ambiguidades ou diferenças de repertório entre os participantes."
+        },
+        {
+          "heading": "Funções da linguagem",
+          "text": "A função referencial destaca informações sobre o contexto; a emotiva enfatiza o emissor; a conativa procura influenciar o receptor; a fática verifica ou mantém o canal; a metalinguística trata do próprio código; e a poética valoriza a organização da mensagem. Um texto pode combinar várias funções."
+        },
+        {
+          "heading": "Identificação no texto",
+          "text": "Para reconhecer a função predominante, observe o objetivo e os recursos usados. Uma notícia tende a priorizar informação; uma campanha pode buscar convencer; um poema pode explorar a forma; uma conversa pode manter o contato. A classificação depende do conjunto, não de uma palavra isolada."
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "sections": [
+        {
+          "heading": "Gêneros textuais",
+          "text": "Gêneros textuais são formas relativamente estáveis de comunicação que surgem em práticas sociais, como notícia, artigo de opinião, carta, receita, relatório, anúncio, entrevista e postagem. Cada gênero possui finalidade, público, organização e escolhas linguísticas próprias, embora possa se transformar com o tempo e com novas tecnologias."
+        },
+        {
+          "heading": "Tipologias textuais",
+          "text": "Tipologias são modos de organização discursiva, como narração, descrição, exposição, argumentação e injunção. Um gênero pode combinar várias tipologias: uma reportagem pode narrar acontecimentos, descrever cenários e expor dados; um artigo de opinião pode argumentar e explicar conceitos."
+        },
+        {
+          "heading": "Contexto, suporte e finalidade",
+          "text": "O mesmo conteúdo pode ser apresentado em gêneros diferentes conforme o suporte e o público. Uma informação em cartaz, notícia, vídeo ou comunicado utiliza recursos distintos. Interpretar um texto exige identificar quem o produziu, para quem, com qual objetivo e em que situação circula."
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "sections": [
+        {
+          "heading": "Evolução biológica",
+          "text": "Evolução biológica é a mudança das características hereditárias das populações ao longo das gerações. Ela explica a diversidade e o parentesco entre seres vivos. Indivíduos não evoluem geneticamente durante sua vida; as frequências de variantes hereditárias mudam nas populações ao longo do tempo."
+        },
+        {
+          "heading": "Seleção natural e outros mecanismos",
+          "text": "Seleção natural ocorre quando diferenças hereditárias influenciam sobrevivência ou reprodução em determinado ambiente. Mutação gera novas variantes; fluxo gênico move alelos entre populações; deriva genética altera frequências ao acaso, especialmente em populações pequenas; e seleção sexual influencia o sucesso reprodutivo."
+        },
+        {
+          "heading": "Evidências e especiação",
+          "text": "Fósseis, anatomia comparada, embriologia, biogeografia e genética molecular fornecem evidências de ancestralidade comum e transformação das espécies. Especiação ocorre quando populações acumulam diferenças e passam a apresentar isolamento reprodutivo. A evolução não possui objetivo predeterminado: resulta de processos naturais em ambientes variáveis."
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "sections": [
+        {
+          "heading": "Ecologia e relações ecológicas",
+          "text": "Ecologia estuda as relações dos organismos entre si e com o ambiente. Essas relações podem ocorrer entre indivíduos da mesma espécie ou de espécies diferentes, com efeitos positivos, negativos ou neutros. Competição, predação, parasitismo, mutualismo e comensalismo são exemplos de interações que influenciam populações e comunidades."
+        },
+        {
+          "heading": "Cadeias, teias e energia",
+          "text": "Cadeias alimentares representam sequências de transferência de matéria e energia entre produtores, consumidores e decompositores. Teias alimentares conectam várias cadeias e mostram relações mais realistas. A energia flui pelo ecossistema e parte é dissipada como calor a cada transferência, enquanto a matéria circula em ciclos."
+        },
+        {
+          "heading": "Ciclos e equilíbrio ecológico",
+          "text": "Ciclos biogeoquímicos descrevem a circulação de elementos como água, carbono, nitrogênio e fósforo entre seres vivos e componentes físicos. Alterações humanas podem modificar esses ciclos e afetar ecossistemas. Equilíbrio ecológico não significa ausência de mudanças, mas dinâmica de interações e condições que sustentam a organização do sistema."
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "sections": [
+        {
+          "heading": "O que é reação química",
+          "text": "Reação química é uma transformação em que substâncias iniciais, chamadas reagentes, são convertidas em novas substâncias, os produtos. A transformação envolve reorganização de átomos e ligações químicas. A identidade dos elementos é conservada, embora as substâncias e suas propriedades possam mudar."
+        },
+        {
+          "heading": "Evidências e representações",
+          "text": "Mudança de cor, formação de gás, precipitado ou variação de temperatura podem indicar uma reação, mas precisam ser interpretadas em conjunto. Equações químicas representam reagentes e produtos por fórmulas e símbolos, permitindo comunicar quais substâncias participam do processo."
+        },
+        {
+          "heading": "Energia e velocidade das reações",
+          "text": "Reações podem liberar energia para o ambiente ou absorvê-la. Sua velocidade depende de fatores como temperatura, concentração, superfície de contato, pressão em sistemas gasosos e presença de catalisadores. Catalisadores alteram o caminho da reação e reduzem a energia de ativação sem serem consumidos globalmente."
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "sections": [
+        {
+          "heading": "Conservação dos átomos",
+          "text": "Balancear uma equação química significa ajustar os coeficientes para que a quantidade de átomos de cada elemento seja igual nos reagentes e nos produtos. Isso expressa a conservação da matéria nas reações químicas comuns. Os índices das fórmulas não devem ser alterados, pois representam a composição das substâncias."
+        },
+        {
+          "heading": "Coeficientes estequiométricos",
+          "text": "Coeficientes colocados antes das fórmulas indicam proporções entre partículas ou quantidades em mol. O balanceamento deve utilizar os menores números inteiros possíveis, quando a equação é apresentada na forma convencional. Uma conferência elemento por elemento permite verificar se a equação está equilibrada."
+        },
+        {
+          "heading": "Interpretação das proporções",
+          "text": "Uma equação balanceada informa proporções molares entre reagentes e produtos, não necessariamente massas iguais. Para relacioná-la a massas ou volumes, é preciso considerar massa molar e condições do sistema. O balanceamento é a base para cálculos estequiométricos e para compreender rendimento e reagente limitante."
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "sections": [
+        {
+          "heading": "Quantidade de matéria e mol",
+          "text": "O mol é a unidade do SI para quantidade de matéria e corresponde a um número fixo de entidades elementares, como átomos, moléculas ou íons. A constante de Avogadro relaciona quantidade de matéria ao número de partículas. É essencial indicar que tipo de entidade está sendo contado."
+        },
+        {
+          "heading": "Massa molar e proporções",
+          "text": "Massa molar corresponde à massa de um mol de determinada substância, geralmente expressa em gramas por mol. A fórmula química permite calcular a massa molar somando as contribuições dos elementos. Em uma reação balanceada, os coeficientes indicam proporções em mol entre reagentes e produtos."
+        },
+        {
+          "heading": "Aplicação estequiométrica",
+          "text": "Cálculos estequiométricos relacionam quantidades de reagentes e produtos por meio da equação balanceada. É necessário converter os dados para mol, aplicar a proporção e retornar à unidade solicitada. Em problemas mais completos, podem aparecer reagente limitante, excesso, pureza e rendimento percentual."
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "sections": [
+        {
+          "heading": "Trabalho de uma força",
+          "text": "Trabalho mecânico mede a transferência de energia associada à atuação de uma força durante um deslocamento. Para força constante e deslocamento retilíneo, depende do módulo da força, do deslocamento e do ângulo entre eles. Uma força perpendicular ao deslocamento realiza trabalho nulo nesse modelo."
+        },
+        {
+          "heading": "Sinal do trabalho",
+          "text": "O trabalho é positivo quando a força possui componente no sentido do deslocamento, negativo quando se opõe e nulo quando não há componente na direção do movimento. O sinal indica se a força transfere energia ao corpo ou retira energia de seu movimento."
+        },
+        {
+          "heading": "Trabalho e energia",
+          "text": "O teorema trabalho-energia relaciona o trabalho da força resultante à variação da energia cinética. Essa relação permite analisar movimentos sem acompanhar detalhadamente todas as etapas temporais. Em problemas, é importante identificar qual força realiza trabalho e considerar o sistema analisado."
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "sections": [
+        {
+          "heading": "Energia e suas formas",
+          "text": "Energia é uma grandeza associada à capacidade de produzir transformações e realizar trabalho. Pode aparecer como energia cinética, potencial gravitacional, potencial elástica, térmica, química, elétrica, nuclear e radiante. Em sistemas físicos, a energia pode ser transferida ou transformada entre formas diferentes."
+        },
+        {
+          "heading": "Conservação da energia",
+          "text": "Em um sistema isolado, a energia total permanece constante, embora possa mudar de forma. Em sistemas reais, atrito e resistência do ar podem transformar parte da energia mecânica em energia interna. A energia não desaparece: é transferida ou convertida, mesmo quando deixa de estar disponível para realizar o mesmo tipo de trabalho."
+        },
+        {
+          "heading": "Eficiência e cotidiano",
+          "text": "Eficiência energética compara a energia útil obtida com a energia fornecida. Máquinas, motores e aparelhos dissipam parte da energia em formas que não atendem ao objetivo principal. Compreender as transformações permite analisar consumo, impactos ambientais e funcionamento de tecnologias."
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "sections": [
+        {
+          "heading": "Definição de potência",
+          "text": "Potência mede a rapidez com que trabalho é realizado ou energia é transferida. A potência média relaciona a quantidade de energia transferida ao intervalo de tempo. Sua unidade no Sistema Internacional é o watt, equivalente a um joule por segundo."
+        },
+        {
+          "heading": "Potência e movimento",
+          "text": "Quando uma força atua em um corpo em movimento, a potência instantânea depende da força e da velocidade na direção considerada. A mesma quantidade de trabalho realizada em menor tempo corresponde a maior potência média. Isso diferencia potência de energia: uma descreve ritmo de transferência, a outra quantifica a energia."
+        },
+        {
+          "heading": "Aplicações e consumo",
+          "text": "Potência aparece em motores, aparelhos elétricos, máquinas e sistemas de geração. Em equipamentos elétricos, a energia consumida depende da potência e do tempo de funcionamento. Comparar aparelhos exige observar unidades, eficiência e condições reais de uso, e não apenas o valor nominal informado."
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "sections": [
+        {
+          "heading": "Primeira República",
+          "text": "A Primeira República brasileira, de 1889 a 1930, foi marcada por federalismo, domínio de oligarquias regionais e mecanismos de controle eleitoral. A política dos governadores e acordos entre elites influenciaram o poder, mas havia conflitos, disputas regionais e movimentos sociais que contestavam a ordem."
+        },
+        {
+          "heading": "Economia e conflitos sociais",
+          "text": "A economia exportadora, especialmente cafeeira, teve grande peso, enquanto a industrialização avançou de forma desigual. A urbanização e a imigração transformaram relações de trabalho. Revoltas como Canudos, Contestado e movimentos urbanos e operários revelam tensões em torno de terra, cidadania, religião e condições de vida."
+        },
+        {
+          "heading": "Crise de 1930",
+          "text": "A crise econômica internacional, disputas entre oligarquias e conflitos políticos contribuíram para o movimento de 1930, que levou Getúlio Vargas ao poder. O período encerrou a ordem da Primeira República e abriu uma fase de centralização estatal e reorganização das relações entre Estado, trabalho e economia."
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "sections": [
+        {
+          "heading": "Ascensão de Vargas e governo provisório",
+          "text": "Getúlio Vargas chegou ao poder em 1930 após movimento político-militar que encerrou a Primeira República. O governo provisório centralizou decisões, interveio nos estados e enfrentou conflitos regionais, como a Revolução Constitucionalista de 1932. A Constituição de 1934 reorganizou instituições e incorporou direitos trabalhistas e eleitorais."
+        },
+        {
+          "heading": "Estado Novo",
+          "text": "Em 1937, Vargas instaurou uma ditadura conhecida como Estado Novo, com fechamento do Congresso, censura, repressão e centralização política. O governo promoveu industrialização, ampliou a legislação trabalhista e utilizou propaganda para construir legitimidade. Modernização econômica e autoritarismo coexistiram nesse período."
+        },
+        {
+          "heading": "Legados e contradições",
+          "text": "A Era Vargas transformou a relação entre Estado, trabalhadores e empresários, ampliando a intervenção estatal na economia. Direitos trabalhistas foram institucionalizados, mas a organização sindical permaneceu controlada em muitos aspectos. A análise histórica considera tanto mudanças sociais e econômicas quanto restrições às liberdades políticas."
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "sections": [
+        {
+          "heading": "Estrutura agrária",
+          "text": "A estrutura agrária descreve a distribuição da terra, os tipos de propriedade e as relações de produção no campo. Em muitos territórios, a concentração fundiária convive com pequenas propriedades, agricultura familiar, grandes empresas rurais e comunidades tradicionais. A história da ocupação e das políticas de terra influencia essa estrutura."
+        },
+        {
+          "heading": "Sistemas de produção e modernização",
+          "text": "A agropecuária reúne agricultura e criação de animais, com sistemas de produção variados. A modernização pode incluir mecanização, irrigação, fertilizantes, biotecnologia e integração a cadeias globais. Seus efeitos dependem do acesso à terra, crédito, tecnologia e mercados, podendo ampliar produtividade e também desigualdades ou impactos ambientais."
+        },
+        {
+          "heading": "Conflitos e sustentabilidade",
+          "text": "Disputas por terra, água e recursos envolvem agricultores, povos indígenas, comunidades tradicionais, empresas e Estado. Desmatamento, erosão e contaminação podem acompanhar modelos intensivos de produção. Práticas de conservação, manejo do solo, diversificação e políticas de regularização são temas centrais para pensar sustentabilidade rural."
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "sections": [
+        {
+          "heading": "Matriz energética",
+          "text": "Matriz energética representa o conjunto de fontes utilizadas para atender à demanda de energia de uma sociedade. Pode incluir petróleo, carvão, gás natural, biomassa, hidrelétrica, solar, eólica e nuclear. Matriz elétrica é um recorte que considera especificamente as fontes usadas para gerar eletricidade."
+        },
+        {
+          "heading": "Fontes renováveis e não renováveis",
+          "text": "Fontes renováveis se recompõem naturalmente em escalas humanas, embora possam causar impactos ambientais; fontes não renováveis dependem de estoques finitos. A classificação não significa que uma fonte seja totalmente limpa ou isenta de riscos. Cada alternativa apresenta custos, disponibilidade, impactos e desafios de armazenamento e distribuição."
+        },
+        {
+          "heading": "Transição energética",
+          "text": "Transição energética envolve substituir gradualmente fontes intensivas em carbono, ampliar eficiência e diversificar a oferta. Ela exige infraestrutura, inovação, regulação e atenção à justiça social, pois mudanças no setor afetam empregos, preços e territórios. A comparação entre fontes deve considerar o ciclo de vida e os impactos locais e globais."
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "sections": [
+        {
+          "heading": "Geopolítica e poder",
+          "text": "Geopolítica estuda relações entre poder, território, recursos, fronteiras e estratégias de Estados e outros atores. Disputas podem envolver segurança, comércio, energia, água, tecnologia e influência cultural. A localização geográfica importa, mas não determina sozinha o comportamento político: história, economia e instituições também são decisivas."
+        },
+        {
+          "heading": "Ordem mundial e organismos internacionais",
+          "text": "A ordem mundial descreve como poder e influência se distribuem entre países e blocos em determinado período. Organizações internacionais criam espaços de negociação e cooperação, embora suas decisões reflitam interesses e desigualdades entre membros. Globalização e regionalização conectam economias, mas também podem gerar disputas e protecionismo."
+        },
+        {
+          "heading": "Conflitos e recursos estratégicos",
+          "text": "Territórios com recursos naturais, rotas comerciais ou posição estratégica podem ocupar lugar central em disputas. Conflitos contemporâneos envolvem dimensões militares, econômicas, informacionais e humanitárias. Uma leitura geopolítica cuidadosa distingue causas históricas, interesses declarados, interesses materiais e impactos sobre populações civis."
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "sections": [
+        {
+          "heading": "Estado e cidadania",
+          "text": "Estado é uma organização política que exerce autoridade sobre território e população por meio de instituições e normas. Cidadania envolve pertencimento político e exercício de direitos e deveres. As formas de cidadania mudam historicamente e dependem de lutas sociais, leis e condições concretas de participação."
+        },
+        {
+          "heading": "Direitos civis, políticos e sociais",
+          "text": "Direitos civis protegem liberdades individuais e igualdade perante a lei; direitos políticos permitem participar das decisões coletivas; direitos sociais buscam garantir condições de vida, como educação, saúde e proteção ao trabalho. Essas dimensões se relacionam e podem ser ampliadas ou restringidas em diferentes contextos."
+        },
+        {
+          "heading": "Participação e justiça",
+          "text": "Cidadania não se resume à documentação ou ao voto: inclui acesso efetivo a direitos, informação, participação e possibilidade de reivindicação. Desigualdades podem limitar o exercício da cidadania. Debates sobre justiça, representação e políticas públicas investigam como instituições podem garantir direitos de forma mais ampla."
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "sections": [
+        {
+          "heading": "Cultura como construção social",
+          "text": "Cultura reúne conhecimentos, valores, crenças, práticas, símbolos, linguagens e modos de vida aprendidos e compartilhados socialmente. Ela é dinâmica, diversa e transmitida por processos de socialização, mas também se transforma por contatos, conflitos e criações. Não deve ser confundida com uma característica biológica fixa."
+        },
+        {
+          "heading": "Diversidade cultural e identidade",
+          "text": "Identidades são construídas por pertencimentos, experiências e relações sociais, podendo envolver língua, território, memória, religião, geração e práticas culturais. Pessoas podem participar de múltiplas identidades. A diversidade cultural expressa diferentes formas de interpretar e organizar a vida, sem estabelecer uma hierarquia natural entre grupos."
+        },
+        {
+          "heading": "Etnocentrismo e relativismo cultural",
+          "text": "Etnocentrismo ocorre quando uma cultura é usada como padrão para julgar outras, frequentemente produzindo preconceito. Relativismo cultural procura compreender práticas em seus contextos históricos e sociais, sem pressupor que os próprios valores sejam universais. Essa abordagem não impede a discussão crítica sobre direitos e relações de poder."
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "sections": [
+        {
+          "heading": "Ângulos e medidas",
+          "text": "Ângulo é a abertura formada por duas semirretas com origem comum, chamada vértice. Pode ser medido em graus ou radianos. Ângulos podem ser agudos, retos, obtusos, rasos ou completos, conforme sua medida. A unidade e a referência devem ser observadas em cada problema."
+        },
+        {
+          "heading": "Relações entre ângulos",
+          "text": "Ângulos complementares somam 90 graus; suplementares somam 180 graus; opostos pelo vértice possuem medidas iguais. Em retas paralelas cortadas por uma transversal, ângulos correspondentes e alternos apresentam relações específicas. Essas propriedades permitem determinar medidas desconhecidas sem medir diretamente."
+        },
+        {
+          "heading": "Aplicações geométricas",
+          "text": "Ângulos são fundamentais para estudar polígonos, triângulos, circunferências, orientação e trigonometria. A soma dos ângulos internos de um triângulo é 180 graus na geometria euclidiana. Em problemas, desenhar uma figura e marcar relações conhecidas ajuda a organizar a resolução."
         }
       ]
     }
