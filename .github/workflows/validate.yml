@@ -2,7 +2,7 @@ name: Validate MED QUEST
 
 on:
   push:
-    branches: [ultron-0.1]
+    branches: [main]
   pull_request:
     branches: [main]
     paths:
