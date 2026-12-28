@@ -37,3 +37,12 @@ Nenhuma autorização de provedor, verificação de idade, contratação ou cobr
 - Enviar somente o contexto necessário.
 - Preferências devem ser controláveis e corrigíveis pelo usuário.
 - Não inferir características pessoais sensíveis nem alegar conhecer a personalidade completa do usuário.
+
+
+## Diagnóstico de execução local (etapa inicial)
+- O painel do ULTRON possui um botão **Diagnosticar IA local**.
+- O teste verifica contexto HTTPS, disponibilidade de WebGPU e, quando o navegador expõe essa informação, uma estimativa de memória.
+- O teste não baixa modelos, não envia conversas e não solicita permissões.
+- Um resultado positivo de WebGPU não garante que um modelo caiba na memória nem que o navegador/dispositivo seja oficialmente compatível.
+- A execução de um modelo WebLLM ainda não está ativada. A integração só deve avançar depois de confirmar compatibilidade e tamanho adequado do modelo; downloads grandes podem consumir bastante armazenamento e dados.
+- Se WebGPU não estiver disponível, o motor local atual continua funcionando normalmente.
