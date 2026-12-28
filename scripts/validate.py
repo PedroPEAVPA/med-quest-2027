@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 HTML = ROOT / "index.html"
 ENGINE = ROOT / "ultron" / "engine.js"
 PROFILE = ROOT / "ultron" / "profile.json"
+EXAM_BANK = ROOT / "data" / "exam-bank.json"
 TESTS = ROOT / "scripts" / "test_ultron.js"
 
 class AuditParser(HTMLParser):
@@ -62,6 +63,11 @@ with tempfile.TemporaryDirectory() as tmp:
     subprocess.run(["node", "--check", str(ENGINE)], check=True)
     subprocess.run(["node", str(TESTS)], check=True)
 
+exam_bank = json.loads(EXAM_BANK.read_text(encoding="utf-8"))
+assert exam_bank.get("schemaVersion"), "Versão do banco de provas ausente"
+assert isinstance(exam_bank.get("exams"), list) and len(exam_bank["exams"]) >= 4, "Inventário de provas incompleto"
+for exam in exam_bank["exams"]:
+    assert exam.get("sourceUrl", "").startswith("https://"), f"Fonte oficial inválida: {exam.get('id')}"
 profile = json.loads(PROFILE.read_text(encoding="utf-8"))
 assert profile.get("name") == "ULTRON", "Perfil ULTRON inválido"
 
@@ -71,4 +77,5 @@ print(f"- Referências getElementById: {len(references)}; ausentes: 0")
 print(f"- Scripts inline verificados: {len(parser.inline_scripts)}")
 print("- Motor local: sintaxe JavaScript válida e testes funcionais aprovados")
 print("- Perfil JSON: válido")
+print(f"- Inventário de provas: {len(exam_bank['exams'])} fontes/edições registradas")
 print("- Sem fetch externo ou campos de credenciais no frontend")

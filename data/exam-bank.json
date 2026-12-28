@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-28",
+  "purpose": "Inventário de fontes oficiais e estado da classificação. Este arquivo não contém cópias de provas nem estatísticas históricas de recorrência.",
+  "rules": [
+    "Não misturar frequências entre ENEM, EXATO/UFT e Unitins.",
+    "Só contar questão depois de conferir caderno, gabarito e número da questão.",
+    "Questões alternativas de Inglês e Espanhol ocupam as mesmas posições e não devem ser somadas.",
+    "Separar classificação preliminar de classificação revisada."
+  ],
+  "exams": [
+    {
+      "id": "enem-archive",
+      "institution": "INEP",
+      "exam": "ENEM",
+      "editions": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+      "status": "source_catalogued",
+      "questionLevelClassification": {
+        "status": "not_started",
+        "classified": 0,
+        "total": null
+      },
+      "notes": "Arquivo oficial localizado. A classificação questão a questão por edição, dia, caderno, área e habilidade ainda precisa ser realizada."
+    },
+    {
+      "id": "exato-2026-1",
+      "institution": "UFT",
+      "exam": "EXATO",
+      "edition": "2026/1",
+      "sourceUrl": "https://www.uft.edu.br/concursos-e-selecoes/ingresso-na-graduacao/exato/exato20261",
+      "status": "source_located",
+      "questionLevelClassification": {
+        "status": "not_started",
+        "classified": 0,
+        "total": null
+      },
+      "notes": "Cadernos e gabarito definitivo localizados; classificação questão a questão ainda não iniciada."
+    },
+    {
+      "id": "exato-2026-2",
+      "institution": "UFT",
+      "exam": "EXATO",
+      "edition": "2026/2",
+      "sourceUrl": "https://www.uft.edu.br/concursos-e-selecoes/ingresso-na-graduacao/exato/exato20262",
+      "status": "preliminary_classification",
+      "sessions": [
+        {
+          "session": "tarde",
+          "classified": 40,
+          "total": 40,
+          "status": "first_pass_complete"
+        },
+        {
+          "session": "manhã",
+          "classified": 35,
+          "total": 40,
+          "status": "five_pending_review"
+        }
+      ],
+      "notes": "Classificação em primeira passada. Cinco questões da manhã aguardam conferência. Não usar como ranking histórico de recorrência."
+    },
+    {
+      "id": "unitins-2027-1",
+      "institution": "UNITINS",
+      "exam": "Vestibular",
+      "edition": "2027/1",
+      "sourceUrl": "https://www.unitins.br/Concursos/Publico/Home/S/993d2307edd68aecb157588617815057",
+      "status": "summary_classification_recorded",
+      "papers": [
+        {
+          "paper": "caderno geral",
+          "positions": 50
+        },
+        {
+          "paper": "caderno de Medicina",
+          "positions": 50
+        }
+      ],
+      "classifiedPositions": 100,
+      "languageAlternatives": {
+        "positions": 5,
+        "options": [
+          "Inglês",
+          "Espanhol"
+        ],
+        "countSeparately": false
+      },
+      "notes": "Resumo de classificação por áreas e temas está exibido na plataforma. Os dados questão a questão e uma segunda revisão independente ainda precisam ser consolidados."
+    }
+  ]
+}
