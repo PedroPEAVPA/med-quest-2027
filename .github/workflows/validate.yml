@@ -1,0 +1,32 @@
+name: Validate MED QUEST
+
+on:
+  push:
+    branches: [ultron-0.1]
+  pull_request:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "ultron/**"
+      - "scripts/**"
+      - ".github/workflows/validate.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate HTML, JavaScript and profile
+        run: python scripts/validate.py
