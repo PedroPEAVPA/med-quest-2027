@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "completedTopics": 150,
+  "completedTopics": 209,
   "topics": [
     {
       "id": 0,
@@ -2665,6 +2665,1009 @@
         {
           "heading": "Saúde e integração corporal",
           "text": "O funcionamento locomotor depende de alimentação adequada, desenvolvimento, atividade física compatível, descanso e prevenção de lesões. O sistema nervoso coordena movimentos, enquanto sistemas circulatório e respiratório fornecem oxigênio e nutrientes. Alterações em ossos, articulações ou músculos podem afetar mobilidade e autonomia."
+        }
+      ]
+    },
+    {
+      "id": 150,
+      "sections": [
+        {
+          "heading": "Saúde e conceito ampliado",
+          "text": "Saúde não significa apenas ausência de doença: envolve condições físicas, mentais e sociais e depende de fatores individuais, coletivos e ambientais. Renda, moradia, alimentação, saneamento, educação, trabalho e acesso aos serviços influenciam as possibilidades de viver com saúde."
+        },
+        {
+          "heading": "Prevenção e níveis de cuidado",
+          "text": "Prevenção primária busca reduzir riscos antes do adoecimento; secundária procura identificar problemas precocemente; terciária busca reduzir complicações e limitações. Ações de promoção da saúde incluem vacinação, saneamento, informação, ambientes seguros e políticas que ampliem condições de vida."
+        },
+        {
+          "heading": "Saúde pública e responsabilidade coletiva",
+          "text": "Saúde pública envolve ações organizadas para proteger e melhorar a saúde da população. Vigilância epidemiológica acompanha doenças e fatores de risco; políticas de imunização, saneamento e atenção básica atuam coletivamente. Compreender saúde exige relacionar ciência, direitos, desigualdades e responsabilidade social."
+        }
+      ]
+    },
+    {
+      "id": 151,
+      "sections": [
+        {
+          "heading": "Introdução à Química Orgânica",
+          "text": "Química orgânica estuda principalmente compostos de carbono, que podem formar cadeias e estruturas variadas. O carbono estabelece ligações covalentes e pode formar cadeias lineares, ramificadas, cíclicas e aromáticas. A diversidade estrutural explica a enorme variedade de substâncias presentes em seres vivos, combustíveis, materiais e medicamentos."
+        },
+        {
+          "heading": "Cadeias carbônicas",
+          "text": "Cadeias podem ser abertas ou fechadas, saturadas ou insaturadas, homogêneas ou heterogêneas e normais ou ramificadas. Essas classificações descrevem a estrutura e ajudam a comparar propriedades. A presença de ligações duplas ou triplas altera a geometria e a reatividade dos compostos."
+        },
+        {
+          "heading": "Representações e nomenclatura inicial",
+          "text": "Fórmulas moleculares indicam a quantidade de átomos; fórmulas estruturais mostram como eles se conectam; fórmulas em bastão simplificam a representação de cadeias. A nomenclatura sistemática organiza nomes a partir da cadeia principal, do tipo de ligação e de substituintes, permitindo identificar compostos de forma padronizada."
+        }
+      ]
+    },
+    {
+      "id": 152,
+      "sections": [
+        {
+          "heading": "Temperatura e calor",
+          "text": "Temperatura está relacionada ao estado térmico de um sistema e à distribuição de energia microscópica das partículas. Calor é energia transferida entre sistemas devido a uma diferença de temperatura. Um corpo não “possui calor”; ele possui energia interna e pode trocar energia por calor."
+        },
+        {
+          "heading": "Equilíbrio térmico",
+          "text": "Quando sistemas em contato atingem a mesma temperatura, encontram-se em equilíbrio térmico e não há transferência líquida de calor entre eles. A Lei Zero da Termodinâmica fundamenta a comparação de temperaturas e o funcionamento de termômetros."
+        },
+        {
+          "heading": "Escalas e transferência de calor",
+          "text": "As escalas Celsius, Fahrenheit e Kelvin utilizam referências diferentes, mas podem ser convertidas por relações matemáticas. Calor pode ser transferido por condução, convecção ou radiação. A compreensão desses processos explica isolamento térmico, clima, funcionamento de equipamentos e trocas de energia no cotidiano."
+        }
+      ]
+    },
+    {
+      "id": 153,
+      "sections": [
+        {
+          "heading": "Calor sensível e calor latente",
+          "text": "Calorimetria estuda as trocas de energia térmica. Calor sensível altera a temperatura sem mudar o estado físico; calor latente está associado à mudança de estado e pode ocorrer sem variação de temperatura em substâncias puras sob condições específicas."
+        },
+        {
+          "heading": "Capacidade térmica e calor específico",
+          "text": "Capacidade térmica relaciona a energia recebida ou cedida à variação de temperatura de um corpo. Calor específico é uma propriedade da substância e relaciona energia, massa e variação de temperatura. Materiais diferentes exigem quantidades diferentes de energia para apresentar a mesma mudança de temperatura."
+        },
+        {
+          "heading": "Trocas de calor e equilíbrio",
+          "text": "Em um sistema termicamente isolado, a energia cedida por corpos mais quentes é recebida pelos mais frios, até o equilíbrio térmico. A análise deve considerar massas, calores específicos, mudanças de estado e possíveis perdas para o ambiente. Calorimetria aparece em misturas, aquecimento, resfriamento e processos industriais."
+        }
+      ]
+    },
+    {
+      "id": 154,
+      "sections": [
+        {
+          "heading": "Brasil contemporâneo",
+          "text": "O Brasil contemporâneo é marcado por transformações políticas, econômicas, sociais e culturais desde a redemocratização. A Constituição de 1988, a ampliação de políticas sociais, mudanças no mercado de trabalho e a inserção internacional influenciaram a sociedade, ao mesmo tempo em que desigualdades históricas permaneceram."
+        },
+        {
+          "heading": "Economia, sociedade e política",
+          "text": "A economia brasileira combina atividades agropecuárias, industriais e de serviços, com diferenças regionais e forte conexão com mercados internacionais. Debates sobre inflação, emprego, renda, infraestrutura e proteção social refletem escolhas políticas e estruturas econômicas. A análise exige considerar indicadores e suas limitações."
+        },
+        {
+          "heading": "Desafios e participação cidadã",
+          "text": "Desafios contemporâneos incluem desigualdade, mudanças demográficas, urbanização, proteção ambiental, qualidade dos serviços públicos e confiança institucional. Movimentos sociais, imprensa, organizações civis e participação eleitoral influenciam a agenda pública. Compreender o presente requer relacionar processos históricos a evidências atuais."
+        }
+      ]
+    },
+    {
+      "id": 155,
+      "sections": [
+        {
+          "heading": "Globalização",
+          "text": "Globalização é a intensificação de fluxos de mercadorias, capitais, pessoas, informações e tecnologias entre diferentes partes do mundo. Ela amplia interdependências, mas ocorre de forma desigual. Empresas transnacionais, redes digitais, acordos comerciais e sistemas logísticos conectam territórios em escalas variadas."
+        },
+        {
+          "heading": "Divisão internacional do trabalho",
+          "text": "A divisão internacional do trabalho distribui funções produtivas entre países e regiões, conforme tecnologia, custos, recursos, infraestrutura e poder econômico. Alguns territórios concentram pesquisa, finanças e serviços avançados; outros participam principalmente como fornecedores de matérias-primas ou etapas industriais. Essas posições podem mudar ao longo do tempo."
+        },
+        {
+          "heading": "Integração e contradições",
+          "text": "A globalização pode ampliar acesso a produtos, conhecimento e mercados, mas também expor economias a crises externas, precarização e concentração de riqueza. Barreiras comerciais, blocos econômicos e disputas tecnológicas mostram que integração não elimina fronteiras nem conflitos de interesse."
+        }
+      ]
+    },
+    {
+      "id": 156,
+      "sections": [
+        {
+          "heading": "Sociedade e ambiente",
+          "text": "A relação entre sociedade e ambiente envolve uso de recursos, ocupação territorial, produção, consumo e formas de gestão. Água, solo, biodiversidade e energia sustentam atividades humanas, mas podem ser degradados quando exploração e regeneração ficam desequilibradas."
+        },
+        {
+          "heading": "Consumo e impactos",
+          "text": "Padrões de consumo influenciam extração de matérias-primas, geração de resíduos, emissões e uso de água e energia. A avaliação ambiental considera todo o ciclo de vida de produtos, desde a obtenção de recursos até descarte ou reutilização. Responsabilidade não se limita ao consumidor: empresas, governos e cadeias produtivas também têm papel central."
+        },
+        {
+          "heading": "Desenvolvimento sustentável",
+          "text": "Desenvolvimento sustentável procura articular proteção ambiental, justiça social e viabilidade econômica. Economia circular, conservação, saneamento, energias de menor impacto e planejamento territorial são estratégias possíveis. A eficácia depende de políticas públicas, participação, inovação e distribuição justa dos custos e benefícios."
+        }
+      ]
+    },
+    {
+      "id": 157,
+      "sections": [
+        {
+          "heading": "Linguagem verbal e não verbal",
+          "text": "Linguagem verbal utiliza palavras faladas ou escritas; linguagem não verbal utiliza imagens, cores, gestos, sons, símbolos, enquadramentos e outros recursos. Textos contemporâneos frequentemente combinam essas linguagens, formando mensagens multimodais que exigem leitura integrada."
+        },
+        {
+          "heading": "Sentido em imagens e combinações",
+          "text": "Em cartazes, tirinhas, anúncios, fotografias e infográficos, elementos visuais podem complementar, ampliar, contradizer ou ironizar o texto verbal. Cor, tamanho, posição, direção do olhar e enquadramento produzem efeitos de sentido. A interpretação deve considerar a relação entre todos os elementos."
+        },
+        {
+          "heading": "Leitura crítica de textos multimodais",
+          "text": "Para analisar uma mensagem multimodal, identifique gênero, público, finalidade, fonte e contexto. Observe o que é mostrado e o que fica de fora, além de como imagem e palavras orientam a interpretação. Recursos visuais também podem persuadir, reforçar estereótipos ou apresentar dados de modo seletivo."
+        }
+      ]
+    },
+    {
+      "id": 158,
+      "sections": [
+        {
+          "heading": "Ironia e humor",
+          "text": "Ironia ocorre quando o enunciado produz um sentido que se distancia do significado literal, frequentemente para criticar, provocar ou criar humor. O efeito depende de contexto, entonação, conhecimento compartilhado e contraste entre o que é dito e o que se sugere."
+        },
+        {
+          "heading": "Pressupostos e implícitos",
+          "text": "Pressupostos são informações sugeridas por certas expressões e tratadas como já existentes; subentendidos dependem da situação e da intenção comunicativa. Esses recursos permitem comunicar críticas, expectativas ou avaliações sem declará-las diretamente. A interpretação precisa encontrar pistas concretas no texto."
+        },
+        {
+          "heading": "Análise contextual",
+          "text": "Humor e ironia podem surgir de ambiguidades, exageros, inversões, referências culturais e quebra de expectativa. Para compreender uma tirinha ou texto humorístico, observe personagens, contexto, sequência de imagens e conhecimentos mobilizados. Não basta reconhecer a figura: é preciso explicar qual expectativa é quebrada e qual crítica ou efeito surge."
+        }
+      ]
+    },
+    {
+      "id": 159,
+      "sections": [
+        {
+          "heading": "Eixos temáticos",
+          "text": "Eixos temáticos são grandes campos de discussão que ajudam a organizar repertórios e argumentos, como educação, saúde, tecnologia, meio ambiente, cidadania, cultura, trabalho e desigualdade. Eles funcionam como referências de estudo, mas cada proposta de redação apresenta um recorte específico que precisa ser respeitado."
+        },
+        {
+          "heading": "Construção de repertório por tema",
+          "text": "Um repertório consistente reúne conceitos, dados, políticas, fatos históricos e obras que possam ser explicados e relacionados a problemas concretos. Em vez de memorizar citações soltas, é mais produtivo compreender ideias, contextos e limites das referências para aplicá-las de modo pertinente."
+        },
+        {
+          "heading": "Adaptação ao recorte proposto",
+          "text": "Um mesmo eixo pode originar temas muito diferentes. Tecnologia, por exemplo, pode envolver acesso, privacidade, educação, trabalho ou desinformação. A redação deve responder ao problema específico, selecionando apenas referências que ajudem a explicar causas, consequências e caminhos de enfrentamento."
+        }
+      ]
+    },
+    {
+      "id": 160,
+      "sections": [
+        {
+          "heading": "Progressão aritmética",
+          "text": "Progressão aritmética é uma sequência em que a diferença entre termos consecutivos permanece constante. Essa diferença é chamada razão. O termo geral pode ser encontrado a partir do primeiro termo, da razão e da posição. A soma dos primeiros termos pode ser calculada usando a média entre primeiro e último termo multiplicada pela quantidade."
+        },
+        {
+          "heading": "Progressão geométrica",
+          "text": "Progressão geométrica é uma sequência em que a razão entre termos consecutivos é constante, com cuidado para o primeiro termo não ser zero quando se calcula por divisão. O termo geral envolve potências da razão. A soma de termos finitos e, em condições específicas, a soma infinita seguem relações próprias."
+        },
+        {
+          "heading": "Modelos e aplicações",
+          "text": "PA modela variações aditivas constantes, como aumentos fixos por período; PG modela variações multiplicativas, como crescimento percentual composto. Juros, populações idealizadas, escalas e padrões numéricos podem envolver essas sequências. A escolha do modelo depende de observar se a mudança é por soma ou multiplicação."
+        }
+      ]
+    },
+    {
+      "id": 161,
+      "sections": [
+        {
+          "heading": "Crescimento exponencial",
+          "text": "Função exponencial tem a variável no expoente e pode ser escrita como f(x)=a·bˣ, com condições apropriadas para a base. Quando b é maior que 1, a função cresce; quando está entre zero e 1, decresce. A taxa de variação é proporcional ao valor existente, o que produz crescimento ou redução multiplicativa."
+        },
+        {
+          "heading": "Propriedades e gráficos",
+          "text": "A função exponencial é definida para todos os números reais no modelo básico e apresenta valores positivos quando o coeficiente é positivo. Seu gráfico possui uma assíntota horizontal e passa por ponto determinado pelos parâmetros. Propriedades de potências permitem resolver equações quando as bases podem ser comparadas."
+        },
+        {
+          "heading": "Aplicações e limites",
+          "text": "Modelos exponenciais aparecem em juros compostos, crescimento populacional idealizado, decaimento radioativo e processos de multiplicação. Nenhum modelo cresce indefinidamente em todos os contextos reais: recursos, condições ambientais e limites físicos podem alterar a dinâmica. É essencial interpretar o intervalo de validade."
+        }
+      ]
+    },
+    {
+      "id": 162,
+      "sections": [
+        {
+          "heading": "Conceito de logaritmo",
+          "text": "Logaritmo responde à pergunta: a que expoente uma base deve ser elevada para produzir determinado número? Assim, logaritmo de x na base b é o expoente y tal que b elevado a y resulta em x. A base deve ser positiva e diferente de 1, e o argumento deve ser positivo."
+        },
+        {
+          "heading": "Propriedades dos logaritmos",
+          "text": "Logaritmo de um produto corresponde à soma dos logaritmos; de um quociente, à diferença; e de uma potência, ao expoente multiplicado pelo logaritmo. Essas propriedades permitem simplificar expressões e resolver equações, desde que domínio e condições sejam respeitados."
+        },
+        {
+          "heading": "Escalas e aplicações",
+          "text": "Logaritmos aparecem em escalas que representam grandezas com ampla variação, como pH, intensidade sonora e magnitude sísmica, embora cada escala tenha definição própria. Também são úteis para resolver equações exponenciais e estudar fenômenos de crescimento. Interpretar a escala exige compreender se ela é linear ou logarítmica."
+        }
+      ]
+    },
+    {
+      "id": 163,
+      "sections": [
+        {
+          "heading": "Razões trigonométricas",
+          "text": "Em um triângulo retângulo, seno, cosseno e tangente relacionam ângulos agudos aos lados. Seno é a razão entre cateto oposto e hipotenusa; cosseno entre cateto adjacente e hipotenusa; tangente entre cateto oposto e adjacente. A escolha depende do ângulo e dos lados conhecidos."
+        },
+        {
+          "heading": "Ângulos notáveis e círculo trigonométrico",
+          "text": "Ângulos como 30°, 45° e 60° possuem razões trigonométricas frequentemente utilizadas. O círculo trigonométrico amplia essas relações para diferentes quadrantes e permite compreender sinais, periodicidade e equivalência entre ângulos. Radianos constituem outra unidade para medir ângulos."
+        },
+        {
+          "heading": "Aplicações em triângulos e medidas",
+          "text": "Trigonometria permite estimar alturas, distâncias e inclinações sem medição direta. Em problemas, é necessário identificar o triângulo retângulo, marcar o ângulo de referência e associar corretamente lados e razões. A resposta deve ser interpretada com unidade e precisão adequadas."
+        }
+      ]
+    },
+    {
+      "id": 164,
+      "sections": [
+        {
+          "heading": "Prismas e pirâmides",
+          "text": "Prismas possuem duas bases paralelas e congruentes ligadas por faces laterais; pirâmides possuem uma base e faces laterais triangulares que se encontram em um vértice. Área e volume dependem da forma da base, da altura e, para áreas laterais, de medidas específicas das faces."
+        },
+        {
+          "heading": "Cilindros, cones e esferas",
+          "text": "Cilindro possui duas bases circulares paralelas; cone possui base circular e um vértice; esfera reúne pontos à mesma distância de um centro. Cada sólido tem relações próprias entre raio, altura, área e volume. A visualização e a identificação dos elementos evitam aplicar fórmulas de forma equivocada."
+        },
+        {
+          "heading": "Semelhança e aplicações espaciais",
+          "text": "Problemas espaciais envolvem capacidade, embalagens, reservatórios, construção e objetos tridimensionais. É essencial distinguir área lateral, área total e volume. Quando sólidos são semelhantes, dimensões lineares, áreas e volumes variam por potências diferentes do fator de escala."
+        }
+      ]
+    },
+    {
+      "id": 165,
+      "sections": [
+        {
+          "heading": "Principais funções orgânicas",
+          "text": "Funções orgânicas agrupam compostos de acordo com grupos funcionais e padrões estruturais. Hidrocarbonetos contêm carbono e hidrogênio; álcoois possuem grupo hidroxila ligado a carbono saturado; aldeídos e cetonas contêm carbonila em posições diferentes; ácidos carboxílicos possuem grupo carboxila; ésteres, éteres, aminas e amidas apresentam outros grupos característicos."
+        },
+        {
+          "heading": "Estrutura e propriedades",
+          "text": "O grupo funcional influencia polaridade, forças intermoleculares, solubilidade, acidez, basicidade e reatividade. Compostos com cadeias semelhantes podem apresentar propriedades distintas devido ao grupo funcional. O tamanho da cadeia e a presença de ramificações também alteram propriedades físicas."
+        },
+        {
+          "heading": "Nomenclatura e aplicações",
+          "text": "A nomenclatura sistemática identifica cadeia principal, insaturações, substituintes e função orgânica. Reconhecer funções permite compreender substâncias em combustíveis, alimentos, fármacos, polímeros e produtos de uso cotidiano. Em questões, observe a estrutura antes de tentar identificar o nome do composto."
+        }
+      ]
+    },
+    {
+      "id": 166,
+      "sections": [
+        {
+          "heading": "Isomeria",
+          "text": "Isomeria ocorre quando compostos possuem a mesma fórmula molecular, mas estruturas ou arranjos espaciais diferentes. Isômeros podem apresentar propriedades físicas, químicas e biológicas distintas. A classificação ajuda a compreender como pequenas diferenças estruturais produzem comportamentos diferentes."
+        },
+        {
+          "heading": "Isomeria plana",
+          "text": "Isomeria de cadeia, posição, função, compensação e tautomeria são exemplos de isomeria plana, em que a diferença aparece na conectividade ou distribuição dos átomos na estrutura. A fórmula molecular permanece igual, mas a organização muda."
+        },
+        {
+          "heading": "Estereoisomeria",
+          "text": "Estereoisômeros possuem a mesma conectividade, mas diferem na disposição espacial. Isomeria geométrica pode surgir em ligações duplas ou ciclos com restrição de rotação; isomeria óptica está associada a estruturas quirais e pode produzir imagens especulares não sobreponíveis. Essas diferenças são importantes em sistemas biológicos e medicamentos."
+        }
+      ]
+    },
+    {
+      "id": 167,
+      "sections": [
+        {
+          "heading": "Estequiometria e proporções",
+          "text": "Estequiometria relaciona quantidades de reagentes e produtos usando uma equação química balanceada. Os coeficientes indicam proporções em mol. Para comparar massas ou volumes, é necessário converter unidades e utilizar massa molar, volume molar ou relações de concentração adequadas."
+        },
+        {
+          "heading": "Reagente limitante e excesso",
+          "text": "O reagente limitante é aquele que se esgota primeiro e determina a quantidade máxima de produto formada. Os demais ficam em excesso. Para identificá-lo, compara-se a quantidade disponível de cada reagente com a proporção exigida pela equação balanceada."
+        },
+        {
+          "heading": "Soluções e rendimento",
+          "text": "Quando reagentes estão em solução, concentração e volume permitem determinar quantidade de matéria. Rendimento percentual compara a quantidade efetivamente obtida com a quantidade teórica prevista. Pureza e perdas experimentais também podem influenciar os resultados. A análise deve manter unidades e proporções consistentes."
+        }
+      ]
+    },
+    {
+      "id": 168,
+      "sections": [
+        {
+          "heading": "Propagação da luz",
+          "text": "Óptica geométrica estuda a luz por meio de raios, modelo adequado quando as dimensões envolvidas são grandes em comparação ao comprimento de onda. Em meios homogêneos e transparentes, a luz se propaga em linha reta. Princípios como independência dos raios e reversibilidade ajudam a explicar fenômenos ópticos."
+        },
+        {
+          "heading": "Reflexão e espelhos",
+          "text": "Na reflexão, a luz retorna ao meio de origem; o ângulo de incidência é igual ao ângulo de reflexão, medidos em relação à normal. Espelhos planos formam imagens virtuais, direitas e de mesmo tamanho. Espelhos esféricos podem formar imagens com características diferentes conforme posição do objeto."
+        },
+        {
+          "heading": "Refração e lentes",
+          "text": "Refração ocorre quando a luz muda de velocidade ao passar entre meios e pode mudar de direção. Lentes convergentes e divergentes alteram trajetórias e podem formar imagens reais ou virtuais. Esses princípios explicam instrumentos ópticos, visão e tecnologias de formação de imagens."
+        }
+      ]
+    },
+    {
+      "id": 169,
+      "sections": [
+        {
+          "heading": "Ondas e transporte de energia",
+          "text": "Onda é uma perturbação que se propaga transportando energia sem transportar matéria de forma líquida junto com ela. Ondas mecânicas necessitam de meio material; ondas eletromagnéticas podem se propagar no vácuo. Ondas podem ser transversais ou longitudinais conforme a direção da oscilação em relação à propagação."
+        },
+        {
+          "heading": "Grandezas ondulatórias",
+          "text": "Comprimento de onda é a distância entre pontos equivalentes consecutivos; frequência indica oscilações por segundo; período é o tempo de uma oscilação; amplitude relaciona-se à intensidade da perturbação. Velocidade de propagação depende do produto entre frequência e comprimento de onda."
+        },
+        {
+          "heading": "Fenômenos ondulatórios",
+          "text": "Reflexão, refração, difração, interferência e ressonância são fenômenos associados à propagação de ondas. Som é uma onda mecânica que depende de meio; luz é eletromagnética. Esses conceitos explicam comunicação, acústica, instrumentos musicais, exames de imagem e tecnologias de transmissão."
+        }
+      ]
+    },
+    {
+      "id": 170,
+      "sections": [
+        {
+          "heading": "Corrente, tensão e resistência",
+          "text": "Corrente elétrica é o movimento ordenado de cargas elétricas; tensão é a diferença de potencial que pode impulsionar esse movimento; resistência representa a oposição à passagem de corrente. No SI, suas unidades são ampere, volt e ohm, respectivamente."
+        },
+        {
+          "heading": "Lei de Ohm",
+          "text": "Para um resistor ôhmico em condições físicas constantes, tensão e corrente são proporcionais, e a resistência é a constante de proporcionalidade. A relação permite calcular uma das grandezas quando as outras são conhecidas. Nem todos os componentes apresentam comportamento ôhmico em toda faixa de operação."
+        },
+        {
+          "heading": "Energia e potência elétrica",
+          "text": "Potência elétrica representa a taxa de transferência de energia em um circuito e pode ser expressa por relações entre tensão, corrente e resistência. Energia consumida depende da potência e do tempo. Essas relações ajudam a interpretar consumo de aparelhos, eficiência e segurança elétrica em termos conceituais."
+        }
+      ]
+    },
+    {
+      "id": 171,
+      "sections": [
+        {
+          "heading": "Componentes de circuitos",
+          "text": "Circuitos elétricos são caminhos fechados por onde pode circular corrente. Podem conter fontes, fios, resistores, interruptores, lâmpadas e outros componentes. Um circuito aberto interrompe a corrente; um circuito fechado permite sua circulação, desde que exista diferença de potencial e caminho condutor."
+        },
+        {
+          "heading": "Associação em série e paralelo",
+          "text": "Em série, os componentes compartilham a mesma corrente e as tensões se distribuem. Em paralelo, os componentes ficam submetidos à mesma tensão e a corrente se divide entre ramos. A resistência equivalente depende da forma de associação e das resistências individuais."
+        },
+        {
+          "heading": "Leis de Kirchhoff e aplicações",
+          "text": "A lei dos nós expressa conservação de carga: a soma das correntes que entram em um nó é igual à soma das que saem. A lei das malhas expressa conservação de energia em um circuito fechado. Essas relações permitem analisar circuitos mais complexos e compreender instalações elétricas de forma teórica."
+        }
+      ]
+    },
+    {
+      "id": 172,
+      "sections": [
+        {
+          "heading": "Dinâmica de ecossistemas",
+          "text": "Ecossistemas são sistemas formados por comunidades de seres vivos e fatores abióticos em interação. Sua dinâmica envolve fluxo de energia, ciclos de matéria, relações alimentares e mudanças nas populações. Perturbações podem alterar abundância, composição e funcionamento, com efeitos que se propagam pela teia ecológica."
+        },
+        {
+          "heading": "Sucessão ecológica",
+          "text": "Sucessão ecológica é a mudança gradual na composição de comunidades ao longo do tempo. Pode ocorrer em ambientes recém-formados ou após perturbações. Espécies pioneiras modificam condições e podem facilitar a chegada de outras. A trajetória depende do clima, solo, disponibilidade de espécies e intensidade da perturbação."
+        },
+        {
+          "heading": "Conservação e serviços ecossistêmicos",
+          "text": "Ecossistemas fornecem serviços como polinização, regulação do clima, proteção do solo, purificação da água e oferta de recursos. Conservação envolve proteger habitats, reduzir fragmentação e manejar recursos de forma sustentável. A perda de biodiversidade pode comprometer processos ecológicos e o bem-estar humano."
+        }
+      ]
+    },
+    {
+      "id": 173,
+      "sections": [
+        {
+          "heading": "Hereditariedade e transmissão genética",
+          "text": "Hereditariedade é a transmissão de informações genéticas entre gerações. Genes ocupam posições nos cromossomos e podem apresentar diferentes alelos. Durante a formação de gametas, a segregação dos cromossomos e a recombinação produzem combinações genéticas variadas."
+        },
+        {
+          "heading": "Padrões de herança",
+          "text": "Características podem apresentar herança autossômica dominante, recessiva, ligada ao sexo, codominância ou dominância incompleta, entre outros padrões. Muitos traços são poligênicos e sofrem influência ambiental. A análise de heredogramas permite levantar hipóteses, mas nem sempre determina um único genótipo possível."
+        },
+        {
+          "heading": "Genética e sociedade",
+          "text": "Genética contribui para compreender doenças hereditárias, diversidade, evolução e biotecnologia. Testes genéticos exigem interpretação cuidadosa, privacidade e aconselhamento apropriado em contextos clínicos. A informação genética indica probabilidades e predisposições em muitos casos, não um destino inevitável."
+        }
+      ]
+    },
+    {
+      "id": 174,
+      "sections": [
+        {
+          "heading": "Seleção natural em populações",
+          "text": "Seleção natural ocorre quando indivíduos com características hereditárias diferentes apresentam sucesso reprodutivo distinto em determinado ambiente. Ao longo das gerações, variantes associadas a maior sucesso podem tornar-se mais frequentes. O ambiente seleciona variações existentes; não cria intencionalmente características porque os organismos precisam delas."
+        },
+        {
+          "heading": "Adaptação e seleção sexual",
+          "text": "Adaptação é uma característica herdável que contribui para o sucesso reprodutivo em certo contexto. O que é vantajoso depende do ambiente e pode mudar. Seleção sexual favorece características que aumentam o sucesso na obtenção de parceiros, mesmo quando apresentam custos de sobrevivência."
+        },
+        {
+          "heading": "Evolução e resistência",
+          "text": "Resistência de microrganismos a medicamentos e de pragas a pesticidas ilustra seleção natural. Variações hereditárias já presentes ou surgidas por mutação podem ser favorecidas quando há pressão seletiva. O uso inadequado de antimicrobianos acelera a seleção de variantes resistentes, tornando importante a prevenção e o uso responsável conforme orientação profissional."
+        }
+      ]
+    },
+    {
+      "id": 175,
+      "sections": [
+        {
+          "heading": "Diversidade dos microrganismos",
+          "text": "Microbiologia estuda organismos e agentes microscópicos, incluindo bactérias, arqueias, fungos microscópicos, protozoários, algas microscópicas e vírus. Esses grupos possuem estruturas e modos de reprodução distintos. Muitos microrganismos participam de processos ecológicos essenciais, enquanto alguns podem causar doenças."
+        },
+        {
+          "heading": "Bactérias, fungos e protozoários",
+          "text": "Bactérias são procariontes e apresentam grande diversidade metabólica. Fungos são eucariontes, podem ser unicelulares ou multicelulares e atuam como decompositores, simbiontes ou patógenos. Protozoários são eucariontes geralmente unicelulares, com formas variadas de nutrição e locomoção."
+        },
+        {
+          "heading": "Vírus, prevenção e saúde",
+          "text": "Vírus são entidades acelulares que dependem de células hospedeiras para replicar seu material genético. Doenças infecciosas podem ser prevenidas por vacinação, saneamento, higiene, controle de vetores e outras medidas específicas. Compreender transmissão e ciclo dos agentes é fundamental para saúde pública."
+        }
+      ]
+    },
+    {
+      "id": 176,
+      "sections": [
+        {
+          "heading": "Integração entre áreas",
+          "text": "Questões interdisciplinares combinam conhecimentos de diferentes disciplinas para analisar um mesmo fenômeno. Um problema ambiental, por exemplo, pode exigir conceitos de Biologia, Química, Física, Geografia, Matemática e Ciências Humanas. A integração permite compreender causas e consequências que não aparecem quando cada área é estudada isoladamente."
+        },
+        {
+          "heading": "Contexto, dados e modelos",
+          "text": "Situações interdisciplinares frequentemente apresentam textos, gráficos, mapas, tabelas ou experimentos. É necessário identificar a pergunta central, selecionar dados relevantes e reconhecer quais conceitos ajudam a interpretar o material. Nem toda informação apresentada é necessária para resolver a questão."
+        },
+        {
+          "heading": "Raciocínio integrado",
+          "text": "O raciocínio interdisciplinar exige conectar evidências, avaliar escalas e distinguir correlação de causalidade. Uma resposta consistente utiliza conceitos adequados de cada área sem misturar definições. A habilidade central é transferir conhecimentos para situações novas e justificar a conclusão com base no material fornecido."
+        }
+      ]
+    },
+    {
+      "id": 177,
+      "sections": [
+        {
+          "heading": "Estratégias para textos extensos",
+          "text": "Textos longos exigem identificar tema, objetivo, estrutura e progressão das ideias. Uma leitura inicial pode localizar título, subtítulos e organização; depois, a leitura detalhada deve acompanhar argumentos, exemplos e relações entre parágrafos. A velocidade precisa ser equilibrada com compreensão."
+        },
+        {
+          "heading": "Vocabulário e contexto",
+          "text": "Palavras desconhecidas podem ser compreendidas por pistas como definição, contraste, exemplo, raiz, prefixo e contexto sintático. É importante não interromper a leitura por cada termo: primeiro tente inferir o sentido e depois verifique se ele é essencial para responder à questão."
+        },
+        {
+          "heading": "Questões e evidência textual",
+          "text": "Em provas, retorne ao trecho que sustenta a alternativa e confira se ela preserva o sentido. Diferencie informação explícita, inferência e opinião. Alternativas podem utilizar palavras do texto, mas alterar relações ou generalizar além do que foi afirmado. A evidência deve orientar a escolha."
+        }
+      ]
+    },
+    {
+      "id": 178,
+      "sections": [
+        {
+          "heading": "Trigonometria além do triângulo retângulo",
+          "text": "O círculo trigonométrico permite definir seno e cosseno para qualquer ângulo real, associando coordenadas de pontos na circunferência unitária. A tangente relaciona seno e cosseno quando o cosseno não é zero. Essa abordagem amplia a trigonometria para ângulos maiores que 90 graus e para funções periódicas."
+        },
+        {
+          "heading": "Identidades e equações trigonométricas",
+          "text": "Identidades como seno ao quadrado mais cosseno ao quadrado igual a um permitem transformar expressões. Equações trigonométricas podem possuir várias soluções devido à periodicidade das funções. É necessário considerar o intervalo pedido e os ângulos equivalentes."
+        },
+        {
+          "heading": "Gráficos e fenômenos periódicos",
+          "text": "As funções seno e cosseno oscilam periodicamente, caracterizadas por amplitude, período, frequência e deslocamento de fase. Elas modelam ondas, ciclos, movimentos e fenômenos que se repetem. A interpretação exige relacionar parâmetros do gráfico ao comportamento do fenômeno."
+        }
+      ]
+    },
+    {
+      "id": 179,
+      "sections": [
+        {
+          "heading": "Pontos e retas no plano",
+          "text": "Geometria analítica utiliza coordenadas e equações para estudar figuras geométricas. Pontos são representados por pares ordenados; retas podem ser descritas por equações que relacionam x e y. Inclinação, interceptos e paralelismo podem ser analisados algebricamente."
+        },
+        {
+          "heading": "Distância e ponto médio",
+          "text": "A distância entre dois pontos é calculada a partir das diferenças entre suas coordenadas, usando uma relação derivada do teorema de Pitágoras. O ponto médio possui coordenadas dadas pelas médias das coordenadas correspondentes. Essas ferramentas ajudam a resolver problemas de localização e construção."
+        },
+        {
+          "heading": "Circunferência e aplicações",
+          "text": "Uma circunferência no plano pode ser descrita por uma equação que relaciona a distância de cada ponto ao centro com o raio. Retas e circunferências podem ser estudadas por sistemas de equações. A geometria analítica conecta visualização geométrica e manipulação algébrica."
+        }
+      ]
+    },
+    {
+      "id": 180,
+      "sections": [
+        {
+          "heading": "Matrizes",
+          "text": "Matriz é uma organização retangular de elementos em linhas e colunas. Sua dimensão é indicada pelo número de linhas e colunas. Matrizes podem representar dados, sistemas lineares, transformações e relações entre conjuntos. A posição de cada elemento é identificada por índices de linha e coluna."
+        },
+        {
+          "heading": "Operações e determinantes",
+          "text": "Matrizes de mesma dimensão podem ser somadas elemento a elemento; multiplicação por escalar altera todos os elementos. O produto de matrizes exige compatibilidade entre dimensões e segue regras próprias. Determinante é um número associado a matrizes quadradas e pode indicar, entre outras coisas, se uma matriz é invertível."
+        },
+        {
+          "heading": "Aplicações introdutórias",
+          "text": "Matrizes organizam sistemas de equações e dados de diferentes áreas. Em computação, economia e física, podem representar transformações, fluxos e relações. A interpretação depende da ordem das linhas e colunas e do significado atribuído a cada elemento."
+        }
+      ]
+    },
+    {
+      "id": 181,
+      "sections": [
+        {
+          "heading": "Integração de famílias de funções",
+          "text": "Revisar funções significa comparar relações lineares, quadráticas, exponenciais, logarítmicas e outras famílias. Cada tipo apresenta comportamento característico, como taxa constante, variação quadrática ou crescimento multiplicativo. Reconhecer a forma do modelo ajuda a escolher representações e métodos adequados."
+        },
+        {
+          "heading": "Transformações e parâmetros",
+          "text": "Alterar coeficientes pode deslocar, ampliar, reduzir ou refletir gráficos. Parâmetros também podem modificar raízes, inclinação, concavidade, período ou taxa de crescimento. Analisar o efeito de cada parâmetro permite interpretar famílias de funções em vez de estudar cada gráfico isoladamente."
+        },
+        {
+          "heading": "Escolha do modelo",
+          "text": "Um modelo funcional deve ser escolhido conforme o comportamento dos dados e o contexto. Uma reta pode representar taxa constante; uma parábola pode descrever certas relações quadráticas; uma exponencial pode representar crescimento proporcional ao valor atual. Nenhum modelo deve ser extrapolado sem verificar suas hipóteses e limites."
+        }
+      ]
+    },
+    {
+      "id": 182,
+      "sections": [
+        {
+          "heading": "Organização e diversidade vegetal",
+          "text": "Botânica estuda plantas, sua estrutura, funcionamento, reprodução e diversidade. Plantas apresentam adaptações à vida terrestre, como tecidos de sustentação, proteção contra perda de água e estruturas reprodutivas. Grupos vegetais diferem na presença de vasos condutores, sementes, flores e frutos."
+        },
+        {
+          "heading": "Briófitas, pteridófitas, gimnospermas e angiospermas",
+          "text": "Briófitas não possuem vasos condutores verdadeiros e dependem de água para a fecundação; pteridófitas possuem vasos, mas não sementes; gimnospermas produzem sementes sem frutos; angiospermas produzem flores e frutos. Essas características ajudam a compreender a evolução e a classificação vegetal."
+        },
+        {
+          "heading": "Fisiologia e importância ecológica",
+          "text": "Fotossíntese converte energia luminosa em energia química; transpiração participa do transporte de água; hormônios vegetais regulam crescimento e respostas ambientais. Plantas sustentam cadeias alimentares, participam dos ciclos do carbono e da água e fornecem recursos essenciais aos ecossistemas e às sociedades."
+        }
+      ]
+    },
+    {
+      "id": 183,
+      "sections": [
+        {
+          "heading": "Diversidade animal",
+          "text": "Zoologia estuda os animais, sua classificação, estrutura, funcionamento, comportamento e evolução. Os grupos apresentam diferenças em simetria, tecidos, cavidades corporais, segmentação, sistemas e estratégias reprodutivas. Comparar características ajuda a compreender relações evolutivas e adaptações."
+        },
+        {
+          "heading": "Principais grupos de invertebrados",
+          "text": "Poríferos possuem organização corporal simples e filtram água; cnidários apresentam células urticantes; platelmintos são vermes achatados; nematódeos possuem corpo cilíndrico; anelídeos são segmentados; moluscos incluem formas variadas; artrópodes possuem exoesqueleto e apêndices articulados; equinodermos são exclusivamente marinhos e apresentam sistema ambulacrário."
+        },
+        {
+          "heading": "Cordados e adaptações",
+          "text": "Cordados apresentam, em alguma fase do desenvolvimento, notocorda, tubo nervoso dorsal e outras características diagnósticas. Vertebrados incluem peixes, anfíbios, répteis, aves e mamíferos, com adaptações a diferentes ambientes. A classificação moderna considera evidências evolutivas, não apenas semelhanças superficiais."
+        }
+      ]
+    },
+    {
+      "id": 184,
+      "sections": [
+        {
+          "heading": "Oxidação e redução",
+          "text": "Eletroquímica estuda relações entre reações químicas e energia elétrica. Oxidação envolve perda de elétrons e aumento do número de oxidação; redução envolve ganho de elétrons e diminuição desse número. Os processos ocorrem simultaneamente em reações de transferência de elétrons."
+        },
+        {
+          "heading": "Pilhas e células galvânicas",
+          "text": "Pilhas convertem energia química de reações espontâneas em energia elétrica. A oxidação ocorre no ânodo e a redução no cátodo; elétrons percorrem o circuito externo do ânodo para o cátodo. A ponte salina ou separador permite o equilíbrio de cargas por movimentação de íons."
+        },
+        {
+          "heading": "Eletrólise e aplicações",
+          "text": "Eletrólise utiliza energia elétrica para provocar uma reação não espontânea. É empregada em produção e purificação de metais, revestimentos e processos industriais. Corrosão é um processo eletroquímico que pode ser reduzido por revestimentos, proteção catódica e seleção adequada de materiais."
+        }
+      ]
+    },
+    {
+      "id": 185,
+      "sections": [
+        {
+          "heading": "Equilíbrio químico",
+          "text": "Equilíbrio químico é um estado dinâmico em que as velocidades das reações direta e inversa se igualam. As concentrações de reagentes e produtos permanecem constantes ao longo do tempo, mas as reações continuam ocorrendo. O equilíbrio não significa quantidades iguais de todas as substâncias."
+        },
+        {
+          "heading": "Constante de equilíbrio",
+          "text": "A constante de equilíbrio relaciona as concentrações ou pressões de produtos e reagentes elevadas aos coeficientes estequiométricos, em uma expressão definida para a reação. Seu valor indica a posição do equilíbrio em determinada temperatura. Sólidos e líquidos puros não entram na expressão convencional."
+        },
+        {
+          "heading": "Princípio de Le Chatelier",
+          "text": "Quando um sistema em equilíbrio sofre alteração de concentração, pressão ou temperatura, sua composição se ajusta de modo a reduzir parcialmente o efeito da perturbação. Catalisadores aceleram a chegada ao equilíbrio, mas não alteram a posição do equilíbrio. O princípio ajuda a interpretar processos industriais e sistemas naturais."
+        }
+      ]
+    },
+    {
+      "id": 186,
+      "sections": [
+        {
+          "heading": "Corrente contínua e alternada",
+          "text": "Eletrodinâmica estuda cargas elétricas em movimento. Corrente contínua mantém sentido constante, enquanto corrente alternada muda periodicamente de sentido. Fontes, condutores, resistores e dispositivos de proteção compõem circuitos utilizados em equipamentos e instalações."
+        },
+        {
+          "heading": "Circuitos e potência",
+          "text": "A análise de circuitos utiliza relações entre tensão, corrente e resistência, além das leis de conservação de carga e energia. Potência elétrica indica a taxa de transferência de energia e depende das grandezas do circuito. Em corrente alternada, valores eficazes permitem comparar efeitos térmicos com os de corrente contínua equivalente."
+        },
+        {
+          "heading": "Segurança e eficiência",
+          "text": "Instalações elétricas precisam de dimensionamento adequado, isolamento, aterramento e dispositivos de proteção. Sobrecarga e falhas podem causar aquecimento e riscos. A compreensão física da energia elétrica deve ser acompanhada de respeito às normas e de intervenção realizada por profissionais qualificados."
+        }
+      ]
+    },
+    {
+      "id": 187,
+      "sections": [
+        {
+          "heading": "Revisão dos princípios da mecânica",
+          "text": "Mecânica estuda movimento, equilíbrio e interações. Cinemática descreve posições, velocidades e acelerações; dinâmica relaciona movimento às forças; estática analisa condições de equilíbrio; e conservação de energia e quantidade de movimento oferece ferramentas para estudar sistemas."
+        },
+        {
+          "heading": "Escolha de leis e modelos",
+          "text": "Problemas mecânicos podem ser resolvidos por diferentes abordagens. Leis de Newton são úteis quando forças e acelerações são relevantes; energia simplifica situações com transformações; quantidade de movimento é especialmente útil em colisões e interações rápidas. O modelo deve refletir as condições do problema."
+        },
+        {
+          "heading": "Unidades, diagramas e consistência",
+          "text": "Revisar mecânica exige organizar dados, representar forças e movimentos, escolher eixos e manter unidades coerentes. Diagramas ajudam a visualizar interações, enquanto estimativas verificam se o resultado é plausível. É importante explicitar hipóteses como ausência de resistência do ar ou aceleração constante."
+        }
+      ]
+    },
+    {
+      "id": 188,
+      "sections": [
+        {
+          "heading": "Processos e periodização histórica",
+          "text": "Uma revisão cronológica organiza grandes processos históricos sem reduzir a história à memorização de datas. Antiguidade, medievo, modernidade e contemporaneidade são periodizações convencionais, construídas para organizar o estudo e mais adequadas a algumas trajetórias do que a outras. Processos simultâneos podem ocorrer em ritmos diferentes."
+        },
+        {
+          "heading": "Conexões entre épocas e regiões",
+          "text": "Transformações políticas, econômicas, tecnológicas e culturais conectam sociedades distantes. Comércio, migrações, guerras, colonização e circulação de ideias criam relações entre diferentes regiões. Uma leitura integrada compara contextos e evita tratar a história de um único país como se fosse a experiência universal."
+        },
+        {
+          "heading": "Causas, consequências e permanências",
+          "text": "Analisar um processo histórico exige identificar causas de curto e longo prazo, atores envolvidos, conflitos, consequências e elementos que permaneceram. Mudanças não ocorrem de forma automática nem linear. Fontes e perspectivas diferentes podem revelar dimensões distintas do mesmo acontecimento."
+        }
+      ]
+    },
+    {
+      "id": 189,
+      "sections": [
+        {
+          "heading": "Geopolítica contemporânea",
+          "text": "A geopolítica contemporânea analisa disputas e cooperações envolvendo Estados, empresas, organizações internacionais e outros atores. Temas como energia, tecnologia, comércio, segurança, migrações e meio ambiente influenciam relações de poder. A escala global se conecta a conflitos e decisões locais."
+        },
+        {
+          "heading": "Cartografia e representação do poder",
+          "text": "Mapas representam fronteiras, recursos, fluxos, alianças e conflitos, mas toda representação seleciona informações. Projeções, escalas e legendas influenciam a percepção de áreas e distâncias. Mapas temáticos podem revelar desigualdades e padrões, desde que fonte e método sejam avaliados."
+        },
+        {
+          "heading": "Leitura crítica de conflitos",
+          "text": "Analisar conflitos exige distinguir causas históricas, interesses estratégicos, narrativas oficiais, direito internacional e impactos humanitários. Evite explicações únicas ou generalizações sobre povos. Fontes confiáveis e perspectivas múltiplas ajudam a compreender a complexidade de disputas territoriais e políticas."
+        }
+      ]
+    },
+    {
+      "id": 190,
+      "sections": [
+        {
+          "heading": "Aplicar conceitos filosóficos",
+          "text": "Filosofia aplicada utiliza conceitos e argumentos para examinar problemas concretos, como justiça, liberdade, tecnologia, ciência, ambiente e convivência. O objetivo é tornar explícitos pressupostos, critérios e consequências de decisões, em vez de aceitar respostas prontas."
+        },
+        {
+          "heading": "Argumentação e análise de dilemas",
+          "text": "Um problema filosófico pode ser analisado identificando conceitos, posições possíveis, premissas e objeções. Dilemas éticos exigem considerar direitos, consequências, deveres e virtudes. Uma resposta fundamentada deve apresentar razões e reconhecer limites ou conflitos entre valores."
+        },
+        {
+          "heading": "Filosofia e vida pública",
+          "text": "Debates sobre cidadania, democracia, conhecimento e direitos utilizam ideias de diferentes tradições filosóficas. A Filosofia contribui para avaliar argumentos em discursos públicos, reconhecer falácias e questionar relações de poder. Sua aplicação depende de rigor conceitual e abertura ao diálogo racional."
+        }
+      ]
+    },
+    {
+      "id": 191,
+      "sections": [
+        {
+          "heading": "Aplicar conceitos sociológicos",
+          "text": "Sociologia aplicada utiliza conceitos para interpretar fenômenos concretos, como desigualdade, trabalho, educação, cultura, violência, consumo e participação política. O olhar sociológico conecta experiências individuais a estruturas, instituições e processos históricos."
+        },
+        {
+          "heading": "Pesquisa e evidências sociais",
+          "text": "A análise sociológica utiliza dados quantitativos e qualitativos, comparação, observação e entrevistas. Indicadores devem ser interpretados considerando como foram produzidos, quais grupos abrangem e quais dimensões deixam de fora. Evidências ajudam a evitar explicações baseadas apenas em impressões pessoais."
+        },
+        {
+          "heading": "Problemas públicos e transformação",
+          "text": "Questões sociais envolvem conflitos de interesse, distribuição de recursos e reconhecimento de direitos. Políticas públicas e movimentos sociais podem modificar instituições, mas seus resultados dependem de contexto, organização e participação. A Sociologia oferece instrumentos para compreender causas e avaliar consequências sem reduzir problemas a culpabilizações individuais."
+        }
+      ]
+    },
+    {
+      "id": 192,
+      "sections": [
+        {
+          "heading": "Formação da literatura brasileira",
+          "text": "A literatura brasileira foi construída em diálogo com tradições indígenas, africanas, europeias e outras influências, em contextos históricos de colonização, escravidão, independência e formação nacional. Períodos literários organizam tendências, mas autores podem combinar características e questionar convenções."
+        },
+        {
+          "heading": "Movimentos e características",
+          "text": "Barroco explorou contrastes e conflitos; Arcadismo valorizou referências clássicas e natureza idealizada; Romantismo participou da construção de identidades nacionais; Realismo e Naturalismo investigaram relações sociais e comportamentos; Parnasianismo enfatizou elaboração formal; Simbolismo explorou musicalidade e subjetividade; Modernismo rompeu padrões e experimentou linguagem."
+        },
+        {
+          "heading": "Leitura literária e contexto",
+          "text": "A interpretação literária considera linguagem, narrador, personagens, imagens, estrutura, contexto e diálogo com outras obras. Uma obra não se resume ao movimento em que foi produzida: pode questionar sua época e apresentar múltiplos sentidos. Em provas, relacione recursos formais aos efeitos de sentido e ao contexto histórico."
+        }
+      ]
+    },
+    {
+      "id": 193,
+      "sections": [
+        {
+          "heading": "Interpretação em diferentes gêneros",
+          "text": "Interpretação avançada exige compreender textos literários, jornalísticos, científicos, publicitários, digitais e multimodais. Cada gênero organiza informações e argumentos de forma própria. Identificar finalidade, público e contexto ajuda a interpretar escolhas de linguagem e estrutura."
+        },
+        {
+          "heading": "Inferência, ironia e argumentação",
+          "text": "Textos podem comunicar informações implícitas, pressupostos, ironias e posições por meio de escolhas lexicais e organização discursiva. O leitor deve identificar pistas, relacionar partes e avaliar se uma conclusão é sustentada pelo texto. Em argumentos, observe tese, evidências, objeções e pressupostos."
+        },
+        {
+          "heading": "Comparação de textos e fontes",
+          "text": "Comparar textos exige reconhecer aproximações, diferenças de perspectiva, linguagem, finalidade e evidências. Fontes podem abordar o mesmo tema de formas distintas por causa de seus contextos e objetivos. Uma leitura crítica avalia credibilidade, recorte, omissões e relação entre dados e conclusões."
+        }
+      ]
+    },
+    {
+      "id": 194,
+      "sections": [
+        {
+          "heading": "O que são habilidades avaliadas",
+          "text": "Questões por habilidade avaliam a capacidade de mobilizar conhecimentos para interpretar situações, analisar dados, resolver problemas e argumentar. O foco não é apenas lembrar uma definição, mas reconhecer quando e como utilizar conceitos em um contexto novo."
+        },
+        {
+          "heading": "Identificação da demanda",
+          "text": "Antes de responder, identifique o comando, o objeto de análise e a evidência necessária. Gráficos, textos, mapas e experimentos podem conter informações relevantes e distratores. Separar dados essenciais de detalhes ajuda a compreender a tarefa."
+        },
+        {
+          "heading": "Análise do desempenho",
+          "text": "Classificar erros por habilidade permite descobrir se a dificuldade está em interpretação, seleção de dados, cálculo, conceito ou gestão do tempo. Essa análise orienta revisões mais específicas do que simplesmente contar acertos e erros."
+        }
+      ]
+    },
+    {
+      "id": 195,
+      "sections": [
+        {
+          "heading": "Organização de blocos cronometrados",
+          "text": "Blocos cronometrados simulam a necessidade de responder questões dentro de um limite de tempo. Eles ajudam a observar ritmo, concentração e capacidade de decidir quando insistir ou avançar. O tempo deve ser acompanhado sem transformar velocidade em único critério de qualidade."
+        },
+        {
+          "heading": "Estratégia de resolução",
+          "text": "Uma estratégia útil envolve leitura do comando, análise dos dados, seleção do conceito e conferência da alternativa. Questões muito demoradas podem ser marcadas para retorno, preservando tempo para outras. A estratégia deve ser ajustada conforme o formato da prova e o desempenho observado."
+        },
+        {
+          "heading": "Avaliação após o bloco",
+          "text": "Depois do bloco, analise acertos, erros, questões não concluídas e tempo gasto. Identifique se o problema foi conteúdo, interpretação, cálculo, distração ou estratégia. O objetivo é transformar a experiência cronometrada em informação para melhorar a próxima tentativa."
+        }
+      ]
+    },
+    {
+      "id": 196,
+      "sections": [
+        {
+          "heading": "O banco de erros como ferramenta",
+          "text": "Banco de erros registra questões erradas, dúvidas e raciocínios incompletos para revelar padrões. Cada registro deve identificar o assunto, a causa provável do erro e o conceito que precisa ser retomado. O objetivo é compreender o processo, não apenas guardar a resposta correta."
+        },
+        {
+          "heading": "Classificação dos erros",
+          "text": "Erros podem decorrer de lacuna conceitual, interpretação inadequada, cálculo, distração, leitura apressada ou gestão do tempo. A classificação deve ser honesta e específica. Uma mesma questão pode envolver mais de uma dificuldade, e a correção precisa abordar a causa principal."
+        },
+        {
+          "heading": "Transformar erro em aprendizagem",
+          "text": "Após corrigir, explique por que a resposta correta funciona e por que a escolha anterior falhou. Retome o conteúdo e tente uma questão semelhante em outro momento. Revisitar erros espaçadamente ajuda a verificar se a compreensão foi consolidada."
+        }
+      ]
+    },
+    {
+      "id": 197,
+      "sections": [
+        {
+          "heading": "Revisão intercalada",
+          "text": "Revisão intercalada alterna assuntos diferentes em vez de estudar um único tipo de questão por muito tempo. Essa prática exige que o estudante reconheça qual estratégia ou conceito se aplica a cada situação, aproximando o estudo das condições de uma prova variada."
+        },
+        {
+          "heading": "Espaçamento e recuperação ativa",
+          "text": "Revisões distribuídas ao longo do tempo ajudam a recuperar informações antes que sejam esquecidas. Recuperação ativa significa tentar lembrar e explicar um conceito sem consultar imediatamente o material. Depois, a consulta permite corrigir lacunas e fortalecer a compreensão."
+        },
+        {
+          "heading": "Equilíbrio entre assuntos",
+          "text": "Intercalar não significa alternar aleatoriamente. É importante combinar conteúdos já estudados, temas com maior dificuldade e tópicos que dependem de fundamentos anteriores. O desempenho nas revisões indica quais assuntos precisam de novo estudo e quais podem receber intervalos maiores."
+        }
+      ]
+    },
+    {
+      "id": 198,
+      "sections": [
+        {
+          "heading": "Finalidade dos simulados completos",
+          "text": "Simulados completos reproduzem, tanto quanto possível, o formato, a duração e as condições de uma prova. Eles permitem avaliar conhecimento, resistência cognitiva, estratégia, leitura e gestão do tempo. Um simulado é uma ferramenta diagnóstica, não uma previsão exata do resultado futuro."
+        },
+        {
+          "heading": "Condições e registro",
+          "text": "Para comparar resultados, mantenha condições semelhantes de tempo, pausas e uso de materiais. Registre acertos por área, questões não respondidas, tempo e percepção de dificuldade. Se o simulado não reproduzir fielmente o exame, essa diferença deve ser considerada na interpretação."
+        },
+        {
+          "heading": "Correção e plano de melhoria",
+          "text": "A etapa mais importante ocorre após a aplicação: corrigir, classificar erros e identificar padrões. Compare desempenho entre áreas e habilidades, mas evite conclusões a partir de uma única tentativa. O plano de revisão deve priorizar lacunas recorrentes e fundamentos que afetam vários assuntos."
+        }
+      ]
+    },
+    {
+      "id": 199,
+      "sections": [
+        {
+          "heading": "Indicadores de desempenho",
+          "text": "Análise de desempenho reúne dados como acertos, erros, tempo, taxa de conclusão e evolução por assunto. Esses indicadores permitem observar tendências, mas precisam ser interpretados conforme a dificuldade e a quantidade de questões. Percentuais baseados em amostras pequenas podem variar muito."
+        },
+        {
+          "heading": "Diagnóstico de pontos fortes e lacunas",
+          "text": "Um ponto forte é uma habilidade demonstrada com consistência em diferentes questões; uma lacuna é uma dificuldade que reaparece ou impede resolver problemas relacionados. Separar conhecimento, interpretação e estratégia evita atribuir todo erro à falta de estudo."
+        },
+        {
+          "heading": "Decisões baseadas em evidências",
+          "text": "Os resultados devem orientar ajustes realistas no estudo. Priorize conteúdos fundamentais, erros frequentes e habilidades que aparecem em várias áreas. Acompanhe a evolução ao longo de diferentes avaliações e não confunda uma oscilação isolada com mudança definitiva de capacidade."
+        }
+      ]
+    },
+    {
+      "id": 200,
+      "sections": [
+        {
+          "heading": "Mapear lacunas de aprendizagem",
+          "text": "Reforço de lacunas começa pela identificação precisa do que não foi compreendido. Uma dificuldade em problemas avançados pode ter origem em fundamentos como frações, leitura de gráficos, vocabulário ou interpretação de enunciados. Mapear pré-requisitos ajuda a escolher o ponto certo para retomar."
+        },
+        {
+          "heading": "Retomada progressiva",
+          "text": "A retomada deve reconstruir conceitos em sequência: definição, relações fundamentais, exemplos contextualizados e aplicação em questões. Se o erro persiste, volte um nível e identifique a etapa em que a compreensão se perde. Repetir apenas a questão original pode não resolver a causa."
+        },
+        {
+          "heading": "Verificação da aprendizagem",
+          "text": "Depois da revisão, verifique se o conceito pode ser explicado com palavras próprias e aplicado a uma situação diferente. Uma melhora consistente aparece em questões variadas e após algum intervalo, não apenas logo depois de consultar a solução."
+        }
+      ]
+    },
+    {
+      "id": 201,
+      "sections": [
+        {
+          "heading": "Conhecer o formato de cada seleção",
+          "text": "Preparação específica para UFT e Unitins exige consultar editais, programas, estrutura de prova, critérios de redação, pesos, etapas e calendário de cada edição. Esses elementos podem mudar, portanto a referência deve ser sempre o documento oficial vigente, e não apenas provas antigas."
+        },
+        {
+          "heading": "Comparação de conteúdos e habilidades",
+          "text": "A comparação entre processos seletivos permite identificar conteúdos comuns e exigências particulares. É necessário distinguir o que aparece no ENEM, no EXATO/UFT e no vestibular da Unitins, observando disciplinas, distribuição de questões e formato. Não se deve presumir que todos os exames cobram o mesmo programa."
+        },
+        {
+          "heading": "Atualização e estratégia",
+          "text": "A estratégia deve ser atualizada quando novos editais e provas forem publicados. Use fontes oficiais para conferir datas, regras e gabaritos; registre a edição e a versão do documento. A análise de provas anteriores ajuda a conhecer o estilo, mas não garante repetição de questões ou conteúdos."
+        }
+      ]
+    },
+    {
+      "id": 202,
+      "sections": [
+        {
+          "heading": "Revisão ativa",
+          "text": "Revisão ativa exige recuperar conceitos, relações e procedimentos sem apenas reler o material. Explicar um assunto, reconstruir um mapa conceitual ou resolver uma situação de memória revela o que está consolidado e o que ainda precisa de consulta."
+        },
+        {
+          "heading": "Mapas mentais e sínteses",
+          "text": "Mapas mentais organizam conceitos e relações em uma estrutura visual. Uma boa síntese destaca ideias centrais, conexões, exemplos e distinções importantes sem copiar páginas inteiras. A elaboração deve refletir a compreensão e facilitar a recuperação posterior."
+        },
+        {
+          "heading": "Ajuste conforme os resultados",
+          "text": "A revisão deve priorizar assuntos que continuam gerando erros e manter contato periódico com conteúdos já dominados. Alternar recuperação, explicação e aplicação ajuda a verificar diferentes dimensões da aprendizagem. O objetivo é manter conhecimento acessível e flexível."
+        }
+      ]
+    },
+    {
+      "id": 203,
+      "sections": [
+        {
+          "heading": "Organização de fórmulas",
+          "text": "Fórmulas essenciais devem ser estudadas junto às grandezas que relacionam, às unidades e às condições de validade. Memorizar símbolos sem compreender o significado pode levar à aplicação inadequada. É útil identificar o que cada variável representa e como a relação se comporta quando os valores mudam."
+        },
+        {
+          "heading": "Conceitos e relações fundamentais",
+          "text": "Além de fórmulas, provas exigem compreender definições, princípios, classificações e relações de causa e consequência. Um conceito bem compreendido permite reconhecer situações em que uma expressão matemática é aplicável e interpretar resultados sem depender apenas de substituição numérica."
+        },
+        {
+          "heading": "Uso crítico e conferência",
+          "text": "Antes de aplicar uma fórmula, verifique se o modelo corresponde ao problema, se as unidades são compatíveis e se as hipóteses são atendidas. Depois do cálculo, estime a ordem de grandeza e interprete o resultado no contexto. Uma folha de síntese deve servir como apoio à compreensão, não substituí-la."
+        }
+      ]
+    },
+    {
+      "id": 204,
+      "sections": [
+        {
+          "heading": "Valor das provas anteriores",
+          "text": "Provas anteriores mostram como uma instituição organiza questões, comandos, textos, conteúdos e critérios. Elas ajudam a conhecer o formato e a desenvolver familiaridade com a linguagem do exame. Entretanto, uma edição não representa necessariamente todas as futuras provas."
+        },
+        {
+          "heading": "Uso responsável de fontes e gabaritos",
+          "text": "Utilize cadernos e gabaritos oficiais, conferindo edição, turno, cor ou versão do caderno. Uma resposta pode mudar de posição entre versões. Registre a fonte e evite atribuir como oficial uma resolução não confirmada pela instituição."
+        },
+        {
+          "heading": "Análise além do gabarito",
+          "text": "Depois de conferir a resposta, identifique o conteúdo, a habilidade, o tipo de raciocínio e o motivo dos distratores. A classificação por questão permite construir um histórico de dificuldades e comparar provas de anos diferentes sem inventar padrões ou frequências."
+        }
+      ]
+    },
+    {
+      "id": 205,
+      "sections": [
+        {
+          "heading": "Leitura estratégica da prova",
+          "text": "Estratégia de prova começa por compreender instruções, distribuição de questões e tempo disponível. O estudante precisa equilibrar precisão e ritmo, evitando gastar tempo excessivo em uma questão enquanto outras permanecem sem leitura. A abordagem deve ser adaptada ao formato específico do exame."
+        },
+        {
+          "heading": "Priorização e retorno",
+          "text": "Questões podem ser classificadas mentalmente conforme facilidade, tempo estimado e segurança. Resolver primeiro as que podem ser concluídas com clareza pode preservar tempo para as mais complexas. Marcar questões para retorno reduz o risco de abandonar itens acessíveis por insistir em um único problema."
+        },
+        {
+          "heading": "Controle do tempo e revisão",
+          "text": "Acompanhar o tempo em etapas permite perceber se o ritmo está adequado. Reserve espaço para preencher respostas e revisar marcações conforme as regras da prova. A estratégia precisa ser testada em simulados e ajustada com base nos resultados, não improvisada apenas no dia do exame."
+        }
+      ]
+    },
+    {
+      "id": 206,
+      "sections": [
+        {
+          "heading": "Reconhecer erros recorrentes",
+          "text": "Erros recorrentes são dificuldades que aparecem em diferentes questões ou avaliações. Eles podem indicar uma lacuna conceitual persistente, uma interpretação equivocada ou um hábito de resolução que precisa ser revisto. Identificar o padrão é mais produtivo do que corrigir cada item isoladamente."
+        },
+        {
+          "heading": "Análise da causa raiz",
+          "text": "Para encontrar a causa, reconstrua o raciocínio utilizado e localize o primeiro passo incorreto. Verifique se houve confusão de conceitos, leitura incompleta, operação inadequada ou falha de atenção. A causa raiz pode estar em um pré-requisito de outro assunto."
+        },
+        {
+          "heading": "Plano de prevenção",
+          "text": "Depois de identificar a causa, retome o fundamento, registre uma explicação curta e aplique o conceito em novas questões. Reavalie após um intervalo para verificar se o erro deixou de ocorrer. Se persistir, revise a hipótese sobre a causa e ajuste a estratégia."
+        }
+      ]
+    },
+    {
+      "id": 207,
+      "sections": [
+        {
+          "heading": "Simulados na reta final",
+          "text": "Na reta final, simulados ajudam a consolidar estratégia e verificar se o conhecimento está acessível sob limite de tempo. A frequência deve permitir correção e recuperação adequadas, pois realizar provas sem analisar os resultados oferece pouco benefício."
+        },
+        {
+          "heading": "Provas anteriores e revisão direcionada",
+          "text": "Provas anteriores devem ser usadas para reconhecer formato, linguagem e habilidades cobradas. A revisão deve partir dos erros e dúvidas identificados, sem tentar memorizar respostas isoladas. É importante conferir versões e gabaritos oficiais para evitar estudar com material incorreto."
+        },
+        {
+          "heading": "Equilíbrio e consistência",
+          "text": "A preparação final precisa equilibrar revisão, descanso, organização e confiança baseada em evidências. Mudanças radicais de método ou estudo indiscriminado de conteúdos novos podem atrapalhar a consolidação. Priorize fundamentos, erros recorrentes e procedimentos já treinados."
+        }
+      ]
+    },
+    {
+      "id": 208,
+      "sections": [
+        {
+          "heading": "Revisão leve e consolidada",
+          "text": "Revisão leve retoma conceitos centrais, relações importantes e pontos de atenção sem tentar reconstruir todo o programa em pouco tempo. O objetivo é manter o conhecimento acessível e reduzir sobrecarga, preservando clareza sobre o que já foi estudado."
+        },
+        {
+          "heading": "Organização prática",
+          "text": "Organizar documentos, horários, materiais permitidos, local de prova e deslocamento reduz problemas evitáveis. As instruções oficiais devem ser conferidas com antecedência, pois regras de identificação, horários e objetos permitidos variam conforme o exame."
+        },
+        {
+          "heading": "Preparação equilibrada",
+          "text": "Na etapa final, sono adequado, alimentação regular, pausas e planejamento contribuem para o bem-estar e a capacidade de concentração. Evite comparar seu ritmo com o de outras pessoas. O foco deve estar em executar com atenção aquilo que foi preparado e seguir as orientações oficiais da seleção."
         }
       ]
     }
