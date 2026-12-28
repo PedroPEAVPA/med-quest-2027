@@ -1,8 +1,42 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Conteúdo · MED QUEST 2027</title><style>
-:root{color-scheme:dark;--line:#59202c;--red:#e32645;--muted:#c5aeb4;--text:#fff5f7}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#32121c 0,#10090c 48%);color:var(--text);font:16px/1.75 system-ui,sans-serif}header{border-bottom:1px solid var(--line);background:#160b10;padding:18px max(20px,calc((100% - 900px)/2))}.brand{color:#ff637b;font-weight:800;letter-spacing:.12em;font-size:12px}main{max-width:900px;margin:34px auto;padding:0 20px 70px}.meta{color:#ff8497;font-size:13px;font-weight:650}.title{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:10px 0 14px}.lead{font-size:18px;color:#f0dfe3;background:#211219;border-left:3px solid var(--red);padding:18px 20px;border-radius:8px}section{margin:30px 0}h2{font-size:20px;color:#ff7188;margin:0 0 9px}p{margin:0 0 15px;color:#f1e5e8}.notice{margin-top:30px;padding:15px 17px;border:1px solid var(--line);border-radius:10px;background:#1b1015;color:var(--muted);font-size:14px}a{color:#ff9aaa}.back{display:inline-block;margin-top:24px;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:9px 14px}.error{color:#ff9aaa}</style></head>
+:root{color-scheme:dark;--line:#59202c;--red:#e32645;--muted:#c5aeb4;--text:#fff5f7}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#32121c 0,#10090c 48%);color:var(--text);font:16px/1.75 system-ui,sans-serif}header{border-bottom:1px solid var(--line);background:#160b10;padding:18px max(20px,calc((100% - 900px)/2))}.brand{color:#ff637b;font-weight:800;letter-spacing:.12em;font-size:12px}main{max-width:900px;margin:34px auto;padding:0 20px 70px}.meta{color:#ff8497;font-size:13px;font-weight:650}.title{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:10px 0 14px}.lead{font-size:18px;color:#f0dfe3;background:#211219;border-left:3px solid var(--red);padding:18px 20px;border-radius:8px}section{margin:30px 0}h2{font-size:20px;color:#ff7188;margin:0 0 9px}p{margin:0 0 15px;color:#f1e5e8}.notice{margin-top:30px;padding:15px 17px;border:1px solid var(--line);border-radius:10px;background:#1b1015;color:var(--muted);font-size:14px}a{color:#ff9aaa}.back{display:inline-block;margin-top:24px;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:9px 14px}.error{color:#ff9aaa}
+.visual-panel{margin:24px 0 30px;border:1px solid #713044;border-radius:16px;overflow:hidden;background:linear-gradient(145deg,#251019,#160b10);box-shadow:0 12px 35px #0005}
+.visual-head{padding:14px 17px;border-bottom:1px solid #59202c;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.visual-head strong{color:#ff8294;font-size:14px}.visual-head span{color:#c5aeb4;font-size:11px}
+.visual-media{min-height:190px;display:grid;place-items:center;background:#10090d;padding:12px}
+.visual-media img{display:block;max-width:100%;max-height:440px;object-fit:contain;border-radius:8px}
+.visual-caption{padding:12px 16px;color:#d8c1c6;font-size:13px;border-top:1px solid #59202c}
+.visual-caption a{color:#ff9aaa}
+.visual-loading{color:#c5aeb4;font-size:13px;padding:28px;text-align:center}
+.visual-fallback{width:100%;max-width:620px;min-height:180px;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(circle,#4a1422,#1a0d12 70%);border:1px dashed #8e344b;border-radius:12px}
+.visual-fallback b{display:block;color:#ff8da0;font-size:clamp(20px,4vw,30px);line-height:1.2}
+.visual-fallback small{display:block;color:#e1c6cc;margin-top:10px}
+</style></head>
 <body><header><div class="brand">MED QUEST 2027 · BIBLIOTECA DE CONTEÚDOS</div></header><main id="article"><p>Carregando explicação...</p></main>
 <script>
 const params=new URLSearchParams(location.search);const id=Number(params.get("id"));const root=document.getElementById("article");
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-async function load(){try{const [c,d]=await Promise.all([fetch("data/curriculum.json"),fetch("data/topic-explanations.json")]);if(!c.ok)throw Error("Matriz curricular indisponível");const curriculum=await c.json();const details=d.ok?await d.json():{topics:[]};const topic=curriculum.topics[id];if(!topic)throw Error("Conteúdo não encontrado.");const article=(details.topics||[]).find(x=>x.id===id);root.innerHTML='<div class="meta">'+esc(topic.phase)+' · '+esc(topic.subject)+'</div><h1 class="title">'+esc(topic.title)+'</h1><div class="lead">'+esc(topic.explanation)+'</div>'+(article?article.sections.map(s=>'<section><h2>'+esc(s.heading)+'</h2><p>'+esc(s.text)+'</p></section>').join(""):'<section><h2>Explicação do conteúdo</h2><p>'+esc(topic.explanation)+'</p></section><div class="notice">A explicação ampliada deste tópico ainda está sendo incorporada à biblioteca. O texto acima é a descrição curricular inicial; não representa ainda o material aprofundado final.</div>')+'<a class="back" href="index.html">← Voltar à biblioteca</a>';}catch(e){root.innerHTML='<p class="error">'+esc(e.message)+'</p><a class="back" href="index.html">Voltar</a>';}}load();
+async function loadTopicImage(topic){
+ const box=document.getElementById("topic-visual"),credit=document.getElementById("visual-credit");
+ const query=(topic.title+" "+topic.subject).trim();
+ try{
+  const url="https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch="+encodeURIComponent(query)+"&gsrnamespace=6&gsrlimit=1&prop=imageinfo&iiprop=url%7Cextmetadata&iiurlwidth=1200&format=json&origin=*";
+  const response=await fetch(url);if(!response.ok)throw Error("Imagem indisponível");
+  const data=await response.json();const pages=Object.values(data.query?.pages||{});const page=pages[0];const info=page?.imageinfo?.[0];
+  if(!info?.thumburl)throw Error("Nenhuma imagem encontrada");
+  const img=document.createElement("img");img.src=info.thumburl;img.alt="Imagem educativa relacionada a "+topic.title;img.loading="lazy";
+  img.onerror=()=>{showVisualFallback(box,topic);credit.textContent="A imagem não pôde ser exibida. Consulte a biblioteca Wikimedia Commons para buscar outra referência."};
+  box.replaceChildren(img);
+  const artist=info.extmetadata?.Artist?.value?.replace(/<[^>]*>/g,"")||"Wikimedia Commons";
+  const license=info.extmetadata?.LicenseShortName?.value||"licença indicada na página da imagem";
+  credit.innerHTML="Fonte: <a href=\""+esc(info.descriptionurl||"https://commons.wikimedia.org/")+"\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a> · "+esc(artist)+" · "+esc(license)+".";
+ }catch(e){showVisualFallback(box,topic);credit.textContent="Não foi possível carregar uma imagem externa agora. Exibindo um painel visual de referência do tema.";}
+}
+function showVisualFallback(box,topic){
+ const panel=document.createElement("div");panel.className="visual-fallback";
+ const inner=document.createElement("div");const title=document.createElement("b");title.textContent=topic.title;
+ const small=document.createElement("small");small.textContent=topic.subject+" · conceito em estudo";
+ inner.append(title,small);panel.append(inner);box.replaceChildren(panel);
+}
+async function load(){try{const [c,d]=await Promise.all([fetch("data/curriculum.json"),fetch("data/topic-explanations.json")]);if(!c.ok)throw Error("Matriz curricular indisponível");const curriculum=await c.json();const details=d.ok?await d.json():{topics:[]};const topic=curriculum.topics[id];if(!topic)throw Error("Conteúdo não encontrado.");const article=(details.topics||[]).find(x=>x.id===id);root.innerHTML='<div class="meta">'+esc(topic.phase)+' · '+esc(topic.subject)+'</div><h1 class="title">'+esc(topic.title)+'</h1><div class="lead">'+esc(topic.explanation)+'</div><figure class="visual-panel" aria-label="Imagem ilustrativa do conteúdo"><div class="visual-head"><strong>VISUALIZAÇÃO DO CONTEÚDO</strong><span>Imagem de apoio</span></div><div class="visual-media" id="topic-visual"><div class="visual-loading">Buscando uma imagem educativa...</div></div><figcaption class="visual-caption" id="visual-credit">Imagem ilustrativa relacionada ao tema. A fonte será identificada abaixo.</figcaption></figure>'+(article?article.sections.map(s=>'<section><h2>'+esc(s.heading)+'</h2><p>'+esc(s.text)+'</p></section>').join(""):'<section><h2>Explicação do conteúdo</h2><p>'+esc(topic.explanation)+'</p></section><div class="notice">A explicação ampliada deste tópico ainda está sendo incorporada à biblioteca. O texto acima é a descrição curricular inicial; não representa ainda o material aprofundado final.</div>')+'<a class="back" href="index.html">← Voltar à biblioteca</a>';loadTopicImage(topic);}catch(e){root.innerHTML='<p class="error">'+esc(e.message)+'</p><a class="back" href="index.html">Voltar</a>';}}load();
 </script></body></html>
