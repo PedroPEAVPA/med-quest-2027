@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "completedTopics": 60,
+  "completedTopics": 90,
   "topics": [
     {
       "id": 0,
@@ -1135,6 +1135,516 @@
         {
           "heading": "Circulação atmosférica e mudanças climáticas",
           "text": "A circulação de massas de ar e sistemas de pressão transporta calor e umidade, influenciando chuvas e temperaturas. O clima também é afetado por fatores naturais e por atividades humanas, especialmente a emissão de gases de efeito estufa. A análise climática exige séries longas de dados e distingue variabilidade natural de tendências persistentes."
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "sections": [
+        {
+          "heading": "Formas de relevo",
+          "text": "O relevo corresponde às formas da superfície terrestre, como planaltos, planícies, depressões e montanhas. Essas formas resultam da interação entre processos internos, como tectonismo e vulcanismo, e processos externos, como intemperismo, erosão, transporte e sedimentação. O relevo está em transformação contínua, embora algumas mudanças sejam lentas."
+        },
+        {
+          "heading": "Dinâmica das águas",
+          "text": "A hidrografia estuda as águas superficiais e subterrâneas. Bacias hidrográficas reúnem um rio principal, seus afluentes e a área drenada. Regime dos rios depende de chuvas, degelo e outras fontes; vazão indica o volume de água que passa por uma seção em determinado tempo. Uso do solo e ocupação urbana podem alterar infiltração, escoamento e qualidade da água."
+        },
+        {
+          "heading": "Relevo, rios e sociedade",
+          "text": "Relevo e hidrografia influenciam agricultura, transportes, ocupação urbana, geração de energia e riscos ambientais. Desmatamento, impermeabilização do solo, mineração e ocupação de encostas podem intensificar erosão, assoreamento e enchentes. A gestão de bacias exige considerar a conexão entre áreas a montante e a jusante."
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "sections": [
+        {
+          "heading": "Problemas ambientais e suas causas",
+          "text": "Problemas ambientais resultam de interações entre processos naturais e atividades humanas. Desmatamento, poluição, queimadas, contaminação da água, perda de biodiversidade e degradação do solo estão associados a diferentes formas de produção e consumo. A análise deve identificar causas, grupos afetados, escalas envolvidas e consequências de curto e longo prazo."
+        },
+        {
+          "heading": "Mudanças climáticas e biodiversidade",
+          "text": "O aumento da concentração de gases de efeito estufa intensifica o aquecimento global e altera padrões climáticos. Seus impactos incluem eventos extremos, mudanças em ecossistemas, elevação do nível do mar e riscos à produção de alimentos e à saúde. A perda de biodiversidade reduz a estabilidade dos ecossistemas e compromete serviços como polinização, regulação hídrica e fertilidade do solo."
+        },
+        {
+          "heading": "Sustentabilidade e políticas ambientais",
+          "text": "Sustentabilidade envolve atender necessidades atuais sem comprometer as possibilidades das gerações futuras, articulando dimensões ambiental, social e econômica. Políticas públicas, fiscalização, conservação, saneamento, transição energética e participação social podem reduzir impactos. Soluções eficazes consideram justiça ambiental e distribuição desigual dos riscos e benefícios."
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "sections": [
+        {
+          "heading": "Ética e moral",
+          "text": "Moral corresponde a normas, costumes e valores presentes em grupos e sociedades; ética é a reflexão crítica sobre esses valores e sobre os fundamentos das ações. A Filosofia moral pergunta o que torna uma ação justa, correta ou responsável. Diferentes tradições podem oferecer critérios distintos para avaliar dilemas."
+        },
+        {
+          "heading": "Principais perspectivas éticas",
+          "text": "Perspectivas consequencialistas avaliam ações por seus resultados; teorias deontológicas destacam deveres e princípios; a ética das virtudes considera o caráter e a formação de hábitos. Essas abordagens podem chegar a conclusões diferentes diante do mesmo dilema, porque priorizam aspectos distintos da decisão."
+        },
+        {
+          "heading": "Dilemas e responsabilidade",
+          "text": "Dilemas éticos envolvem conflitos entre valores, direitos ou deveres. Analisá-los exige identificar envolvidos, consequências, princípios e contextos, evitando respostas impulsivas. Questões contemporâneas sobre tecnologia, ambiente, saúde e convivência mostram que decisões individuais e coletivas podem produzir efeitos sobre outras pessoas e gerações."
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "sections": [
+        {
+          "heading": "O que é política",
+          "text": "Política envolve decisões e disputas sobre a organização da vida coletiva, a distribuição de recursos, o exercício do poder e a definição de regras comuns. Não se limita a partidos ou eleições: aparece em instituições, movimentos sociais, comunidades e debates sobre direitos e prioridades públicas."
+        },
+        {
+          "heading": "Poder, Estado e legitimidade",
+          "text": "Poder é a capacidade de influenciar decisões e comportamentos. Estado é uma instituição política que exerce autoridade sobre um território e uma população por meio de leis e órgãos públicos. A legitimidade diz respeito ao reconhecimento de que uma autoridade ou regra possui fundamento aceitável. Diferentes teorias explicam de maneiras distintas a origem e os limites do poder estatal."
+        },
+        {
+          "heading": "Participação e democracia",
+          "text": "Democracia envolve participação política, pluralismo, direitos, representação e mecanismos de controle do poder. Eleições são importantes, mas não esgotam a participação: conselhos, associações, movimentos, consultas e debate público também podem influenciar decisões. A qualidade democrática depende de instituições, informação, igualdade política e proteção de direitos."
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "sections": [
+        {
+          "heading": "O que são instituições sociais",
+          "text": "Instituições sociais são padrões organizados de normas, papéis e práticas que estruturam aspectos importantes da vida coletiva. Família, escola, Estado, economia, religião e sistema jurídico são exemplos. Elas orientam comportamentos, distribuem responsabilidades e ajudam a manter ou transformar relações sociais."
+        },
+        {
+          "heading": "Socialização e papéis sociais",
+          "text": "A socialização transmite conhecimentos, valores e regras de convivência. Papéis sociais correspondem a expectativas associadas a posições, como estudante, profissional, responsável familiar ou cidadão. Uma pessoa ocupa vários papéis, que podem se complementar ou entrar em conflito conforme as exigências de cada contexto."
+        },
+        {
+          "heading": "Mudança institucional",
+          "text": "Instituições não são imutáveis. Mudanças tecnológicas, econômicas, culturais, demográficas e políticas podem transformar suas regras e funções. A Sociologia investiga como instituições reproduzem desigualdades, oferecem proteção, regulam conflitos e respondem a novas demandas sociais."
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "sections": [
+        {
+          "heading": "Equação do primeiro grau",
+          "text": "Uma equação do primeiro grau apresenta uma incógnita elevada à potência 1 e estabelece uma igualdade. Resolver significa encontrar o valor que torna a igualdade verdadeira. Operações equivalentes podem ser realizadas nos dois lados, preservando a igualdade, até isolar a incógnita."
+        },
+        {
+          "heading": "Princípios de equivalência",
+          "text": "Somar ou subtrair a mesma quantidade dos dois membros, ou multiplicar e dividir ambos pelo mesmo número não nulo, mantém a equivalência. Ao eliminar parênteses e reunir termos semelhantes, é importante respeitar sinais e propriedades distributivas. A verificação por substituição confirma se o valor encontrado satisfaz a equação."
+        },
+        {
+          "heading": "Modelagem de situações",
+          "text": "Equações do primeiro grau representam problemas de idade, preços, distâncias, quantidades e relações lineares simples. A incógnita deve representar claramente a quantidade procurada, e a igualdade precisa traduzir a condição do enunciado. Depois de resolver, a resposta deve ser interpretada com unidade e contexto."
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "sections": [
+        {
+          "heading": "Significado de inequação",
+          "text": "Inequação é uma desigualdade que contém uma ou mais incógnitas. Seus símbolos indicam maior que, menor que, maior ou igual e menor ou igual. Resolver uma inequação significa determinar todos os valores que tornam a desigualdade verdadeira, não apenas um valor isolado."
+        },
+        {
+          "heading": "Operações e inversão do sinal",
+          "text": "Muitas transformações usadas em equações também podem ser feitas em inequações, mas há uma regra essencial: ao multiplicar ou dividir os dois lados por um número negativo, o sentido da desigualdade deve ser invertido. Essa mudança decorre da ordem dos números na reta numérica."
+        },
+        {
+          "heading": "Conjunto solução e aplicações",
+          "text": "O conjunto solução pode ser representado por intervalos ou na reta numérica. Inequações aparecem em limites de orçamento, faixas de temperatura, capacidade máxima, condições de segurança e problemas de otimização simples. A interpretação deve considerar se os extremos estão incluídos ou não, conforme o símbolo utilizado."
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "sections": [
+        {
+          "heading": "Sistemas lineares",
+          "text": "Um sistema linear reúne duas ou mais equações que devem ser satisfeitas simultaneamente. Em um sistema de duas equações com duas incógnitas, a solução é um par ordenado que torna ambas as igualdades verdadeiras. Geometricamente, cada equação pode representar uma reta no plano."
+        },
+        {
+          "heading": "Métodos de resolução",
+          "text": "O método da substituição isola uma incógnita em uma equação e a insere na outra. O método da adição combina equações para eliminar uma incógnita, após ajustar os coeficientes quando necessário. Ambos devem produzir o mesmo par solução, e a substituição final permite verificar o resultado."
+        },
+        {
+          "heading": "Classificação e interpretação",
+          "text": "Um sistema pode ter solução única, infinitas soluções ou nenhuma solução. Geometricamente, isso corresponde a retas concorrentes, coincidentes ou paralelas distintas. Sistemas modelam situações com duas condições simultâneas, como preços de produtos, misturas, quantidades e relações entre grandezas."
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "sections": [
+        {
+          "heading": "Produtos notáveis",
+          "text": "Produtos notáveis são identidades algébricas que aparecem com frequência e permitem desenvolver expressões de forma organizada. Entre os casos principais estão o quadrado da soma, o quadrado da diferença e o produto da soma pela diferença. Reconhecer esses padrões evita multiplicações longas e ajuda a simplificar expressões."
+        },
+        {
+          "heading": "Quadrados e diferença de quadrados",
+          "text": "O quadrado da soma de dois termos resulta no quadrado do primeiro, mais duas vezes o produto dos termos, mais o quadrado do segundo. O quadrado da diferença segue estrutura semelhante, com termo do meio negativo. A soma vezes a diferença resulta na diferença entre os quadrados dos termos."
+        },
+        {
+          "heading": "Aplicações e cuidado com erros",
+          "text": "Produtos notáveis aparecem em fatoração, resolução de equações, simplificação de expressões e geometria algébrica. Um erro comum é esquecer o termo duplo no quadrado de um binômio. Interpretar cada termo e conferir por multiplicação distributiva ajuda a manter a equivalência."
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "sections": [
+        {
+          "heading": "Fatoração algébrica",
+          "text": "Fatorar é reescrever uma expressão como produto de fatores. É o processo inverso do desenvolvimento de produtos. A fatoração pode revelar estruturas ocultas, simplificar frações algébricas e facilitar a resolução de equações."
+        },
+        {
+          "heading": "Casos comuns de fatoração",
+          "text": "Fator comum em evidência coloca fora dos parênteses o elemento presente em todos os termos. Agrupamento organiza termos para revelar fatores comuns. Diferença de quadrados, trinômio quadrado perfeito e trinômios do segundo grau são outros padrões importantes. A escolha depende da estrutura da expressão."
+        },
+        {
+          "heading": "Uso na resolução de problemas",
+          "text": "Fatorar pode transformar uma equação em produto igual a zero, permitindo aplicar a propriedade do produto nulo. Também ajuda a identificar raízes, simplificar expressões racionais e estudar gráficos. Após fatorar, desenvolver novamente os fatores é uma forma de conferir o resultado."
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "sections": [
+        {
+          "heading": "Transformar texto em expressão algébrica",
+          "text": "Problemas algébricos descrevem relações por meio de letras, números e operações. A variável representa uma quantidade desconhecida ou que pode variar. Traduzir o enunciado exige identificar o que é conhecido, o que se procura e quais relações ligam as grandezas."
+        },
+        {
+          "heading": "Modelos e equações",
+          "text": "Relações de soma, diferença, produto, quociente, igualdade e comparação podem ser representadas por expressões ou equações. Uma expressão representa uma quantidade; uma equação afirma que duas expressões têm o mesmo valor. A modelagem deve preservar o sentido e as condições do problema."
+        },
+        {
+          "heading": "Validação da resposta",
+          "text": "Resolver a equação é apenas parte do processo. É necessário verificar se a solução respeita restrições, como quantidades inteiras, valores positivos ou limites definidos no enunciado. Uma resposta matematicamente possível pode não fazer sentido no contexto, e essa interpretação é parte essencial da resolução."
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "sections": [
+        {
+          "heading": "Período composto",
+          "text": "Período composto apresenta duas ou mais orações, organizadas em torno de verbos ou locuções verbais. As orações podem estar coordenadas, quando possuem relativa independência sintática, ou subordinadas, quando uma exerce função em relação à outra. A análise permite compreender como o autor organiza informações e argumentos."
+        },
+        {
+          "heading": "Orações coordenadas",
+          "text": "Orações coordenadas podem ser assindéticas, quando não são ligadas por conjunção, ou sindéticas, quando apresentam conectivo. As sindéticas podem expressar adição, oposição, alternância, conclusão ou explicação. A relação entre elas contribui para o encadeamento lógico do texto."
+        },
+        {
+          "heading": "Orações subordinadas",
+          "text": "Orações subordinadas dependem sintaticamente de outra oração e podem exercer funções semelhantes às de substantivos, adjetivos ou advérbios. Elas podem completar termos, caracterizar nomes ou expressar circunstâncias como causa, condição, tempo e concessão. Reconhecer a relação ajuda a interpretar períodos extensos."
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "sections": [
+        {
+          "heading": "Coordenação e independência sintática",
+          "text": "Na coordenação, orações ou termos se relacionam sem que um exerça função sintática dentro do outro. A relação pode ser marcada por conjunções ou apenas pela pontuação. Apesar da independência sintática relativa, as orações continuam conectadas semanticamente e contribuem para uma sequência de ideias."
+        },
+        {
+          "heading": "Subordinação e dependência",
+          "text": "Na subordinação, uma oração exerce função sintática em relação a outra. Orações subordinadas substantivas podem funcionar como sujeito, objeto ou complemento; adjetivas caracterizam um termo; adverbiais expressam circunstâncias. A classificação depende da função e da relação estabelecida no período."
+        },
+        {
+          "heading": "Efeitos de sentido",
+          "text": "A escolha entre coordenar e subordinar informações pode alterar o destaque, a hierarquia e a relação lógica entre ideias. Uma oração causal apresenta motivo; uma concessiva introduz contraste; uma condicional estabelece hipótese. Em interpretação, observar conectivos e estrutura sintática ajuda a identificar o raciocínio do texto."
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "sections": [
+        {
+          "heading": "Coesão e conectivos",
+          "text": "Conectivos são palavras ou expressões que estabelecem relações entre termos, frases e parágrafos. Eles contribuem para a coesão textual, indicando como uma informação se relaciona com outra. A escolha precisa corresponder ao sentido pretendido, pois conectivos diferentes não são intercambiáveis em qualquer contexto."
+        },
+        {
+          "heading": "Relações de sentido",
+          "text": "Conectivos podem marcar adição, oposição, causa, consequência, condição, concessão, finalidade, comparação, explicação, conclusão e sequência temporal. Reconhecer essas relações permite reconstruir a lógica de um argumento e perceber se uma conclusão decorre das premissas apresentadas."
+        },
+        {
+          "heading": "Coerência e substituição",
+          "text": "A repetição excessiva de conectivos pode tornar o texto mecânico, enquanto a ausência de relações explícitas pode dificultar a leitura. A substituição de um conectivo deve preservar a relação lógica e a correção gramatical. A coesão é um recurso para construir coerência, mas não garante por si só que as ideias façam sentido."
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "sections": [
+        {
+          "heading": "Regência verbal",
+          "text": "Regência verbal estuda a relação entre verbos e seus complementos, incluindo a presença e o tipo de preposição exigida. Alguns verbos mudam de sentido conforme a regência. Por isso, conhecer o significado usado no contexto é essencial para avaliar a construção segundo a norma-padrão."
+        },
+        {
+          "heading": "Regência nominal",
+          "text": "Regência nominal analisa a relação entre substantivos, adjetivos ou advérbios e seus complementos, frequentemente introduzidos por preposição. Expressões como “favorável a”, “necessidade de” e “compatível com” ilustram relações que precisam ser reconhecidas no uso formal."
+        },
+        {
+          "heading": "Regência e sentido",
+          "text": "A preposição não é um elemento aleatório: pode indicar relações semânticas e atender à estrutura exigida pelo termo regente. Em provas, questões de regência aparecem em reescritas, correção gramatical e uso da crase. A análise deve considerar o termo regente e a relação que ele estabelece com o complemento."
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "sections": [
+        {
+          "heading": "O que é crase",
+          "text": "Crase é a fusão da preposição “a” com o artigo feminino “a” ou com determinados pronomes iniciados por essa forma. Na escrita, é indicada pelo acento grave. Não se trata simplesmente de um acento feminino: é necessário que a estrutura exija a preposição e que exista o elemento que se funde a ela."
+        },
+        {
+          "heading": "Casos de ocorrência e teste",
+          "text": "A crase costuma ocorrer diante de substantivos femininos quando o termo anterior exige preposição e o nome admite artigo. Um teste útil é substituir o termo feminino por masculino: se surgir “ao”, pode haver crase no feminino correspondente. Locuções adverbiais, prepositivas e conjuntivas femininas frequentemente recebem acento grave."
+        },
+        {
+          "heading": "Casos proibidos e facultativos",
+          "text": "Não se usa crase antes de palavras masculinas, verbos, pronomes pessoais e nomes que não admitem artigo, entre outros casos. Há situações facultativas, como diante de nomes próprios femininos ou pronomes possessivos femininos, conforme o uso do artigo. O contexto sintático é decisivo para evitar generalizações."
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "sections": [
+        {
+          "heading": "Posição dos pronomes átonos",
+          "text": "Colocação pronominal trata da posição de pronomes átonos como me, te, se, o, a, lhe, nos e vos em relação ao verbo. As três posições são próclise, quando o pronome vem antes; ênclise, quando vem depois; e mesóclise, quando aparece no interior de uma forma verbal futura."
+        },
+        {
+          "heading": "Fatores que atraem a próclise",
+          "text": "Palavras negativas, pronomes relativos, certos advérbios, conjunções subordinativas e expressões interrogativas podem atrair o pronome para antes do verbo. A próclise também aparece em muitos contextos de uso brasileiro. A norma-padrão apresenta regras específicas para textos formais, mas a colocação varia conforme gênero e variedade linguística."
+        },
+        {
+          "heading": "Ênclise, mesóclise e adequação",
+          "text": "A ênclise ocorre em construções em que não há fator de atração e é comum em registros formais. A mesóclise pode ocorrer com futuro do presente ou do pretérito quando não há elemento atrativo, sendo pouco frequente no uso cotidiano brasileiro. Em questões, observe o contexto e a norma solicitada."
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "sections": [
+        {
+          "heading": "Argumentar é justificar uma posição",
+          "text": "Argumentação consiste em apresentar razões que sustentam uma tese. Um argumento não é apenas uma opinião repetida: precisa explicar por que determinada afirmação deve ser aceita. A força argumentativa depende da pertinência, consistência e relação entre evidências e conclusão."
+        },
+        {
+          "heading": "Tipos de argumentos e evidências",
+          "text": "É possível argumentar com dados, exemplos, fatos históricos, comparação, explicação causal, princípios, legislação e conhecimento especializado. Evidências devem ser confiáveis e interpretadas corretamente. Um dado sem explicação pode não sustentar a tese; uma referência precisa mostrar o que demonstra e por que é relevante."
+        },
+        {
+          "heading": "Contra-argumentação e limites",
+          "text": "Considerar objeções permite reconhecer limites e responder a posições diferentes com respeito e clareza. A contra-argumentação não exige caricaturar o ponto de vista oposto. Em textos escolares, a qualidade aparece na progressão lógica, na consistência das premissas e na capacidade de relacionar evidências ao problema."
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "sections": [
+        {
+          "heading": "Coesão referencial",
+          "text": "Coesão referencial ocorre quando elementos do texto retomam ou antecipam informações. Pronomes, sinônimos, expressões nominais e elipses evitam repetições e mantêm os referentes acessíveis. Para compreender uma retomada, o leitor precisa identificar com clareza a que pessoa, objeto ou ideia o elemento se refere."
+        },
+        {
+          "heading": "Coesão sequencial",
+          "text": "Coesão sequencial organiza a progressão do texto por meio de conectivos, tempos verbais, marcadores discursivos e relações entre frases. Esses recursos indicam continuidade, contraste, explicação, conclusão, tempo e outras relações. Uma sequência bem construída orienta o leitor pelo desenvolvimento do raciocínio."
+        },
+        {
+          "heading": "Coesão e coerência",
+          "text": "Coesão diz respeito aos mecanismos linguísticos que conectam partes do texto; coerência diz respeito à unidade de sentido e à compatibilidade entre ideias. Um texto pode apresentar muitos conectivos e ainda ser incoerente se as afirmações se contradizem ou não se relacionam. A revisão deve observar tanto as ligações formais quanto a lógica global."
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "sections": [
+        {
+          "heading": "Revisar é avaliar o texto",
+          "text": "Revisão textual é uma etapa de leitura crítica que verifica se o texto cumpre seu objetivo, responde ao tema e apresenta argumentos compreensíveis. Ela envolve observar conteúdo, organização, clareza, coesão, gramática e adequação ao gênero. Não se limita a procurar erros ortográficos."
+        },
+        {
+          "heading": "Reescrita e melhoria",
+          "text": "Reescrever pode envolver reorganizar parágrafos, explicar melhor uma ideia, substituir termos vagos, eliminar repetições ou fortalecer a relação entre tese e evidências. Uma alteração deve melhorar a precisão e a progressão sem introduzir contradições. Ler em voz baixa ou separar a revisão por critérios pode revelar problemas diferentes."
+        },
+        {
+          "heading": "Autonomia e critérios",
+          "text": "Uma boa revisão utiliza critérios claros. Na redação, é útil verificar aderência ao tema, tese, desenvolvimento, repertório, coesão e proposta de intervenção. Na escrita em geral, deve-se considerar público, finalidade e gênero. Comparar o texto com os critérios de avaliação ajuda a transformar comentários vagos em mudanças concretas."
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "sections": [
+        {
+          "heading": "Mitose",
+          "text": "Mitose é a divisão celular que, em condições típicas, origina duas células-filhas com o mesmo número de cromossomos da célula inicial e material genético muito semelhante. Ela participa do crescimento, da renovação de tecidos e da reprodução assexuada de alguns organismos. O processo inclui etapas de condensação dos cromossomos, organização, separação das cromátides e reorganização nuclear."
+        },
+        {
+          "heading": "Meiose",
+          "text": "Meiose é um processo de divisão que reduz à metade o número de cromossomos e normalmente origina quatro células haploides. Ocorre em processos de formação de gametas ou esporos, conforme o organismo. Duas divisões sucessivas, associadas à replicação prévia do DNA, produzem a redução cromossômica."
+        },
+        {
+          "heading": "Variabilidade genética",
+          "text": "Na meiose, crossing-over e segregação independente dos cromossomos contribuem para a variabilidade genética. A fecundação amplia essa combinação ao reunir material genético de dois gametas. Mitose e meiose têm funções diferentes: uma mantém o número cromossômico nas células-filhas; a outra reduz esse número e contribui para a diversidade."
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "sections": [
+        {
+          "heading": "Conceitos fundamentais de genética",
+          "text": "Genética estuda a hereditariedade e a variação entre organismos. Genes são segmentos de DNA associados à produção de moléculas funcionais e a características; alelos são versões diferentes de um gene. Cromossomos organizam o DNA, e o conjunto de informações genéticas participa do desenvolvimento em interação com o ambiente."
+        },
+        {
+          "heading": "Genótipo, fenótipo e alelos",
+          "text": "Genótipo corresponde à constituição genética considerada; fenótipo é o conjunto de características observáveis, influenciado por genes e ambiente. Em modelos mendelianos simples, alelos podem apresentar relações de dominância e recessividade. Essas categorias são úteis, mas muitas características reais envolvem vários genes e influência ambiental."
+        },
+        {
+          "heading": "Leis de Mendel e heredogramas",
+          "text": "A primeira lei de Mendel descreve a segregação dos alelos de um gene durante a formação dos gametas. A segunda trata da distribuição independente de pares de fatores quando os genes não estão ligados, em condições adequadas. Quadros de cruzamento e heredogramas ajudam a estimar possibilidades de herança, mas os resultados são probabilísticos."
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "sections": [
+        {
+          "heading": "Por que os átomos formam ligações",
+          "text": "Ligações químicas são interações que mantêm átomos unidos em substâncias. Sua formação está relacionada à energia e à distribuição dos elétrons, especialmente os da camada de valência. Os átomos podem compartilhar, transferir ou deslocalizar elétrons, originando diferentes tipos de ligação e propriedades dos materiais."
+        },
+        {
+          "heading": "Ligações iônica, covalente e metálica",
+          "text": "Na ligação iônica, há atração entre íons de cargas opostas, geralmente após transferência de elétrons. Na covalente, átomos compartilham pares de elétrons. Na metálica, elétrons deslocalizados contribuem para a coesão entre cátions metálicos. Esses modelos ajudam a explicar propriedades como condutividade, dureza e temperaturas de fusão."
+        },
+        {
+          "heading": "Polaridade e propriedades",
+          "text": "A polaridade de uma ligação depende da distribuição desigual de elétrons; a polaridade de uma molécula depende também de sua geometria. Forças intermoleculares influenciam solubilidade, pontos de ebulição e estados físicos. Relacionar estrutura e propriedade é mais útil do que memorizar características sem considerar a organização das partículas."
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "sections": [
+        {
+          "heading": "Ácidos e bases",
+          "text": "Na definição de Arrhenius, ácidos liberam íons hidrogênio em água e bases liberam íons hidróxido. Outras teorias ampliam essas definições: Brønsted-Lowry considera doadores e receptores de prótons; Lewis considera pares de elétrons. Cada modelo é adequado a diferentes situações químicas."
+        },
+        {
+          "heading": "Sais e óxidos",
+          "text": "Sais são compostos iônicos formados por cátions e ânions e podem resultar de reações entre ácidos e bases. Óxidos são compostos binários em que o oxigênio se liga a outro elemento, com exceções específicas. Suas propriedades variam conforme a composição e a estrutura, podendo apresentar comportamento ácido, básico ou anfótero."
+        },
+        {
+          "heading": "pH e reações",
+          "text": "O pH expressa a acidez ou basicidade de uma solução aquosa em relação à concentração de íons hidrogênio. Em condições usuais, valores abaixo de 7 indicam meio ácido, 7 indica neutralidade e acima de 7 indica meio básico, com dependência da temperatura. Reações de neutralização e indicadores ácido-base são aplicações importantes desses conceitos."
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "sections": [
+        {
+          "heading": "Princípio da inércia",
+          "text": "A primeira lei de Newton afirma que um corpo mantém seu estado de repouso ou movimento retilíneo uniforme quando a força resultante sobre ele é nula. A inércia é a tendência de resistir a mudanças no estado de movimento. Massa mede a inércia translacional de um corpo."
+        },
+        {
+          "heading": "Princípio fundamental da dinâmica",
+          "text": "A segunda lei relaciona força resultante, massa e aceleração. Para massa constante, a aceleração tem a mesma direção e sentido da força resultante e seu módulo é proporcional à intensidade da força e inversamente proporcional à massa. A unidade de força no SI é o newton."
+        },
+        {
+          "heading": "Ação e reação",
+          "text": "A terceira lei estabelece que forças de interação surgem em pares: quando um corpo exerce força sobre outro, recebe uma força de mesma intensidade e direção, mas sentido oposto. As forças atuam em corpos diferentes, por isso não se anulam no diagrama de um único corpo. Essa lei explica interações como caminhar, nadar e o movimento de foguetes."
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "sections": [
+        {
+          "heading": "Tipos de força",
+          "text": "Forças são interações capazes de alterar o movimento ou deformar corpos. Entre as forças comuns estão peso, normal, atrito, tração, força elástica e resistência do ar. Cada força deve ser identificada pela interação que a origina e representada com direção, sentido e intensidade."
+        },
+        {
+          "heading": "Diagrama de corpo livre",
+          "text": "O diagrama de corpo livre representa um objeto isolado e todas as forças externas que atuam nele. Ele ajuda a organizar a análise antes de aplicar as leis de Newton. É importante não incluir forças que o corpo exerce sobre outros objetos, nem confundir pares de ação e reação com forças atuantes no mesmo corpo."
+        },
+        {
+          "heading": "Componentes e equilíbrio",
+          "text": "Em superfícies inclinadas ou situações bidimensionais, uma força pode ser decomposta em componentes perpendiculares. O equilíbrio translacional ocorre quando a soma vetorial das forças é zero; nesse caso, a aceleração é nula. Se houver aceleração, a força resultante deve explicar sua direção e seu sentido."
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "sections": [
+        {
+          "heading": "Colonização portuguesa na América",
+          "text": "A colonização portuguesa na América envolveu ocupação territorial, exploração econômica, imposição de instituições e disputas com povos indígenas e outras potências europeias. A produção colonial foi integrada a circuitos atlânticos e orientada por interesses mercantis da Coroa e de grupos privados."
+        },
+        {
+          "heading": "Economia, trabalho e sociedade",
+          "text": "A economia colonial passou por atividades como extração do pau-brasil, produção açucareira, mineração e criação de gado, com diferenças regionais e temporais. A escravização de africanos tornou-se central em muitas atividades, após violência contra populações indígenas e o crescimento do tráfico transatlântico. A sociedade colonial foi marcada por hierarquias, conflitos e resistências."
+        },
+        {
+          "heading": "Administração e resistências",
+          "text": "A administração portuguesa utilizou capitanias, governo-geral e câmaras municipais, entre outras instituições. Povos indígenas, africanos escravizados e pessoas livres participaram de diversas formas de resistência, negociação e construção cultural. Quilombos, revoltas, fugas, preservação de práticas e alianças mostram que a história colonial não foi um processo passivo."
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "sections": [
+        {
+          "heading": "Independência e formação do Estado",
+          "text": "A independência do Brasil, em 1822, ocorreu em contexto de crise do sistema colonial, mudanças políticas no mundo atlântico e disputas internas. A separação de Portugal não eliminou estruturas sociais coloniais, como a escravidão e a concentração fundiária. A construção do Estado nacional envolveu conflitos sobre centralização, representação e cidadania."
+        },
+        {
+          "heading": "Primeiro Reinado e Regências",
+          "text": "O Primeiro Reinado foi marcado por tensões entre o imperador, grupos políticos e províncias, além da Constituição de 1824 e conflitos como a Confederação do Equador. Após a abdicação de D. Pedro I, o período regencial enfrentou revoltas provinciais e disputas sobre autonomia e centralização."
+        },
+        {
+          "heading": "Segundo Reinado e crise monárquica",
+          "text": "O Segundo Reinado combinou expansão cafeeira, imigração, transformações urbanas e conflitos políticos. A escravidão foi gradualmente abolida por meio de leis até 1888, sem políticas amplas de integração social para a população liberta. A crise da monarquia envolveu disputas militares, religiosas, políticas e econômicas, culminando na proclamação da República em 1889."
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "sections": [
+        {
+          "heading": "Urbanização e crescimento das cidades",
+          "text": "Urbanização é o processo de aumento da participação da população urbana e expansão das cidades. Ela está relacionada à industrialização, à concentração de serviços, às migrações e às transformações no campo. O ritmo e a forma da urbanização variam entre países e regiões, refletindo trajetórias econômicas e políticas."
+        },
+        {
+          "heading": "Rede urbana e metropolização",
+          "text": "Cidades se conectam por fluxos de pessoas, mercadorias, serviços, informações e capitais, formando redes urbanas. Metrópoles concentram funções de comando e serviços especializados e influenciam áreas amplas. Conurbação ocorre quando áreas urbanizadas de municípios vizinhos se encontram, formando uma continuidade física."
+        },
+        {
+          "heading": "Segregação e planejamento urbano",
+          "text": "A urbanização desigual pode produzir segregação socioespacial, déficit habitacional, longos deslocamentos e acesso desigual a saneamento, saúde, educação e áreas verdes. Planejamento urbano, transporte coletivo, habitação, zoneamento e participação comunitária influenciam a qualidade de vida e a distribuição dos benefícios urbanos."
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "sections": [
+        {
+          "heading": "Industrialização e transformação produtiva",
+          "text": "Industrialização é a expansão da produção baseada em processos industriais, máquinas, energia e divisão do trabalho. Ela transforma a economia, o território, as relações sociais e o consumo. Diferentes revoluções industriais introduziram novas fontes de energia, tecnologias, formas de organização produtiva e relações de trabalho."
+        },
+        {
+          "heading": "Localização industrial",
+          "text": "Indústrias escolhem localizações considerando matérias-primas, energia, mão de obra, transportes, mercado consumidor, infraestrutura, incentivos e redes de fornecedores. Esses fatores mudam com a tecnologia e a globalização. A desconcentração industrial pode deslocar unidades produtivas para novas regiões, sem necessariamente transferir todos os centros de decisão."
+        },
+        {
+          "heading": "Impactos e reestruturação",
+          "text": "A industrialização pode gerar empregos, inovação e aumento da produção, mas também poluição, desigualdades territoriais e mudanças nas condições de trabalho. Reestruturação produtiva, automação e cadeias globais alteram profissões e localização das atividades. A análise geográfica considera tanto ganhos econômicos quanto custos sociais e ambientais."
         }
       ]
     }
