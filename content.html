@@ -25,11 +25,11 @@ async function loadTopicImage(topic){
   const data=await response.json();const pages=Object.values(data.query?.pages||{});const page=pages[0];const info=page?.imageinfo?.[0];
   if(!info?.thumburl)throw Error("Nenhuma imagem encontrada");
   const img=document.createElement("img");img.src=info.thumburl;img.alt="Imagem educativa relacionada a "+topic.title;img.loading="lazy";
-  img.onerror=()=>showVisualFallback(box,topic);
+  img.onerror=()=>{showVisualFallback(box,topic);credit.textContent="A imagem não pôde ser exibida. Consulte a biblioteca Wikimedia Commons para buscar outra referência."};
   box.replaceChildren(img);
   const artist=info.extmetadata?.Artist?.value?.replace(/<[^>]*>/g,"")||"Wikimedia Commons";
   const license=info.extmetadata?.LicenseShortName?.value||"licença indicada na página da imagem";
-  credit.innerHTML="Fonte: <a href=\""+esc(page.fullurl||"https://commons.wikimedia.org/")+" \" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a> · "+esc(artist)+" · "+esc(license)+".";
+  credit.innerHTML="Fonte: <a href=\""+esc(info.descriptionurl||"https://commons.wikimedia.org/")+"\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a> · "+esc(artist)+" · "+esc(license)+".";
  }catch(e){showVisualFallback(box,topic);credit.textContent="Não foi possível carregar uma imagem externa agora. Exibindo um painel visual de referência do tema.";}
 }
 function showVisualFallback(box,topic){
