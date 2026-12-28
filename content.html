@@ -15,7 +15,7 @@
 const params=new URLSearchParams(location.search);const id=Number(params.get("id"));const root=document.getElementById("article");
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function cleanMeta(value){
- const el=document.createElement("div");el.innerHTML=String(value||"");return (el.textContent||"").replace(/\\s+/g," ").trim();
+ const el=document.createElement("div");el.innerHTML=String(value||"");return (el.textContent||"").replace(/\s+/g," ").trim();
 }
 function setEmpty(containerId,captionId,message,searchUrl){
  const box=document.getElementById(containerId),caption=document.getElementById(captionId);
