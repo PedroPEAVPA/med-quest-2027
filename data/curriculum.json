@@ -1,0 +1,1262 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "Matriz curricular do MED QUEST 2027",
+  "description": "Inventário dos conteúdos da trilha de 12 meses. Cada item contém somente um texto explicativo breve, sem aulas, exercícios ou atividades embutidas.",
+  "count": 209,
+  "topics": [
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Matemática",
+      "title": "Operações fundamentais e ordem das operações",
+      "explanation": "Adição, subtração, multiplicação e divisão são as operações básicas. A ordem de resolução organiza expressões e evita resultados incorretos."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Matemática",
+      "title": "Números inteiros",
+      "explanation": "Os números inteiros incluem positivos, negativos e zero e representam situações como temperaturas, saldos e altitudes."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Matemática",
+      "title": "Frações",
+      "explanation": "Frações representam partes de um todo ou uma divisão. Numerador e denominador indicam, respectivamente, as partes consideradas e o total de partes iguais."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Matemática",
+      "title": "Números decimais",
+      "explanation": "Números decimais representam quantidades com partes menores que uma unidade e são usados em medidas, dinheiro e cálculos."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Matemática",
+      "title": "Múltiplos e divisores",
+      "explanation": "Múltiplos resultam da multiplicação de um número por inteiros; divisores dividem outro número sem deixar resto."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Matemática",
+      "title": "MMC e MDC",
+      "explanation": "O mínimo múltiplo comum e o máximo divisor comum ajudam a resolver problemas de frações, agrupamentos e repartições."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Matemática",
+      "title": "Razão e proporção",
+      "explanation": "Razão compara grandezas por divisão; proporção estabelece igualdade entre razões e permite analisar escalas e relações quantitativas."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Matemática",
+      "title": "Regra de três simples",
+      "explanation": "A regra de três relaciona duas grandezas proporcionais. É necessário identificar se a relação é direta ou inversa."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Matemática",
+      "title": "Porcentagem básica",
+      "explanation": "Porcentagem expressa uma razão com denominador 100 e aparece em descontos, aumentos, pesquisas e indicadores."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Português",
+      "title": "Classes de palavras",
+      "explanation": "As classes gramaticais agrupam palavras conforme suas características e funções, como nomear, caracterizar, substituir ou conectar elementos."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Português",
+      "title": "Estrutura e formação das palavras",
+      "explanation": "Radicais, afixos e desinências explicam como palavras são formadas e como seus sentidos e funções podem mudar."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Português",
+      "title": "Frase, oração e período",
+      "explanation": "Frase é um enunciado com sentido; oração organiza-se em torno de verbo; período é formado por uma ou mais orações."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Português",
+      "title": "Sujeito e predicado",
+      "explanation": "O sujeito é o termo sobre o qual se declara algo; o predicado apresenta a informação atribuída ao sujeito."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Português",
+      "title": "Termos essenciais da oração",
+      "explanation": "Sujeito e predicado estruturam a oração e permitem compreender sobre quem ou o que se apresenta uma informação."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Português",
+      "title": "Pontuação básica",
+      "explanation": "Os sinais de pontuação organizam o texto, marcam relações sintáticas e ajudam a evitar ambiguidades."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Interpretação de texto",
+      "title": "Tema e ideia principal",
+      "explanation": "O tema indica o assunto geral; a ideia principal expressa o núcleo da mensagem. Ambos dependem da leitura do texto como conjunto."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Interpretação de texto",
+      "title": "Informações explícitas e implícitas",
+      "explanation": "Informações explícitas aparecem diretamente; informações implícitas precisam ser inferidas a partir de pistas do texto."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Interpretação de texto",
+      "title": "Finalidade, opinião e fato",
+      "explanation": "A finalidade revela o objetivo comunicativo. Fatos podem ser verificados, enquanto opiniões expressam avaliações ou pontos de vista."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Interpretação de texto",
+      "title": "Leitura de gráficos e textos curtos",
+      "explanation": "A leitura integrada de títulos, legendas, escalas e dados permite identificar tendências sem extrapolar informações."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Biologia",
+      "title": "Organização da vida",
+      "explanation": "A vida pode ser estudada em níveis de organização, da molécula aos organismos, populações, comunidades, ecossistemas e biosfera."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Biologia",
+      "title": "Introdução à citologia",
+      "explanation": "A citologia estuda as células, unidades estruturais e funcionais dos seres vivos, fundamentais para compreender a organização da vida."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Química",
+      "title": "Matéria e propriedades",
+      "explanation": "Matéria possui massa e ocupa espaço. Suas propriedades gerais e específicas permitem descrever, comparar e identificar materiais."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Química",
+      "title": "Estados físicos e transformações",
+      "explanation": "Sólido, líquido e gasoso diferem pela organização e mobilidade das partículas. Mudanças de estado envolvem troca de energia."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Química",
+      "title": "Separação de misturas",
+      "explanation": "Filtração, decantação, destilação e centrifugação separam componentes com base em diferenças de propriedades físicas."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Física",
+      "title": "Grandezas e unidades",
+      "explanation": "Grandezas físicas são propriedades mensuráveis, expressas por números e unidades. O Sistema Internacional padroniza medidas."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Física",
+      "title": "Leitura de gráficos físicos",
+      "explanation": "Gráficos relacionam grandezas e revelam tendências e variações. Eixos, unidades, escala e inclinação precisam ser interpretados."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "História",
+      "title": "Tempo histórico e fontes",
+      "explanation": "O tempo histórico analisa mudanças e permanências. Fontes materiais, escritas, orais e visuais ajudam a interpretar o passado."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "História",
+      "title": "Antiguidade",
+      "explanation": "As sociedades antigas desenvolveram diferentes formas de organização política, econômica, religiosa e cultural, com legados duradouros."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Geografia",
+      "title": "Espaço geográfico",
+      "explanation": "O espaço geográfico é produzido pelas relações entre sociedade e natureza ao longo do tempo, envolvendo trabalho, técnica e poder."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Geografia",
+      "title": "Cartografia básica",
+      "explanation": "Mapas representam o espaço por meio de escala, orientação, legenda e projeção; toda representação seleciona informações."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Geografia",
+      "title": "População",
+      "explanation": "A demografia estuda tamanho, distribuição e dinâmica populacional, considerando natalidade, mortalidade, migrações e estrutura etária."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Filosofia",
+      "title": "Introdução à Filosofia",
+      "explanation": "A Filosofia investiga criticamente questões sobre conhecimento, realidade, ética, política e existência por meio de reflexão e argumentos."
+    },
+    {
+      "phase": "Mês 1 — Reconstrução essencial",
+      "subject": "Sociologia",
+      "title": "Introdução à Sociologia",
+      "explanation": "A Sociologia estuda relações sociais, instituições, grupos e transformações coletivas, relacionando indivíduos a contextos históricos."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Matemática",
+      "title": "Potenciação",
+      "explanation": "Potenciação representa multiplicações repetidas de fatores iguais. Base, expoente e propriedades permitem simplificar expressões."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Matemática",
+      "title": "Radiciação",
+      "explanation": "Radiciação é a operação inversa da potenciação em condições apropriadas e aparece em medidas, geometria e problemas."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Matemática",
+      "title": "Expressões numéricas",
+      "explanation": "Expressões combinam operações e agrupamentos. Resolver corretamente exige respeitar prioridades e propriedades operatórias."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Matemática",
+      "title": "Porcentagem aplicada",
+      "explanation": "Porcentagens representam taxas, descontos, acréscimos e variações. É importante identificar a base sobre a qual a taxa incide."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Matemática",
+      "title": "Regra de três composta",
+      "explanation": "A regra de três composta relaciona três ou mais grandezas, exigindo análise da proporcionalidade entre elas."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Matemática",
+      "title": "Médias",
+      "explanation": "A média aritmética resume valores por uma soma dividida pela quantidade; médias ponderadas atribuem pesos diferentes."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Matemática",
+      "title": "Unidades e conversões",
+      "explanation": "Converter unidades exige reconhecer relações entre múltiplos e submúltiplos e manter coerência nas medidas."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Português",
+      "title": "Substantivo, adjetivo e artigo",
+      "explanation": "Substantivos nomeiam; adjetivos caracterizam; artigos determinam nomes. Seus efeitos dependem do contexto em que aparecem."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Português",
+      "title": "Pronomes e verbos",
+      "explanation": "Pronomes retomam ou acompanham referentes; verbos expressam ações, estados e processos e marcam tempo, modo, pessoa e número."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Português",
+      "title": "Advérbios, preposições e conjunções",
+      "explanation": "Advérbios modificam sentidos; preposições estabelecem relações; conjunções conectam termos e orações."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Português",
+      "title": "Termos integrantes da oração",
+      "explanation": "Complementos verbais e nominais completam sentidos exigidos por verbos e nomes."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Português",
+      "title": "Concordância nominal e verbal",
+      "explanation": "A concordância ajusta gênero e número entre nomes e determinantes, e pessoa e número entre sujeito e verbo."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Redação",
+      "title": "Texto dissertativo-argumentativo",
+      "explanation": "Esse gênero apresenta um ponto de vista sobre um problema e o sustenta com argumentos organizados e progressão lógica."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Redação",
+      "title": "Tese e projeto de texto",
+      "explanation": "A tese explicita a posição central; o projeto de texto organiza os argumentos e define a função de cada parte."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Redação",
+      "title": "Repertório sociocultural",
+      "explanation": "Repertório é conhecimento pertinente usado para contextualizar e sustentar argumentos, sempre relacionado claramente ao tema."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Redação",
+      "title": "Introdução e desenvolvimento",
+      "explanation": "A introdução contextualiza e apresenta a tese; os desenvolvimentos explicam argumentos com justificativas e exemplos."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Redação",
+      "title": "Conclusão e proposta de intervenção",
+      "explanation": "A conclusão apresenta uma intervenção detalhada, articulando agente, ação, meio, finalidade e detalhamento, com respeito aos direitos humanos."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Biologia",
+      "title": "Membrana plasmática",
+      "explanation": "A membrana delimita a célula e controla trocas com o meio por sua permeabilidade seletiva."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Biologia",
+      "title": "Organelas celulares",
+      "explanation": "Organelas desempenham funções especializadas, como produção de energia, síntese, transporte e digestão intracelular."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Biologia",
+      "title": "Metabolismo celular",
+      "explanation": "Metabolismo reúne reações de síntese e degradação que transformam matéria e energia para manter as atividades celulares."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Química",
+      "title": "Estrutura atômica",
+      "explanation": "Átomos possuem núcleo com prótons e nêutrons e região eletrônica. Número atômico e número de massa caracterizam sua composição."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Química",
+      "title": "Tabela periódica",
+      "explanation": "A tabela organiza elementos por número atômico e propriedades periódicas, permitindo compreender padrões químicos."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Física",
+      "title": "Movimento e referencial",
+      "explanation": "Movimento é a mudança de posição em relação a um referencial; sua descrição depende do observador escolhido."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Física",
+      "title": "Velocidade e aceleração",
+      "explanation": "Velocidade descreve variação da posição no tempo; aceleração descreve variação da velocidade."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "História",
+      "title": "Idade Média",
+      "explanation": "A Idade Média europeia envolveu relações feudais, cristianismo, expansão comercial e experiências políticas e culturais diversas."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "História",
+      "title": "Idade Moderna",
+      "explanation": "A Idade Moderna foi marcada por expansão marítima, Estados modernos, Renascimento, reformas religiosas e transformações econômicas."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Geografia",
+      "title": "Clima e tempo atmosférico",
+      "explanation": "Tempo descreve condições momentâneas; clima corresponde a padrões observados por longos períodos. Fatores geográficos influenciam ambos."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Geografia",
+      "title": "Relevo e hidrografia",
+      "explanation": "Relevo reúne formas da superfície terrestre; hidrografia estuda águas continentais e oceânicas, suas dinâmicas e usos."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Geografia",
+      "title": "Questões ambientais",
+      "explanation": "Problemas ambientais resultam de interações entre processos naturais e atividades humanas, envolvendo impactos e políticas de conservação."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Filosofia",
+      "title": "Ética",
+      "explanation": "A ética reflete sobre valores, deveres e critérios para avaliar ações, decisões e formas de convivência."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Filosofia",
+      "title": "Política",
+      "explanation": "A Filosofia Política investiga poder, justiça, autoridade, liberdade e organização da vida coletiva."
+    },
+    {
+      "phase": "Mês 2 — Fundamentos",
+      "subject": "Sociologia",
+      "title": "Sociedade e instituições",
+      "explanation": "Instituições como família, escola, Estado e religião organizam práticas sociais e influenciam normas e oportunidades."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Matemática",
+      "title": "Equações do primeiro grau",
+      "explanation": "Equações do primeiro grau expressam igualdades com incógnita de expoente um; resolver é encontrar o valor que mantém a igualdade."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Matemática",
+      "title": "Inequações",
+      "explanation": "Inequações comparam expressões por desigualdades. Suas soluções formam conjuntos de valores e exigem atenção aos sinais."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Matemática",
+      "title": "Sistemas lineares",
+      "explanation": "Sistemas reúnem equações que devem ser satisfeitas simultaneamente e podem ser resolvidos por métodos algébricos ou gráficos."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Matemática",
+      "title": "Produtos notáveis",
+      "explanation": "Produtos notáveis são identidades algébricas que simplificam multiplicações recorrentes e ajudam em fatorações."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Matemática",
+      "title": "Fatoração",
+      "explanation": "Fatorar é reescrever uma expressão como produto de fatores, facilitando simplificações e resolução de problemas."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Matemática",
+      "title": "Problemas algébricos",
+      "explanation": "A modelagem algébrica traduz relações descritas em linguagem cotidiana para expressões, equações ou sistemas."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Português",
+      "title": "Período composto",
+      "explanation": "Períodos compostos possuem duas ou mais orações, relacionadas por coordenação ou subordinação."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Português",
+      "title": "Coordenação e subordinação",
+      "explanation": "Orações coordenadas mantêm relativa independência sintática; subordinadas exercem função em relação a outra oração."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Português",
+      "title": "Conectivos e relações de sentido",
+      "explanation": "Conectivos expressam causa, consequência, oposição, condição e conclusão, orientando a interpretação."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Português",
+      "title": "Regência verbal e nominal",
+      "explanation": "Regência trata das relações entre termos e seus complementos, incluindo preposições exigidas por verbos e nomes."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Português",
+      "title": "Crase",
+      "explanation": "Crase indica a fusão de sons idênticos, geralmente preposição a com artigo a; seu uso depende da regência e do contexto."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Português",
+      "title": "Colocação pronominal",
+      "explanation": "A colocação pronominal estuda a posição dos pronomes oblíquos átonos em relação ao verbo."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Redação",
+      "title": "Argumentação e evidências",
+      "explanation": "Argumentar é sustentar uma tese com razões pertinentes, explicações e evidências, evitando generalizações sem apoio."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Redação",
+      "title": "Coesão textual",
+      "explanation": "A coesão conecta partes do texto por retomadas, substituições e conectivos, tornando clara a progressão das ideias."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Redação",
+      "title": "Revisão e reescrita",
+      "explanation": "Revisar envolve verificar clareza, coerência, gramática e força argumentativa; reescrever transforma o diagnóstico em melhoria."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Biologia",
+      "title": "Divisão celular",
+      "explanation": "Mitose produz células semelhantes para crescimento e reparo; meiose reduz cromossomos e participa da formação de gametas."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Biologia",
+      "title": "Genética básica",
+      "explanation": "A genética estuda hereditariedade e variação. Genes, alelos, genótipos e fenótipos explicam a transmissão de características."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Química",
+      "title": "Ligações químicas",
+      "explanation": "Ligações químicas envolvem interações entre átomos e ajudam a explicar a formação e as propriedades das substâncias."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Química",
+      "title": "Funções inorgânicas",
+      "explanation": "Ácidos, bases, sais e óxidos são classes de substâncias com características e comportamentos químicos próprios."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Física",
+      "title": "Leis de Newton",
+      "explanation": "As leis de Newton relacionam movimento e forças, explicando como interações alteram ou mantêm o movimento dos corpos."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Física",
+      "title": "Forças e diagramas",
+      "explanation": "Forças são interações vetoriais. Diagramas de corpo livre organizam as forças para analisar equilíbrio e movimento."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "História",
+      "title": "Brasil Colônia",
+      "explanation": "A colonização portuguesa envolveu exploração econômica, escravização indígena e africana, administração colonial e resistências."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "História",
+      "title": "Brasil Império",
+      "explanation": "O Império brasileiro foi marcado por independência, construção do Estado, escravidão, conflitos políticos e transição republicana."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Geografia",
+      "title": "Urbanização",
+      "explanation": "Urbanização é o crescimento da população urbana e das cidades, envolvendo infraestrutura, segregação e mobilidade."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Geografia",
+      "title": "Industrialização",
+      "explanation": "A industrialização transforma produção, trabalho e território, articulando tecnologia, capital, energia e circulação."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Geografia",
+      "title": "Economia e território",
+      "explanation": "Atividades econômicas distribuem-se desigualmente e organizam fluxos, especializações regionais e relações de dependência."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Filosofia",
+      "title": "Teoria do conhecimento",
+      "explanation": "A epistemologia investiga origem, limites, validade e justificativa do conhecimento, distinguindo opinião, crença e saber."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Filosofia",
+      "title": "Trabalho e sociedade",
+      "explanation": "O trabalho transforma a natureza e organiza relações sociais, produção, identidade e distribuição de riqueza."
+    },
+    {
+      "phase": "Mês 3 — Álgebra e leitura avançada",
+      "subject": "Sociologia",
+      "title": "Desigualdade social",
+      "explanation": "A desigualdade envolve distribuição desigual de renda, direitos, oportunidades e poder, reproduzida por estruturas sociais."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Matemática",
+      "title": "Plano cartesiano",
+      "explanation": "O plano cartesiano localiza pontos por pares ordenados e permite representar relações entre variáveis."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Matemática",
+      "title": "Conceito de função",
+      "explanation": "Uma função associa cada elemento do domínio a um único elemento do contradomínio, modelando relações entre grandezas."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Matemática",
+      "title": "Função afim",
+      "explanation": "A função afim apresenta taxa de variação constante e pode representar custos, tarifas e movimentos uniformes."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Matemática",
+      "title": "Função quadrática",
+      "explanation": "A função quadrática gera uma parábola e permite estudar raízes, vértice, concavidade e problemas de máximo ou mínimo."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Matemática",
+      "title": "Gráficos de funções",
+      "explanation": "Gráficos revelam crescimento, decrescimento, interceptos e relações entre variáveis."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Português",
+      "title": "Semântica",
+      "explanation": "A semântica estuda os sentidos das palavras e expressões, incluindo sinonímia, antonímia, polissemia e ambiguidade."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Português",
+      "title": "Figuras de linguagem",
+      "explanation": "Figuras de linguagem criam efeitos expressivos por associação, contraste, exagero e outros recursos."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Português",
+      "title": "Variação linguística",
+      "explanation": "A língua varia conforme região, grupo social, situação e época; compreender isso evita preconceitos linguísticos."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Português",
+      "title": "Funções da linguagem",
+      "explanation": "As funções da linguagem destacam diferentes elementos da comunicação, como emissor, receptor, contexto e mensagem."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Português",
+      "title": "Gêneros e tipologias textuais",
+      "explanation": "Gêneros atendem a finalidades sociais; tipologias descrevem modos de organização, como narração, exposição e argumentação."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Biologia",
+      "title": "Evolução biológica",
+      "explanation": "A evolução explica mudanças hereditárias nas populações ao longo das gerações, envolvendo seleção natural e outros processos."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Biologia",
+      "title": "Ecologia",
+      "explanation": "A ecologia estuda relações entre organismos e ambiente, incluindo níveis de organização, fluxo de energia e ciclos de matéria."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Química",
+      "title": "Reações químicas",
+      "explanation": "Reações transformam reagentes em produtos por rearranjo de átomos e ligações, obedecendo à conservação da matéria."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Química",
+      "title": "Balanceamento de equações",
+      "explanation": "Balancear equações garante que o número de átomos de cada elemento seja igual nos dois lados."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Química",
+      "title": "Estequiometria introdutória",
+      "explanation": "A estequiometria usa proporções da equação balanceada para relacionar quantidades de reagentes e produtos."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Física",
+      "title": "Trabalho mecânico",
+      "explanation": "Trabalho mecânico mede a transferência de energia associada à ação de uma força ao longo de um deslocamento."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Física",
+      "title": "Energia",
+      "explanation": "Energia está associada à capacidade de produzir transformações e pode mudar de forma ou ser transferida."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Física",
+      "title": "Potência",
+      "explanation": "Potência relaciona energia transferida ou trabalho realizado ao intervalo de tempo."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "História",
+      "title": "República no Brasil",
+      "explanation": "A história republicana brasileira envolve mudanças institucionais, disputas políticas e transformações econômicas e sociais."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "História",
+      "title": "Era Vargas",
+      "explanation": "O período Vargas foi marcado por centralização política, legislação trabalhista, industrialização e autoritarismo."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Geografia",
+      "title": "Agropecuária",
+      "explanation": "A agropecuária envolve produção de alimentos e matérias-primas, estrutura fundiária, tecnologia, trabalho e impactos ambientais."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Geografia",
+      "title": "Energia",
+      "explanation": "Matrizes energéticas combinam fontes renováveis e não renováveis, com diferentes custos, impactos e possibilidades."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Geografia",
+      "title": "Geopolítica",
+      "explanation": "A geopolítica analisa relações de poder no espaço, fronteiras, recursos estratégicos, conflitos e cooperação."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Filosofia",
+      "title": "Estado e cidadania",
+      "explanation": "A reflexão política discute legitimidade do Estado, direitos, deveres, participação e limites do poder."
+    },
+    {
+      "phase": "Mês 4 — Funções e Ciências",
+      "subject": "Sociologia",
+      "title": "Cultura",
+      "explanation": "Cultura compreende valores, práticas, símbolos e conhecimentos aprendidos e compartilhados, em constante transformação."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "Matemática",
+      "title": "Ângulos",
+      "explanation": "Ângulos medem a abertura entre semirretas e são fundamentais para estudar polígonos, paralelismo e relações geométricas."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "Matemática",
+      "title": "Triângulos",
+      "explanation": "Triângulos são polígonos de três lados, classificados por lados e ângulos e sujeitos a relações entre medidas."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "Matemática",
+      "title": "Semelhança de figuras",
+      "explanation": "Figuras semelhantes mantêm ângulos correspondentes iguais e lados proporcionais, permitindo calcular medidas desconhecidas."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "Matemática",
+      "title": "Teorema de Pitágoras",
+      "explanation": "Em triângulos retângulos, o quadrado da hipotenusa equivale à soma dos quadrados dos catetos."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "Matemática",
+      "title": "Áreas e perímetros",
+      "explanation": "Perímetro mede o contorno de uma figura; área mede a região interna. As fórmulas dependem da forma geométrica."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "Matemática",
+      "title": "Polígonos",
+      "explanation": "Polígonos são figuras planas fechadas formadas por segmentos de reta, com propriedades ligadas a lados, ângulos e diagonais."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "Matemática",
+      "title": "Circunferência e círculo",
+      "explanation": "Circunferência é a linha cujos pontos estão à mesma distância do centro; círculo é a região delimitada por ela."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "Biologia",
+      "title": "Fisiologia humana: digestório e respiratório",
+      "explanation": "O sistema digestório transforma alimentos e absorve nutrientes; o respiratório realiza trocas gasosas essenciais ao metabolismo."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "Biologia",
+      "title": "Fisiologia humana: circulatório",
+      "explanation": "O sistema cardiovascular transporta gases, nutrientes, hormônios e resíduos, integrando os tecidos do organismo."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "Biologia",
+      "title": "Fisiologia humana: excretor",
+      "explanation": "O sistema urinário filtra o sangue, regula água e sais e participa da manutenção do equilíbrio interno."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "Biologia",
+      "title": "Fisiologia humana: nervoso e endócrino",
+      "explanation": "Os sistemas nervoso e endócrino coordenam respostas por sinais elétricos e químicos, regulando funções corporais."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "Química",
+      "title": "Soluções",
+      "explanation": "Soluções são misturas homogêneas compostas por soluto e solvente, descritas por unidades de concentração."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "Química",
+      "title": "Concentração",
+      "explanation": "Concentração relaciona quantidade de soluto ao volume ou à massa da solução, permitindo comparar composições."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "Química",
+      "title": "Termoquímica",
+      "explanation": "A termoquímica estuda o calor envolvido em transformações químicas e físicas, distinguindo processos endotérmicos e exotérmicos."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "Física",
+      "title": "Quantidade de movimento",
+      "explanation": "Quantidade de movimento depende da massa e da velocidade de um corpo e é importante na análise de colisões."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "Física",
+      "title": "Impulso",
+      "explanation": "Impulso relaciona força e intervalo de tempo e corresponde à variação da quantidade de movimento."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "Física",
+      "title": "Hidrostática",
+      "explanation": "A hidrostática estuda fluidos em repouso, incluindo pressão, densidade, empuxo e princípios de Pascal e Arquimedes."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "Português",
+      "title": "Análise sintática aprofundada",
+      "explanation": "A análise sintática identifica funções dos termos e relações entre orações, permitindo interpretar estruturas complexas."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "Português",
+      "title": "Concordância e regência em contexto",
+      "explanation": "Concordância e regência devem ser compreendidas no funcionamento real dos enunciados, considerando norma-padrão e sentido."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "Português",
+      "title": "Pontuação aplicada",
+      "explanation": "A pontuação organiza relações sintáticas e efeitos de sentido; seu uso depende da estrutura do enunciado."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "História",
+      "title": "Ditadura Militar no Brasil",
+      "explanation": "O regime militar restringiu direitos políticos e civis, promoveu repressão e censura e enfrentou resistências sociais e culturais."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "História",
+      "title": "Redemocratização",
+      "explanation": "A redemocratização envolveu mobilização social, reorganização partidária, transição institucional e Constituição de 1988."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "Geografia",
+      "title": "Migrações",
+      "explanation": "Migrações são deslocamentos populacionais motivados por fatores econômicos, políticos, ambientais, familiares e sociais."
+    },
+    {
+      "phase": "Mês 5 — Geometria e aprofundamento",
+      "subject": "Geografia",
+      "title": "Problemas socioambientais",
+      "explanation": "Questões socioambientais relacionam desigualdade, uso de recursos, riscos, poluição e distribuição dos impactos ambientais."
+    },
+    {
+      "phase": "Mês 6 — Estatística, probabilidade e consolidação",
+      "subject": "Matemática",
+      "title": "Estatística descritiva",
+      "explanation": "A estatística organiza e resume dados para descrever fenômenos, identificar padrões e apoiar interpretações."
+    },
+    {
+      "phase": "Mês 6 — Estatística, probabilidade e consolidação",
+      "subject": "Matemática",
+      "title": "Média, mediana e moda",
+      "explanation": "Média é um valor médio aritmético; mediana é o valor central ordenado; moda é o valor mais frequente."
+    },
+    {
+      "phase": "Mês 6 — Estatística, probabilidade e consolidação",
+      "subject": "Matemática",
+      "title": "Gráficos e tabelas",
+      "explanation": "Tabelas e gráficos sintetizam dados; sua leitura exige observar unidades, escalas, categorias, fonte e contexto."
+    },
+    {
+      "phase": "Mês 6 — Estatística, probabilidade e consolidação",
+      "subject": "Matemática",
+      "title": "Probabilidade",
+      "explanation": "Probabilidade quantifica a chance de um evento ocorrer, considerando resultados possíveis e condições do experimento."
+    },
+    {
+      "phase": "Mês 6 — Estatística, probabilidade e consolidação",
+      "subject": "Matemática",
+      "title": "Análise combinatória introdutória",
+      "explanation": "A análise combinatória conta possibilidades sem listar todas, usando princípios aditivo e multiplicativo e técnicas de contagem."
+    },
+    {
+      "phase": "Mês 6 — Estatística, probabilidade e consolidação",
+      "subject": "Matemática",
+      "title": "Geometria espacial inicial",
+      "explanation": "A geometria espacial estuda sólidos tridimensionais, suas faces, arestas, vértices, áreas e volumes."
+    },
+    {
+      "phase": "Mês 6 — Estatística, probabilidade e consolidação",
+      "subject": "Biologia",
+      "title": "Fisiologia humana: locomotor",
+      "explanation": "O sistema locomotor integra ossos, articulações e músculos para sustentar o corpo, proteger estruturas e produzir movimentos."
+    },
+    {
+      "phase": "Mês 6 — Estatística, probabilidade e consolidação",
+      "subject": "Biologia",
+      "title": "Saúde e prevenção",
+      "explanation": "Saúde envolve dimensões biológicas, sociais e ambientais; prevenção considera vacinação, saneamento, hábitos e políticas públicas."
+    },
+    {
+      "phase": "Mês 6 — Estatística, probabilidade e consolidação",
+      "subject": "Química",
+      "title": "Química orgânica introdutória",
+      "explanation": "A química orgânica estuda principalmente compostos de carbono, suas estruturas, propriedades e transformações."
+    },
+    {
+      "phase": "Mês 6 — Estatística, probabilidade e consolidação",
+      "subject": "Física",
+      "title": "Calor e temperatura",
+      "explanation": "Temperatura relaciona-se à agitação térmica; calor é energia transferida devido a uma diferença de temperatura."
+    },
+    {
+      "phase": "Mês 6 — Estatística, probabilidade e consolidação",
+      "subject": "Física",
+      "title": "Calorimetria",
+      "explanation": "A calorimetria quantifica trocas de calor em mudanças de temperatura e de estado físico."
+    },
+    {
+      "phase": "Mês 6 — Estatística, probabilidade e consolidação",
+      "subject": "Humanas",
+      "title": "Brasil contemporâneo",
+      "explanation": "O Brasil contemporâneo pode ser compreendido por mudanças políticas, econômicas, sociais e culturais, considerando continuidades e disputas."
+    },
+    {
+      "phase": "Mês 6 — Estatística, probabilidade e consolidação",
+      "subject": "Geografia",
+      "title": "Globalização e economia mundial",
+      "explanation": "A globalização intensifica fluxos de mercadorias, capitais, pessoas e informações, mas seus benefícios e custos são desiguais."
+    },
+    {
+      "phase": "Mês 6 — Estatística, probabilidade e consolidação",
+      "subject": "Geografia",
+      "title": "Meio ambiente e sociedade",
+      "explanation": "A relação sociedade-natureza envolve produção, consumo, conservação, justiça ambiental e mudanças climáticas."
+    },
+    {
+      "phase": "Mês 6 — Estatística, probabilidade e consolidação",
+      "subject": "Português",
+      "title": "Texto verbal e não verbal",
+      "explanation": "Textos podem combinar palavras, imagens, sons e gestos; a interpretação depende da articulação entre linguagens."
+    },
+    {
+      "phase": "Mês 6 — Estatística, probabilidade e consolidação",
+      "subject": "Português",
+      "title": "Ironia, humor e pressupostos",
+      "explanation": "Ironia e humor dependem de contrastes e contextos; pressupostos e inferências revelam sentidos não totalmente explícitos."
+    },
+    {
+      "phase": "Mês 6 — Estatística, probabilidade e consolidação",
+      "subject": "Redação",
+      "title": "Eixos temáticos e repertório",
+      "explanation": "Organizar repertórios por educação, saúde, tecnologia, meio ambiente, cultura e cidadania facilita conexões pertinentes com temas."
+    },
+    {
+      "phase": "Mês 7 — Conteúdo intermediário ENEM",
+      "subject": "Matemática",
+      "title": "Progressões aritméticas e geométricas",
+      "explanation": "Progressões são sequências com diferença constante na PA e razão constante na PG; termos e somas seguem relações próprias."
+    },
+    {
+      "phase": "Mês 7 — Conteúdo intermediário ENEM",
+      "subject": "Matemática",
+      "title": "Funções exponenciais",
+      "explanation": "Funções exponenciais apresentam a variável no expoente e modelam crescimento ou decaimento multiplicativo."
+    },
+    {
+      "phase": "Mês 7 — Conteúdo intermediário ENEM",
+      "subject": "Matemática",
+      "title": "Logaritmos",
+      "explanation": "Logaritmo responde a qual expoente uma base deve ser elevada para produzir determinado número."
+    },
+    {
+      "phase": "Mês 7 — Conteúdo intermediário ENEM",
+      "subject": "Matemática",
+      "title": "Trigonometria básica",
+      "explanation": "Seno, cosseno e tangente relacionam ângulos e lados de triângulos retângulos e descrevem fenômenos periódicos."
+    },
+    {
+      "phase": "Mês 7 — Conteúdo intermediário ENEM",
+      "subject": "Matemática",
+      "title": "Geometria espacial",
+      "explanation": "Prismas, pirâmides, cilindros, cones e esferas possuem propriedades de área e volume aplicadas a situações reais."
+    },
+    {
+      "phase": "Mês 7 — Conteúdo intermediário ENEM",
+      "subject": "Química",
+      "title": "Funções orgânicas",
+      "explanation": "Funções orgânicas agrupam compostos por características estruturais, como álcoois, aldeídos, cetonas e ácidos carboxílicos."
+    },
+    {
+      "phase": "Mês 7 — Conteúdo intermediário ENEM",
+      "subject": "Química",
+      "title": "Isomeria introdutória",
+      "explanation": "Isômeros possuem mesma fórmula molecular e diferentes estruturas ou disposições espaciais, podendo apresentar propriedades distintas."
+    },
+    {
+      "phase": "Mês 7 — Conteúdo intermediário ENEM",
+      "subject": "Química",
+      "title": "Estequiometria e soluções",
+      "explanation": "Relações quantitativas em reações e concentrações permitem calcular reagentes, produtos e composição de misturas."
+    },
+    {
+      "phase": "Mês 7 — Conteúdo intermediário ENEM",
+      "subject": "Física",
+      "title": "Óptica geométrica",
+      "explanation": "A óptica geométrica analisa propagação da luz, reflexão, refração, espelhos e lentes por modelos de raios."
+    },
+    {
+      "phase": "Mês 7 — Conteúdo intermediário ENEM",
+      "subject": "Física",
+      "title": "Ondas",
+      "explanation": "Ondas transportam energia sem transporte líquido de matéria e são descritas por frequência, período, comprimento e velocidade."
+    },
+    {
+      "phase": "Mês 7 — Conteúdo intermediário ENEM",
+      "subject": "Física",
+      "title": "Eletricidade básica",
+      "explanation": "Carga elétrica, corrente, tensão e resistência descrevem fenômenos elétricos e o funcionamento de circuitos."
+    },
+    {
+      "phase": "Mês 7 — Conteúdo intermediário ENEM",
+      "subject": "Física",
+      "title": "Circuitos elétricos",
+      "explanation": "Circuitos conectam componentes e permitem analisar corrente, tensão, resistência e potência em associações."
+    },
+    {
+      "phase": "Mês 7 — Conteúdo intermediário ENEM",
+      "subject": "Biologia",
+      "title": "Ecologia aprofundada",
+      "explanation": "Cadeias e teias alimentares, pirâmides ecológicas, relações e ciclos biogeoquímicos explicam o funcionamento dos ecossistemas."
+    },
+    {
+      "phase": "Mês 7 — Conteúdo intermediário ENEM",
+      "subject": "Biologia",
+      "title": "Genética e hereditariedade",
+      "explanation": "Leis de Mendel e padrões de herança ajudam a prever a transmissão de características, considerando limites e exceções."
+    },
+    {
+      "phase": "Mês 7 — Conteúdo intermediário ENEM",
+      "subject": "Biologia",
+      "title": "Evolução e seleção natural",
+      "explanation": "A seleção natural altera frequências de características hereditárias quando diferenças influenciam sobrevivência e reprodução."
+    },
+    {
+      "phase": "Mês 7 — Conteúdo intermediário ENEM",
+      "subject": "Biologia",
+      "title": "Microbiologia",
+      "explanation": "Bactérias, vírus, fungos e protozoários apresentam estruturas e modos de vida diversos, com importância ecológica e para a saúde."
+    },
+    {
+      "phase": "Mês 7 — Conteúdo intermediário ENEM",
+      "subject": "Interdisciplinar",
+      "title": "Questões interdisciplinares",
+      "explanation": "Problemas sociais e ambientais exigem relacionar conceitos de diferentes áreas, interpretar fontes e avaliar argumentos."
+    },
+    {
+      "phase": "Mês 7 — Conteúdo intermediário ENEM",
+      "subject": "Português",
+      "title": "Textos longos e linguagem",
+      "explanation": "A leitura avançada identifica tese, estrutura argumentativa, recursos expressivos, contexto e relações entre partes do texto."
+    },
+    {
+      "phase": "Mês 8 — Aprofundamento e vestibulares",
+      "subject": "Matemática",
+      "title": "Trigonometria avançada",
+      "explanation": "Relações trigonométricas, ciclo trigonométrico e identidades resolvem problemas envolvendo ângulos e periodicidade."
+    },
+    {
+      "phase": "Mês 8 — Aprofundamento e vestibulares",
+      "subject": "Matemática",
+      "title": "Geometria analítica",
+      "explanation": "A geometria analítica utiliza coordenadas e equações para estudar pontos, retas, distâncias e circunferências."
+    },
+    {
+      "phase": "Mês 8 — Aprofundamento e vestibulares",
+      "subject": "Matemática",
+      "title": "Matrizes e determinantes introdutórios",
+      "explanation": "Matrizes organizam dados em linhas e colunas; determinantes são valores associados a matrizes quadradas."
+    },
+    {
+      "phase": "Mês 8 — Aprofundamento e vestibulares",
+      "subject": "Matemática",
+      "title": "Revisão integrada de funções",
+      "explanation": "O estudo integrado compara funções afins, quadráticas, exponenciais e logarítmicas, relacionando fórmulas, gráficos e aplicações."
+    },
+    {
+      "phase": "Mês 8 — Aprofundamento e vestibulares",
+      "subject": "Biologia",
+      "title": "Botânica essencial",
+      "explanation": "A botânica estuda plantas, tecidos, órgãos, reprodução, transporte de seiva e adaptações ao ambiente."
+    },
+    {
+      "phase": "Mês 8 — Aprofundamento e vestibulares",
+      "subject": "Biologia",
+      "title": "Zoologia essencial",
+      "explanation": "A zoologia compara grupos animais, suas características, organização corporal, evolução e relações ecológicas."
+    },
+    {
+      "phase": "Mês 8 — Aprofundamento e vestibulares",
+      "subject": "Química",
+      "title": "Eletroquímica",
+      "explanation": "A eletroquímica estuda reações de oxidação e redução, pilhas, eletrólise e conversão entre energia química e elétrica."
+    },
+    {
+      "phase": "Mês 8 — Aprofundamento e vestibulares",
+      "subject": "Química",
+      "title": "Equilíbrio químico",
+      "explanation": "No equilíbrio químico, as velocidades direta e inversa se igualam; condições externas podem deslocar o equilíbrio."
+    },
+    {
+      "phase": "Mês 8 — Aprofundamento e vestibulares",
+      "subject": "Física",
+      "title": "Eletrodinâmica",
+      "explanation": "A eletrodinâmica estuda cargas em movimento, corrente, tensão, resistência, potência e consumo de energia elétrica."
+    },
+    {
+      "phase": "Mês 8 — Aprofundamento e vestibulares",
+      "subject": "Física",
+      "title": "Revisão de mecânica",
+      "explanation": "A mecânica reúne cinemática, dinâmica, trabalho, energia, quantidade de movimento e equilíbrio."
+    },
+    {
+      "phase": "Mês 8 — Aprofundamento e vestibulares",
+      "subject": "História",
+      "title": "Revisão cronológica de História",
+      "explanation": "A organização cronológica permite relacionar processos históricos, causas, consequências, permanências e interpretações."
+    },
+    {
+      "phase": "Mês 8 — Aprofundamento e vestibulares",
+      "subject": "Geografia",
+      "title": "Geopolítica e cartografia",
+      "explanation": "A leitura espacial de conflitos, fronteiras, redes e mapas ajuda a compreender disputas e transformações territoriais."
+    },
+    {
+      "phase": "Mês 8 — Aprofundamento e vestibulares",
+      "subject": "Filosofia",
+      "title": "Filosofia aplicada",
+      "explanation": "Conceitos filosóficos são mobilizados para analisar problemas políticos, éticos, culturais e econômicos."
+    },
+    {
+      "phase": "Mês 8 — Aprofundamento e vestibulares",
+      "subject": "Sociologia",
+      "title": "Sociologia aplicada",
+      "explanation": "Conceitos sociológicos ajudam a interpretar instituições, desigualdades, cultura, trabalho e relações de poder."
+    },
+    {
+      "phase": "Mês 8 — Aprofundamento e vestibulares",
+      "subject": "Literatura",
+      "title": "Literatura brasileira essencial",
+      "explanation": "A literatura brasileira expressa contextos históricos e estéticos por meio de movimentos, autores, obras e formas de representar a sociedade."
+    },
+    {
+      "phase": "Mês 8 — Aprofundamento e vestibulares",
+      "subject": "Português",
+      "title": "Interpretação avançada",
+      "explanation": "A interpretação avançada integra inferência, intertextualidade, ironia, ponto de vista, estrutura e efeitos de linguagem."
+    },
+    {
+      "phase": "Mês 9 — ENEM em modo questão",
+      "subject": "Todas as áreas",
+      "title": "Questões por habilidade",
+      "explanation": "Resolver questões por habilidade permite identificar operações cognitivas exigidas e lacunas específicas."
+    },
+    {
+      "phase": "Mês 9 — ENEM em modo questão",
+      "subject": "Todas as áreas",
+      "title": "Blocos cronometrados",
+      "explanation": "Blocos com tempo definido desenvolvem ritmo e estratégia; o resultado deve ser analisado junto à precisão e à correção."
+    },
+    {
+      "phase": "Mês 9 — ENEM em modo questão",
+      "subject": "Todas as áreas",
+      "title": "Banco de erros",
+      "explanation": "Registrar motivo do erro, conceito envolvido e raciocínio correto transforma cada questão em orientação para revisão."
+    },
+    {
+      "phase": "Mês 9 — ENEM em modo questão",
+      "subject": "Todas as áreas",
+      "title": "Revisão intercalada",
+      "explanation": "Alternar assuntos e retomar conteúdos em intervalos ajuda a consolidar conhecimentos e reconhecer quando aplicá-los."
+    },
+    {
+      "phase": "Mês 10 — Provas e lacunas",
+      "subject": "Todas as áreas",
+      "title": "Simulados completos",
+      "explanation": "Simulados reproduzem condições gerais de prova e ajudam a avaliar conhecimento, resistência, gestão do tempo e estratégia."
+    },
+    {
+      "phase": "Mês 10 — Provas e lacunas",
+      "subject": "Todas as áreas",
+      "title": "Análise de desempenho",
+      "explanation": "O desempenho deve ser separado por área, assunto, tipo de erro e tempo, para orientar prioridades."
+    },
+    {
+      "phase": "Mês 10 — Provas e lacunas",
+      "subject": "Todas as áreas",
+      "title": "Reforço de lacunas",
+      "explanation": "Lacunas identificadas em questões devem ser retomadas com explicações e nova prática antes de avançar."
+    },
+    {
+      "phase": "Mês 10 — Provas e lacunas",
+      "subject": "Vestibulares",
+      "title": "Formato específico UFT e Unitins",
+      "explanation": "A preparação para vestibulares próprios exige conferir editais, matrizes, formatos, conteúdos e provas oficiais de cada edição."
+    },
+    {
+      "phase": "Mês 11 — Consolidação",
+      "subject": "Todas as áreas",
+      "title": "Revisão ativa",
+      "explanation": "A revisão ativa exige recuperar conceitos sem consultar o material e depois verificar o que foi lembrado corretamente."
+    },
+    {
+      "phase": "Mês 11 — Consolidação",
+      "subject": "Todas as áreas",
+      "title": "Fórmulas e conceitos essenciais",
+      "explanation": "Fórmulas devem ser compreendidas junto às grandezas, unidades, hipóteses e situações em que se aplicam."
+    },
+    {
+      "phase": "Mês 11 — Consolidação",
+      "subject": "Todas as áreas",
+      "title": "Provas anteriores",
+      "explanation": "Provas anteriores permitem reconhecer formatos e treinar aplicação de conteúdo, desde que acompanhadas de correção criteriosa."
+    },
+    {
+      "phase": "Mês 11 — Consolidação",
+      "subject": "Todas as áreas",
+      "title": "Estratégia e tempo de prova",
+      "explanation": "A estratégia envolve distribuir tempo, escolher a ordem de resolução e equilibrar questões fáceis, médias e difíceis."
+    },
+    {
+      "phase": "Mês 12 — Reta final",
+      "subject": "Todas as áreas",
+      "title": "Revisão dos erros recorrentes",
+      "explanation": "Erros repetidos indicam lacunas conceituais ou estratégias inadequadas e merecem prioridade na reta final."
+    },
+    {
+      "phase": "Mês 12 — Reta final",
+      "subject": "Todas as áreas",
+      "title": "Simulados e provas anteriores",
+      "explanation": "A prática final consolida conteúdos e estratégia sem substituir sono, pausas e revisão equilibrada."
+    },
+    {
+      "phase": "Mês 12 — Reta final",
+      "subject": "Todas as áreas",
+      "title": "Revisão leve e organização",
+      "explanation": "A semana final favorece retomadas breves, organização dos materiais e familiaridade com regras e logística da prova."
+    }
+  ]
+}
