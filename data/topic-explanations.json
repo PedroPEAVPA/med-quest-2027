@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "completedTopics": 20,
+  "completedTopics": 30,
   "topics": [
     {
       "id": 0,
@@ -415,6 +415,216 @@
         {
           "heading": "Visão integrada",
           "text": "Os níveis de organização mostram que fenômenos biológicos podem ser analisados em escalas diferentes. Uma alteração molecular pode afetar uma célula, um tecido ou o organismo; mudanças ambientais podem modificar populações e comunidades. Relacionar as escalas ajuda a compreender temas como saúde, conservação e equilíbrio ecológico."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "sections": [
+        {
+          "heading": "O que é citologia",
+          "text": "Citologia é a área da Biologia que estuda as células, suas estruturas, seu funcionamento e suas relações com o organismo. A célula é considerada a unidade estrutural e funcional dos seres vivos: estrutural porque os organismos são formados por uma ou mais células, e funcional porque nelas ocorrem processos essenciais à vida, como metabolismo, troca de substâncias e reprodução celular."
+        },
+        {
+          "heading": "Teoria celular",
+          "text": "A teoria celular estabelece que os seres vivos são constituídos por células, que a célula é a unidade básica da vida e que novas células surgem de células preexistentes. Esses princípios conectam a organização dos organismos à continuidade da vida e ajudam a explicar crescimento, renovação de tecidos e reprodução."
+        },
+        {
+          "heading": "Procariontes e eucariontes",
+          "text": "Células procariontes não possuem núcleo delimitado por membrana; seu material genético fica em uma região do citoplasma. Células eucariontes possuem núcleo organizado e diversas organelas membranosas. Bactérias e arqueias são procariontes; animais, plantas, fungos e protistas são formados por células eucariontes."
+        },
+        {
+          "heading": "Células animais e vegetais",
+          "text": "Células animais e vegetais são eucariontes, mas apresentam diferenças. Células vegetais possuem parede celular de celulose, plastídios como cloroplastos em tecidos fotossintetizantes e geralmente um grande vacúolo central. Células animais não possuem parede celular nem cloroplastos e apresentam outras particularidades estruturais. As diferenças estão relacionadas às funções e ao modo de vida de cada organismo."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "sections": [
+        {
+          "heading": "Conceito de matéria",
+          "text": "Matéria é tudo aquilo que possui massa e ocupa lugar no espaço. Ela pode se apresentar em diferentes estados físicos e ser formada por substâncias puras ou misturas. A Química investiga a composição, as propriedades e as transformações da matéria, relacionando o que observamos macroscopicamente ao comportamento de partículas como átomos, moléculas e íons."
+        },
+        {
+          "heading": "Propriedades gerais e específicas",
+          "text": "Propriedades gerais são comuns a diferentes tipos de matéria, como massa, volume, inércia e impenetrabilidade. Propriedades específicas ajudam a caracterizar ou diferenciar materiais, como densidade, temperatura de fusão, temperatura de ebulição, solubilidade e condutividade. Algumas propriedades são físicas e podem ser observadas sem alterar a composição; outras são químicas e se manifestam em transformações."
+        },
+        {
+          "heading": "Densidade",
+          "text": "Densidade relaciona massa e volume de uma amostra. Para um material homogêneo, pode ser calculada pela divisão da massa pelo volume. A comparação de densidades ajuda a compreender flutuação, separação de materiais e identificação de substâncias, mas depende de condições como temperatura e pressão."
+        },
+        {
+          "heading": "Transformações físicas e químicas",
+          "text": "Em uma transformação física, a composição química da substância permanece a mesma, como ocorre em mudanças de estado. Em uma transformação química, formam-se substâncias diferentes, com novas propriedades. Mudança de cor, formação de gás, precipitado ou liberação/absorção de energia podem indicar reação, mas a identificação exige analisar o conjunto de evidências."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "sections": [
+        {
+          "heading": "Modelo de partículas",
+          "text": "Os estados físicos podem ser explicados pela organização, distância e mobilidade das partículas. Em sólidos, as partículas permanecem próximas e organizadas, vibrando em posições relativamente fixas; em líquidos, continuam próximas, mas deslizam umas em relação às outras; em gases, ficam muito afastadas e se movimentam com maior liberdade."
+        },
+        {
+          "heading": "Mudanças de estado",
+          "text": "Fusão é a passagem do sólido para o líquido; solidificação é o processo inverso; vaporização transforma líquido em gás; condensação transforma gás em líquido; e sublimação é a passagem direta entre sólido e gás. A vaporização pode ocorrer por evaporação, ebulição ou calefação, conforme as condições e a rapidez do processo."
+        },
+        {
+          "heading": "Energia e temperatura",
+          "text": "Mudanças de estado envolvem troca de energia. Durante uma mudança de estado de uma substância pura sob pressão constante, a temperatura pode permanecer constante enquanto a energia é utilizada para alterar a organização das partículas. Fora desse intervalo, o aquecimento ou resfriamento costuma alterar a temperatura."
+        },
+        {
+          "heading": "Diagramas e cotidiano",
+          "text": "Curvas de aquecimento e resfriamento mostram como a temperatura varia durante o fornecimento ou retirada de energia. Patamares podem representar mudanças de estado. Esses conceitos explicam fenômenos cotidianos como secagem de roupas, formação de gelo, ebulição da água e funcionamento de sistemas de refrigeração."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "sections": [
+        {
+          "heading": "Por que separar misturas",
+          "text": "Misturas reúnem duas ou mais substâncias sem que necessariamente ocorra reação química entre elas. Seus componentes podem ser separados aproveitando diferenças de tamanho de partículas, densidade, solubilidade, magnetismo ou temperaturas de ebulição. A escolha do método depende do tipo de mistura e da propriedade que diferencia os componentes."
+        },
+        {
+          "heading": "Misturas heterogêneas",
+          "text": "Filtração retém partículas sólidas em um filtro enquanto o fluido passa. Decantação utiliza a diferença de densidade e a ação da gravidade para separar fases. Peneiração separa sólidos de tamanhos diferentes; separação magnética utiliza a atração por um ímã; centrifugação acelera a separação de componentes com densidades diferentes."
+        },
+        {
+          "heading": "Misturas homogêneas",
+          "text": "Evaporação pode recuperar um sólido dissolvido quando o solvente é removido. Destilação simples pode separar um líquido de um soluto não volátil; destilação fracionada separa líquidos com temperaturas de ebulição diferentes. A cristalização permite obter sólidos dissolvidos por formação de cristais."
+        },
+        {
+          "heading": "Aplicações e escolha do método",
+          "text": "Tratamento de água, produção de sal, reciclagem, indústria de alimentos e análises laboratoriais utilizam técnicas de separação. Em questões, primeiro classifique a mistura como homogênea ou heterogênea e identifique qual propriedade física permite separar os componentes."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "sections": [
+        {
+          "heading": "O que é uma grandeza física",
+          "text": "Grandeza física é uma propriedade que pode ser medida, como comprimento, massa, tempo, temperatura, velocidade ou energia. Uma medida é expressa por um valor numérico acompanhado de uma unidade. Dizer apenas “5” é incompleto quando não se sabe se a grandeza é 5 metros, 5 segundos ou 5 quilogramas."
+        },
+        {
+          "heading": "Sistema Internacional de Unidades",
+          "text": "O Sistema Internacional padroniza unidades para que medições possam ser comparadas. Entre as unidades básicas estão metro para comprimento, quilograma para massa, segundo para tempo, ampere para corrente elétrica, kelvin para temperatura termodinâmica, mol para quantidade de substância e candela para intensidade luminosa. Outras unidades são derivadas dessas unidades básicas."
+        },
+        {
+          "heading": "Múltiplos, submúltiplos e conversões",
+          "text": "Prefixos como quilo, centi e mili representam potências de dez e facilitam a escrita de medidas muito grandes ou pequenas. Converter unidades exige observar a relação entre elas e a dimensão da grandeza. Em áreas, o fator de conversão é elevado ao quadrado; em volumes, ao cubo."
+        },
+        {
+          "heading": "Algarismos significativos e precisão",
+          "text": "Toda medição possui limitações relacionadas ao instrumento e ao método utilizado. Algarismos significativos comunicam a precisão de um valor medido. Em cálculos, o resultado deve respeitar a precisão dos dados e manter unidades coerentes, evitando apresentar uma quantidade de casas decimais que a medição não justifica."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "sections": [
+        {
+          "heading": "Elementos de um gráfico físico",
+          "text": "Gráficos físicos representam a relação entre grandezas, como posição e tempo, velocidade e tempo ou temperatura e tempo. Antes de interpretar, observe o que cada eixo representa, as unidades, a escala e as condições do experimento. O eixo horizontal costuma representar a variável independente, mas isso deve ser confirmado pelo contexto."
+        },
+        {
+          "heading": "Inclinação e variação",
+          "text": "A inclinação de um gráfico indica como uma grandeza varia em relação à outra. Em um gráfico de posição por tempo, a inclinação está relacionada à velocidade; em um gráfico de velocidade por tempo, a inclinação está relacionada à aceleração. A interpretação depende das grandezas escolhidas nos eixos."
+        },
+        {
+          "heading": "Área sob a curva",
+          "text": "Em alguns gráficos, a área entre a curva e o eixo horizontal representa uma grandeza física. Em um gráfico de velocidade pelo tempo, a área algébrica pode representar o deslocamento; em um gráfico de força pelo deslocamento, pode representar o trabalho. É necessário conhecer o significado físico da relação antes de calcular a área."
+        },
+        {
+          "heading": "Leitura crítica",
+          "text": "Um gráfico pode ser crescente, decrescente, constante ou apresentar mudanças de comportamento. É importante não confundir valor alto com taxa de crescimento alta, nem concluir causalidade apenas pela presença de uma relação visual. Questões podem exigir combinar leitura gráfica, unidades e conceitos físicos."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "sections": [
+        {
+          "heading": "Tempo histórico",
+          "text": "O tempo histórico estuda como sociedades e grupos humanos se transformam e também preservam características ao longo do tempo. Diferentes sociedades organizam calendários e marcos temporais de formas diversas. O trabalho do historiador não consiste apenas em memorizar datas, mas em compreender processos, ritmos, causas, consequências e permanências."
+        },
+        {
+          "heading": "Fontes históricas",
+          "text": "Fontes históricas são vestígios utilizados para investigar o passado. Podem ser escritas, orais, materiais, visuais, sonoras ou digitais. Uma fonte não fala por si só: precisa ser contextualizada, comparada com outras evidências e analisada considerando quem a produziu, quando, com qual finalidade e em quais condições."
+        },
+        {
+          "heading": "Cronologia e periodização",
+          "text": "Cronologia organiza acontecimentos em sequência temporal. Periodização divide a história em períodos para facilitar o estudo, mas essas divisões são escolhas interpretativas e não fronteiras naturais. A divisão tradicional em Antiguidade, Idade Média, Idade Moderna e Idade Contemporânea foi construída a partir de referências europeias e não descreve igualmente todas as sociedades."
+        },
+        {
+          "heading": "Interpretação histórica",
+          "text": "A análise histórica considera diferentes perspectivas, grupos sociais e tipos de evidência. Um mesmo processo pode ser interpretado de modos distintos quando novas fontes são encontradas ou quando perguntas diferentes são formuladas. Comparar fontes e reconhecer seus limites é essencial para evitar anacronismos e simplificações."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "sections": [
+        {
+          "heading": "Civilizações antigas",
+          "text": "A Antiguidade reúne sociedades diversas que se desenvolveram em diferentes regiões, com formas próprias de organização política, econômica, religiosa e cultural. Entre elas estão sociedades mesopotâmicas, egípcias, gregas, romanas, persas, indianas e chinesas. Não existiu uma única experiência antiga: cada sociedade respondeu de modo particular às condições ambientais, aos conflitos e às relações comerciais."
+        },
+        {
+          "heading": "Mesopotâmia e Egito",
+          "text": "Na Mesopotâmia, cidades e reinos desenvolveram sistemas de escrita, administração, agricultura irrigada e leis. No Egito antigo, o poder faraônico articulava religião, administração e controle territorial, com destaque para o rio Nilo na agricultura e no transporte. Em ambas as regiões, a produção agrícola e a organização do trabalho sustentavam estruturas políticas complexas."
+        },
+        {
+          "heading": "Grécia e Roma",
+          "text": "As sociedades gregas apresentaram diferentes formas de organização, incluindo a pólis, com experiências políticas distintas entre cidades como Atenas e Esparta. Roma passou por monarquia, república e império, expandindo seu domínio pelo Mediterrâneo. Suas instituições, conflitos sociais, formas de cidadania e sistemas jurídicos influenciaram sociedades posteriores."
+        },
+        {
+          "heading": "Legados e limites da ideia de Antiguidade",
+          "text": "A Antiguidade deixou contribuições em escrita, filosofia, direito, arquitetura, ciência e formas de governo. Entretanto, é importante evitar tratar esses legados como uma herança exclusiva de uma única civilização ou ignorar desigualdades, escravidão, conflitos e a diversidade de povos que participaram desses processos."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "sections": [
+        {
+          "heading": "Conceito de espaço geográfico",
+          "text": "Espaço geográfico é o espaço produzido e transformado pelas relações entre sociedade e natureza ao longo do tempo. Nele estão presentes elementos naturais, construções, redes de transporte, atividades econômicas, técnicas, símbolos e relações de poder. A paisagem é uma dimensão visível desse espaço, mas não revela sozinha todos os processos que o produziram."
+        },
+        {
+          "heading": "Paisagem, lugar, região e território",
+          "text": "Paisagem corresponde ao conjunto de elementos percebidos em determinado espaço. Lugar envolve experiências, vínculos e significados construídos no cotidiano. Região é uma área delimitada por critérios físicos, econômicos, culturais ou políticos. Território envolve apropriação, controle e relações de poder sobre uma área."
+        },
+        {
+          "heading": "Sociedade e natureza",
+          "text": "As sociedades utilizam recursos naturais, transformam ambientes e são condicionadas por processos naturais. Técnicas, formas de produção, políticas públicas e desigualdades influenciam como os recursos são distribuídos e como os impactos ambientais são vividos por diferentes grupos."
+        },
+        {
+          "heading": "Escalas de análise",
+          "text": "Fenômenos geográficos podem ser estudados em escalas local, regional, nacional e global. Uma questão local pode estar conectada a cadeias produtivas internacionais, mudanças climáticas ou decisões políticas nacionais. Escolher a escala adequada permite compreender melhor as relações envolvidas."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "sections": [
+        {
+          "heading": "Para que servem os mapas",
+          "text": "Mapas são representações reduzidas e seletivas do espaço geográfico. Eles permitem localizar fenômenos, comparar áreas, planejar deslocamentos e analisar relações espaciais. Todo mapa é construído com um objetivo e seleciona informações; por isso, é importante observar título, fonte, data, legenda, orientação e projeção."
+        },
+        {
+          "heading": "Escala cartográfica",
+          "text": "A escala relaciona uma distância representada no mapa à distância correspondente no terreno. Pode ser numérica, como uma razão, ou gráfica, apresentada por uma barra graduada. Quanto maior a escala cartográfica, maior o nível de detalhe e menor a área representada; quanto menor a escala, maior a área e menor o detalhamento."
+        },
+        {
+          "heading": "Orientação, coordenadas e legenda",
+          "text": "A orientação indica direções, frequentemente por meio dos pontos cardeais. Coordenadas geográficas utilizam latitude e longitude para localizar pontos na superfície terrestre. A legenda explica símbolos, cores e padrões utilizados para representar elementos como rios, rodovias, limites e altitudes."
+        },
+        {
+          "heading": "Projeções e distorções",
+          "text": "Como a Terra é aproximadamente esférica e o mapa é plano, toda projeção cartográfica produz algum tipo de distorção em área, forma, distância ou direção. Projeções diferentes são adequadas a objetivos diferentes. A leitura crítica considera que mapas não são imagens neutras: escolhas de projeção, escala e símbolos influenciam a percepção do espaço."
         }
       ]
     }
