@@ -55,6 +55,36 @@ body{background:radial-gradient(circle at 80% 0%,#4b101c 0,transparent 34%),var(
 .ultron-message.user{background:#48121f;border-color:#b32940}
 .ultron-compose{border-top-color:#59202c}
 .ultron-status{color:#ffb2ba}
+
+/* MED QUEST · interface pedagógica arredondada e temas */
+:root{--bg:#f5f6fa;--panel:#ffffff;--panel2:#fff;--line:#e7e8ee;--text:#252938;--muted:#73798b;--cyan:#d9283e;--blue:#b91f35;--green:#23865b;--gold:#a96b13;--red:#c6283d;--mq-accent:#c9253b;--mq-soft:#fff0f2;--mq-sidebar:#fff}
+body{background:var(--bg)!important;color:var(--text)!important}
+.sidebar{background:var(--mq-sidebar)!important;border-color:var(--line)!important}
+.card,.topic,.subject,.side-bottom,.ultron-panel{background:var(--panel)!important;border:1px solid var(--line)!important;box-shadow:0 3px 14px #1820330a}
+.card{border-radius:22px!important;padding:22px}
+.topic,.subject{border-radius:18px!important}
+.nav button{border-radius:999px!important;color:var(--muted)!important}
+.nav button.active,.nav button:hover{background:var(--mq-soft)!important;border-color:transparent!important;color:var(--mq-accent)!important}
+.logo{border-radius:16px!important;background:var(--mq-soft);color:var(--mq-accent)!important;border-color:var(--line)!important;box-shadow:none!important}
+.eyebrow,.ico,.stat .symbol{color:var(--mq-accent)!important}
+.btn,.field,.option,.badge,.tag{border-radius:14px!important}
+.btn{background:var(--mq-soft)!important;border-color:var(--line)!important;color:var(--mq-accent)!important}
+.btn.primary{background:var(--mq-accent)!important;color:white!important;border:0!important}
+.field{background:var(--panel)!important;color:var(--text)!important;border-color:var(--line)!important}
+.option{background:var(--bg)!important;border-color:var(--line)!important}
+.option:has(input:checked){background:var(--mq-soft)!important;border-color:var(--mq-accent)!important}
+.progress{background:var(--line)!important}.progress span{background:var(--mq-accent)!important}
+.task,.quest,.analysis-row{border-color:var(--line)!important}
+.avatar{background:var(--mq-soft)!important;color:var(--mq-accent)!important;border-color:var(--line)!important}
+.welcome .badge,.badge{background:var(--mq-soft)!important;border-color:var(--line)!important;color:var(--mq-accent)!important}
+.topic-body .example{background:var(--mq-soft)!important;border-left-color:var(--mq-accent)!important}
+.feedback{background:#edf8f1!important;color:#245b3c!important;border-color:#cce8d5!important}
+.feedback.wrong{background:#fff0f1!important;color:#8b2634!important;border-color:#f0cbd0!important}
+.ultron-launch{background:var(--mq-accent)!important;border:0!important;border-radius:999px!important}
+.ultron-head{background:var(--mq-soft)!important}.ultron-head strong{color:var(--mq-accent)!important}
+.theme-control{display:flex;align-items:center;gap:8px}.theme-control label{font-size:12px;color:var(--muted);font-weight:700}
+.theme-control select{width:auto;min-width:125px;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--text);font:inherit;font-size:12px}
+@media(max-width:600px){.theme-control label{display:none}.theme-control select{min-width:105px;padding:7px 10px}.topbar{flex-wrap:wrap}.card{padding:17px}}
 </style></head>
 <body><div class="app">
 <aside class="sidebar">
@@ -73,7 +103,7 @@ body{background:radial-gradient(circle at 80% 0%,#4b101c 0,transparent 34%),var(
  <div class="side-bottom"><small>OBJETIVO PRINCIPAL</small><h3 style="margin:5px 0">ENEM · EXATO · UNITINS</h3><small>Constância acima da pressa.</small></div>
 </aside>
 <main class="main">
-<header class="topbar"><div><div class="eyebrow">Plataforma de preparação</div><h1 id="pageTitle">Visão geral</h1></div><div class="row"><div class="date" id="today"></div><div class="avatar">P</div></div></header>
+<header class="topbar"><div><div class="eyebrow">Plataforma de preparação</div><h1 id="pageTitle">Visão geral</h1></div><div class="row"><div class="date" id="today"></div><div class="theme-control"><label for="themePicker">Aparência</label><select id="themePicker" aria-label="Escolher cor da interface"><option value="red">Vermelho</option><option value="blue">Azul</option><option value="green">Verde</option><option value="purple">Roxo</option><option value="orange">Laranja</option><option value="pink">Rosa</option><option value="dark">Escuro</option></select></div><div class="avatar">P</div></div></header>
 
 <section class="section active" id="home">
  <div class="welcome"><div><div class="eyebrow">Sua jornada de preparação</div><h2 style="font-size:23px;margin:5px 0">Construa sua aprovação, um passo por vez.</h2><p>Estude por explicações escritas, pratique e acompanhe seu progresso.</p></div><div class="badge">✦ MED QUEST 2027</div></div>
@@ -336,4 +366,21 @@ if(window.ULTRON){const st=ULTRON.getState();document.getElementById("uTone").va
 <script src="data/expanded-questions-07.js"></script>
 <script>window.MQ_OFFICIAL_QUESTIONS=(window.MQ_OFFICIAL_QUESTIONS||[]).concat(window.MQ_EXPANDED_QUESTIONS||[]);</script>
 <script src="assets/official-exam-engine.js"></script>
-</body></html>
+
+<script>
+(function(){
+ const themes={
+ red:{accent:"#c9253b",soft:"#fff0f2",bg:"#f5f6fa",panel:"#ffffff",sidebar:"#ffffff",line:"#e7e8ee",text:"#252938",muted:"#73798b"},
+ blue:{accent:"#2563b8",soft:"#edf4ff",bg:"#f3f7fc",panel:"#ffffff",sidebar:"#ffffff",line:"#dfe7f2",text:"#243044",muted:"#6c7b91"},
+ green:{accent:"#21845b",soft:"#eaf7f0",bg:"#f3f8f5",panel:"#ffffff",sidebar:"#ffffff",line:"#dcebe2",text:"#25362d",muted:"#708477"},
+ purple:{accent:"#7650b5",soft:"#f3effb",bg:"#f7f5fb",panel:"#ffffff",sidebar:"#ffffff",line:"#e7e0f1",text:"#30283c",muted:"#7c718d"},
+ orange:{accent:"#c66a18",soft:"#fff3e7",bg:"#fbf7f2",panel:"#ffffff",sidebar:"#ffffff",line:"#eee2d4",text:"#382f27",muted:"#88796a"},
+ pink:{accent:"#c04483",soft:"#fff0f7",bg:"#fbf5f8",panel:"#ffffff",sidebar:"#ffffff",line:"#f0dfe8",text:"#392b34",muted:"#8b7481"},
+ dark:{accent:"#ff5368",soft:"#35121b",bg:"#130b10",panel:"#21121a",sidebar:"#190d13",line:"#47202c",text:"#fff0f2",muted:"#c09aa1"}
+ };
+ const picker=document.getElementById("themePicker"); if(!picker)return;
+ function apply(name){const t=themes[name]||themes.red;const root=document.documentElement;Object.entries(t).forEach(([k,v])=>root.style.setProperty("--"+({accent:"mq-accent",soft:"mq-soft",bg:"bg",panel:"panel",sidebar:"mq-sidebar",line:"line",text:"text",muted:"muted"}[k]),v));document.body.style.background=t.bg;document.body.style.color=t.text;picker.value=name;try{localStorage.setItem("mq-theme-color",name)}catch(e){}}
+ let saved="red";try{saved=localStorage.getItem("mq-theme-color")||"red"}catch(e){}apply(saved);
+ picker.addEventListener("change",()=>apply(picker.value));
+})();
+</script></body></html>
