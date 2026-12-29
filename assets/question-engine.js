@@ -16,6 +16,7 @@
   {id:"mq-hum-001",subject:"Ciências Humanas",topic:"Cartografia",level:"Básico",exam:["ENEM","EXATO","UNITINS"],prompt:"Em um mapa de escala 1:50.000, uma distância de 2 cm representa, na realidade:",options:["100 m","500 m","1 km","10 km"],answer:2,explain:"2 × 50.000 = 100.000 cm. Como 100.000 cm equivalem a 1.000 m, a distância real é 1 km.",skill:"Converter escala numérica em distância real."},
   {id:"mq-hum-002",subject:"Ciências Humanas",topic:"Fontes históricas",level:"Intermediário",exam:["ENEM","EXATO","UNITINS"],prompt:"Ao analisar uma carta escrita durante um conflito histórico, o pesquisador deve:",options:["Considerá-la relato neutro e completo","Ignorar quem escreveu e para quem","Contextualizar autoria, objetivo e circunstâncias","Tomá-la como prova única e definitiva"],answer:2,explain:"Toda fonte tem autoria, contexto, intenção e limites. A interpretação histórica exige comparação com outras evidências.",skill:"Analisar criticamente fontes históricas."}
  ];
+ bank.forEach(q=>{if(!q.difficultyRank)q.difficultyRank=q.level==="Básico"?1:2;});
  const $=id=>document.getElementById(id);
  const read=(key,def)=>{try{const v=JSON.parse(localStorage.getItem(key));return v??def}catch(_){return def}};
  const write=(key,v)=>{try{localStorage.setItem(key,JSON.stringify(v))}catch(e){console.warn("Não foi possível salvar os dados locais",e)}};
