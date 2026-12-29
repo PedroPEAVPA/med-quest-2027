@@ -192,7 +192,7 @@ body{background:radial-gradient(circle at 80% 0%,#4b101c 0,transparent 34%),var(
 <script src="ultron/engine.js"></script><script src="ultron/local-ai.js"></script><script src="ultron/voice.js"></script>
 <script>
 const pages={ultron:"ULTRON",home:"Visão geral",contents:"Conteúdos por texto",practice:"Exercícios",analysis:"Análise de provas",bank:"Banco de provas",simulado:"Simulados",essay:"Redação",subjects:"Disciplinas"};
-function showPage(id){document.querySelectorAll(".section").forEach(s=>s.classList.toggle("active",s.id===id));document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===id));document.getElementById("pageTitle").textContent=pages[id];}
+function showPage(id){const target=document.getElementById(id);if(!target||!target.classList.contains("section")){console.error("Seção não encontrada:",id);return;}document.querySelectorAll("main .section").forEach(s=>{const active=s===target;s.classList.toggle("active",active);s.style.display=active?"block":"none";});document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===id));const title=document.getElementById("pageTitle");if(title)title.textContent=pages[id]||id;window.scrollTo({top:0,behavior:"instant"});}
 document.querySelectorAll(".nav button").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));document.querySelectorAll("[data-goto]").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.goto)));
 document.getElementById("today").textContent=new Intl.DateTimeFormat("pt-BR",{weekday:"long",day:"numeric",month:"long"}).format(new Date());
 let state={xp:0,minutes:0,done:[]};try{state={...state,...JSON.parse(localStorage.getItem("mq-v03")||"{}")}}catch(e){}
