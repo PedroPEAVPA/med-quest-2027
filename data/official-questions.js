@@ -437,5 +437,353 @@ window.MQ_OFFICIAL_QUESTIONS = [
     ],
     "originType": "adapted",
     "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2025_primeira_fase_prova_V1.pdf"
+  },
+  {
+    "id": "ex26-bio-01",
+    "exam": "EXATO",
+    "year": 2026,
+    "subject": "Biologia",
+    "topic": "Genética mendeliana",
+    "difficultyRank": 1,
+    "prompt": "Em uma espécie, a característica de sementes amarelas (A) é dominante sobre verdes (a). No cruzamento Aa × aa, qual é a probabilidade de descendentes com sementes verdes?",
+    "options": [
+      "0%",
+      "25%",
+      "50%",
+      "75%",
+      "100%"
+    ],
+    "answer": 2,
+    "explain": "O cruzamento Aa × aa produz metade Aa e metade aa. Assim, 50% terão sementes verdes.",
+    "reasoning": "O indivíduo Aa produz gametas A e a; o indivíduo aa só produz gametas a. A combinação aa aparece em metade dos descendentes.",
+    "tip": "Monte o quadro de Punnett e conte os genótipos recessivos.",
+    "whyOptions": [
+      "Incorreta: há possibilidade de formar aa.",
+      "Incorreta: a proporção não é 1/4.",
+      "Correta: metade dos descendentes será aa.",
+      "Incorreta: três quartos expressariam a característica dominante.",
+      "Incorreta: o genitor Aa também fornece o alelo a."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.uft.edu.br/concursos-e-selecoes/ingresso-na-graduacao/exato/exato20262"
+  },
+  {
+    "id": "ex26-phys-01",
+    "exam": "EXATO",
+    "year": 2026,
+    "subject": "Física",
+    "topic": "Hidrostática",
+    "difficultyRank": 2,
+    "prompt": "Um objeto totalmente submerso desloca 0,004 m³ de água. Considere a densidade da água igual a 1 000 kg/m³ e g = 10 m/s². Qual é o empuxo?",
+    "options": [
+      "4 N",
+      "10 N",
+      "20 N",
+      "40 N",
+      "400 N"
+    ],
+    "answer": 3,
+    "explain": "E = ρgV = 1 000 × 10 × 0,004 = 40 N.",
+    "reasoning": "O empuxo equivale ao peso do fluido deslocado, calculado pela densidade, gravidade e volume deslocado.",
+    "tip": "No empuxo, use E = ρ do fluido × g × volume deslocado.",
+    "whyOptions": [
+      "Incorreta: resultado dez vezes menor.",
+      "Incorreta: não utiliza corretamente o volume.",
+      "Incorreta: corresponde à metade do valor.",
+      "Correta: 1 000 × 10 × 0,004 = 40 N.",
+      "Incorreta: resultado dez vezes maior."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.uft.edu.br/concursos-e-selecoes/ingresso-na-graduacao/exato/exato20262"
+  },
+  {
+    "id": "ex26-math-01",
+    "exam": "EXATO",
+    "year": 2026,
+    "subject": "Matemática",
+    "topic": "Juros compostos",
+    "difficultyRank": 3,
+    "prompt": "Um capital de R$ 1.000 é aplicado a juros compostos de 10% ao ano durante dois anos. Qual é o montante ao final do período?",
+    "options": [
+      "R$ 1.100",
+      "R$ 1.200",
+      "R$ 1.210",
+      "R$ 1. f 220",
+      "R$ 1.300"
+    ],
+    "answer": 2,
+    "explain": "M = 1 000 × (1,1)² = R$ 1.210.",
+    "reasoning": "No primeiro ano, o montante é R$ 1.100. No segundo, os 10% incidem sobre R$ 1.100, resultando em R$ 1.210.",
+    "tip": "Em juros compostos, use M = C(1+i)^t.",
+    "whyOptions": [
+      "Incorreta: considera apenas um ano.",
+      "Incorreta: soma juros simples de 10% por dois anos.",
+      "Correta: 1 000 × 1,21 = 1 210.",
+      "Incorreta: valor não resulta da capitalização composta.",
+      "Incorreta: excede o montante calculado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.uft.edu.br/concursos-e-selecoes/ingresso-na-graduacao/exato/exato20262"
+  },
+  {
+    "id": "ex26-chem-01",
+    "exam": "EXATO",
+    "year": 2026,
+    "subject": "Química",
+    "topic": "Oxirredução",
+    "difficultyRank": 4,
+    "prompt": "Na reação Zn + Cu²⁺ → Zn²⁺ + Cu, qual espécie atua como agente redutor?",
+    "options": [
+      "Zn",
+      "Cu²⁺",
+      "Zn²⁺",
+      "Cu",
+      "Nenhuma, pois não há transferência de elétrons"
+    ],
+    "answer": 0,
+    "explain": "O zinco perde elétrons e reduz Cu²⁺ a cobre metálico. A espécie que sofre oxidação é o agente redutor.",
+    "reasoning": "Zn passa de NOX 0 para +2, perdendo dois elétrons. Esses elétrons são recebidos pelo Cu²⁺.",
+    "tip": "Agente redutor é quem doa elétrons e, portanto, sofre oxidação.",
+    "whyOptions": [
+      "Correta: Zn doa elétrons ao Cu²⁺.",
+      "Incorreta: Cu²⁺ recebe elétrons e é agente oxidante.",
+      "Incorreta: Zn²⁺ é produto da oxidação.",
+      "Incorreta: cobre metálico é produto da redução.",
+      "Incorreta: a reação é uma transferência de elétrons."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.uft.edu.br/concursos-e-selecoes/ingresso-na-graduacao/exato/exato20262"
+  },
+  {
+    "id": "ex26-lang-01",
+    "exam": "EXATO",
+    "year": 2026,
+    "subject": "Linguagens",
+    "topic": "Interpretação textual",
+    "difficultyRank": 1,
+    "prompt": "Um anúncio afirma: “Leve sua própria garrafa. Pequenas escolhas reduzem o uso de descartáveis.” Qual é a finalidade predominante do texto?",
+    "options": [
+      "Narrar uma lembrança pessoal",
+      "Defender uma atitude sustentável",
+      "Ensinar uma experiência científica",
+      "Descrever uma paisagem",
+      "Apresentar uma notícia policial"
+    ],
+    "answer": 1,
+    "explain": "O anúncio procura convencer o leitor a adotar uma prática que diminui o consumo de descartáveis.",
+    "reasoning": "A linguagem é apelativa e apresenta uma recomendação acompanhada de justificativa ambiental.",
+    "tip": "Identifique o público e a ação que o texto tenta estimular.",
+    "whyOptions": [
+      "Incorreta: não há sequência narrativa pessoal.",
+      "Correta: o texto incentiva comportamento sustentável.",
+      "Incorreta: não apresenta procedimento experimental.",
+      "Incorreta: não há descrição de cenário.",
+      "Incorreta: o assunto não é ocorrência policial."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.uft.edu.br/concursos-e-selecoes/ingresso-na-graduacao/exato/exato20262"
+  },
+  {
+    "id": "ex26-geo-01",
+    "exam": "EXATO",
+    "year": 2026,
+    "subject": "Geografia",
+    "topic": "Clima e vegetação",
+    "difficultyRank": 2,
+    "prompt": "Em uma região de clima semiárido, com chuvas escassas e irregulares, qual adaptação vegetal favorece a sobrevivência durante longos períodos secos?",
+    "options": [
+      "Folhas muito largas e finas durante todo o ano",
+      "Raízes pouco desenvolvidas",
+      "Armazenamento de água em tecidos e redução da perda hídrica",
+      "Ausência de qualquer proteção na superfície foliar",
+      "Necessidade de solo permanentemente alagado"
+    ],
+    "answer": 2,
+    "explain": "Armazenar água e reduzir a transpiração são adaptações comuns em plantas de ambientes secos.",
+    "reasoning": "A disponibilidade hídrica limita a vegetação semiárida. Características que conservam água aumentam a chance de sobrevivência.",
+    "tip": "Relacione adaptações morfológicas e fisiológicas às condições do ambiente.",
+    "whyOptions": [
+      "Incorreta: folhas largas podem aumentar a perda de água.",
+      "Incorreta: raízes profundas podem favorecer a obtenção de água.",
+      "Correta: armazenamento e menor perda hídrica favorecem a sobrevivência.",
+      "Incorreta: estruturas protetoras podem reduzir a transpiração.",
+      "Incorreta: solo alagado não caracteriza o semiárido."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.uft.edu.br/concursos-e-selecoes/ingresso-na-graduacao/exato/exato20262"
+  },
+  {
+    "id": "unit25-bio-01",
+    "exam": "UNITINS",
+    "year": 2025,
+    "subject": "Biologia",
+    "topic": "Ecologia e relações ecológicas",
+    "difficultyRank": 1,
+    "prompt": "Uma ave retira carrapatos do corpo de um mamífero e utiliza esses organismos como alimento. Nessa interação, ambos podem ser beneficiados. Como ela é classificada?",
+    "options": [
+      "Predatismo",
+      "Parasitismo",
+      "Mutualismo",
+      "Competição",
+      "Amensalismo"
+    ],
+    "answer": 2,
+    "explain": "A ave obtém alimento e o mamífero tem redução de parasitas, caracterizando uma interação benéfica para ambos.",
+    "reasoning": "Quando duas espécies se beneficiam de uma interação ecológica, ela pode ser classificada como mutualismo ou protocooperação, conforme a dependência entre elas.",
+    "tip": "Observe o efeito da relação sobre cada espécie: positivo, negativo ou neutro.",
+    "whyOptions": [
+      "Incorreta: a relação descrita não é apenas captura e consumo de uma presa.",
+      "Incorreta: o mamífero não é prejudicado pelo organismo que se alimenta.",
+      "Correta: ambas as espécies obtêm benefício.",
+      "Incorreta: não disputam o mesmo recurso.",
+      "Incorreta: não há prejuízo de uma espécie sem efeito sobre a outra."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.unitins.br/Concursos/download/arquivos/%5B638857777074915175%5Dgabaritovestibulardefinitivo.pdf"
+  },
+  {
+    "id": "unit25-phys-01",
+    "exam": "UNITINS",
+    "year": 2025,
+    "subject": "Física",
+    "topic": "Circuitos elétricos",
+    "difficultyRank": 2,
+    "prompt": "Um resistor de 12 Ω é ligado a uma fonte ideal de 24 V. Qual corrente elétrica atravessa o resistor?",
+    "options": [
+      "0,5 A",
+      "1 A",
+      "2 A",
+      "12 A",
+      "288 A"
+    ],
+    "answer": 2,
+    "explain": "Pela lei de Ohm, I = U/R = 24/12 = 2 A.",
+    "reasoning": "A corrente é a razão entre a tensão aplicada e a resistência elétrica.",
+    "tip": "Lei de Ohm: U = R·I. Isole a grandeza solicitada.",
+    "whyOptions": [
+      "Incorreta: metade da corrente calculada.",
+      "Incorreta: resultado obtido ao dobrar a resistência.",
+      "Correta: 24 dividido por 12 é 2.",
+      "Incorreta: confunde resistência com corrente.",
+      "Incorreta: multiplica tensão e resistência."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.unitins.br/Concursos/download/arquivos/%5B638857777074915175%5Dgabaritovestibulardefinitivo.pdf"
+  },
+  {
+    "id": "unit25-math-01",
+    "exam": "UNITINS",
+    "year": 2025,
+    "subject": "Matemática",
+    "topic": "Probabilidade",
+    "difficultyRank": 3,
+    "prompt": "Uma caixa contém 3 cartões azuis e 2 vermelhos. Retira-se um cartão ao acaso. Qual é a probabilidade de ele ser vermelho?",
+    "options": [
+      "1/5",
+      "2/5",
+      "1/2",
+      "3/5",
+      "4/5"
+    ],
+    "answer": 1,
+    "explain": "Há 2 cartões vermelhos em um total de 5. A probabilidade é 2/5.",
+    "reasoning": "Probabilidade em casos equiprováveis é o número de resultados favoráveis dividido pelo total de resultados possíveis.",
+    "tip": "Conte os casos favoráveis e o total antes de simplificar a fração.",
+    "whyOptions": [
+      "Incorreta: considera apenas um cartão vermelho.",
+      "Correta: dois resultados favoráveis entre cinco possíveis.",
+      "Incorreta: seria 2,5 cartões favoráveis em cinco.",
+      "Incorreta: corresponde à probabilidade de sair azul.",
+      "Incorreta: corresponde a quatro casos em cinco."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.unitins.br/Concursos/download/arquivos/%5B638857777074915175%5Dgabaritovestibulardefinitivo.pdf"
+  },
+  {
+    "id": "unit25-chem-01",
+    "exam": "UNITINS",
+    "year": 2025,
+    "subject": "Química",
+    "topic": "Funções orgânicas",
+    "difficultyRank": 2,
+    "prompt": "O grupo funcional –COOH caracteriza qual função orgânica?",
+    "options": [
+      "Álcool",
+      "Aldeído",
+      "Cetona",
+      "Ácido carboxílico",
+      "Éter"
+    ],
+    "answer": 3,
+    "explain": "O grupo carboxila (–COOH) é característico dos ácidos carboxílicos.",
+    "reasoning": "A carboxila reúne uma carbonila e uma hidroxila ligadas ao mesmo carbono.",
+    "tip": "Reconheça a carboxila como C(=O)OH.",
+    "whyOptions": [
+      "Incorreta: álcool apresenta hidroxila ligada a carbono saturado.",
+      "Incorreta: aldeído possui carbonila terminal ligada a hidrogênio.",
+      "Incorreta: cetona tem carbonila entre carbonos.",
+      "Correta: –COOH é o grupo carboxila.",
+      "Incorreta: éter possui oxigênio entre dois grupos carbônicos."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.unitins.br/Concursos/download/arquivos/%5B638857777074915175%5Dgabaritovestibulardefinitivo.pdf"
+  },
+  {
+    "id": "unit25-hist-01",
+    "exam": "UNITINS",
+    "year": 2025,
+    "subject": "História",
+    "topic": "Era Vargas",
+    "difficultyRank": 4,
+    "prompt": "Uma característica central do Estado Novo (1937–1945), durante o governo de Getúlio Vargas, foi:",
+    "options": [
+      "A ampliação do pluripartidarismo e da autonomia legislativa",
+      "A descentralização política e o fortalecimento dos governos estaduais",
+      "O autoritarismo, a censura e a concentração do poder executivo",
+      "A adoção de eleições presidenciais diretas regulares",
+      "A extinção da intervenção estatal na economia"
+    ],
+    "answer": 2,
+    "explain": "O Estado Novo foi uma ditadura caracterizada por centralização política, censura, repressão e fortalecimento do Executivo.",
+    "reasoning": "O regime fechou o Congresso, restringiu liberdades políticas e utilizou mecanismos de propaganda e controle social.",
+    "tip": "Associe Estado Novo à centralização autoritária de 1937 a 1945.",
+    "whyOptions": [
+      "Incorreta: o regime restringiu a competição partidária.",
+      "Incorreta: houve centralização, não descentralização.",
+      "Correta: sintetiza os traços autoritários do período.",
+      "Incorreta: não houve eleições presidenciais diretas regulares nesse regime.",
+      "Incorreta: o Estado ampliou sua atuação econômica."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.unitins.br/Concursos/download/arquivos/%5B638857777074915175%5Dgabaritovestibulardefinitivo.pdf"
+  },
+  {
+    "id": "unit25-geo-01",
+    "exam": "UNITINS",
+    "year": 2025,
+    "subject": "Geografia",
+    "topic": "Geopolítica e globalização",
+    "difficultyRank": 3,
+    "prompt": "A intensificação dos fluxos internacionais de mercadorias, capitais, informações e pessoas está diretamente associada ao processo de:",
+    "options": [
+      "Isolamento econômico",
+      "Globalização",
+      "Ruralização",
+      "Autarquia local",
+      "Fragmentação dos meios de comunicação"
+    ],
+    "answer": 1,
+    "explain": "A globalização amplia a integração entre territórios por meio de fluxos econômicos, tecnológicos, culturais e informacionais.",
+    "reasoning": "Redes de transporte e comunicação conectam mercados e sociedades em escala mundial, embora os benefícios e efeitos sejam desiguais.",
+    "tip": "Globalização envolve integração em redes e fluxos transnacionais.",
+    "whyOptions": [
+      "Incorreta: descreve o oposto da integração crescente.",
+      "Correta: é a integração ampliada entre territórios.",
+      "Incorreta: não define o fenômeno descrito.",
+      "Incorreta: autarquia significa reduzir dependência externa.",
+      "Incorreta: os meios de comunicação se conectam e ampliam fluxos."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.unitins.br/Concursos/download/arquivos/%5B638857777074915175%5Dgabaritovestibulardefinitivo.pdf"
   }
 ];
