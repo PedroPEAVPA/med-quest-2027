@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#16080c">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#c9253b"><link rel="manifest" href="./manifest.webmanifest">
 <title>MED QUEST 2027</title>
 <style>
 :root{--bg:#12070b;--panel:#210d14;--panel2:#2b1019;--line:#55202d;--text:#e8f2ff;--muted:#8ea6bd;--cyan:#ff465f;--blue:#e51d43;--green:#48d6a0;--gold:#ffc86b;--red:#ff7b86}
@@ -362,6 +362,9 @@ document.getElementById("uSaveProfile").addEventListener("click",()=>{upref={ton
 
 if(window.ULTRON){const st=ULTRON.getState();document.getElementById("uTone").value=st.profile.tone;document.getElementById("uExplain").value=st.profile.explanations;document.getElementById("uInitiative").value=st.profile.initiative;document.getElementById("uFocus").value=st.profile.focus;function drawUStats(){const x=ULTRON.summarize();document.getElementById("uStats").textContent="Sessões: "+x.sessions+" · Tempo registrado: "+x.minutes+" min · Conversas: "+x.history+" · Erros registrados: "+Object.values(x.mistakes).reduce((a,b)=>a+b,0)+". "+Object.entries(x.bySubject).map(([k,v])=>k+": "+v+" min").join(" | ");}drawUStats();document.getElementById("uSaveProfile").addEventListener("click",()=>{ULTRON.setProfile({tone:document.getElementById("uTone").value,explanations:document.getElementById("uExplain").value,initiative:document.getElementById("uInitiative").value,focus:document.getElementById("uFocus").value});document.getElementById("uProfileStatus").textContent="Perfil salvo neste dispositivo. A conexão externa permanece desativada.";});document.getElementById("uLogStudy").addEventListener("click",()=>{try{ULTRON.logStudy(document.getElementById("uSubject").value,document.getElementById("uTopic").value,Number(document.getElementById("uMinutes").value));document.getElementById("uMinutes").value="";drawUStats();}catch(e){alert(e.message)}});document.getElementById("uLogMistake").addEventListener("click",()=>{try{ULTRON.logMistake(document.getElementById("uMistakeTopic").value,document.getElementById("uMistakeNote").value);document.getElementById("uMistakeTopic").value="";document.getElementById("uMistakeNote").value="";drawUStats();}catch(e){alert(e.message)}});document.getElementById("uRefreshStats").addEventListener("click",drawUStats);}
 </script><script src="assets/platform-v2.js" defer></script>
+<script src="assets/accessibility.js" defer></script>
+<script src="assets/sync.js" defer></script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./service-worker.js").catch(()=>{}));}</script>
 <script src="assets/question-engine.js?v=1.0.0"></script>
 <script src="data/official-questions.js"></script>
 <script src="data/expanded-questions-01.js"></script>
