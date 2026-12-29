@@ -1,7 +1,4 @@
-/* Questões autorais de treino inspiradas em temas/habilidades observados em provas oficiais.
-   Não são transcrições dos cadernos. Atribuição de referência: vestibular + ano.
-   Cada item inclui gabarito e comentário de todas as alternativas.
-*/
+/* Banco misto: questões autorais de treino e adaptações. Itens ENEM com ano 'Treino' não são transcrições de provas oficiais. */
 window.MQ_OFFICIAL_QUESTIONS = [
   {
     "id": "en24-bio-01",
@@ -786,508 +783,2741 @@ window.MQ_OFFICIAL_QUESTIONS = [
     "originType": "adapted",
     "sourceUrl": "https://www.unitins.br/Concursos/download/arquivos/%5B638857777074915175%5Dgabaritovestibulardefinitivo.pdf"
   },
-{
-  "id": "ita-style-math-01",
-  "exam": "ITA",
-  "year": "Estilo",
-  "subject": "Matemática",
-  "topic": "Equações e raízes",
-  "difficultyRank": 2,
-  "prompt": "Se x é um número real positivo e x + 1/x = 3, qual é o valor de x² + 1/x²?",
-  "options": [
-    "5",
-    "7",
-    "9",
-    "11",
-    "13"
-  ],
-  "answer": 1,
-  "explain": "Elevando a igualdade ao quadrado: x² + 2 + 1/x² = 9. Logo, x² + 1/x² = 7.",
-  "reasoning": "Use (a+b)² = a² + 2ab + b², com a=x e b=1/x. Como ab=1, subtraímos 2 do resultado 9.",
-  "tip": "Ao elevar uma soma ao quadrado, não esqueça o termo 2ab.",
-  "whyOptions": [
-    "Incorreta: resulta de subtrair quatro em vez de dois.",
-    "Correta: 9 − 2 = 7.",
-    "Incorreta: é o quadrado do lado direito sem ajustar o termo cruzado.",
-    "Incorreta: excede o resultado algébrico.",
-    "Incorreta: não decorre da identidade aplicada."
-  ],
-  "originType": "style"
-},
-{
-  "id": "ita-style-math-02",
-  "exam": "ITA",
-  "year": "Estilo",
-  "subject": "Matemática",
-  "topic": "Trigonometria",
-  "difficultyRank": 3,
-  "prompt": "Sabendo que sen θ = 3/5 e que θ pertence ao primeiro quadrante, qual é cos(2θ)?",
-  "options": [
-    "−7/25",
-    "−1/25",
-    "7/25",
-    "16/25",
-    "24/25"
-  ],
-  "answer": 2,
-  "explain": "cos(2θ)=1−2sen²θ=1−2(9/25)=7/25.",
-  "reasoning": "A identidade do ângulo duplo permite calcular cos(2θ) diretamente, sem determinar θ.",
-  "tip": "Use cos(2θ)=1−2sen²θ quando o seno é conhecido.",
-  "whyOptions": [
-    "Incorreta: sinal negativo não corresponde ao valor calculado.",
-    "Incorreta: resulta de uma aplicação incorreta da identidade.",
-    "Correta: 25/25 − 18/25 = 7/25.",
-    "Incorreta: confunde com cos²θ.",
-    "Incorreta: é um produto associado a senθ cosθ."
-  ],
-  "originType": "style"
-},
-{
-  "id": "ita-style-math-03",
-  "exam": "ITA",
-  "year": "Estilo",
-  "subject": "Matemática",
-  "topic": "Logaritmos",
-  "difficultyRank": 4,
-  "prompt": "Para x>0, a equação log₂(x)+log₂(x−2)=3 possui qual solução?",
-  "options": [
-    "2",
-    "3",
-    "4",
-    "5",
-    "6"
-  ],
-  "answer": 2,
-  "explain": "log₂[x(x−2)]=3, então x²−2x=8. As raízes são 4 e −2; pelo domínio x>2, x=4.",
-  "reasoning": "Antes de aceitar as raízes, verifique o domínio dos dois logaritmos: x>0 e x−2>0.",
-  "tip": "Em equações logarítmicas, verifique o domínio antes e depois de resolver.",
-  "whyOptions": [
-    "Incorreta: zera o argumento x−2 e não pertence ao domínio.",
-    "Incorreta: não satisfaz o produto igual a 8.",
-    "Correta: 4·2=8 e os dois argumentos são positivos.",
-    "Incorreta: o produto 5·3 é 15.",
-    "Incorreta: o produto 6·4 é 24."
-  ],
-  "originType": "style"
-},
-{
-  "id": "ita-style-phys-01",
-  "exam": "ITA",
-  "year": "Estilo",
-  "subject": "Física",
-  "topic": "Movimento uniformemente variado",
-  "difficultyRank": 2,
-  "prompt": "Um móvel parte do repouso com aceleração constante de 2 m/s². Qual distância percorre nos primeiros 4 s?",
-  "options": [
-    "4 m",
-    "8 m",
-    "12 m",
-    "16 m",
-    "32 m"
-  ],
-  "answer": 3,
-  "explain": "Δs=(a·t²)/2=(2·16)/2=16 m.",
-  "reasoning": "Como a velocidade inicial é zero, a equação horária fica Δs=at²/2.",
-  "tip": "Partindo do repouso, use Δs=at²/2 para aceleração constante.",
-  "whyOptions": [
-    "Incorreta: não considera o tempo ao quadrado.",
-    "Incorreta: equivale a usar t em vez de t²/2.",
-    "Incorreta: não resulta da equação horária.",
-    "Correta: 2×16÷2=16 m.",
-    "Incorreta: esquece a divisão por dois."
-  ],
-  "originType": "style"
-},
-{
-  "id": "ita-style-phys-02",
-  "exam": "ITA",
-  "year": "Estilo",
-  "subject": "Física",
-  "topic": "Conservação de energia",
-  "difficultyRank": 3,
-  "prompt": "Um corpo é abandonado do repouso a 5 m de altura. Desprezando perdas e adotando g=10 m/s², qual é sua velocidade imediatamente antes de atingir o nível de referência?",
-  "options": [
-    "5 m/s",
-    "10 m/s",
-    "√50 m/s",
-    "20 m/s",
-    "50 m/s"
-  ],
-  "answer": 1,
-  "explain": "mgh=mv²/2, portanto v=√(2gh)=√100=10 m/s.",
-  "reasoning": "A massa cancela na conservação da energia mecânica. A energia potencial gravitacional transforma-se em cinética.",
-  "tip": "Iguale mgh a mv²/2 e isole a velocidade.",
-  "whyOptions": [
-    "Incorreta: corresponde à metade da velocidade correta.",
-    "Correta: √(2×10×5)=10 m/s.",
-    "Incorreta: √50≈7,1 m/s.",
-    "Incorreta: o valor é o dobro do correto.",
-    "Incorreta: confunde energia com velocidade."
-  ],
-  "originType": "style"
-},
-{
-  "id": "ita-style-phys-03",
-  "exam": "ITA",
-  "year": "Estilo",
-  "subject": "Física",
-  "topic": "Eletrodinâmica",
-  "difficultyRank": 4,
-  "prompt": "Três resistores de 6 Ω, 3 Ω e 2 Ω são ligados em paralelo. Qual é a resistência equivalente?",
-  "options": [
-    "0,5 Ω",
-    "1 Ω",
-    "2 Ω",
-    "3 Ω",
-    "11 Ω"
-  ],
-  "answer": 1,
-  "explain": "1/Req=1/6+1/3+1/2=1. Logo, Req=1 Ω.",
-  "reasoning": "Some os inversos das resistências em paralelo e, ao final, tome o inverso da soma.",
-  "tip": "Em paralelo, some 1/R; não some diretamente os valores.",
-  "whyOptions": [
-    "Incorreta: seria uma resistência equivalente menor que o cálculo permite.",
-    "Correta: a soma dos inversos é 1 Ω⁻¹.",
-    "Incorreta: não corresponde ao inverso da soma.",
-    "Incorreta: aproximação indevida da menor resistência.",
-    "Incorreta: soma direta, válida para série."
-  ],
-  "originType": "style"
-},
-{
-  "id": "ita-style-chem-01",
-  "exam": "ITA",
-  "year": "Estilo",
-  "subject": "Química",
-  "topic": "Equilíbrio químico",
-  "difficultyRank": 3,
-  "prompt": "Para N₂(g)+3H₂(g) ⇌ 2NH₃(g), o aumento da pressão, a temperatura constante, favorece qual sentido?",
-  "options": [
-    "O sentido dos reagentes, pois há mais mols gasosos à direita.",
-    "O sentido dos produtos, pois há menos mols gasosos à direita.",
-    "Nenhum, pois pressão não afeta equilíbrio gasoso.",
-    "A decomposição da amônia, independentemente das condições.",
-    "A reação para completamente."
-  ],
-  "answer": 1,
-  "explain": "Há 4 mols gasosos nos reagentes e 2 nos produtos. O aumento da pressão favorece o lado com menor quantidade de mols gasosos.",
-  "reasoning": "Pelo princípio de Le Chatelier, o sistema responde ao aumento da pressão deslocando o equilíbrio para o lado que reduz a pressão, neste caso o lado com menos partículas gasosas.",
-  "tip": "Conte os coeficientes dos gases em cada lado da equação.",
-  "whyOptions": [
-    "Incorreta: o lado esquerdo tem mais mols gasosos.",
-    "Correta: a formação de NH₃ reduz a quantidade total de mols gasosos.",
-    "Incorreta: pressão pode deslocar equilíbrios gasosos.",
-    "Incorreta: o sentido depende das condições e da perturbação.",
-    "Incorreta: equilíbrio dinâmico não significa interrupção da reação."
-  ],
-  "originType": "style"
-},
-{
-  "id": "ita-style-chem-02",
-  "exam": "ITA",
-  "year": "Estilo",
-  "subject": "Química",
-  "topic": "Termoquímica",
-  "difficultyRank": 4,
-  "prompt": "Uma reação apresenta ΔH=−120 kJ para a equação como escrita. O que se conclui?",
-  "options": [
-    "A reação é endotérmica e absorve 120 kJ.",
-    "A reação é exotérmica e libera 120 kJ.",
-    "A reação não troca energia com o ambiente.",
-    "A energia de ativação é −120 kJ.",
-    "A entropia necessariamente diminui."
-  ],
-  "answer": 1,
-  "explain": "ΔH negativo indica processo exotérmico; para a reação como escrita, há liberação de 120 kJ.",
-  "reasoning": "A variação de entalpia compara a entalpia dos produtos e dos reagentes. Valor negativo significa produtos com menor entalpia.",
-  "tip": "ΔH<0: exotérmica; ΔH>0: endotérmica.",
-  "whyOptions": [
-    "Incorreta: sinal negativo não indica absorção.",
-    "Correta: a reação libera calor nas condições consideradas.",
-    "Incorreta: há troca de energia indicada pela entalpia.",
-    "Incorreta: energia de ativação não é dada por ΔH.",
-    "Incorreta: ΔH sozinho não determina a variação de entropia."
-  ],
-  "originType": "style"
-},
-{
-  "id": "ita-style-bio-01",
-  "exam": "ITA",
-  "year": "Estilo",
-  "subject": "Biologia",
-  "topic": "Genética molecular",
-  "difficultyRank": 3,
-  "prompt": "Durante a tradução, qual molécula transporta aminoácidos até o ribossomo e reconhece códons por meio do anticódon?",
-  "options": [
-    "RNA mensageiro",
-    "RNA transportador",
-    "RNA ribossômico",
-    "DNA polimerase",
-    "RNA primase"
-  ],
-  "answer": 1,
-  "explain": "O RNA transportador (RNAt) carrega aminoácidos e apresenta anticódon complementar ao códon do RNAm.",
-  "reasoning": "A tradução ocorre no ribossomo. O RNAm fornece a sequência de códons e o RNAt entrega os aminoácidos correspondentes.",
-  "tip": "RNAm leva a mensagem; RNAt transporta aminoácidos.",
-  "whyOptions": [
-    "Incorreta: RNAm contém os códons que serão lidos.",
-    "Correta: RNAt associa anticódon e aminoácido.",
-    "Incorreta: RNAr integra estrutural e funcionalmente o ribossomo.",
-    "Incorreta: DNA polimerase atua na replicação do DNA.",
-    "Incorreta: primase participa da síntese de iniciadores na replicação."
-  ],
-  "originType": "style"
-},
-{
-  "id": "ita-style-bio-02",
-  "exam": "ITA",
-  "year": "Estilo",
-  "subject": "Biologia",
-  "topic": "Fisiologia humana",
-  "difficultyRank": 4,
-  "prompt": "Em condições normais, qual alteração tende a aumentar a liberação de ADH pela neuro-hipófise?",
-  "options": [
-    "Redução da osmolaridade plasmática",
-    "Aumento da osmolaridade plasmática",
-    "Aumento do volume sanguíneo",
-    "Redução da concentração de solutos no plasma",
-    "Inibição da sede acompanhada de excesso de água"
-  ],
-  "answer": 1,
-  "explain": "O aumento da osmolaridade plasmática estimula a liberação de ADH, favorecendo a reabsorção de água nos rins.",
-  "reasoning": "O ADH ajuda a conservar água e a restaurar a osmolaridade. A secreção também responde a alterações de volume e pressão sanguínea.",
-  "tip": "ADH aumenta quando o organismo precisa conservar água.",
-  "whyOptions": [
-    "Incorreta: menor osmolaridade tende a reduzir ADH.",
-    "Correta: maior osmolaridade estimula a secreção de ADH.",
-    "Incorreta: aumento do volume tende a reduzir o estímulo para ADH.",
-    "Incorreta: menor concentração de solutos reduz o estímulo osmótico.",
-    "Incorreta: excesso de água tende a reduzir a liberação de ADH."
-  ],
-  "originType": "style"
-},
-{
-  "id": "ita-style-math-04",
-  "exam": "ITA",
-  "year": "Estilo",
-  "subject": "Matemática",
-  "topic": "Análise combinatória",
-  "difficultyRank": 4,
-  "prompt": "Quantos números de três algarismos distintos podem ser formados com os dígitos 1, 2, 3, 4 e 5?",
-  "options": [
-    "15",
-    "30",
-    "45",
-    "60",
-    "125"
-  ],
-  "answer": 3,
-  "explain": "Há 5 escolhas para a centena, 4 para a dezena e 3 para a unidade: 5·4·3=60.",
-  "reasoning": "Como os algarismos devem ser distintos, cada escolha reduz em uma unidade as opções seguintes. O zero não está disponível, então não há restrição adicional para a centena.",
-  "tip": "Em escolhas sucessivas sem repetição, use o princípio multiplicativo.",
-  "whyOptions": [
-    "Incorreta: não considera todas as posições.",
-    "Incorreta: subconta as permutações possíveis.",
-    "Incorreta: não corresponde ao produto 5·4·3.",
-    "Correta: 60 números distintos.",
-    "Incorreta: permite repetição e inclui combinações inválidas."
-  ],
-  "originType": "style"
-},
-{
-  "id": "ita-style-phys-04",
-  "exam": "ITA",
-  "year": "Estilo",
-  "subject": "Física",
-  "topic": "Óptica geométrica",
-  "difficultyRank": 3,
-  "prompt": "Um objeto está a 30 cm de uma lente convergente de distância focal 10 cm. Pela equação de Gauss, a imagem forma-se a que distância da lente?",
-  "options": [
-    "5 cm",
-    "10 cm",
-    "15 cm",
-    "20 cm",
-    "30 cm"
-  ],
-  "answer": 2,
-  "explain": "1/f=1/p+1/p'. Assim, 1/10=1/30+1/p', logo 1/p'=1/15 e p'=15 cm.",
-  "reasoning": "A equação de Gauss relaciona distância focal, distância do objeto e distância da imagem. Como p é maior que f, a imagem é real.",
-  "tip": "Isole 1/p' e só depois inverta o resultado.",
-  "whyOptions": [
-    "Incorreta: não satisfaz a equação de Gauss.",
-    "Incorreta: iguala indevidamente p' a f.",
-    "Correta: p'=15 cm.",
-    "Incorreta: substituição algébrica incorreta.",
-    "Incorreta: repete a distância do objeto."
-  ],
-  "originType": "style"
-},
-{
-  "id": "en24-style-lang-01",
-  "exam": "ENEM",
-  "year": "Treino",
-  "subject": "Linguagens",
-  "topic": "Inferência e finalidade textual",
-  "difficultyRank": 1,
-  "prompt": "Uma campanha pública apresenta dados sobre desperdício de alimentos e termina com a orientação: “Planeje as compras e aproveite integralmente os alimentos”. A estratégia central é:",
-  "options": [
-    "Relatar uma experiência individual sem defender uma ação.",
-    "Informar e persuadir o leitor a mudar hábitos de consumo.",
-    "Criar humor por meio de uma situação fictícia.",
-    "Descrever tecnicamente o funcionamento de um eletrodoméstico.",
-    "Narrar acontecimentos em ordem cronológica."
-  ],
-  "answer": 1,
-  "explain": "A campanha combina informação e apelo persuasivo para incentivar práticas de consumo mais responsáveis.",
-  "reasoning": "A presença de dados sustenta a mensagem, enquanto o imperativo orienta o comportamento do leitor.",
-  "tip": "Observe a relação entre dados apresentados e ação recomendada.",
-  "whyOptions": [
-    "Incorreta: há orientação explícita ao público.",
-    "Correta: informar e estimular mudança de hábito são objetivos complementares.",
-    "Incorreta: não há construção humorística.",
-    "Incorreta: o tema não é um aparelho.",
-    "Incorreta: não há sequência narrativa."
-  ],
-  "originType": "adapted"
-},
-{
-  "id": "en24-style-math-01",
-  "exam": "ENEM",
-  "year": "Treino",
-  "subject": "Matemática",
-  "topic": "Função afim",
-  "difficultyRank": 2,
-  "prompt": "Um serviço cobra taxa fixa de R$ 12,00 mais R$ 3,00 por unidade utilizada. Qual expressão representa o custo C(x) para x unidades?",
-  "options": [
-    "C(x)=12x+3",
-    "C(x)=3x−12",
-    "C(x)=12+3x",
-    "C(x)=15x",
-    "C(x)=12−3x"
-  ],
-  "answer": 2,
-  "explain": "A taxa fixa é 12 e a parcela variável é 3x. Portanto, C(x)=12+3x.",
-  "reasoning": "Uma função afim pode ser escrita como ax+b: a representa o custo por unidade e b a taxa inicial.",
-  "tip": "Separe a parte fixa da parte que depende de x.",
-  "whyOptions": [
-    "Incorreta: troca os papéis dos coeficientes.",
-    "Incorreta: subtrai a taxa fixa.",
-    "Correta: soma a taxa fixa ao custo variável.",
-    "Incorreta: multiplica a taxa fixa por x e ignora a estrutura.",
-    "Incorreta: representa custo decrescente."
-  ],
-  "originType": "adapted"
-},
-{
-  "id": "fu25-style-math-01",
-  "exam": "FUVEST",
-  "year": "Treino",
-  "subject": "Matemática",
-  "topic": "Progressão geométrica",
-  "difficultyRank": 3,
-  "prompt": "Em uma progressão geométrica, o primeiro termo é 3 e a razão é 2. Qual é o sexto termo?",
-  "options": [
-    "24",
-    "48",
-    "64",
-    "96",
-    "192"
-  ],
-  "answer": 3,
-  "explain": "a₆=a₁·q⁵=3·2⁵=96.",
-  "reasoning": "Do primeiro ao sexto termo há cinco multiplicações pela razão.",
-  "tip": "O expoente é n−1, não n.",
-  "whyOptions": [
-    "Incorreta: corresponde ao quarto termo.",
-    "Incorreta: corresponde ao quinto termo.",
-    "Incorreta: não inclui o primeiro termo 3.",
-    "Correta: 3×32=96.",
-    "Incorreta: corresponde ao termo seguinte."
-  ],
-  "originType": "adapted"
-},
-{
-  "id": "fu25-style-chem-01",
-  "exam": "FUVEST",
-  "year": "Treino",
-  "subject": "Química",
-  "topic": "Soluções e concentração",
-  "difficultyRank": 2,
-  "prompt": "Dissolvem-se 20 g de NaCl para preparar 500 mL de solução. Qual é a concentração comum em g/L?",
-  "options": [
-    "10 g/L",
-    "20 g/L",
-    "40 g/L",
-    "50 g/L",
-    "100 g/L"
-  ],
-  "answer": 2,
-  "explain": "C=m/V=20 g/0,5 L=40 g/L.",
-  "reasoning": "Converta o volume para litros e divida a massa do soluto pelo volume da solução.",
-  "tip": "Concentração comum é massa em gramas dividida pelo volume em litros.",
-  "whyOptions": [
-    "Incorreta: divide por 2 L.",
-    "Incorreta: não converte corretamente o volume.",
-    "Correta: 20/0,5=40 g/L.",
-    "Incorreta: corresponde a outra massa ou volume.",
-    "Incorreta: duplica o resultado."
-  ],
-  "originType": "adapted"
-},
-{
-  "id": "unit25-style-bio-01",
-  "exam": "UNITINS",
-  "year": "Treino",
-  "subject": "Biologia",
-  "topic": "Fisiologia vegetal",
-  "difficultyRank": 2,
-  "prompt": "A abertura dos estômatos permite principalmente:",
-  "options": [
-    "A entrada de CO₂ e a saída de vapor de água.",
-    "A absorção direta de sais minerais pelas folhas.",
-    "A produção de glicose sem energia luminosa.",
-    "A condução de seiva elaborada pelas raízes.",
-    "A fixação de nitrogênio atmosférico em todas as plantas."
-  ],
-  "answer": 0,
-  "explain": "Os estômatos regulam as trocas gasosas e a transpiração. A abertura facilita a entrada de CO₂ para a fotossíntese.",
-  "reasoning": "As células-guarda controlam a abertura do poro estomático, equilibrando captação de CO₂ e perda de água.",
-  "tip": "Estômatos: trocas gasosas e controle da transpiração.",
-  "whyOptions": [
-    "Correta: CO₂ entra e vapor d'água pode sair.",
-    "Incorreta: sais são absorvidos principalmente pelas raízes.",
-    "Incorreta: fotossíntese depende de energia luminosa.",
-    "Incorreta: seiva elaborada é distribuída pelo floema.",
-    "Incorreta: fixação de nitrogênio não ocorre em todas as plantas."
-  ],
-  "originType": "adapted"
-},
-{
-  "id": "ex26-style-math-01",
-  "exam": "EXATO",
-  "year": "Treino",
-  "subject": "Matemática",
-  "topic": "Sistema linear",
-  "difficultyRank": 3,
-  "prompt": "Em uma lanchonete, 2 sucos e 1 sanduíche custam R$ 19, enquanto 1 suco e 1 sanduíche custam R$ 12. Qual é o preço de um suco?",
-  "options": [
-    "R$ 5",
-    "R$ 6",
-    "R$ 7",
-    "R$ 8",
-    "R$ 9"
-  ],
-  "answer": 2,
-  "explain": "Subtraindo as equações (2s+a=19)−(s+a=12), obtém-se s=7.",
-  "reasoning": "A subtração elimina o preço do sanduíche e deixa diretamente o preço do suco.",
-  "tip": "Em sistemas, procure somar ou subtrair equações para eliminar uma incógnita.",
-  "whyOptions": [
-    "Incorreta: não satisfaz as duas compras.",
-    "Incorreta: produziria total de 18 na primeira compra.",
-    "Correta: 2×7+5=19 e 7+5=12.",
-    "Incorreta: não satisfaz a diferença entre os totais.",
-    "Incorreta: excede a diferença de R$ 7."
-  ],
-  "originType": "adapted"
-}
+  {
+    "id": "ita-style-math-01",
+    "exam": "ITA",
+    "year": "Estilo",
+    "subject": "Matemática",
+    "topic": "Equações e raízes",
+    "difficultyRank": 2,
+    "prompt": "Se x é um número real positivo e x + 1/x = 3, qual é o valor de x² + 1/x²?",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "11",
+      "13"
+    ],
+    "answer": 1,
+    "explain": "Elevando a igualdade ao quadrado: x² + 2 + 1/x² = 9. Logo, x² + 1/x² = 7.",
+    "reasoning": "Use (a+b)² = a² + 2ab + b², com a=x e b=1/x. Como ab=1, subtraímos 2 do resultado 9.",
+    "tip": "Ao elevar uma soma ao quadrado, não esqueça o termo 2ab.",
+    "whyOptions": [
+      "Incorreta: resulta de subtrair quatro em vez de dois.",
+      "Correta: 9 − 2 = 7.",
+      "Incorreta: é o quadrado do lado direito sem ajustar o termo cruzado.",
+      "Incorreta: excede o resultado algébrico.",
+      "Incorreta: não decorre da identidade aplicada."
+    ],
+    "originType": "style"
+  },
+  {
+    "id": "ita-style-math-02",
+    "exam": "ITA",
+    "year": "Estilo",
+    "subject": "Matemática",
+    "topic": "Trigonometria",
+    "difficultyRank": 3,
+    "prompt": "Sabendo que sen θ = 3/5 e que θ pertence ao primeiro quadrante, qual é cos(2θ)?",
+    "options": [
+      "−7/25",
+      "−1/25",
+      "7/25",
+      "16/25",
+      "24/25"
+    ],
+    "answer": 2,
+    "explain": "cos(2θ)=1−2sen²θ=1−2(9/25)=7/25.",
+    "reasoning": "A identidade do ângulo duplo permite calcular cos(2θ) diretamente, sem determinar θ.",
+    "tip": "Use cos(2θ)=1−2sen²θ quando o seno é conhecido.",
+    "whyOptions": [
+      "Incorreta: sinal negativo não corresponde ao valor calculado.",
+      "Incorreta: resulta de uma aplicação incorreta da identidade.",
+      "Correta: 25/25 − 18/25 = 7/25.",
+      "Incorreta: confunde com cos²θ.",
+      "Incorreta: é um produto associado a senθ cosθ."
+    ],
+    "originType": "style"
+  },
+  {
+    "id": "ita-style-math-03",
+    "exam": "ITA",
+    "year": "Estilo",
+    "subject": "Matemática",
+    "topic": "Logaritmos",
+    "difficultyRank": 4,
+    "prompt": "Para x>0, a equação log₂(x)+log₂(x−2)=3 possui qual solução?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 2,
+    "explain": "log₂[x(x−2)]=3, então x²−2x=8. As raízes são 4 e −2; pelo domínio x>2, x=4.",
+    "reasoning": "Antes de aceitar as raízes, verifique o domínio dos dois logaritmos: x>0 e x−2>0.",
+    "tip": "Em equações logarítmicas, verifique o domínio antes e depois de resolver.",
+    "whyOptions": [
+      "Incorreta: zera o argumento x−2 e não pertence ao domínio.",
+      "Incorreta: não satisfaz o produto igual a 8.",
+      "Correta: 4·2=8 e os dois argumentos são positivos.",
+      "Incorreta: o produto 5·3 é 15.",
+      "Incorreta: o produto 6·4 é 24."
+    ],
+    "originType": "style"
+  },
+  {
+    "id": "ita-style-phys-01",
+    "exam": "ITA",
+    "year": "Estilo",
+    "subject": "Física",
+    "topic": "Movimento uniformemente variado",
+    "difficultyRank": 2,
+    "prompt": "Um móvel parte do repouso com aceleração constante de 2 m/s². Qual distância percorre nos primeiros 4 s?",
+    "options": [
+      "4 m",
+      "8 m",
+      "12 m",
+      "16 m",
+      "32 m"
+    ],
+    "answer": 3,
+    "explain": "Δs=(a·t²)/2=(2·16)/2=16 m.",
+    "reasoning": "Como a velocidade inicial é zero, a equação horária fica Δs=at²/2.",
+    "tip": "Partindo do repouso, use Δs=at²/2 para aceleração constante.",
+    "whyOptions": [
+      "Incorreta: não considera o tempo ao quadrado.",
+      "Incorreta: equivale a usar t em vez de t²/2.",
+      "Incorreta: não resulta da equação horária.",
+      "Correta: 2×16÷2=16 m.",
+      "Incorreta: esquece a divisão por dois."
+    ],
+    "originType": "style"
+  },
+  {
+    "id": "ita-style-phys-02",
+    "exam": "ITA",
+    "year": "Estilo",
+    "subject": "Física",
+    "topic": "Conservação de energia",
+    "difficultyRank": 3,
+    "prompt": "Um corpo é abandonado do repouso a 5 m de altura. Desprezando perdas e adotando g=10 m/s², qual é sua velocidade imediatamente antes de atingir o nível de referência?",
+    "options": [
+      "5 m/s",
+      "10 m/s",
+      "√50 m/s",
+      "20 m/s",
+      "50 m/s"
+    ],
+    "answer": 1,
+    "explain": "mgh=mv²/2, portanto v=√(2gh)=√100=10 m/s.",
+    "reasoning": "A massa cancela na conservação da energia mecânica. A energia potencial gravitacional transforma-se em cinética.",
+    "tip": "Iguale mgh a mv²/2 e isole a velocidade.",
+    "whyOptions": [
+      "Incorreta: corresponde à metade da velocidade correta.",
+      "Correta: √(2×10×5)=10 m/s.",
+      "Incorreta: √50≈7,1 m/s.",
+      "Incorreta: o valor é o dobro do correto.",
+      "Incorreta: confunde energia com velocidade."
+    ],
+    "originType": "style"
+  },
+  {
+    "id": "ita-style-phys-03",
+    "exam": "ITA",
+    "year": "Estilo",
+    "subject": "Física",
+    "topic": "Eletrodinâmica",
+    "difficultyRank": 4,
+    "prompt": "Três resistores de 6 Ω, 3 Ω e 2 Ω são ligados em paralelo. Qual é a resistência equivalente?",
+    "options": [
+      "0,5 Ω",
+      "1 Ω",
+      "2 Ω",
+      "3 Ω",
+      "11 Ω"
+    ],
+    "answer": 1,
+    "explain": "1/Req=1/6+1/3+1/2=1. Logo, Req=1 Ω.",
+    "reasoning": "Some os inversos das resistências em paralelo e, ao final, tome o inverso da soma.",
+    "tip": "Em paralelo, some 1/R; não some diretamente os valores.",
+    "whyOptions": [
+      "Incorreta: seria uma resistência equivalente menor que o cálculo permite.",
+      "Correta: a soma dos inversos é 1 Ω⁻¹.",
+      "Incorreta: não corresponde ao inverso da soma.",
+      "Incorreta: aproximação indevida da menor resistência.",
+      "Incorreta: soma direta, válida para série."
+    ],
+    "originType": "style"
+  },
+  {
+    "id": "ita-style-chem-01",
+    "exam": "ITA",
+    "year": "Estilo",
+    "subject": "Química",
+    "topic": "Equilíbrio químico",
+    "difficultyRank": 3,
+    "prompt": "Para N₂(g)+3H₂(g) ⇌ 2NH₃(g), o aumento da pressão, a temperatura constante, favorece qual sentido?",
+    "options": [
+      "O sentido dos reagentes, pois há mais mols gasosos à direita.",
+      "O sentido dos produtos, pois há menos mols gasosos à direita.",
+      "Nenhum, pois pressão não afeta equilíbrio gasoso.",
+      "A decomposição da amônia, independentemente das condições.",
+      "A reação para completamente."
+    ],
+    "answer": 1,
+    "explain": "Há 4 mols gasosos nos reagentes e 2 nos produtos. O aumento da pressão favorece o lado com menor quantidade de mols gasosos.",
+    "reasoning": "Pelo princípio de Le Chatelier, o sistema responde ao aumento da pressão deslocando o equilíbrio para o lado que reduz a pressão, neste caso o lado com menos partículas gasosas.",
+    "tip": "Conte os coeficientes dos gases em cada lado da equação.",
+    "whyOptions": [
+      "Incorreta: o lado esquerdo tem mais mols gasosos.",
+      "Correta: a formação de NH₃ reduz a quantidade total de mols gasosos.",
+      "Incorreta: pressão pode deslocar equilíbrios gasosos.",
+      "Incorreta: o sentido depende das condições e da perturbação.",
+      "Incorreta: equilíbrio dinâmico não significa interrupção da reação."
+    ],
+    "originType": "style"
+  },
+  {
+    "id": "ita-style-chem-02",
+    "exam": "ITA",
+    "year": "Estilo",
+    "subject": "Química",
+    "topic": "Termoquímica",
+    "difficultyRank": 4,
+    "prompt": "Uma reação apresenta ΔH=−120 kJ para a equação como escrita. O que se conclui?",
+    "options": [
+      "A reação é endotérmica e absorve 120 kJ.",
+      "A reação é exotérmica e libera 120 kJ.",
+      "A reação não troca energia com o ambiente.",
+      "A energia de ativação é −120 kJ.",
+      "A entropia necessariamente diminui."
+    ],
+    "answer": 1,
+    "explain": "ΔH negativo indica processo exotérmico; para a reação como escrita, há liberação de 120 kJ.",
+    "reasoning": "A variação de entalpia compara a entalpia dos produtos e dos reagentes. Valor negativo significa produtos com menor entalpia.",
+    "tip": "ΔH<0: exotérmica; ΔH>0: endotérmica.",
+    "whyOptions": [
+      "Incorreta: sinal negativo não indica absorção.",
+      "Correta: a reação libera calor nas condições consideradas.",
+      "Incorreta: há troca de energia indicada pela entalpia.",
+      "Incorreta: energia de ativação não é dada por ΔH.",
+      "Incorreta: ΔH sozinho não determina a variação de entropia."
+    ],
+    "originType": "style"
+  },
+  {
+    "id": "ita-style-bio-01",
+    "exam": "ITA",
+    "year": "Estilo",
+    "subject": "Biologia",
+    "topic": "Genética molecular",
+    "difficultyRank": 3,
+    "prompt": "Durante a tradução, qual molécula transporta aminoácidos até o ribossomo e reconhece códons por meio do anticódon?",
+    "options": [
+      "RNA mensageiro",
+      "RNA transportador",
+      "RNA ribossômico",
+      "DNA polimerase",
+      "RNA primase"
+    ],
+    "answer": 1,
+    "explain": "O RNA transportador (RNAt) carrega aminoácidos e apresenta anticódon complementar ao códon do RNAm.",
+    "reasoning": "A tradução ocorre no ribossomo. O RNAm fornece a sequência de códons e o RNAt entrega os aminoácidos correspondentes.",
+    "tip": "RNAm leva a mensagem; RNAt transporta aminoácidos.",
+    "whyOptions": [
+      "Incorreta: RNAm contém os códons que serão lidos.",
+      "Correta: RNAt associa anticódon e aminoácido.",
+      "Incorreta: RNAr integra estrutural e funcionalmente o ribossomo.",
+      "Incorreta: DNA polimerase atua na replicação do DNA.",
+      "Incorreta: primase participa da síntese de iniciadores na replicação."
+    ],
+    "originType": "style"
+  },
+  {
+    "id": "ita-style-bio-02",
+    "exam": "ITA",
+    "year": "Estilo",
+    "subject": "Biologia",
+    "topic": "Fisiologia humana",
+    "difficultyRank": 4,
+    "prompt": "Em condições normais, qual alteração tende a aumentar a liberação de ADH pela neuro-hipófise?",
+    "options": [
+      "Redução da osmolaridade plasmática",
+      "Aumento da osmolaridade plasmática",
+      "Aumento do volume sanguíneo",
+      "Redução da concentração de solutos no plasma",
+      "Inibição da sede acompanhada de excesso de água"
+    ],
+    "answer": 1,
+    "explain": "O aumento da osmolaridade plasmática estimula a liberação de ADH, favorecendo a reabsorção de água nos rins.",
+    "reasoning": "O ADH ajuda a conservar água e a restaurar a osmolaridade. A secreção também responde a alterações de volume e pressão sanguínea.",
+    "tip": "ADH aumenta quando o organismo precisa conservar água.",
+    "whyOptions": [
+      "Incorreta: menor osmolaridade tende a reduzir ADH.",
+      "Correta: maior osmolaridade estimula a secreção de ADH.",
+      "Incorreta: aumento do volume tende a reduzir o estímulo para ADH.",
+      "Incorreta: menor concentração de solutos reduz o estímulo osmótico.",
+      "Incorreta: excesso de água tende a reduzir a liberação de ADH."
+    ],
+    "originType": "style"
+  },
+  {
+    "id": "ita-style-math-04",
+    "exam": "ITA",
+    "year": "Estilo",
+    "subject": "Matemática",
+    "topic": "Análise combinatória",
+    "difficultyRank": 4,
+    "prompt": "Quantos números de três algarismos distintos podem ser formados com os dígitos 1, 2, 3, 4 e 5?",
+    "options": [
+      "15",
+      "30",
+      "45",
+      "60",
+      "125"
+    ],
+    "answer": 3,
+    "explain": "Há 5 escolhas para a centena, 4 para a dezena e 3 para a unidade: 5·4·3=60.",
+    "reasoning": "Como os algarismos devem ser distintos, cada escolha reduz em uma unidade as opções seguintes. O zero não está disponível, então não há restrição adicional para a centena.",
+    "tip": "Em escolhas sucessivas sem repetição, use o princípio multiplicativo.",
+    "whyOptions": [
+      "Incorreta: não considera todas as posições.",
+      "Incorreta: subconta as permutações possíveis.",
+      "Incorreta: não corresponde ao produto 5·4·3.",
+      "Correta: 60 números distintos.",
+      "Incorreta: permite repetição e inclui combinações inválidas."
+    ],
+    "originType": "style"
+  },
+  {
+    "id": "ita-style-phys-04",
+    "exam": "ITA",
+    "year": "Estilo",
+    "subject": "Física",
+    "topic": "Óptica geométrica",
+    "difficultyRank": 3,
+    "prompt": "Um objeto está a 30 cm de uma lente convergente de distância focal 10 cm. Pela equação de Gauss, a imagem forma-se a que distância da lente?",
+    "options": [
+      "5 cm",
+      "10 cm",
+      "15 cm",
+      "20 cm",
+      "30 cm"
+    ],
+    "answer": 2,
+    "explain": "1/f=1/p+1/p'. Assim, 1/10=1/30+1/p', logo 1/p'=1/15 e p'=15 cm.",
+    "reasoning": "A equação de Gauss relaciona distância focal, distância do objeto e distância da imagem. Como p é maior que f, a imagem é real.",
+    "tip": "Isole 1/p' e só depois inverta o resultado.",
+    "whyOptions": [
+      "Incorreta: não satisfaz a equação de Gauss.",
+      "Incorreta: iguala indevidamente p' a f.",
+      "Correta: p'=15 cm.",
+      "Incorreta: substituição algébrica incorreta.",
+      "Incorreta: repete a distância do objeto."
+    ],
+    "originType": "style"
+  },
+  {
+    "id": "en24-style-lang-01",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Inferência e finalidade textual",
+    "difficultyRank": 1,
+    "prompt": "Uma campanha pública apresenta dados sobre desperdício de alimentos e termina com a orientação: “Planeje as compras e aproveite integralmente os alimentos”. A estratégia central é:",
+    "options": [
+      "Relatar uma experiência individual sem defender uma ação.",
+      "Informar e persuadir o leitor a mudar hábitos de consumo.",
+      "Criar humor por meio de uma situação fictícia.",
+      "Descrever tecnicamente o funcionamento de um eletrodoméstico.",
+      "Narrar acontecimentos em ordem cronológica."
+    ],
+    "answer": 1,
+    "explain": "A campanha combina informação e apelo persuasivo para incentivar práticas de consumo mais responsáveis.",
+    "reasoning": "A presença de dados sustenta a mensagem, enquanto o imperativo orienta o comportamento do leitor.",
+    "tip": "Observe a relação entre dados apresentados e ação recomendada.",
+    "whyOptions": [
+      "Incorreta: há orientação explícita ao público.",
+      "Correta: informar e estimular mudança de hábito são objetivos complementares.",
+      "Incorreta: não há construção humorística.",
+      "Incorreta: o tema não é um aparelho.",
+      "Incorreta: não há sequência narrativa."
+    ],
+    "originType": "adapted"
+  },
+  {
+    "id": "en24-style-math-01",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Função afim",
+    "difficultyRank": 2,
+    "prompt": "Um serviço cobra taxa fixa de R$ 12,00 mais R$ 3,00 por unidade utilizada. Qual expressão representa o custo C(x) para x unidades?",
+    "options": [
+      "C(x)=12x+3",
+      "C(x)=3x−12",
+      "C(x)=12+3x",
+      "C(x)=15x",
+      "C(x)=12−3x"
+    ],
+    "answer": 2,
+    "explain": "A taxa fixa é 12 e a parcela variável é 3x. Portanto, C(x)=12+3x.",
+    "reasoning": "Uma função afim pode ser escrita como ax+b: a representa o custo por unidade e b a taxa inicial.",
+    "tip": "Separe a parte fixa da parte que depende de x.",
+    "whyOptions": [
+      "Incorreta: troca os papéis dos coeficientes.",
+      "Incorreta: subtrai a taxa fixa.",
+      "Correta: soma a taxa fixa ao custo variável.",
+      "Incorreta: multiplica a taxa fixa por x e ignora a estrutura.",
+      "Incorreta: representa custo decrescente."
+    ],
+    "originType": "adapted"
+  },
+  {
+    "id": "fu25-style-math-01",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Progressão geométrica",
+    "difficultyRank": 3,
+    "prompt": "Em uma progressão geométrica, o primeiro termo é 3 e a razão é 2. Qual é o sexto termo?",
+    "options": [
+      "24",
+      "48",
+      "64",
+      "96",
+      "192"
+    ],
+    "answer": 3,
+    "explain": "a₆=a₁·q⁵=3·2⁵=96.",
+    "reasoning": "Do primeiro ao sexto termo há cinco multiplicações pela razão.",
+    "tip": "O expoente é n−1, não n.",
+    "whyOptions": [
+      "Incorreta: corresponde ao quarto termo.",
+      "Incorreta: corresponde ao quinto termo.",
+      "Incorreta: não inclui o primeiro termo 3.",
+      "Correta: 3×32=96.",
+      "Incorreta: corresponde ao termo seguinte."
+    ],
+    "originType": "adapted"
+  },
+  {
+    "id": "fu25-style-chem-01",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Soluções e concentração",
+    "difficultyRank": 2,
+    "prompt": "Dissolvem-se 20 g de NaCl para preparar 500 mL de solução. Qual é a concentração comum em g/L?",
+    "options": [
+      "10 g/L",
+      "20 g/L",
+      "40 g/L",
+      "50 g/L",
+      "100 g/L"
+    ],
+    "answer": 2,
+    "explain": "C=m/V=20 g/0,5 L=40 g/L.",
+    "reasoning": "Converta o volume para litros e divida a massa do soluto pelo volume da solução.",
+    "tip": "Concentração comum é massa em gramas dividida pelo volume em litros.",
+    "whyOptions": [
+      "Incorreta: divide por 2 L.",
+      "Incorreta: não converte corretamente o volume.",
+      "Correta: 20/0,5=40 g/L.",
+      "Incorreta: corresponde a outra massa ou volume.",
+      "Incorreta: duplica o resultado."
+    ],
+    "originType": "adapted"
+  },
+  {
+    "id": "unit25-style-bio-01",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Fisiologia vegetal",
+    "difficultyRank": 2,
+    "prompt": "A abertura dos estômatos permite principalmente:",
+    "options": [
+      "A entrada de CO₂ e a saída de vapor de água.",
+      "A absorção direta de sais minerais pelas folhas.",
+      "A produção de glicose sem energia luminosa.",
+      "A condução de seiva elaborada pelas raízes.",
+      "A fixação de nitrogênio atmosférico em todas as plantas."
+    ],
+    "answer": 0,
+    "explain": "Os estômatos regulam as trocas gasosas e a transpiração. A abertura facilita a entrada de CO₂ para a fotossíntese.",
+    "reasoning": "As células-guarda controlam a abertura do poro estomático, equilibrando captação de CO₂ e perda de água.",
+    "tip": "Estômatos: trocas gasosas e controle da transpiração.",
+    "whyOptions": [
+      "Correta: CO₂ entra e vapor d'água pode sair.",
+      "Incorreta: sais são absorvidos principalmente pelas raízes.",
+      "Incorreta: fotossíntese depende de energia luminosa.",
+      "Incorreta: seiva elaborada é distribuída pelo floema.",
+      "Incorreta: fixação de nitrogênio não ocorre em todas as plantas."
+    ],
+    "originType": "adapted"
+  },
+  {
+    "id": "ex26-style-math-01",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Sistema linear",
+    "difficultyRank": 3,
+    "prompt": "Em uma lanchonete, 2 sucos e 1 sanduíche custam R$ 19, enquanto 1 suco e 1 sanduíche custam R$ 12. Qual é o preço de um suco?",
+    "options": [
+      "R$ 5",
+      "R$ 6",
+      "R$ 7",
+      "R$ 8",
+      "R$ 9"
+    ],
+    "answer": 2,
+    "explain": "Subtraindo as equações (2s+a=19)−(s+a=12), obtém-se s=7.",
+    "reasoning": "A subtração elimina o preço do sanduíche e deixa diretamente o preço do suco.",
+    "tip": "Em sistemas, procure somar ou subtrair equações para eliminar uma incógnita.",
+    "whyOptions": [
+      "Incorreta: não satisfaz as duas compras.",
+      "Incorreta: produziria total de 18 na primeira compra.",
+      "Correta: 2×7+5=19 e 7+5=12.",
+      "Incorreta: não satisfaz a diferença entre os totais.",
+      "Incorreta: excede a diferença de R$ 7."
+    ],
+    "originType": "adapted"
+  },
+  {
+    "id": "enem-batch-001",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Escala",
+    "difficultyRank": 1,
+    "prompt": "Em uma escala 1:25 000, 2 cm no mapa representam quantos metros reais?",
+    "options": [
+      "50",
+      "125",
+      "250",
+      "500",
+      "5 000"
+    ],
+    "answer": 3,
+    "explain": "2×25 000=50 000 cm=500 m.",
+    "reasoning": "A escala multiplica a distância do mapa pelo fator 25 000.",
+    "tip": "Converta centímetros para metros.",
+    "whyOptions": [
+      "Incorreta: A escala multiplica a distância do mapa pelo fator 25 000. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A escala multiplica a distância do mapa pelo fator 25 000. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A escala multiplica a distância do mapa pelo fator 25 000. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: 2×25 000=50 000 cm=500 m.",
+      "Incorreta: A escala multiplica a distância do mapa pelo fator 25 000. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-002",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Porcentagem",
+    "difficultyRank": 1,
+    "prompt": "Um produto de R$ 150 recebe desconto de 20%. Qual é o preço final?",
+    "options": [
+      "R$ 30",
+      "R$ 100",
+      "R$ 110",
+      "R$ 120",
+      "R$ 130"
+    ],
+    "answer": 3,
+    "explain": "20% de 150 é 30; 150−30=120.",
+    "reasoning": "O desconto é subtraído do preço original.",
+    "tip": "Calcule a porcentagem e depois subtraia.",
+    "whyOptions": [
+      "Incorreta: O desconto é subtraído do preço original. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O desconto é subtraído do preço original. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O desconto é subtraído do preço original. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: 20% de 150 é 30; 150−30=120.",
+      "Incorreta: O desconto é subtraído do preço original. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-003",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Média",
+    "difficultyRank": 1,
+    "prompt": "As temperaturas foram 20, 22, 24 e 26 °C. Qual a média?",
+    "options": [
+      "21",
+      "22",
+      "23",
+      "24",
+      "25"
+    ],
+    "answer": 2,
+    "explain": "(20+22+24+26)/4=23 °C.",
+    "reasoning": "A média é a soma dividida pela quantidade de valores.",
+    "tip": "Some todos os dados e divida por quatro.",
+    "whyOptions": [
+      "Incorreta: A média é a soma dividida pela quantidade de valores. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A média é a soma dividida pela quantidade de valores. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: (20+22+24+26)/4=23 °C.",
+      "Incorreta: A média é a soma dividida pela quantidade de valores. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A média é a soma dividida pela quantidade de valores. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-004",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Razão",
+    "difficultyRank": 1,
+    "prompt": "Uma bebida usa 1 parte de xarope para 4 partes de água. Em 10 L da mistura, quanto é xarope?",
+    "options": [
+      "1 L",
+      "2 L",
+      "2,5 L",
+      "4 L",
+      "8 L"
+    ],
+    "answer": 1,
+    "explain": "A mistura tem 5 partes; 1/5 de 10 L=2 L.",
+    "reasoning": "O xarope corresponde a um quinto do volume total.",
+    "tip": "Some as partes da razão e calcule a fração.",
+    "whyOptions": [
+      "Incorreta: O xarope corresponde a um quinto do volume total. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: A mistura tem 5 partes; 1/5 de 10 L=2 L.",
+      "Incorreta: O xarope corresponde a um quinto do volume total. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O xarope corresponde a um quinto do volume total. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O xarope corresponde a um quinto do volume total. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-005",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Função afim",
+    "difficultyRank": 2,
+    "prompt": "Um estacionamento cobra R$ 8 fixos e R$ 4 por hora. Quanto custa ficar 5 horas?",
+    "options": [
+      "R$ 12",
+      "R$ 20",
+      "R$ 24",
+      "R$ 28",
+      "R$ 32"
+    ],
+    "answer": 3,
+    "explain": "8+4×5=R$ 28.",
+    "reasoning": "A cobrança combina taxa fixa e valor proporcional ao tempo.",
+    "tip": "Multiplique o valor por hora e some a taxa fixa.",
+    "whyOptions": [
+      "Incorreta: A cobrança combina taxa fixa e valor proporcional ao tempo. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A cobrança combina taxa fixa e valor proporcional ao tempo. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A cobrança combina taxa fixa e valor proporcional ao tempo. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: 8+4×5=R$ 28.",
+      "Incorreta: A cobrança combina taxa fixa e valor proporcional ao tempo. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-006",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Conversão",
+    "difficultyRank": 1,
+    "prompt": "2,4 quilômetros equivalem a quantos metros?",
+    "options": [
+      "24",
+      "240",
+      "1 400",
+      "2 400",
+      "24 000"
+    ],
+    "answer": 3,
+    "explain": "2,4×1 000=2 400 m.",
+    "reasoning": "Um quilômetro corresponde a mil metros.",
+    "tip": "Multiplique quilômetros por mil.",
+    "whyOptions": [
+      "Incorreta: Um quilômetro corresponde a mil metros. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Um quilômetro corresponde a mil metros. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Um quilômetro corresponde a mil metros. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: 2,4×1 000=2 400 m.",
+      "Incorreta: Um quilômetro corresponde a mil metros. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-007",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Perímetro",
+    "difficultyRank": 1,
+    "prompt": "Um retângulo mede 7 m por 5 m. Qual é o perímetro?",
+    "options": [
+      "12",
+      "24",
+      "35",
+      "49",
+      "70"
+    ],
+    "answer": 1,
+    "explain": "P=2(7+5)=24 m.",
+    "reasoning": "Perímetro é a soma dos lados.",
+    "tip": "Some comprimento e largura e multiplique por dois.",
+    "whyOptions": [
+      "Incorreta: Perímetro é a soma dos lados. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: P=2(7+5)=24 m.",
+      "Incorreta: Perímetro é a soma dos lados. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Perímetro é a soma dos lados. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Perímetro é a soma dos lados. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-008",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Área",
+    "difficultyRank": 2,
+    "prompt": "Um triângulo tem base 12 cm e altura 5 cm. Qual é a área?",
+    "options": [
+      "17",
+      "30",
+      "34",
+      "60",
+      "120"
+    ],
+    "answer": 1,
+    "explain": "A=12×5/2=30 cm².",
+    "reasoning": "A área triangular é metade do produto da base pela altura.",
+    "tip": "Não esqueça a divisão por dois.",
+    "whyOptions": [
+      "Incorreta: A área triangular é metade do produto da base pela altura. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: A=12×5/2=30 cm².",
+      "Incorreta: A área triangular é metade do produto da base pela altura. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A área triangular é metade do produto da base pela altura. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A área triangular é metade do produto da base pela altura. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-009",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Probabilidade",
+    "difficultyRank": 1,
+    "prompt": "Uma moeda honesta é lançada uma vez. Qual a probabilidade de sair cara?",
+    "options": [
+      "0",
+      "1/4",
+      "1/2",
+      "3/4",
+      "1"
+    ],
+    "answer": 2,
+    "explain": "Há um resultado favorável entre dois igualmente possíveis: 1/2.",
+    "reasoning": "Os dois lados da moeda têm a mesma chance.",
+    "tip": "Probabilidade é favoráveis dividido pelo total.",
+    "whyOptions": [
+      "Incorreta: Os dois lados da moeda têm a mesma chance. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Os dois lados da moeda têm a mesma chance. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: Há um resultado favorável entre dois igualmente possíveis: 1/2.",
+      "Incorreta: Os dois lados da moeda têm a mesma chance. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Os dois lados da moeda têm a mesma chance. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-010",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Mediana",
+    "difficultyRank": 2,
+    "prompt": "Na lista ordenada 3, 5, 8, 10, 14, qual é a mediana?",
+    "options": [
+      "3",
+      "5",
+      "8",
+      "10",
+      "14"
+    ],
+    "answer": 2,
+    "explain": "O valor central da lista é 8.",
+    "reasoning": "Com cinco valores ordenados, o terceiro é o central.",
+    "tip": "Mediana é o elemento do meio.",
+    "whyOptions": [
+      "Incorreta: Com cinco valores ordenados, o terceiro é o central. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Com cinco valores ordenados, o terceiro é o central. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: O valor central da lista é 8.",
+      "Incorreta: Com cinco valores ordenados, o terceiro é o central. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Com cinco valores ordenados, o terceiro é o central. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-011",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Juros simples",
+    "difficultyRank": 2,
+    "prompt": "R$ 400 são aplicados a juros simples de 5% ao mês por 2 meses. Qual o juro?",
+    "options": [
+      "R$ 20",
+      "R$ 30",
+      "R$ 40",
+      "R$ 80",
+      "R$ 100"
+    ],
+    "answer": 2,
+    "explain": "J=400×0,05×2=R$ 40.",
+    "reasoning": "A taxa incide sobre o capital inicial em cada período.",
+    "tip": "Use J=C·i·t.",
+    "whyOptions": [
+      "Incorreta: A taxa incide sobre o capital inicial em cada período. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A taxa incide sobre o capital inicial em cada período. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: J=400×0,05×2=R$ 40.",
+      "Incorreta: A taxa incide sobre o capital inicial em cada período. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A taxa incide sobre o capital inicial em cada período. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-012",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "PA",
+    "difficultyRank": 2,
+    "prompt": "Uma PA começa em 4 e tem razão 3. Qual é o oitavo termo?",
+    "options": [
+      "19",
+      "22",
+      "25",
+      "28",
+      "31"
+    ],
+    "answer": 2,
+    "explain": "a₈=4+7×3=25.",
+    "reasoning": "Entre o primeiro e o oitavo termo há sete intervalos.",
+    "tip": "Use a_n=a_1+(n−1)r.",
+    "whyOptions": [
+      "Incorreta: Entre o primeiro e o oitavo termo há sete intervalos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Entre o primeiro e o oitavo termo há sete intervalos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: a₈=4+7×3=25.",
+      "Incorreta: Entre o primeiro e o oitavo termo há sete intervalos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Entre o primeiro e o oitavo termo há sete intervalos. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-013",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Função quadrática",
+    "difficultyRank": 3,
+    "prompt": "A função h(t)=−2t²+8t atinge seu máximo em qual instante?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "8"
+    ],
+    "answer": 1,
+    "explain": "t_v=−8/[2(−2)]=2.",
+    "reasoning": "A parábola tem concavidade para baixo e o vértice é o máximo.",
+    "tip": "Use −b/(2a).",
+    "whyOptions": [
+      "Incorreta: A parábola tem concavidade para baixo e o vértice é o máximo. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: t_v=−8/[2(−2)]=2.",
+      "Incorreta: A parábola tem concavidade para baixo e o vértice é o máximo. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A parábola tem concavidade para baixo e o vértice é o máximo. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A parábola tem concavidade para baixo e o vértice é o máximo. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-014",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Pitágoras",
+    "difficultyRank": 2,
+    "prompt": "Um triângulo retângulo tem catetos 5 e 12. Qual a hipotenusa?",
+    "options": [
+      "10",
+      "12",
+      "13",
+      "15",
+      "17"
+    ],
+    "answer": 2,
+    "explain": "h²=25+144=169; h=13.",
+    "reasoning": "O teorema relaciona os quadrados dos lados.",
+    "tip": "Some os quadrados dos catetos e extraia a raiz.",
+    "whyOptions": [
+      "Incorreta: O teorema relaciona os quadrados dos lados. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O teorema relaciona os quadrados dos lados. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: h²=25+144=169; h=13.",
+      "Incorreta: O teorema relaciona os quadrados dos lados. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O teorema relaciona os quadrados dos lados. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-015",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Volume",
+    "difficultyRank": 2,
+    "prompt": "Um cubo tem aresta 4 cm. Qual é seu volume?",
+    "options": [
+      "12",
+      "16",
+      "32",
+      "48",
+      "64"
+    ],
+    "answer": 4,
+    "explain": "V=4³=64 cm³.",
+    "reasoning": "O volume do cubo é a aresta elevada ao cubo.",
+    "tip": "Multiplique a aresta por ela mesma três vezes.",
+    "whyOptions": [
+      "Incorreta: O volume do cubo é a aresta elevada ao cubo. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O volume do cubo é a aresta elevada ao cubo. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O volume do cubo é a aresta elevada ao cubo. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O volume do cubo é a aresta elevada ao cubo. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: V=4³=64 cm³."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-016",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Velocidade",
+    "difficultyRank": 1,
+    "prompt": "Um veículo percorre 150 km em 2,5 h. Qual a velocidade média?",
+    "options": [
+      "30",
+      "45",
+      "50",
+      "60",
+      "75"
+    ],
+    "answer": 3,
+    "explain": "150÷2,5=60 km/h.",
+    "reasoning": "Velocidade média é distância dividida pelo tempo.",
+    "tip": "Mantenha as unidades compatíveis.",
+    "whyOptions": [
+      "Incorreta: Velocidade média é distância dividida pelo tempo. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Velocidade média é distância dividida pelo tempo. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Velocidade média é distância dividida pelo tempo. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: 150÷2,5=60 km/h.",
+      "Incorreta: Velocidade média é distância dividida pelo tempo. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-017",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Conversão",
+    "difficultyRank": 1,
+    "prompt": "10 m/s correspondem a quantos km/h?",
+    "options": [
+      "18",
+      "24",
+      "30",
+      "36",
+      "40"
+    ],
+    "answer": 3,
+    "explain": "10×3,6=36 km/h.",
+    "reasoning": "A conversão de m/s para km/h usa fator 3,6.",
+    "tip": "Multiplique por 3,6.",
+    "whyOptions": [
+      "Incorreta: A conversão de m/s para km/h usa fator 3,6. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A conversão de m/s para km/h usa fator 3,6. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A conversão de m/s para km/h usa fator 3,6. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: 10×3,6=36 km/h.",
+      "Incorreta: A conversão de m/s para km/h usa fator 3,6. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-018",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Força",
+    "difficultyRank": 2,
+    "prompt": "Uma força de 24 N atua em massa de 6 kg. Qual aceleração?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "12"
+    ],
+    "answer": 2,
+    "explain": "a=F/m=24/6=4 m/s².",
+    "reasoning": "A segunda lei de Newton relaciona força, massa e aceleração.",
+    "tip": "Isole a aceleração em F=ma.",
+    "whyOptions": [
+      "Incorreta: A segunda lei de Newton relaciona força, massa e aceleração. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A segunda lei de Newton relaciona força, massa e aceleração. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: a=F/m=24/6=4 m/s².",
+      "Incorreta: A segunda lei de Newton relaciona força, massa e aceleração. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A segunda lei de Newton relaciona força, massa e aceleração. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-019",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Trabalho",
+    "difficultyRank": 2,
+    "prompt": "Uma força de 10 N desloca um objeto 8 m na mesma direção. Qual o trabalho?",
+    "options": [
+      "18",
+      "40",
+      "60",
+      "80",
+      "100"
+    ],
+    "answer": 3,
+    "explain": "W=F·d=10×8=80 J.",
+    "reasoning": "Força e deslocamento paralelos produzem trabalho Fd.",
+    "tip": "Multiplique força pelo deslocamento.",
+    "whyOptions": [
+      "Incorreta: Força e deslocamento paralelos produzem trabalho Fd. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Força e deslocamento paralelos produzem trabalho Fd. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Força e deslocamento paralelos produzem trabalho Fd. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: W=F·d=10×8=80 J.",
+      "Incorreta: Força e deslocamento paralelos produzem trabalho Fd. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-020",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Energia",
+    "difficultyRank": 2,
+    "prompt": "Um corpo de 4 kg move-se a 2 m/s. Qual sua energia cinética?",
+    "options": [
+      "4",
+      "8",
+      "12",
+      "16",
+      "32"
+    ],
+    "answer": 1,
+    "explain": "Ec=mv²/2=4×4/2=8 J.",
+    "reasoning": "A energia cinética depende da massa e do quadrado da velocidade.",
+    "tip": "Eleve a velocidade ao quadrado.",
+    "whyOptions": [
+      "Incorreta: A energia cinética depende da massa e do quadrado da velocidade. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: Ec=mv²/2=4×4/2=8 J.",
+      "Incorreta: A energia cinética depende da massa e do quadrado da velocidade. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A energia cinética depende da massa e do quadrado da velocidade. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A energia cinética depende da massa e do quadrado da velocidade. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-021",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Calor",
+    "difficultyRank": 2,
+    "prompt": "Quanto calor aquece 50 g de água em 20 °C? Use c=1 cal/g°C.",
+    "options": [
+      "500",
+      "800",
+      "1 000",
+      "1 500",
+      "2 000"
+    ],
+    "answer": 2,
+    "explain": "Q=50×1×20=1 000 cal.",
+    "reasoning": "Calor sensível é Q=mcΔT.",
+    "tip": "Multiplique massa, calor específico e variação de temperatura.",
+    "whyOptions": [
+      "Incorreta: Calor sensível é Q=mcΔT. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Calor sensível é Q=mcΔT. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: Q=50×1×20=1 000 cal.",
+      "Incorreta: Calor sensível é Q=mcΔT. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Calor sensível é Q=mcΔT. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-022",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Ondas",
+    "difficultyRank": 2,
+    "prompt": "Uma onda tem frequência 4 Hz e comprimento 3 m. Qual a velocidade?",
+    "options": [
+      "7",
+      "12",
+      "16",
+      "24",
+      "32"
+    ],
+    "answer": 1,
+    "explain": "v=λf=3×4=12 m/s.",
+    "reasoning": "A velocidade de onda é produto da frequência pelo comprimento.",
+    "tip": "Use v=λf.",
+    "whyOptions": [
+      "Incorreta: A velocidade de onda é produto da frequência pelo comprimento. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: v=λf=3×4=12 m/s.",
+      "Incorreta: A velocidade de onda é produto da frequência pelo comprimento. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A velocidade de onda é produto da frequência pelo comprimento. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A velocidade de onda é produto da frequência pelo comprimento. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-023",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Espelho",
+    "difficultyRank": 1,
+    "prompt": "Em um espelho plano, a imagem é:",
+    "options": [
+      "Real e invertida",
+      "Virtual e direita",
+      "Real e maior",
+      "Virtual e invertida",
+      "Sempre menor"
+    ],
+    "answer": 1,
+    "explain": "Espelhos planos formam imagem virtual, direita e de mesmo tamanho.",
+    "reasoning": "A imagem parece estar atrás do espelho, à mesma distância.",
+    "tip": "Lembre das características da imagem plana.",
+    "whyOptions": [
+      "Incorreta: A imagem parece estar atrás do espelho, à mesma distância. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: Espelhos planos formam imagem virtual, direita e de mesmo tamanho.",
+      "Incorreta: A imagem parece estar atrás do espelho, à mesma distância. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A imagem parece estar atrás do espelho, à mesma distância. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A imagem parece estar atrás do espelho, à mesma distância. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-024",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Pressão",
+    "difficultyRank": 2,
+    "prompt": "Uma força de 100 N atua perpendicularmente em área de 2 m². Qual pressão?",
+    "options": [
+      "20",
+      "50",
+      "100",
+      "200",
+      "500"
+    ],
+    "answer": 1,
+    "explain": "p=F/A=100/2=50 Pa.",
+    "reasoning": "Pressão é força dividida pela área.",
+    "tip": "Divida a força pela área.",
+    "whyOptions": [
+      "Incorreta: Pressão é força dividida pela área. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: p=F/A=100/2=50 Pa.",
+      "Incorreta: Pressão é força dividida pela área. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Pressão é força dividida pela área. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Pressão é força dividida pela área. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-025",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Lei de Ohm",
+    "difficultyRank": 1,
+    "prompt": "Um resistor de 5 Ω é ligado a 20 V. Qual corrente?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "10"
+    ],
+    "answer": 2,
+    "explain": "I=U/R=20/5=4 A.",
+    "reasoning": "A corrente é tensão dividida pela resistência.",
+    "tip": "Use a lei de Ohm.",
+    "whyOptions": [
+      "Incorreta: A corrente é tensão dividida pela resistência. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A corrente é tensão dividida pela resistência. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: I=U/R=20/5=4 A.",
+      "Incorreta: A corrente é tensão dividida pela resistência. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A corrente é tensão dividida pela resistência. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-026",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Potência",
+    "difficultyRank": 2,
+    "prompt": "Uma máquina realiza 900 J em 30 s. Qual potência média?",
+    "options": [
+      "15",
+      "20",
+      "30",
+      "45",
+      "60"
+    ],
+    "answer": 2,
+    "explain": "P=900/30=30 W.",
+    "reasoning": "Potência é trabalho por unidade de tempo.",
+    "tip": "Divida energia por tempo.",
+    "whyOptions": [
+      "Incorreta: Potência é trabalho por unidade de tempo. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Potência é trabalho por unidade de tempo. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: P=900/30=30 W.",
+      "Incorreta: Potência é trabalho por unidade de tempo. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Potência é trabalho por unidade de tempo. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-027",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Átomo",
+    "difficultyRank": 1,
+    "prompt": "Um átomo neutro tem número atômico 8. Quantos elétrons possui?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10",
+      "16"
+    ],
+    "answer": 2,
+    "explain": "Em átomo neutro, elétrons=prótons=Z=8.",
+    "reasoning": "O número atômico indica o número de prótons.",
+    "tip": "Neutralidade equilibra cargas.",
+    "whyOptions": [
+      "Incorreta: O número atômico indica o número de prótons. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O número atômico indica o número de prótons. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: Em átomo neutro, elétrons=prótons=Z=8.",
+      "Incorreta: O número atômico indica o número de prótons. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O número atômico indica o número de prótons. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-028",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Misturas",
+    "difficultyRank": 1,
+    "prompt": "Para separar limalha de ferro de areia, pode-se usar:",
+    "options": [
+      "Filtração",
+      "Imantação",
+      "Destilação",
+      "Decantação de líquidos",
+      "Evaporação"
+    ],
+    "answer": 1,
+    "explain": "O ferro é atraído por ímã, permitindo separação magnética.",
+    "reasoning": "A propriedade magnética diferencia os componentes.",
+    "tip": "Escolha método baseado no magnetismo do ferro.",
+    "whyOptions": [
+      "Incorreta: A propriedade magnética diferencia os componentes. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: O ferro é atraído por ímã, permitindo separação magnética.",
+      "Incorreta: A propriedade magnética diferencia os componentes. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A propriedade magnética diferencia os componentes. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A propriedade magnética diferencia os componentes. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-029",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Ligação",
+    "difficultyRank": 2,
+    "prompt": "A ligação entre dois átomos de cloro na molécula Cl₂ é:",
+    "options": [
+      "Iônica",
+      "Metálica",
+      "Covalente apolar",
+      "Covalente polar",
+      "Ponte de hidrogênio"
+    ],
+    "answer": 2,
+    "explain": "Os átomos iguais compartilham igualmente o par eletrônico.",
+    "reasoning": "Mesma eletronegatividade implica compartilhamento sem polarização.",
+    "tip": "Átomos iguais formam ligação covalente apolar.",
+    "whyOptions": [
+      "Incorreta: Mesma eletronegatividade implica compartilhamento sem polarização. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Mesma eletronegatividade implica compartilhamento sem polarização. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: Os átomos iguais compartilham igualmente o par eletrônico.",
+      "Incorreta: Mesma eletronegatividade implica compartilhamento sem polarização. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Mesma eletronegatividade implica compartilhamento sem polarização. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-030",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Mol",
+    "difficultyRank": 2,
+    "prompt": "Quantos mols há em 44 g de CO₂? Massa molar=44 g/mol.",
+    "options": [
+      "0,5",
+      "1",
+      "2",
+      "4",
+      "44"
+    ],
+    "answer": 1,
+    "explain": "n=m/M=44/44=1 mol.",
+    "reasoning": "A quantidade de matéria é massa dividida pela massa molar.",
+    "tip": "Use n=m/M.",
+    "whyOptions": [
+      "Incorreta: A quantidade de matéria é massa dividida pela massa molar. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: n=m/M=44/44=1 mol.",
+      "Incorreta: A quantidade de matéria é massa dividida pela massa molar. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A quantidade de matéria é massa dividida pela massa molar. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A quantidade de matéria é massa dividida pela massa molar. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-031",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "pH",
+    "difficultyRank": 1,
+    "prompt": "Uma solução de pH 7, a 25 °C, é considerada:",
+    "options": [
+      "Ácida",
+      "Básica",
+      "Neutra",
+      "Saturada",
+      "Concentrada"
+    ],
+    "answer": 2,
+    "explain": "A 25 °C, pH 7 caracteriza neutralidade.",
+    "reasoning": "Valores abaixo de 7 são ácidos e acima de 7 básicos, nesse contexto.",
+    "tip": "Associe pH 7 à neutralidade.",
+    "whyOptions": [
+      "Incorreta: Valores abaixo de 7 são ácidos e acima de 7 básicos, nesse contexto. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Valores abaixo de 7 são ácidos e acima de 7 básicos, nesse contexto. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: A 25 °C, pH 7 caracteriza neutralidade.",
+      "Incorreta: Valores abaixo de 7 são ácidos e acima de 7 básicos, nesse contexto. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Valores abaixo de 7 são ácidos e acima de 7 básicos, nesse contexto. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-032",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Orgânica",
+    "difficultyRank": 1,
+    "prompt": "O grupo funcional –CHO caracteriza:",
+    "options": [
+      "Álcool",
+      "Aldeído",
+      "Cetona",
+      "Éter",
+      "Amina"
+    ],
+    "answer": 1,
+    "explain": "O grupo carbonila terminal ligado a hidrogênio caracteriza aldeído.",
+    "reasoning": "A posição da carbonila diferencia aldeídos e cetonas.",
+    "tip": "Reconheça –CHO como aldeído.",
+    "whyOptions": [
+      "Incorreta: A posição da carbonila diferencia aldeídos e cetonas. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: O grupo carbonila terminal ligado a hidrogênio caracteriza aldeído.",
+      "Incorreta: A posição da carbonila diferencia aldeídos e cetonas. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A posição da carbonila diferencia aldeídos e cetonas. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A posição da carbonila diferencia aldeídos e cetonas. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-033",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Estequiometria",
+    "difficultyRank": 2,
+    "prompt": "Na reação C+O₂→CO₂, 2 mol de carbono reagem com quantos mols de O₂?",
+    "options": [
+      "0,5",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explain": "A proporção C:O₂ é 1:1; são necessários 2 mol de O₂.",
+    "reasoning": "Os coeficientes da equação balanceada indicam proporção molar.",
+    "tip": "Use a razão dos coeficientes.",
+    "whyOptions": [
+      "Incorreta: Os coeficientes da equação balanceada indicam proporção molar. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Os coeficientes da equação balanceada indicam proporção molar. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: A proporção C:O₂ é 1:1; são necessários 2 mol de O₂.",
+      "Incorreta: Os coeficientes da equação balanceada indicam proporção molar. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Os coeficientes da equação balanceada indicam proporção molar. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-034",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Oxidação",
+    "difficultyRank": 2,
+    "prompt": "Quando o magnésio passa de Mg a Mg²⁺, ele:",
+    "options": [
+      "Ganha dois elétrons",
+      "Perde dois elétrons",
+      "Ganha dois prótons",
+      "Não muda",
+      "Perde nêutrons"
+    ],
+    "answer": 1,
+    "explain": "A carga passa de 0 a +2, indicando perda de dois elétrons.",
+    "reasoning": "Aumento do número de oxidação corresponde à oxidação.",
+    "tip": "Oxidação é perda de elétrons.",
+    "whyOptions": [
+      "Incorreta: Aumento do número de oxidação corresponde à oxidação. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: A carga passa de 0 a +2, indicando perda de dois elétrons.",
+      "Incorreta: Aumento do número de oxidação corresponde à oxidação. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Aumento do número de oxidação corresponde à oxidação. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Aumento do número de oxidação corresponde à oxidação. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-035",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Soluções",
+    "difficultyRank": 1,
+    "prompt": "5 g de sal em 1 L de solução correspondem a qual concentração comum?",
+    "options": [
+      "1",
+      "2",
+      "5",
+      "10",
+      "50"
+    ],
+    "answer": 2,
+    "explain": "C=5/1=5 g/L.",
+    "reasoning": "Concentração comum é massa sobre volume.",
+    "tip": "Divida gramas por litros.",
+    "whyOptions": [
+      "Incorreta: Concentração comum é massa sobre volume. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Concentração comum é massa sobre volume. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: C=5/1=5 g/L.",
+      "Incorreta: Concentração comum é massa sobre volume. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Concentração comum é massa sobre volume. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-036",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Gases",
+    "difficultyRank": 3,
+    "prompt": "Um gás ocupa 6 L a 1 atm. Sob 3 atm, com temperatura constante, qual volume?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "6",
+      "18"
+    ],
+    "answer": 1,
+    "explain": "P₁V₁=P₂V₂; V₂=6/3=2 L.",
+    "reasoning": "Pressão e volume são inversamente proporcionais em temperatura constante.",
+    "tip": "Aplique a lei de Boyle.",
+    "whyOptions": [
+      "Incorreta: Pressão e volume são inversamente proporcionais em temperatura constante. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: P₁V₁=P₂V₂; V₂=6/3=2 L.",
+      "Incorreta: Pressão e volume são inversamente proporcionais em temperatura constante. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Pressão e volume são inversamente proporcionais em temperatura constante. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Pressão e volume são inversamente proporcionais em temperatura constante. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-037",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Ecologia",
+    "difficultyRank": 1,
+    "prompt": "Organismos que produzem matéria orgânica a partir de substâncias inorgânicas são:",
+    "options": [
+      "Consumidores",
+      "Decompositores",
+      "Produtores",
+      "Parasitas",
+      "Predadores"
+    ],
+    "answer": 2,
+    "explain": "Produtores são autótrofos, como plantas e algas.",
+    "reasoning": "Eles formam a base energética de muitas cadeias alimentares.",
+    "tip": "Associe produtor a autotrofia.",
+    "whyOptions": [
+      "Incorreta: Eles formam a base energética de muitas cadeias alimentares. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Eles formam a base energética de muitas cadeias alimentares. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: Produtores são autótrofos, como plantas e algas.",
+      "Incorreta: Eles formam a base energética de muitas cadeias alimentares. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Eles formam a base energética de muitas cadeias alimentares. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-038",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Fotossíntese",
+    "difficultyRank": 1,
+    "prompt": "Qual gás é absorvido pelas plantas na fotossíntese?",
+    "options": [
+      "O₂",
+      "CO₂",
+      "N₂",
+      "H₂",
+      "CH₄"
+    ],
+    "answer": 1,
+    "explain": "O dióxido de carbono fornece carbono para a síntese de matéria orgânica.",
+    "reasoning": "O CO₂ é incorporado durante a fixação do carbono.",
+    "tip": "Lembre que o carbono dos açúcares vem do CO₂.",
+    "whyOptions": [
+      "Incorreta: O CO₂ é incorporado durante a fixação do carbono. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: O dióxido de carbono fornece carbono para a síntese de matéria orgânica.",
+      "Incorreta: O CO₂ é incorporado durante a fixação do carbono. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O CO₂ é incorporado durante a fixação do carbono. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O CO₂ é incorporado durante a fixação do carbono. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-039",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Genética",
+    "difficultyRank": 2,
+    "prompt": "No cruzamento Aa×aa, com A dominante, qual proporção é esperada de descendentes aa?",
+    "options": [
+      "0%",
+      "25%",
+      "50%",
+      "75%",
+      "100%"
+    ],
+    "answer": 2,
+    "explain": "Metade dos descendentes recebe a de ambos os genitores, formando aa.",
+    "reasoning": "Aa produz gametas A ou a; aa produz apenas a.",
+    "tip": "Monte o quadro de Punnett.",
+    "whyOptions": [
+      "Incorreta: Aa produz gametas A ou a; aa produz apenas a. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Aa produz gametas A ou a; aa produz apenas a. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: Metade dos descendentes recebe a de ambos os genitores, formando aa.",
+      "Incorreta: Aa produz gametas A ou a; aa produz apenas a. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Aa produz gametas A ou a; aa produz apenas a. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-040",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Evolução",
+    "difficultyRank": 2,
+    "prompt": "A seleção natural atua diretamente sobre:",
+    "options": [
+      "Variações fenotípicas herdáveis",
+      "Necessidades conscientes dos indivíduos",
+      "Características adquiridas que sempre passam aos filhos",
+      "Indivíduos sem variação",
+      "Apenas mutações induzidas"
+    ],
+    "answer": 0,
+    "explain": "A seleção diferencial favorece fenótipos herdáveis que elevam sucesso reprodutivo.",
+    "reasoning": "A frequência de características pode mudar ao longo das gerações.",
+    "tip": "Associe seleção natural a variação herdável e reprodução diferencial.",
+    "whyOptions": [
+      "Correta: A seleção diferencial favorece fenótipos herdáveis que elevam sucesso reprodutivo.",
+      "Incorreta: A frequência de características pode mudar ao longo das gerações. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A frequência de características pode mudar ao longo das gerações. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A frequência de características pode mudar ao longo das gerações. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A frequência de características pode mudar ao longo das gerações. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-041",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Imunologia",
+    "difficultyRank": 2,
+    "prompt": "A vacinação contribui para a proteção porque estimula:",
+    "options": [
+      "Memória imunológica",
+      "Produção de hemácias",
+      "Digestão de proteínas",
+      "Aumento de glicose",
+      "Formação de neurônios"
+    ],
+    "answer": 0,
+    "explain": "A vacina estimula resposta imune e células de memória.",
+    "reasoning": "Em contato posterior, o sistema imune responde mais rapidamente.",
+    "tip": "Memória imunológica é a base da vacinação.",
+    "whyOptions": [
+      "Correta: A vacina estimula resposta imune e células de memória.",
+      "Incorreta: Em contato posterior, o sistema imune responde mais rapidamente. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Em contato posterior, o sistema imune responde mais rapidamente. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Em contato posterior, o sistema imune responde mais rapidamente. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Em contato posterior, o sistema imune responde mais rapidamente. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-042",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Rins",
+    "difficultyRank": 2,
+    "prompt": "A unidade funcional dos rins é:",
+    "options": [
+      "Néfron",
+      "Alvéolo",
+      "Neurônio",
+      "Hepatócito",
+      "Osteócito"
+    ],
+    "answer": 0,
+    "explain": "O néfron realiza filtração, reabsorção e secreção na formação da urina.",
+    "reasoning": "Os rins contêm numerosos néfrons.",
+    "tip": "Associe néfron à função renal.",
+    "whyOptions": [
+      "Correta: O néfron realiza filtração, reabsorção e secreção na formação da urina.",
+      "Incorreta: Os rins contêm numerosos néfrons. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Os rins contêm numerosos néfrons. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Os rins contêm numerosos néfrons. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Os rins contêm numerosos néfrons. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-043",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Meiose",
+    "difficultyRank": 2,
+    "prompt": "A meiose produz células com número de cromossomos:",
+    "options": [
+      "Duplicado",
+      "Haploide",
+      "Sempre triploide",
+      "Inalterado em todos os casos",
+      "Sem DNA"
+    ],
+    "answer": 1,
+    "explain": "A meiose reduz à metade o número de cromossomos para formar gametas haploides.",
+    "reasoning": "A fecundação restaura a condição diploide.",
+    "tip": "Meiose reduz a ploidia.",
+    "whyOptions": [
+      "Incorreta: A fecundação restaura a condição diploide. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: A meiose reduz à metade o número de cromossomos para formar gametas haploides.",
+      "Incorreta: A fecundação restaura a condição diploide. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A fecundação restaura a condição diploide. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A fecundação restaura a condição diploide. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-044",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Relações ecológicas",
+    "difficultyRank": 1,
+    "prompt": "Duas espécies disputando alimento limitado estabelecem:",
+    "options": [
+      "Mutualismo",
+      "Competição",
+      "Comensalismo",
+      "Parasitismo obrigatório",
+      "Inquilinismo"
+    ],
+    "answer": 1,
+    "explain": "A disputa por recurso limitado caracteriza competição.",
+    "reasoning": "A interação pode prejudicar o acesso de ambas ao recurso.",
+    "tip": "Competição envolve disputa.",
+    "whyOptions": [
+      "Incorreta: A interação pode prejudicar o acesso de ambas ao recurso. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: A disputa por recurso limitado caracteriza competição.",
+      "Incorreta: A interação pode prejudicar o acesso de ambas ao recurso. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A interação pode prejudicar o acesso de ambas ao recurso. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A interação pode prejudicar o acesso de ambas ao recurso. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-045",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Microbiologia",
+    "difficultyRank": 1,
+    "prompt": "Antibióticos são utilizados principalmente contra:",
+    "options": [
+      "Vírus",
+      "Bactérias",
+      "Protozoários em todos os casos",
+      "Príons",
+      "Alergias"
+    ],
+    "answer": 1,
+    "explain": "Antibióticos atuam contra bactérias e não tratam infecções virais.",
+    "reasoning": "A ação depende de estruturas ou processos bacterianos.",
+    "tip": "Não confunda antibiótico com antiviral.",
+    "whyOptions": [
+      "Incorreta: A ação depende de estruturas ou processos bacterianos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: Antibióticos atuam contra bactérias e não tratam infecções virais.",
+      "Incorreta: A ação depende de estruturas ou processos bacterianos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A ação depende de estruturas ou processos bacterianos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A ação depende de estruturas ou processos bacterianos. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-046",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Botânica",
+    "difficultyRank": 2,
+    "prompt": "O tecido que transporta água e sais minerais nas plantas é:",
+    "options": [
+      "Floema",
+      "Xilema",
+      "Epiderme",
+      "Meristema",
+      "Parênquima de reserva"
+    ],
+    "answer": 1,
+    "explain": "O xilema conduz a seiva bruta das raízes para outras partes da planta.",
+    "reasoning": "O floema transporta principalmente compostos orgânicos.",
+    "tip": "Xilema leva água e sais.",
+    "whyOptions": [
+      "Incorreta: O floema transporta principalmente compostos orgânicos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: O xilema conduz a seiva bruta das raízes para outras partes da planta.",
+      "Incorreta: O floema transporta principalmente compostos orgânicos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O floema transporta principalmente compostos orgânicos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O floema transporta principalmente compostos orgânicos. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-047",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Colonização",
+    "difficultyRank": 1,
+    "prompt": "A plantation colonial caracterizava-se por:",
+    "options": [
+      "Pequena produção diversificada",
+      "Latifúndio, monocultura e trabalho escravizado",
+      "Indústria tecnológica",
+      "Agricultura familiar sem exportação",
+      "Produção exclusivamente urbana"
+    ],
+    "answer": 1,
+    "explain": "O modelo combinava grande propriedade, monocultura e trabalho escravizado para exportação.",
+    "reasoning": "Foi importante em economias coloniais atlânticas.",
+    "tip": "Associe plantation aos três elementos centrais.",
+    "whyOptions": [
+      "Incorreta: Foi importante em economias coloniais atlânticas. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: O modelo combinava grande propriedade, monocultura e trabalho escravizado para exportação.",
+      "Incorreta: Foi importante em economias coloniais atlânticas. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Foi importante em economias coloniais atlânticas. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Foi importante em economias coloniais atlânticas. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-048",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Independência",
+    "difficultyRank": 2,
+    "prompt": "Após a Independência de 1822, o Brasil adotou inicialmente:",
+    "options": [
+      "República",
+      "Monarquia",
+      "Socialismo",
+      "Parlamentarismo republicano",
+      "Confederação colonial"
+    ],
+    "answer": 1,
+    "explain": "O país tornou-se Império sob D. Pedro I.",
+    "reasoning": "A ruptura com Portugal manteve a monarquia como forma de governo.",
+    "tip": "Independência não significou república.",
+    "whyOptions": [
+      "Incorreta: A ruptura com Portugal manteve a monarquia como forma de governo. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: O país tornou-se Império sob D. Pedro I.",
+      "Incorreta: A ruptura com Portugal manteve a monarquia como forma de governo. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A ruptura com Portugal manteve a monarquia como forma de governo. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A ruptura com Portugal manteve a monarquia como forma de governo. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-049",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "República Velha",
+    "difficultyRank": 2,
+    "prompt": "O coronelismo esteve associado a:",
+    "options": [
+      "Controle local do voto e poder das oligarquias",
+      "Sufrágio universal plenamente livre",
+      "Fim das elites rurais",
+      "Ausência de poder municipal",
+      "Industrialização digital"
+    ],
+    "answer": 0,
+    "explain": "Chefes políticos locais exerciam influência sobre eleitores e instituições.",
+    "reasoning": "O fenômeno se relaciona ao poder das oligarquias na Primeira República.",
+    "tip": "Relacione coronelismo ao mandonismo local.",
+    "whyOptions": [
+      "Correta: Chefes políticos locais exerciam influência sobre eleitores e instituições.",
+      "Incorreta: O fenômeno se relaciona ao poder das oligarquias na Primeira República. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O fenômeno se relaciona ao poder das oligarquias na Primeira República. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O fenômeno se relaciona ao poder das oligarquias na Primeira República. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O fenômeno se relaciona ao poder das oligarquias na Primeira República. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-050",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Era Vargas",
+    "difficultyRank": 2,
+    "prompt": "A legislação trabalhista da Era Vargas representou:",
+    "options": [
+      "Ausência do Estado nas relações de trabalho",
+      "Maior regulação estatal do trabalho",
+      "Fim de toda desigualdade",
+      "Extinção da indústria",
+      "Abolição da moeda"
+    ],
+    "answer": 1,
+    "explain": "O Estado ampliou a regulação das relações trabalhistas e consolidou direitos.",
+    "reasoning": "A legislação também esteve ligada ao controle estatal dos sindicatos.",
+    "tip": "Observe o papel do Estado.",
+    "whyOptions": [
+      "Incorreta: A legislação também esteve ligada ao controle estatal dos sindicatos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: O Estado ampliou a regulação das relações trabalhistas e consolidou direitos.",
+      "Incorreta: A legislação também esteve ligada ao controle estatal dos sindicatos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A legislação também esteve ligada ao controle estatal dos sindicatos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A legislação também esteve ligada ao controle estatal dos sindicatos. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-051",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Ditadura",
+    "difficultyRank": 2,
+    "prompt": "A censura durante a ditadura militar restringia:",
+    "options": [
+      "Críticas e manifestações contrárias ao regime",
+      "Apenas o comércio agrícola",
+      "Somente eventos esportivos",
+      "A circulação de moeda",
+      "A pesquisa matemática"
+    ],
+    "answer": 0,
+    "explain": "A censura limitava a liberdade de expressão e circulação de informações críticas.",
+    "reasoning": "Foi instrumento de controle político e cultural.",
+    "tip": "Associe censura à restrição de expressão.",
+    "whyOptions": [
+      "Correta: A censura limitava a liberdade de expressão e circulação de informações críticas.",
+      "Incorreta: Foi instrumento de controle político e cultural. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Foi instrumento de controle político e cultural. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Foi instrumento de controle político e cultural. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Foi instrumento de controle político e cultural. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-052",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Revolução Industrial",
+    "difficultyRank": 1,
+    "prompt": "Uma característica da Primeira Revolução Industrial foi:",
+    "options": [
+      "Mecanização da produção fabril",
+      "Fim das cidades",
+      "Desaparecimento das máquinas",
+      "Retorno ao feudalismo",
+      "Fim do uso de carvão"
+    ],
+    "answer": 0,
+    "explain": "A mecanização e o sistema fabril ampliaram a produção industrial.",
+    "reasoning": "A industrialização alterou o trabalho e a urbanização.",
+    "tip": "Associe Revolução Industrial à fábrica mecanizada.",
+    "whyOptions": [
+      "Correta: A mecanização e o sistema fabril ampliaram a produção industrial.",
+      "Incorreta: A industrialização alterou o trabalho e a urbanização. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A industrialização alterou o trabalho e a urbanização. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A industrialização alterou o trabalho e a urbanização. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A industrialização alterou o trabalho e a urbanização. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-053",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Iluminismo",
+    "difficultyRank": 2,
+    "prompt": "O Iluminismo valorizava:",
+    "options": [
+      "Razão e crítica ao absolutismo",
+      "Privilégios hereditários",
+      "Censura científica",
+      "Poder sem limites",
+      "Rejeição da investigação"
+    ],
+    "answer": 0,
+    "explain": "Pensadores iluministas defendiam razão, ciência e crítica a estruturas absolutistas.",
+    "reasoning": "Essas ideias influenciaram movimentos políticos modernos.",
+    "tip": "Associe Iluminismo à razão.",
+    "whyOptions": [
+      "Correta: Pensadores iluministas defendiam razão, ciência e crítica a estruturas absolutistas.",
+      "Incorreta: Essas ideias influenciaram movimentos políticos modernos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Essas ideias influenciaram movimentos políticos modernos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Essas ideias influenciaram movimentos políticos modernos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Essas ideias influenciaram movimentos políticos modernos. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-054",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Guerra Fria",
+    "difficultyRank": 1,
+    "prompt": "A Guerra Fria opôs principalmente:",
+    "options": [
+      "EUA e União Soviética",
+      "Brasil e México",
+      "Portugal e Espanha",
+      "Egito e Grécia antiga",
+      "França e Canadá"
+    ],
+    "answer": 0,
+    "explain": "A rivalidade geopolítica envolveu os blocos liderados por EUA e URSS.",
+    "reasoning": "O conflito teve dimensões ideológicas, militares e tecnológicas.",
+    "tip": "Identifique as superpotências.",
+    "whyOptions": [
+      "Correta: A rivalidade geopolítica envolveu os blocos liderados por EUA e URSS.",
+      "Incorreta: O conflito teve dimensões ideológicas, militares e tecnológicas. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O conflito teve dimensões ideológicas, militares e tecnológicas. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O conflito teve dimensões ideológicas, militares e tecnológicas. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O conflito teve dimensões ideológicas, militares e tecnológicas. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-055",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Urbanização",
+    "difficultyRank": 1,
+    "prompt": "A urbanização sem planejamento pode ampliar:",
+    "options": [
+      "Ocupação de áreas de risco",
+      "Infraestrutura automaticamente universal",
+      "Fim do trânsito",
+      "Ausência de enchentes",
+      "Igualdade territorial imediata"
+    ],
+    "answer": 0,
+    "explain": "O crescimento urbano desordenado pode ampliar vulnerabilidade e déficit de serviços.",
+    "reasoning": "A infraestrutura nem sempre acompanha a expansão urbana.",
+    "tip": "Relacione expansão e planejamento.",
+    "whyOptions": [
+      "Correta: O crescimento urbano desordenado pode ampliar vulnerabilidade e déficit de serviços.",
+      "Incorreta: A infraestrutura nem sempre acompanha a expansão urbana. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A infraestrutura nem sempre acompanha a expansão urbana. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A infraestrutura nem sempre acompanha a expansão urbana. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A infraestrutura nem sempre acompanha a expansão urbana. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-056",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Clima",
+    "difficultyRank": 1,
+    "prompt": "Na troposfera, a temperatura geralmente diminui quando:",
+    "options": [
+      "A altitude aumenta",
+      "A latitude diminui sempre",
+      "A longitude aumenta",
+      "A vegetação cresce",
+      "A pressão aumenta localmente"
+    ],
+    "answer": 0,
+    "explain": "A temperatura costuma diminuir com o aumento da altitude na troposfera.",
+    "reasoning": "A variação térmica vertical é um fator climático importante.",
+    "tip": "Associe altitude e redução térmica.",
+    "whyOptions": [
+      "Correta: A temperatura costuma diminuir com o aumento da altitude na troposfera.",
+      "Incorreta: A variação térmica vertical é um fator climático importante. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A variação térmica vertical é um fator climático importante. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A variação térmica vertical é um fator climático importante. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A variação térmica vertical é um fator climático importante. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-057",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Cartografia",
+    "difficultyRank": 1,
+    "prompt": "A localização por coordenadas geográficas utiliza:",
+    "options": [
+      "Latitude e longitude",
+      "Altitude e escala",
+      "Clima e relevo",
+      "Vegetação e solo",
+      "Fuso e população"
+    ],
+    "answer": 0,
+    "explain": "Latitude e longitude localizam pontos por paralelos e meridianos.",
+    "reasoning": "Latitude indica posição norte-sul; longitude, leste-oeste.",
+    "tip": "Coordenadas usam latitude e longitude.",
+    "whyOptions": [
+      "Correta: Latitude e longitude localizam pontos por paralelos e meridianos.",
+      "Incorreta: Latitude indica posição norte-sul; longitude, leste-oeste. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Latitude indica posição norte-sul; longitude, leste-oeste. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Latitude indica posição norte-sul; longitude, leste-oeste. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Latitude indica posição norte-sul; longitude, leste-oeste. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-058",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Globalização",
+    "difficultyRank": 2,
+    "prompt": "Cadeias globais de produção indicam que:",
+    "options": [
+      "Etapas produtivas podem ocorrer em vários países",
+      "Toda produção ocorre no mesmo bairro",
+      "O comércio internacional acabou",
+      "A comunicação perdeu relevância",
+      "Não há transporte internacional"
+    ],
+    "answer": 0,
+    "explain": "Etapas produtivas são distribuídas internacionalmente conforme estratégias e custos.",
+    "reasoning": "Redes globais conectam diferentes territórios.",
+    "tip": "Observe a fragmentação internacional da produção.",
+    "whyOptions": [
+      "Correta: Etapas produtivas são distribuídas internacionalmente conforme estratégias e custos.",
+      "Incorreta: Redes globais conectam diferentes territórios. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Redes globais conectam diferentes territórios. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Redes globais conectam diferentes territórios. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Redes globais conectam diferentes territórios. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-059",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Cerrado",
+    "difficultyRank": 1,
+    "prompt": "Uma característica do Cerrado é:",
+    "options": [
+      "Árvores retorcidas e gramíneas",
+      "Floresta homogênea de coníferas",
+      "Ausência de estação seca",
+      "Vegetação exclusivamente aquática",
+      "Gelo permanente"
+    ],
+    "answer": 0,
+    "explain": "O Cerrado apresenta formações savânicas e espécies adaptadas à sazonalidade hídrica.",
+    "reasoning": "O bioma possui diversas fisionomias e adaptações ambientais.",
+    "tip": "Associe Cerrado a savana tropical.",
+    "whyOptions": [
+      "Correta: O Cerrado apresenta formações savânicas e espécies adaptadas à sazonalidade hídrica.",
+      "Incorreta: O bioma possui diversas fisionomias e adaptações ambientais. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O bioma possui diversas fisionomias e adaptações ambientais. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O bioma possui diversas fisionomias e adaptações ambientais. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O bioma possui diversas fisionomias e adaptações ambientais. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-060",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Hidrelétrica",
+    "difficultyRank": 2,
+    "prompt": "Uma usina hidrelétrica transforma principalmente energia da água em:",
+    "options": [
+      "Energia elétrica",
+      "Energia nuclear",
+      "Energia química de combustíveis",
+      "Energia sonora apenas",
+      "Energia geotérmica"
+    ],
+    "answer": 0,
+    "explain": "A água movimenta turbinas ligadas a geradores elétricos.",
+    "reasoning": "A energia potencial e cinética da água é convertida em energia mecânica e elétrica.",
+    "tip": "Turbinas e geradores fazem a conversão.",
+    "whyOptions": [
+      "Correta: A água movimenta turbinas ligadas a geradores elétricos.",
+      "Incorreta: A energia potencial e cinética da água é convertida em energia mecânica e elétrica. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A energia potencial e cinética da água é convertida em energia mecânica e elétrica. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A energia potencial e cinética da água é convertida em energia mecânica e elétrica. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A energia potencial e cinética da água é convertida em energia mecânica e elétrica. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-061",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Drenagem urbana",
+    "difficultyRank": 2,
+    "prompt": "A impermeabilização do solo urbano tende a:",
+    "options": [
+      "Aumentar o escoamento superficial",
+      "Aumentar a infiltração",
+      "Eliminar alagamentos",
+      "Reduzir a água da chuva",
+      "Impedir o escoamento"
+    ],
+    "answer": 0,
+    "explain": "As superfícies impermeáveis reduzem infiltração e elevam o escoamento.",
+    "reasoning": "A drenagem pode ficar sobrecarregada em chuvas intensas.",
+    "tip": "Asfalto reduz infiltração.",
+    "whyOptions": [
+      "Correta: As superfícies impermeáveis reduzem infiltração e elevam o escoamento.",
+      "Incorreta: A drenagem pode ficar sobrecarregada em chuvas intensas. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A drenagem pode ficar sobrecarregada em chuvas intensas. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A drenagem pode ficar sobrecarregada em chuvas intensas. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A drenagem pode ficar sobrecarregada em chuvas intensas. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-062",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Demografia",
+    "difficultyRank": 2,
+    "prompt": "A transição demográfica envolve, em geral:",
+    "options": [
+      "Queda das taxas de mortalidade e natalidade",
+      "Aumento permanente da mortalidade",
+      "População sempre constante",
+      "Ausência de mudanças etárias",
+      "Migração como único fator"
+    ],
+    "answer": 0,
+    "explain": "O processo envolve queda da mortalidade e, depois, da natalidade.",
+    "reasoning": "As mudanças alteram crescimento e estrutura etária.",
+    "tip": "Observe a evolução das taxas vitais.",
+    "whyOptions": [
+      "Correta: O processo envolve queda da mortalidade e, depois, da natalidade.",
+      "Incorreta: As mudanças alteram crescimento e estrutura etária. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: As mudanças alteram crescimento e estrutura etária. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: As mudanças alteram crescimento e estrutura etária. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: As mudanças alteram crescimento e estrutura etária. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-063",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Gênero textual",
+    "difficultyRank": 1,
+    "prompt": "O gênero cuja finalidade principal é informar sobre acontecimento de interesse público é:",
+    "options": [
+      "Notícia",
+      "Receita",
+      "Poema",
+      "Fábula",
+      "Manual"
+    ],
+    "answer": 0,
+    "explain": "A notícia relata fatos de interesse público.",
+    "reasoning": "O gênero jornalístico organiza informações sobre acontecimentos.",
+    "tip": "Identifique a finalidade comunicativa.",
+    "whyOptions": [
+      "Correta: A notícia relata fatos de interesse público.",
+      "Incorreta: O gênero jornalístico organiza informações sobre acontecimentos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O gênero jornalístico organiza informações sobre acontecimentos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O gênero jornalístico organiza informações sobre acontecimentos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: O gênero jornalístico organiza informações sobre acontecimentos. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-064",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Figura de linguagem",
+    "difficultyRank": 2,
+    "prompt": "“O vento sussurrava entre as árvores” apresenta:",
+    "options": [
+      "Personificação",
+      "Hipérbole",
+      "Antítese",
+      "Eufemismo",
+      "Ironia"
+    ],
+    "answer": 0,
+    "explain": "Atribui ao vento uma ação humana, o sussurro.",
+    "reasoning": "Personificação humaniza elementos não humanos.",
+    "tip": "Ação humana atribuída à natureza.",
+    "whyOptions": [
+      "Correta: Atribui ao vento uma ação humana, o sussurro.",
+      "Incorreta: Personificação humaniza elementos não humanos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Personificação humaniza elementos não humanos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Personificação humaniza elementos não humanos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Personificação humaniza elementos não humanos. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-065",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Variação linguística",
+    "difficultyRank": 2,
+    "prompt": "A variação linguística demonstra que:",
+    "options": [
+      "A língua muda conforme região e contexto social",
+      "Existe uma única fala legítima",
+      "Falares regionais não possuem regras",
+      "Toda variação é erro",
+      "A língua não muda"
+    ],
+    "answer": 0,
+    "explain": "As variedades linguísticas refletem fatores regionais, sociais e situacionais.",
+    "reasoning": "Adequação depende do contexto, sem hierarquizar falantes.",
+    "tip": "Diferencie variação de preconceito linguístico.",
+    "whyOptions": [
+      "Correta: As variedades linguísticas refletem fatores regionais, sociais e situacionais.",
+      "Incorreta: Adequação depende do contexto, sem hierarquizar falantes. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Adequação depende do contexto, sem hierarquizar falantes. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Adequação depende do contexto, sem hierarquizar falantes. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Adequação depende do contexto, sem hierarquizar falantes. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-066",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Intertextualidade",
+    "difficultyRank": 3,
+    "prompt": "Uma propaganda que recria uma pintura famosa para produzir novo sentido utiliza:",
+    "options": [
+      "Intertextualidade",
+      "Onomatopeia",
+      "Pleonasmo",
+      "Elipse",
+      "Silepse"
+    ],
+    "answer": 0,
+    "explain": "A campanha dialoga com uma obra anterior e a ressignifica.",
+    "reasoning": "A referência a outro texto contribui para o sentido da mensagem.",
+    "tip": "Observe o diálogo entre obras.",
+    "whyOptions": [
+      "Correta: A campanha dialoga com uma obra anterior e a ressignifica.",
+      "Incorreta: A referência a outro texto contribui para o sentido da mensagem. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A referência a outro texto contribui para o sentido da mensagem. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A referência a outro texto contribui para o sentido da mensagem. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A referência a outro texto contribui para o sentido da mensagem. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-067",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Função da linguagem",
+    "difficultyRank": 2,
+    "prompt": "Uma mensagem que procura convencer o leitor a participar de uma campanha destaca a função:",
+    "options": [
+      "Conativa",
+      "Metalinguística",
+      "Fática",
+      "Poética exclusivamente",
+      "Referencial exclusivamente"
+    ],
+    "answer": 0,
+    "explain": "A função conativa busca influenciar o destinatário.",
+    "reasoning": "Imperativos e apelos ao leitor são marcas frequentes.",
+    "tip": "Observe a intenção de influenciar.",
+    "whyOptions": [
+      "Correta: A função conativa busca influenciar o destinatário.",
+      "Incorreta: Imperativos e apelos ao leitor são marcas frequentes. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Imperativos e apelos ao leitor são marcas frequentes. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Imperativos e apelos ao leitor são marcas frequentes. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Imperativos e apelos ao leitor são marcas frequentes. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-068",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Argumentação",
+    "difficultyRank": 1,
+    "prompt": "A tese de um texto argumentativo é:",
+    "options": [
+      "A ideia central defendida",
+      "Um exemplo isolado",
+      "A referência bibliográfica",
+      "Uma palavra do título",
+      "A conclusão obrigatória apenas"
+    ],
+    "answer": 0,
+    "explain": "A tese apresenta o posicionamento que será sustentado pelos argumentos.",
+    "reasoning": "Argumentos justificam a ideia central.",
+    "tip": "Procure o ponto de vista do autor.",
+    "whyOptions": [
+      "Correta: A tese apresenta o posicionamento que será sustentado pelos argumentos.",
+      "Incorreta: Argumentos justificam a ideia central. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Argumentos justificam a ideia central. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Argumentos justificam a ideia central. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Argumentos justificam a ideia central. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-069",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Modernismo",
+    "difficultyRank": 2,
+    "prompt": "O Modernismo brasileiro de 1922 buscou:",
+    "options": [
+      "Renovação estética e experimentação",
+      "Imitação rígida dos clássicos",
+      "Proibição da linguagem coloquial",
+      "Fim da arte nacional",
+      "Rejeição de novas formas"
+    ],
+    "answer": 0,
+    "explain": "O movimento promoveu ruptura, experimentação e reflexão sobre a cultura brasileira.",
+    "reasoning": "A Semana de Arte Moderna simbolizou a renovação.",
+    "tip": "Associe Modernismo a ruptura estética.",
+    "whyOptions": [
+      "Correta: O movimento promoveu ruptura, experimentação e reflexão sobre a cultura brasileira.",
+      "Incorreta: A Semana de Arte Moderna simbolizou a renovação. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A Semana de Arte Moderna simbolizou a renovação. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A Semana de Arte Moderna simbolizou a renovação. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A Semana de Arte Moderna simbolizou a renovação. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-070",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Coesão",
+    "difficultyRank": 2,
+    "prompt": "O conectivo “entretanto” expressa ideia de:",
+    "options": [
+      "Oposição",
+      "Conclusão",
+      "Causa",
+      "Adição",
+      "Explicação"
+    ],
+    "answer": 0,
+    "explain": "“Entretanto” introduz contraste ou oposição.",
+    "reasoning": "Conectivos estabelecem relações lógico-discursivas.",
+    "tip": "Reconheça o valor adversativo.",
+    "whyOptions": [
+      "Correta: “Entretanto” introduz contraste ou oposição.",
+      "Incorreta: Conectivos estabelecem relações lógico-discursivas. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Conectivos estabelecem relações lógico-discursivas. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Conectivos estabelecem relações lógico-discursivas. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Conectivos estabelecem relações lógico-discursivas. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-071",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Inglês",
+    "difficultyRank": 1,
+    "prompt": "A palavra inglesa “library” significa:",
+    "options": [
+      "Livraria",
+      "Biblioteca",
+      "Laboratório",
+      "Escritório",
+      "Livraria virtual"
+    ],
+    "answer": 1,
+    "explain": "“Library” significa biblioteca; “bookstore” é livraria.",
+    "reasoning": "Cognatos podem induzir a erro nesse caso.",
+    "tip": "Cuidado com falsos cognatos.",
+    "whyOptions": [
+      "Incorreta: Cognatos podem induzir a erro nesse caso. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Correta: “Library” significa biblioteca; “bookstore” é livraria.",
+      "Incorreta: Cognatos podem induzir a erro nesse caso. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Cognatos podem induzir a erro nesse caso. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Cognatos podem induzir a erro nesse caso. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-072",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Filosofia",
+    "topic": "Ética",
+    "difficultyRank": 2,
+    "prompt": "A reflexão ética analisa:",
+    "options": [
+      "Valores e fundamentos das ações humanas",
+      "Somente cálculos financeiros",
+      "Apenas fenômenos físicos",
+      "Exclusivamente regras gramaticais",
+      "Somente fatos geológicos"
+    ],
+    "answer": 0,
+    "explain": "A ética investiga valores, princípios e consequências das ações.",
+    "reasoning": "A reflexão ética exige justificativas e análise crítica.",
+    "tip": "Associe ética a valores e ação.",
+    "whyOptions": [
+      "Correta: A ética investiga valores, princípios e consequências das ações.",
+      "Incorreta: A reflexão ética exige justificativas e análise crítica. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A reflexão ética exige justificativas e análise crítica. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A reflexão ética exige justificativas e análise crítica. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A reflexão ética exige justificativas e análise crítica. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-073",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Filosofia",
+    "topic": "Contrato social",
+    "difficultyRank": 2,
+    "prompt": "Teorias do contrato social procuram explicar:",
+    "options": [
+      "A legitimidade da organização política",
+      "A origem dos oceanos",
+      "A formação das rochas",
+      "A evolução das plantas",
+      "A composição do ar"
+    ],
+    "answer": 0,
+    "explain": "Essas teorias discutem a origem e legitimidade do poder político.",
+    "reasoning": "Hobbes, Locke e Rousseau apresentam propostas distintas.",
+    "tip": "Relacione contrato social ao Estado.",
+    "whyOptions": [
+      "Correta: Essas teorias discutem a origem e legitimidade do poder político.",
+      "Incorreta: Hobbes, Locke e Rousseau apresentam propostas distintas. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Hobbes, Locke e Rousseau apresentam propostas distintas. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Hobbes, Locke e Rousseau apresentam propostas distintas. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Hobbes, Locke e Rousseau apresentam propostas distintas. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-074",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Sociologia",
+    "topic": "Cultura",
+    "difficultyRank": 1,
+    "prompt": "Em sentido antropológico, cultura envolve:",
+    "options": [
+      "Práticas, valores e conhecimentos compartilhados",
+      "Somente arte erudita",
+      "Apenas herança genética",
+      "Somente alimentação",
+      "Comportamentos iguais no mundo"
+    ],
+    "answer": 0,
+    "explain": "Cultura abrange modos de vida, símbolos, normas e conhecimentos aprendidos.",
+    "reasoning": "É diversa e dinâmica, não limitada às artes.",
+    "tip": "Não reduza cultura à erudição.",
+    "whyOptions": [
+      "Correta: Cultura abrange modos de vida, símbolos, normas e conhecimentos aprendidos.",
+      "Incorreta: É diversa e dinâmica, não limitada às artes. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: É diversa e dinâmica, não limitada às artes. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: É diversa e dinâmica, não limitada às artes. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: É diversa e dinâmica, não limitada às artes. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-075",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Sociologia",
+    "topic": "Desigualdade",
+    "difficultyRank": 2,
+    "prompt": "A desigualdade social pode envolver:",
+    "options": [
+      "Acesso desigual a renda, direitos e oportunidades",
+      "Apenas diferenças de gosto musical",
+      "Somente fatores climáticos",
+      "Ausência de relações sociais",
+      "Igualdade automática de recursos"
+    ],
+    "answer": 0,
+    "explain": "A desigualdade envolve distribuição assimétrica de recursos e oportunidades.",
+    "reasoning": "Fatores estruturais influenciam condições de vida.",
+    "tip": "Considere renda, direitos e oportunidades.",
+    "whyOptions": [
+      "Correta: A desigualdade envolve distribuição assimétrica de recursos e oportunidades.",
+      "Incorreta: Fatores estruturais influenciam condições de vida. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Fatores estruturais influenciam condições de vida. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Fatores estruturais influenciam condições de vida. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Fatores estruturais influenciam condições de vida. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-076",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Sociologia",
+    "topic": "Cidadania",
+    "difficultyRank": 1,
+    "prompt": "A cidadania envolve:",
+    "options": [
+      "Direitos, deveres e participação social",
+      "Apenas pagamento de impostos",
+      "Ausência de direitos",
+      "Exclusão política",
+      "Obediência sem participação"
+    ],
+    "answer": 0,
+    "explain": "Cidadania pressupõe direitos, deveres e participação na vida pública.",
+    "reasoning": "A democracia depende da participação e da proteção de direitos.",
+    "tip": "Associe cidadania à participação.",
+    "whyOptions": [
+      "Correta: Cidadania pressupõe direitos, deveres e participação na vida pública.",
+      "Incorreta: A democracia depende da participação e da proteção de direitos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A democracia depende da participação e da proteção de direitos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A democracia depende da participação e da proteção de direitos. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: A democracia depende da participação e da proteção de direitos. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "enem-batch-077",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Sociologia",
+    "topic": "Trabalho",
+    "difficultyRank": 2,
+    "prompt": "A divisão social do trabalho tende a gerar:",
+    "options": [
+      "Especialização e interdependência",
+      "Fim de todas as desigualdades",
+      "Desaparecimento da produção",
+      "Autossuficiência total",
+      "Ausência de relações econômicas"
+    ],
+    "answer": 0,
+    "explain": "A especialização das tarefas aumenta a interdependência entre setores e trabalhadores.",
+    "reasoning": "Os efeitos dependem da organização social e econômica.",
+    "tip": "Associe divisão do trabalho à especialização.",
+    "whyOptions": [
+      "Correta: A especialização das tarefas aumenta a interdependência entre setores e trabalhadores.",
+      "Incorreta: Os efeitos dependem da organização social e econômica. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Os efeitos dependem da organização social e econômica. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Os efeitos dependem da organização social e econômica. A alternativa não corresponde ao conceito ou ao cálculo solicitado.",
+      "Incorreta: Os efeitos dependem da organização social e econômica. A alternativa não corresponde ao conceito ou ao cálculo solicitado."
+    ],
+    "originType": "adapted",
+    "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  }
 ];
