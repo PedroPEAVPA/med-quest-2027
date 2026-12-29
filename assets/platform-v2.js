@@ -4,7 +4,7 @@
   const VERSION="2.1.0", PREFIX="mq-v2:";
   const modules=[
     {id:"ultron",name:"ULTRON",description:"Assistente local, histórico e orientação",url:"index.html#ultronPanel",state:"local"},
-    {id:"library",name:"Biblioteca",description:"209 conteúdos e explicações",url:"index.html#curriculum",state:"available"},
+    {id:"library",name:"Biblioteca",description:"209 conteúdos e explicações",url:"index.html#contents",state:"available"},
     {id:"practice",name:"Questões",description:"Treinos, simulados e correções",url:"index.html#practice",state:"available"},
     {id:"planner",name:"Planejamento",description:"Tarefas, datas e blocos de estudo",url:"workspace.html#planner",state:"available"},
     {id:"analytics",name:"Desempenho",description:"Tentativas, acertos e sessões registradas",url:"workspace.html#analytics",state:"available"},
