@@ -10,7 +10,7 @@ let queue=[],index=0,selected=null,checked=false,stage=1;
 let attempts=[];try{attempts=JSON.parse(localStorage.getItem("mq-official-attempts")||"[]")}catch(_){}
 const exams=["ENEM","EXATO","FUVEST","ITA","UNITINS"];
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function label(q){return esc(q.exam+" "+q.year)}
+function label(q){if(q.originType==="style")return "Treino autoral · estilo "+esc(q.exam);if(q.year==="Treino")return "Treino autoral · habilidades de "+esc(q.exam);return esc(q.exam+" "+q.year)}
 function filtered(){const exam=$("mqOExam").value,subject=$("mqOSubject").value;return bank.filter(q=>(exam==="Todos"||q.exam===exam)&&(subject==="Todas"||q.subject===subject))}
 function start(){const list=filtered().filter(q=>(q.difficultyRank||1)===stage);queue=shuffle(list.slice());index=0;selected=null;checked=false;render()}
 function renderStats(){const counts=Object.fromEntries(exams.map(e=>[e,bank.filter(q=>q.exam===e).length]));$("mqOStats").innerHTML='<div class="grid">'+exams.map(e=>'<div class="card stat" style="grid-column:span 2;padding:10px"><small class="muted">'+e+'</small><div style="font-size:20px;font-weight:800">'+counts[e]+'</div></div>').join("")+'</div><p class="muted" style="font-size:12px">Total realmente cadastrado: <b>'+bank.length+'</b> · Tentativas: <b>'+attempts.length+'</b>. Metas de construção: ENEM 1.000 · FUVEST 1.000 · ITA 100 · EXATO e UNITINS: provas disponíveis.</p>'}
