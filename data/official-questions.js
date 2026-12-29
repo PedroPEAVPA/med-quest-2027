@@ -508,7 +508,7 @@ window.MQ_OFFICIAL_QUESTIONS = [
       "R$ 1.100",
       "R$ 1.200",
       "R$ 1.210",
-      "R$ 1. f 220",
+      "R$ 1.220",
       "R$ 1.300"
     ],
     "answer": 2,
