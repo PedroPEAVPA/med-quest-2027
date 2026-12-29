@@ -85,6 +85,12 @@ body{background:var(--bg)!important;color:var(--text)!important}
 .theme-control{display:flex;align-items:center;gap:8px}.theme-control label{font-size:12px;color:var(--muted);font-weight:700}
 .theme-control select{width:auto;min-width:125px;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--text);font:inherit;font-size:12px}
 @media(max-width:600px){.theme-control label{display:none}.theme-control select{min-width:105px;padding:7px 10px}.topbar{flex-wrap:wrap}.card{padding:17px}}
+</style><style>
+.theme-control-dual{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.theme-control-dual label{font-size:11px;font-weight:700;color:var(--muted);margin-left:4px}
+.theme-control-dual select{min-width:90px;max-width:116px;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--text);font:inherit;font-size:12px}
+.field{background:var(--mq-field,var(--panel))!important}
+@media(max-width:760px){.theme-control-dual{gap:4px}.theme-control-dual select{min-width:78px;padding:7px 8px}.theme-control-dual label{font-size:10px}}
 </style></head>
 <body><div class="app">
 <aside class="sidebar">
@@ -103,7 +109,7 @@ body{background:var(--bg)!important;color:var(--text)!important}
  <div class="side-bottom"><small>OBJETIVO PRINCIPAL</small><h3 style="margin:5px 0">ENEM · EXATO · UNITINS</h3><small>Constância acima da pressa.</small></div>
 </aside>
 <main class="main">
-<header class="topbar"><div><div class="eyebrow">Plataforma de preparação</div><h1 id="pageTitle">Visão geral</h1></div><div class="row"><div class="date" id="today"></div><div class="theme-control"><label for="themePicker">Aparência</label><select id="themePicker" aria-label="Escolher cor da interface"><option value="red">Vermelho</option><option value="blue">Azul</option><option value="green">Verde</option><option value="purple">Roxo</option><option value="orange">Laranja</option><option value="pink">Rosa</option><option value="dark">Escuro</option></select></div><div class="avatar">P</div></div></header>
+<header class="topbar"><div><div class="eyebrow">Plataforma de preparação</div><h1 id="pageTitle">Visão geral</h1></div><div class="row"><div class="date" id="today"></div><div class="theme-control theme-control-dual"><label for="backgroundPicker">Fundo</label><select id="backgroundPicker" aria-label="Escolher cor do fundo"><option value="light">Branco</option><option value="cream">Creme</option><option value="mist">Cinza claro</option><option value="dark">Escuro</option></select><label for="detailPicker">Detalhes</label><select id="detailPicker" aria-label="Escolher cor dos detalhes"><option value="red">Vermelho</option><option value="blue">Azul</option><option value="green">Verde</option><option value="purple">Roxo</option><option value="orange">Laranja</option><option value="pink">Rosa</option></select></div><div class="avatar">P</div></div></header>
 
 <section class="section active" id="home">
  <div class="welcome"><div><div class="eyebrow">Sua jornada de preparação</div><h2 style="font-size:23px;margin:5px 0">Construa sua aprovação, um passo por vez.</h2><p>Estude por explicações escritas, pratique e acompanhe seu progresso.</p></div><div class="badge">✦ MED QUEST 2027</div></div>
@@ -369,18 +375,44 @@ if(window.ULTRON){const st=ULTRON.getState();document.getElementById("uTone").va
 
 <script>
 (function(){
- const themes={
- red:{accent:"#c9253b",soft:"#fff0f2",bg:"#f5f6fa",panel:"#ffffff",sidebar:"#ffffff",line:"#e7e8ee",text:"#252938",muted:"#73798b"},
- blue:{accent:"#2563b8",soft:"#edf4ff",bg:"#f3f7fc",panel:"#ffffff",sidebar:"#ffffff",line:"#dfe7f2",text:"#243044",muted:"#6c7b91"},
- green:{accent:"#21845b",soft:"#eaf7f0",bg:"#f3f8f5",panel:"#ffffff",sidebar:"#ffffff",line:"#dcebe2",text:"#25362d",muted:"#708477"},
- purple:{accent:"#7650b5",soft:"#f3effb",bg:"#f7f5fb",panel:"#ffffff",sidebar:"#ffffff",line:"#e7e0f1",text:"#30283c",muted:"#7c718d"},
- orange:{accent:"#c66a18",soft:"#fff3e7",bg:"#fbf7f2",panel:"#ffffff",sidebar:"#ffffff",line:"#eee2d4",text:"#382f27",muted:"#88796a"},
- pink:{accent:"#c04483",soft:"#fff0f7",bg:"#fbf5f8",panel:"#ffffff",sidebar:"#ffffff",line:"#f0dfe8",text:"#392b34",muted:"#8b7481"},
- dark:{accent:"#ff5368",soft:"#35121b",bg:"#130b10",panel:"#21121a",sidebar:"#190d13",line:"#47202c",text:"#fff0f2",muted:"#c09aa1"}
+ const backgrounds={
+  light:{bg:"#f5f6fa",panel:"#ffffff",sidebar:"#ffffff",line:"#e7e8ee",text:"#252938",muted:"#73798b",field:"#ffffff"},
+  cream:{bg:"#f7f3eb",panel:"#fffdf8",sidebar:"#fffdf8",line:"#e9e0d2",text:"#352f28",muted:"#817568",field:"#fffdf8"},
+  mist:{bg:"#e9edf2",panel:"#f8fafc",sidebar:"#f8fafc",line:"#d8e0e9",text:"#263442",muted:"#718092",field:"#ffffff"},
+  dark:{bg:"#17191f",panel:"#222630",sidebar:"#1d212a",line:"#383f4d",text:"#f1f3f7",muted:"#aab3c2",field:"#292f3a"}
  };
- const picker=document.getElementById("themePicker"); if(!picker)return;
- function apply(name){const t=themes[name]||themes.red;const root=document.documentElement;Object.entries(t).forEach(([k,v])=>root.style.setProperty("--"+({accent:"mq-accent",soft:"mq-soft",bg:"bg",panel:"panel",sidebar:"mq-sidebar",line:"line",text:"text",muted:"muted"}[k]),v));document.body.style.background=t.bg;document.body.style.color=t.text;picker.value=name;try{localStorage.setItem("mq-theme-color",name)}catch(e){}}
- let saved="red";try{saved=localStorage.getItem("mq-theme-color")||"red"}catch(e){}apply(saved);
- picker.addEventListener("change",()=>apply(picker.value));
+ const details={
+  red:{accent:"#c9253b",soft:"#fff0f2"},
+  blue:{accent:"#2563b8",soft:"#edf4ff"},
+  green:{accent:"#21845b",soft:"#eaf7f0"},
+  purple:{accent:"#7650b5",soft:"#f3effb"},
+  orange:{accent:"#c66a18",soft:"#fff3e7"},
+  pink:{accent:"#c04483",soft:"#fff0f7"}
+ };
+ const root=document.documentElement;
+ const bgPicker=document.getElementById("backgroundPicker");
+ const detailPicker=document.getElementById("detailPicker");
+ if(!bgPicker||!detailPicker)return;
+ function applyBackground(name){
+  const t=backgrounds[name]||backgrounds.light;
+  Object.entries(t).forEach(([k,v])=>root.style.setProperty("--"+({bg:"bg",panel:"panel",sidebar:"mq-sidebar",line:"line",text:"text",muted:"muted",field:"mq-field"}[k]),v));
+  bgPicker.value=name;
+  try{localStorage.setItem("mq-background-color",name)}catch(e){}
+ }
+ function applyDetails(name){
+  const t=details[name]||details.red;
+  root.style.setProperty("--mq-accent",t.accent);
+  root.style.setProperty("--mq-soft",t.soft);
+  root.style.setProperty("--cyan",t.accent);
+  root.style.setProperty("--blue",t.accent);
+  root.style.setProperty("--red",t.accent);
+  detailPicker.value=name;
+  try{localStorage.setItem("mq-detail-color",name)}catch(e){}
+ }
+ let bg="light",detail="red";
+ try{bg=localStorage.getItem("mq-background-color")||"light";detail=localStorage.getItem("mq-detail-color")||"red"}catch(e){}
+ applyBackground(bg);applyDetails(detail);
+ bgPicker.addEventListener("change",()=>applyBackground(bgPicker.value));
+ detailPicker.addEventListener("change",()=>applyDetails(detailPicker.value));
 })();
 </script></body></html>
