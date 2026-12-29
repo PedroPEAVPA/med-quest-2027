@@ -58,11 +58,11 @@ assert 'target="_blank"' in html and "content.html?id=" in html, "Links para pá
 assert not re.search(r'\bfetch\s*\(\s*["\']https?://', html, re.I), "Chamada para servidor externo encontrada no frontend"
 assert not re.search(r"(?:api[_-]?key|anon[_-]?key|endpoint[_-]?url)", html, re.I), "Campo de credencial/endereço externo encontrado no frontend"
 
-teacher_html = (ROOT / "teacher.html").read_text(encoding="utf-8")
-teacher_parser = AuditParser()
-teacher_parser.feed(teacher_html)
-teacher_parser.close()
-assert "<html" in teacher_html.lower() and "</html>" in teacher_html.lower(), "Painel do professor incompleto"
+tutor_html = (ROOT / "tutor.html").read_text(encoding="utf-8")
+tutor_parser = AuditParser()
+tutor_parser.feed(tutor_html)
+tutor_parser.close()
+assert "<html" in tutor_html.lower() and "</html>" in tutor_html.lower(), "Modo Tutor incompleto"
 
 content_html = CONTENT_PAGE.read_text(encoding="utf-8")
 content_parser = AuditParser()
@@ -71,7 +71,7 @@ content_parser.close()
 assert "<html" in content_html.lower() and "</html>" in content_html.lower(), "Página de conteúdo incompleta"
 
 with tempfile.TemporaryDirectory() as tmp:
-    all_scripts = parser.inline_scripts + content_parser.inline_scripts + teacher_parser.inline_scripts
+    all_scripts = parser.inline_scripts + content_parser.inline_scripts + tutor_parser.inline_scripts
     for index, source in enumerate(all_scripts):
         if source.strip():
             path = Path(tmp) / f"inline-{index}.js"
