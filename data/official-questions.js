@@ -279,16 +279,16 @@ window.MQ_OFFICIAL_QUESTIONS = [
       "20 N",
       "40 N"
     ],
-    "answer": 0,
-    "explain": "F = Δp × A = 2,0 × 10⁴ × 5,0 × 10⁻⁴ = 10 N. Atenção: 2 × 5 = 10.",
+    "answer": 2,
+    "explain": "F = Δp × A = 2,0 × 10⁴ × 5,0 × 10⁻⁴ = 10 N.",
     "reasoning": "A força devido à diferença de pressão é o produto entre a pressão diferencial e a área. O resultado correto é 10 N, correspondente à alternativa C.",
     "tip": "Atenção às potências de dez: 10⁴ × 10⁻⁴ = 1.",
     "whyOptions": [
-      "Incorreta: o produto numérico foi reduzido indevidamente.",
-      "Incorreta: metade do valor correto.",
+      "Incorreta: corresponde a um décimo do produto correto.",
+      "Incorreta: corresponde à metade do produto correto.",
       "Correta: ΔpA = 10 N.",
-      "Incorreta: o dobro do resultado correto.",
-      "Incorreta: quatro vezes o resultado correto."
+      "Incorreta: corresponde ao dobro do produto correto.",
+      "Incorreta: corresponde a quatro vezes o produto correto."
     ],
     "originType": "adapted",
     "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2025_primeira_fase_prova_V1.pdf"
