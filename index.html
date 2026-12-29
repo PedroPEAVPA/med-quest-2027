@@ -86,11 +86,12 @@ body{background:var(--bg)!important;color:var(--text)!important}
 .theme-control select{width:auto;min-width:125px;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--text);font:inherit;font-size:12px}
 @media(max-width:600px){.theme-control label{display:none}.theme-control select{min-width:105px;padding:7px 10px}.topbar{flex-wrap:wrap}.card{padding:17px}}
 </style><style>
-.theme-control-dual{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.theme-control-dual label{font-size:11px;font-weight:700;color:var(--muted);margin-left:4px}
-.theme-control-dual select{min-width:90px;max-width:116px;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--text);font:inherit;font-size:12px}
+.theme-control-dual{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:6px 10px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
+.theme-control-dual label{display:block!important;font-size:11px;font-weight:800;color:var(--text);margin:0 0 3px}
+.theme-control-dual select{display:block;min-width:104px;max-width:130px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--text);font:inherit;font-size:12px}
+.theme-choice{display:flex;flex-direction:column;gap:2px}
 .field{background:var(--mq-field,var(--panel))!important}
-@media(max-width:760px){.theme-control-dual{gap:4px}.theme-control-dual select{min-width:78px;padding:7px 8px}.theme-control-dual label{font-size:10px}}
+@media(max-width:760px){.theme-control-dual{width:100%;justify-content:flex-start;gap:10px;padding:8px}.theme-control-dual label{display:block!important;font-size:11px}.theme-control-dual select{min-width:112px;max-width:145px;padding:8px}.topbar>.row{flex-wrap:wrap;justify-content:flex-start}}
 </style></head>
 <body><div class="app">
 <aside class="sidebar">
@@ -109,7 +110,7 @@ body{background:var(--bg)!important;color:var(--text)!important}
  <div class="side-bottom"><small>OBJETIVO PRINCIPAL</small><h3 style="margin:5px 0">ENEM · EXATO · UNITINS</h3><small>Constância acima da pressa.</small></div>
 </aside>
 <main class="main">
-<header class="topbar"><div><div class="eyebrow">Plataforma de preparação</div><h1 id="pageTitle">Visão geral</h1></div><div class="row"><div class="date" id="today"></div><div class="theme-control theme-control-dual"><label for="backgroundPicker">Fundo</label><select id="backgroundPicker" aria-label="Escolher cor do fundo"><option value="light">Branco</option><option value="cream">Creme</option><option value="mist">Cinza claro</option><option value="dark">Escuro</option></select><label for="detailPicker">Detalhes</label><select id="detailPicker" aria-label="Escolher cor dos detalhes"><option value="red">Vermelho</option><option value="blue">Azul</option><option value="green">Verde</option><option value="purple">Roxo</option><option value="orange">Laranja</option><option value="pink">Rosa</option></select></div><div class="avatar">P</div></div></header>
+<header class="topbar"><div><div class="eyebrow">Plataforma de preparação</div><h1 id="pageTitle">Visão geral</h1></div><div class="row"><div class="date" id="today"></div><div class="theme-control theme-control-dual" aria-label="Personalizar aparência"><div class="theme-choice"><label for="backgroundPicker">COR DO FUNDO</label><select id="backgroundPicker" aria-label="Cor do fundo"><option value="light">Branco</option><option value="cream">Creme</option><option value="mist">Cinza claro</option><option value="dark">Escuro</option></select></div><div class="theme-choice"><label for="detailPicker">COR DOS DETALHES</label><select id="detailPicker" aria-label="Cor dos detalhes"><option value="red">Vermelho</option><option value="blue">Azul</option><option value="green">Verde</option><option value="purple">Roxo</option><option value="orange">Laranja</option><option value="pink">Rosa</option></select></div></div><div class="avatar">P</div></div></header>
 
 <section class="section active" id="home">
  <div class="welcome"><div><div class="eyebrow">Sua jornada de preparação</div><h2 style="font-size:23px;margin:5px 0">Construa sua aprovação, um passo por vez.</h2><p>Estude por explicações escritas, pratique e acompanhe seu progresso.</p></div><div class="badge">✦ MED QUEST 2027</div></div>
