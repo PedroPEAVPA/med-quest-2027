@@ -1,4 +1,4 @@
-/* Banco misto: questões autorais de treino e adaptações. Itens ENEM com ano 'Treino' não são transcrições de provas oficiais. */
+/* Banco de questões MED QUEST: itens oficiais adaptados e questões autorais identificadas. */
 window.MQ_OFFICIAL_QUESTIONS = [
   {
     "id": "en24-bio-01",
@@ -3519,20 +3519,10967 @@ window.MQ_OFFICIAL_QUESTIONS = [
     ],
     "originType": "adapted",
     "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+  },
+  {
+    "id": "mq-new-enem-math-001",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Razão e proporcionalidade",
+    "difficultyRank": 1,
+    "prompt": "Uma escola organizou uma campanha de arrecadação. A cada 3 caixas de alimentos recebidas, consegue montar 12 kits iguais. Mantida essa proporção, quantos kits podem ser montados com 8 caixas?",
+    "options": [
+      "24",
+      "28",
+      "30",
+      "32",
+      "36"
+    ],
+    "answer": 3,
+    "explain": "Se 3 caixas permitem montar 12 kits, cada caixa corresponde a 4 kits. Com 8 caixas, são 8 × 4 = 32 kits.",
+    "reasoning": "A relação é diretamente proporcional: ao multiplicar a quantidade de caixas por 8/3, a quantidade de kits também é multiplicada por 8/3. Assim, 12 × 8/3 = 32.",
+    "tip": "Encontre primeiro o valor correspondente a uma unidade.",
+    "whyOptions": [
+      "Incorreta: 24 corresponde a 6 caixas na proporção dada.",
+      "Incorreta: não resulta da razão 4 kits por caixa.",
+      "Incorreta: não respeita a proporção constante.",
+      "Correta: 12 ÷ 3 = 4 e 4 × 8 = 32.",
+      "Incorreta: 36 corresponderia a 9 caixas."
+    ],
+    "originType": "adapted",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq-new-exato-bio-001",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Ecologia e cadeias alimentares",
+    "difficultyRank": 1,
+    "prompt": "Em uma cadeia alimentar formada por capim, gafanhoto, sapo e cobra, qual organismo ocupa o nível de consumidor secundário?",
+    "options": [
+      "Capim",
+      "Gafanhoto",
+      "Sapo",
+      "Cobra",
+      "Todos ocupam o mesmo nível"
+    ],
+    "answer": 2,
+    "explain": "O sapo alimenta-se do gafanhoto, que é consumidor primário. Portanto, o sapo é consumidor secundário.",
+    "reasoning": "O capim é produtor. O gafanhoto consome o produtor e é consumidor primário. O sapo consome o gafanhoto, ocupando o nível seguinte.",
+    "tip": "Comece identificando o produtor e avance um nível a cada relação de alimentação.",
+    "whyOptions": [
+      "Incorreta: o capim é produtor.",
+      "Incorreta: o gafanhoto é consumidor primário.",
+      "Correta: o sapo alimenta-se do consumidor primário.",
+      "Incorreta: a cobra é consumidor terciário nessa cadeia simplificada.",
+      "Incorreta: os organismos ocupam níveis tróficos diferentes."
+    ],
+    "originType": "adapted",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq-new-fuvest-chem-001",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Ligações químicas e propriedades",
+    "difficultyRank": 2,
+    "prompt": "À temperatura ambiente, o cloreto de sódio é sólido e apresenta temperatura de fusão elevada. Essas propriedades são explicadas principalmente pela presença de:",
+    "options": [
+      "Moléculas apolares unidas por forças fracas.",
+      "Íons organizados em uma rede cristalina com fortes atrações eletrostáticas.",
+      "Átomos metálicos livres em uma estrutura flexível.",
+      "Moléculas com ligações de hidrogênio entre si.",
+      "Átomos isolados ligados apenas por forças gravitacionais."
+    ],
+    "answer": 1,
+    "explain": "O NaCl forma um retículo iônico. A atração eletrostática entre íons de cargas opostas exige muita energia para romper a organização cristalina.",
+    "reasoning": "Sódio tende a formar Na⁺ e cloro tende a formar Cl⁻. A atração entre esses íons produz um sólido iônico com alto ponto de fusão.",
+    "tip": "Sólidos iônicos costumam ter altos pontos de fusão por causa das atrações entre íons.",
+    "whyOptions": [
+      "Incorreta: não descreve a estrutura iônica do NaCl.",
+      "Correta: a rede cristalina é mantida por atrações eletrostáticas intensas.",
+      "Incorreta: NaCl não é um sólido metálico.",
+      "Incorreta: a ligação predominante não é uma rede de moléculas com pontes de hidrogênio.",
+      "Incorreta: forças gravitacionais são desprezíveis nesse contexto."
+    ],
+    "originType": "adapted",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq-new-ita-phys-001",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Leis de Newton e atrito",
+    "difficultyRank": 4,
+    "prompt": "Um bloco de massa 4 kg desliza sobre uma superfície horizontal. O coeficiente de atrito cinético é 0,25 e adote g = 10 m/s². Uma força horizontal constante de 18 N atua no sentido do movimento. Qual é a aceleração do bloco?",
+    "options": [
+      "0,5 m/s²",
+      "1,0 m/s²",
+      "2,0 m/s²",
+      "2,5 m/s²",
+      "4,5 m/s²"
+    ],
+    "answer": 2,
+    "explain": "A força de atrito vale μN = 0,25 × 40 = 10 N. A força resultante é 18 − 10 = 8 N. Pela segunda lei de Newton, a = 8/4 = 2 m/s².",
+    "reasoning": "Na vertical, N = mg = 40 N. O atrito cinético se opõe ao movimento. Na horizontal, a resultante é a força aplicada menos o atrito.",
+    "tip": "Faça primeiro o diagrama de forças e calcule a normal antes do atrito.",
+    "whyOptions": [
+      "Incorreta: resulta de subtrair uma força de atrito incorreta e dividir por 4.",
+      "Incorreta: corresponde a uma resultante de 4 N.",
+      "Correta: a resultante é 8 N e a massa é 4 kg.",
+      "Incorreta: corresponde a uma resultante de 10 N.",
+      "Incorreta: desconsidera ou trata incorretamente o atrito."
+    ],
+    "originType": "adapted",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq-new-unitins-port-001",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Interpretação de texto e inferência",
+    "difficultyRank": 1,
+    "prompt": "Leia a frase: “Embora a praça tenha sido reformada, os moradores ainda evitam frequentá-la à noite, pois a iluminação continua precária.” Qual conclusão é sustentada pelo trecho?",
+    "options": [
+      "A reforma resolveu todos os problemas da praça.",
+      "A iluminação é apontada como um fator que afeta o uso noturno da praça.",
+      "Os moradores preferem praças sem reformas.",
+      "A praça permanece fechada durante a noite.",
+      "A reforma foi realizada exclusivamente para melhorar a iluminação."
+    ],
+    "answer": 1,
+    "explain": "O trecho afirma que, apesar da reforma, a iluminação continua precária e os moradores evitam a praça à noite. Logo, a iluminação é apresentada como um fator relacionado à baixa frequência noturna.",
+    "reasoning": "A conjunção “embora” estabelece contraste entre a reforma e a permanência de um problema. A expressão “pois” introduz a justificativa para o comportamento dos moradores.",
+    "tip": "Diferencie o que o texto afirma daquilo que seria apenas uma suposição.",
+    "whyOptions": [
+      "Incorreta: o texto informa que um problema continua existindo.",
+      "Correta: essa relação aparece explicitamente na justificativa apresentada.",
+      "Incorreta: não há informação sobre preferência por praças sem reforma.",
+      "Incorreta: evitar frequentar não significa que o local esteja fechado.",
+      "Incorreta: o trecho não informa o objetivo exclusivo da reforma."
+    ],
+    "originType": "adapted",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq-new-enem-phys-002",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Potência e consumo de energia",
+    "difficultyRank": 2,
+    "prompt": "Uma lâmpada de potência 60 W fica acesa durante 5 horas por dia, ao longo de 20 dias. Qual é a energia consumida nesse período, em kWh?",
+    "options": [
+      "0,6 kWh",
+      "3,0 kWh",
+      "6,0 kWh",
+      "30 kWh",
+      "60 kWh"
+    ],
+    "answer": 2,
+    "explain": "O tempo total é 5 × 20 = 100 h. A potência é 60 W = 0,06 kW. Logo, E = 0,06 × 100 = 6 kWh.",
+    "reasoning": "A energia elétrica é calculada por E = P × t. É necessário converter watts para quilowatts e somar o tempo de funcionamento de todos os dias.",
+    "tip": "Converta a potência para kW e multiplique pelo tempo total em horas.",
+    "whyOptions": [
+      "Incorreta: considera apenas 10 horas de funcionamento.",
+      "Incorreta: considera 50 horas, não 100.",
+      "Correta: 0,06 kW × 100 h = 6 kWh.",
+      "Incorreta: trata 60 W como 0,6 kW.",
+      "Incorreta: erro de conversão de potência por fator 10."
+    ],
+    "originType": "adapted",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq-new-exato-math-002",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Equação do primeiro grau",
+    "difficultyRank": 1,
+    "prompt": "Uma papelaria vende cadernos pelo mesmo preço unitário. Ao comprar 4 cadernos e uma caneta de R$ 6,00, uma pessoa paga R$ 38,00. Qual é o preço de cada caderno?",
+    "options": [
+      "R$ 6,00",
+      "R$ 7,00",
+      "R$ 8,00",
+      "R$ 9,00",
+      "R$ 10,00"
+    ],
+    "answer": 2,
+    "explain": "Se x é o preço de cada caderno, 4x + 6 = 38. Então 4x = 32 e x = 8.",
+    "reasoning": "A compra é representada por quatro cadernos de preço x mais uma caneta de R$ 6. Subtraindo 6 do total e dividindo por 4, encontramos o preço unitário.",
+    "tip": "Transforme cada parte da compra em um termo da equação.",
+    "whyOptions": [
+      "Incorreta: quatro cadernos custariam R$ 24, totalizando R$ 30.",
+      "Incorreta: quatro cadernos custariam R$ 28, totalizando R$ 34.",
+      "Correta: 4 × 8 + 6 = 38.",
+      "Incorreta: quatro cadernos custariam R$ 36, totalizando R$ 42.",
+      "Incorreta: quatro cadernos custariam R$ 40, totalizando R$ 46."
+    ],
+    "originType": "adapted",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq-new-fuvest-bio-002",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Genética mendeliana",
+    "difficultyRank": 3,
+    "prompt": "Em uma espécie, o alelo A determina uma característica dominante sobre a. No cruzamento Aa × Aa, qual é a probabilidade de um descendente apresentar o fenótipo recessivo?",
+    "options": [
+      "0%",
+      "25%",
+      "50%",
+      "75%",
+      "100%"
+    ],
+    "answer": 1,
+    "explain": "O cruzamento produz AA, Aa, Aa e aa em proporções iguais. Apenas aa apresenta o fenótipo recessivo, correspondendo a 1/4 ou 25%.",
+    "reasoning": "Cada progenitor heterozigoto produz gametas A e a com probabilidade de 1/2. A combinação aa ocorre quando ambos fornecem o alelo recessivo: 1/2 × 1/2 = 1/4.",
+    "tip": "Monte o quadro de Punnett e conte os genótipos que expressam o fenótipo pedido.",
+    "whyOptions": [
+      "Incorreta: o genótipo aa pode ocorrer.",
+      "Correta: uma das quatro combinações é aa.",
+      "Incorreta: metade dos descendentes é heterozigota, não recessiva.",
+      "Incorreta: 75% apresentam o fenótipo dominante.",
+      "Incorreta: nem todos os descendentes recebem dois alelos recessivos."
+    ],
+    "originType": "adapted",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq-new-ita-math-001",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Função quadrática e máximo",
+    "difficultyRank": 4,
+    "prompt": "A altura de um objeto, em metros, é dada por h(t) = −2t² + 8t + 1, para t em segundos. Qual é a altura máxima atingida?",
+    "options": [
+      "1 m",
+      "5 m",
+      "8 m",
+      "9 m",
+      "17 m"
+    ],
+    "answer": 3,
+    "explain": "A parábola tem concavidade para baixo. O vértice ocorre em t = −b/(2a) = −8/(−4) = 2 s. Então h(2) = −8 + 16 + 1 = 9 m.",
+    "reasoning": "Como a < 0, o vértice representa o máximo. Calcula-se a abscissa do vértice e substitui-se na função para obter a altura máxima.",
+    "tip": "Em uma função quadrática com a negativo, o valor no vértice é o máximo.",
+    "whyOptions": [
+      "Incorreta: é a altura inicial, h(0).",
+      "Incorreta: não corresponde à substituição do tempo do vértice.",
+      "Incorreta: resulta de erro no cálculo do vértice ou na substituição.",
+      "Correta: o vértice ocorre em t = 2 s e h(2) = 9 m.",
+      "Incorreta: ignora o termo quadrático ou soma termos sem respeitar os sinais."
+    ],
+    "originType": "adapted",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq-new-unitins-geo-001",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Urbanização e mobilidade",
+    "difficultyRank": 2,
+    "prompt": "Em uma cidade, a expansão de bairros residenciais ocorreu sem crescimento proporcional da rede de transporte coletivo. Uma consequência provável desse processo é:",
+    "options": [
+      "A redução automática dos deslocamentos diários.",
+      "O aumento da dependência de transporte individual e do tempo de deslocamento.",
+      "O desaparecimento das desigualdades de acesso à cidade.",
+      "A eliminação da necessidade de planejamento urbano.",
+      "A diminuição da distância entre moradia e emprego."
+    ],
+    "answer": 1,
+    "explain": "Quando a expansão urbana não é acompanhada por transporte coletivo adequado, moradores podem depender mais de veículos individuais e enfrentar deslocamentos mais longos.",
+    "reasoning": "A distribuição desigual de moradia, emprego e serviços, somada à oferta insuficiente de transporte, amplia custos e tempos de deslocamento e pode aprofundar desigualdades socioespaciais.",
+    "tip": "Relacione crescimento urbano, infraestrutura e acesso aos serviços.",
+    "whyOptions": [
+      "Incorreta: a expansão sem transporte adequado tende a dificultar deslocamentos.",
+      "Correta: a falta de oferta coletiva pode aumentar a dependência do transporte individual.",
+      "Incorreta: desigualdades podem ser ampliadas, não eliminadas.",
+      "Incorreta: o cenário torna o planejamento ainda mais necessário.",
+      "Incorreta: a expansão pode aumentar a separação entre moradia e emprego."
+    ],
+    "originType": "adapted",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq-new-enem-chem-003",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "pH e acidez",
+    "difficultyRank": 2,
+    "prompt": "Duas soluções aquosas, a 25 °C, apresentam pH 3 e pH 5. Considerando a definição de pH, a concentração de íons H⁺ na solução de pH 3 é:",
+    "options": [
+      "Duas vezes maior.",
+      "Dez vezes maior.",
+      "Cem vezes maior.",
+      "Mil vezes maior.",
+      "Cem vezes menor."
+    ],
+    "answer": 2,
+    "explain": "pH = −log[H⁺]. A diferença de duas unidades de pH corresponde a uma razão de 10² = 100 na concentração de H⁺. A solução de pH 3 tem 100 vezes mais H⁺.",
+    "reasoning": "Para pH 3, [H⁺] = 10⁻³ mol/L. Para pH 5, [H⁺] = 10⁻⁵ mol/L. A razão é 10⁻³/10⁻⁵ = 10².",
+    "tip": "Cada unidade de pH representa uma variação de fator 10 na concentração de H⁺.",
+    "whyOptions": [
+      "Incorreta: a escala é logarítmica, não linear.",
+      "Incorreta: uma unidade de pH representa fator 10; são duas unidades.",
+      "Correta: duas unidades correspondem a fator 100.",
+      "Incorreta: fator 1.000 corresponderia a três unidades de pH.",
+      "Incorreta: a solução de menor pH tem maior concentração de H⁺."
+    ],
+    "originType": "adapted",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq-new-fuvest-port-001",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Figuras de linguagem e efeito de sentido",
+    "difficultyRank": 2,
+    "prompt": "Na frase “A cidade acordou antes do sol”, atribuída a um texto literário, a expressão “a cidade acordou” produz principalmente o efeito de:",
+    "options": [
+      "Personificação, atribuindo uma ação humana à cidade.",
+      "Hipérbole, apresentando uma quantidade impossível.",
+      "Eufemismo, suavizando uma informação desagradável.",
+      "Antítese, aproximando ideias opostas.",
+      "Ironia, afirmando o contrário do que se pretende comunicar."
+    ],
+    "answer": 0,
+    "explain": "A cidade é apresentada como se fosse uma pessoa capaz de acordar. Esse recurso é chamado personificação ou prosopopeia.",
+    "reasoning": "Atribuir comportamento, sentimento ou ação humana a um ser inanimado ou abstrato cria personificação. O efeito pode tornar a cena mais expressiva e dinâmica.",
+    "tip": "Observe se algo não humano recebe uma ação ou característica humana.",
+    "whyOptions": [
+      "Correta: “acordar” é uma ação humana atribuída à cidade.",
+      "Incorreta: não há exagero quantitativo como recurso central.",
+      "Incorreta: não há suavização de uma ideia desagradável.",
+      "Incorreta: não aparecem ideias opostas em contraste.",
+      "Incorreta: não há indicação de sentido contrário ou sarcasmo."
+    ],
+    "originType": "adapted",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq-new-ita-chem-001",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Estequiometria e reagente limitante",
+    "difficultyRank": 4,
+    "prompt": "Considere a reação N₂ + 3 H₂ → 2 NH₃. Misturam-se 2 mol de N₂ e 3 mol de H₂. Admitindo reação completa, qual quantidade máxima de NH₃ pode ser formada?",
+    "options": [
+      "1 mol",
+      "2 mol",
+      "3 mol",
+      "4 mol",
+      "6 mol"
+    ],
+    "answer": 2,
+    "explain": "A proporção exige 3 mol de H₂ para cada 1 mol de N₂. Os 3 mol de H₂ reagem com 1 mol de N₂ e formam 2 mol de NH₃. Portanto, o máximo é 2 mol, não 3 mol.",
+    "reasoning": "H₂ é o reagente limitante: 3 mol de H₂ correspondem a 1 avanço estequiométrico, produzindo 2 mol de NH₃. O N₂ está em excesso.",
+    "tip": "Compare a quantidade disponível com a proporção dos coeficientes antes de calcular o produto.",
+    "whyOptions": [
+      "Incorreta: subestima a quantidade produzida.",
+      "Correta: 3 mol de H₂ produzem 2 mol de NH₃ pela proporção 3:2.",
+      "Incorreta: confunde a quantidade de H₂ consumida com a de NH₃ formada.",
+      "Incorreta: exigiria mais H₂ do que o disponível.",
+      "Incorreta: excede o máximo permitido pelo reagente limitante."
+    ],
+    "originType": "adapted",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq-new-exato-hist-001",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Revolução Industrial",
+    "difficultyRank": 3,
+    "prompt": "A mecanização da produção durante a Revolução Industrial alterou profundamente as relações de trabalho. Uma consequência desse processo foi:",
+    "options": [
+      "O fim imediato do trabalho assalariado.",
+      "A expansão do sistema fabril e a concentração de trabalhadores nas cidades.",
+      "A substituição de todas as cidades por comunidades agrícolas.",
+      "A eliminação dos conflitos entre patrões e trabalhadores.",
+      "O desaparecimento do comércio internacional."
+    ],
+    "answer": 1,
+    "explain": "A produção mecanizada favoreceu o sistema fabril e estimulou a urbanização, com concentração de trabalhadores próximos aos centros industriais.",
+    "reasoning": "A industrialização reorganizou a produção, ampliou o trabalho assalariado nas fábricas e contribuiu para o crescimento urbano. Também gerou conflitos trabalhistas e novas desigualdades.",
+    "tip": "Relacione mecanização, fábricas, urbanização e formação do operariado.",
+    "whyOptions": [
+      "Incorreta: o trabalho assalariado se expandiu.",
+      "Correta: fábricas e urbanização foram marcas importantes da industrialização.",
+      "Incorreta: a industrialização fortaleceu centros urbanos.",
+      "Incorreta: conflitos trabalhistas continuaram e se transformaram.",
+      "Incorreta: o comércio internacional se expandiu em diversos contextos."
+    ],
+    "originType": "adapted",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-01-1",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Razão e proporção",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Uma receita usa 3 xícaras de farinha para 2 de leite. Mantida a proporção, quantas xícaras de leite acompanham 9 de farinha?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "9"
+    ],
+    "answer": 3,
+    "explain": "A razão farinha/leite é 3/2. Multiplicando ambos os termos por 3, obtém-se 9/6.",
+    "reasoning": "A proporção 3/2 = 9/x implica 3x=18; portanto x=6.",
+    "tip": "Multiplique os dois termos da razão pelo mesmo fator.",
+    "whyOptions": [
+      "Incorreta: 3 não responde adequadamente ao que foi perguntado; A proporção 3/2 = 9/x implica 3x=18; portanto x=6.",
+      "Incorreta: 4 não responde adequadamente ao que foi perguntado; A proporção 3/2 = 9/x implica 3x=18; portanto x=6.",
+      "Incorreta: 5 não responde adequadamente ao que foi perguntado; A proporção 3/2 = 9/x implica 3x=18; portanto x=6.",
+      "Correta: A razão farinha/leite é 3/2. Multiplicando ambos os termos por 3, obtém-se 9/6.",
+      "Incorreta: 9 não responde adequadamente ao que foi perguntado; A proporção 3/2 = 9/x implica 3x=18; portanto x=6."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-01-2",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Razão e proporção",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Uma receita usa 3 xícaras de farinha para 2 de leite. Mantida a proporção, quantas xícaras de leite acompanham 9 de farinha? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "9"
+    ],
+    "answer": 3,
+    "explain": "A razão farinha/leite é 3/2. Multiplicando ambos os termos por 3, obtém-se 9/6.",
+    "reasoning": "A proporção 3/2 = 9/x implica 3x=18; portanto x=6.",
+    "tip": "Multiplique os dois termos da razão pelo mesmo fator.",
+    "whyOptions": [
+      "Incorreta: 3 não responde adequadamente ao que foi perguntado; A proporção 3/2 = 9/x implica 3x=18; portanto x=6.",
+      "Incorreta: 4 não responde adequadamente ao que foi perguntado; A proporção 3/2 = 9/x implica 3x=18; portanto x=6.",
+      "Incorreta: 5 não responde adequadamente ao que foi perguntado; A proporção 3/2 = 9/x implica 3x=18; portanto x=6.",
+      "Correta: A razão farinha/leite é 3/2. Multiplicando ambos os termos por 3, obtém-se 9/6.",
+      "Incorreta: 9 não responde adequadamente ao que foi perguntado; A proporção 3/2 = 9/x implica 3x=18; portanto x=6."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-01-3",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Razão e proporção",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Uma receita usa 3 xícaras de farinha para 2 de leite. Mantida a proporção, quantas xícaras de leite acompanham 9 de farinha? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "9"
+    ],
+    "answer": 3,
+    "explain": "A razão farinha/leite é 3/2. Multiplicando ambos os termos por 3, obtém-se 9/6.",
+    "reasoning": "A proporção 3/2 = 9/x implica 3x=18; portanto x=6.",
+    "tip": "Multiplique os dois termos da razão pelo mesmo fator.",
+    "whyOptions": [
+      "Incorreta: 3 não responde adequadamente ao que foi perguntado; A proporção 3/2 = 9/x implica 3x=18; portanto x=6.",
+      "Incorreta: 4 não responde adequadamente ao que foi perguntado; A proporção 3/2 = 9/x implica 3x=18; portanto x=6.",
+      "Incorreta: 5 não responde adequadamente ao que foi perguntado; A proporção 3/2 = 9/x implica 3x=18; portanto x=6.",
+      "Correta: A razão farinha/leite é 3/2. Multiplicando ambos os termos por 3, obtém-se 9/6.",
+      "Incorreta: 9 não responde adequadamente ao que foi perguntado; A proporção 3/2 = 9/x implica 3x=18; portanto x=6."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-01-4",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Razão e proporção",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Uma receita usa 3 xícaras de farinha para 2 de leite. Mantida a proporção, quantas xícaras de leite acompanham 9 de farinha? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "9"
+    ],
+    "answer": 3,
+    "explain": "A razão farinha/leite é 3/2. Multiplicando ambos os termos por 3, obtém-se 9/6.",
+    "reasoning": "A proporção 3/2 = 9/x implica 3x=18; portanto x=6.",
+    "tip": "Multiplique os dois termos da razão pelo mesmo fator.",
+    "whyOptions": [
+      "Incorreta: 3 não responde adequadamente ao que foi perguntado; A proporção 3/2 = 9/x implica 3x=18; portanto x=6.",
+      "Incorreta: 4 não responde adequadamente ao que foi perguntado; A proporção 3/2 = 9/x implica 3x=18; portanto x=6.",
+      "Incorreta: 5 não responde adequadamente ao que foi perguntado; A proporção 3/2 = 9/x implica 3x=18; portanto x=6.",
+      "Correta: A razão farinha/leite é 3/2. Multiplicando ambos os termos por 3, obtém-se 9/6.",
+      "Incorreta: 9 não responde adequadamente ao que foi perguntado; A proporção 3/2 = 9/x implica 3x=18; portanto x=6."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-02-1",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Porcentagem",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Um produto de R$ 240 recebe desconto de 15%. Qual é o preço após o desconto?",
+    "options": [
+      "R$ 204",
+      "R$ 210",
+      "R$ 216",
+      "R$ 225",
+      "R$ 234"
+    ],
+    "answer": 0,
+    "explain": "15% de 240 é 36; subtraindo o desconto, o preço fica R$ 204.",
+    "reasoning": "Calcule 0,15 × 240 = 36 e faça 240 − 36.",
+    "tip": "Desconto percentual é subtraído do preço inicial.",
+    "whyOptions": [
+      "Correta: 15% de 240 é 36; subtraindo o desconto, o preço fica R$ 204.",
+      "Incorreta: R$ 210 não responde adequadamente ao que foi perguntado; Calcule 0,15 × 240 = 36 e faça 240 − 36.",
+      "Incorreta: R$ 216 não responde adequadamente ao que foi perguntado; Calcule 0,15 × 240 = 36 e faça 240 − 36.",
+      "Incorreta: R$ 225 não responde adequadamente ao que foi perguntado; Calcule 0,15 × 240 = 36 e faça 240 − 36.",
+      "Incorreta: R$ 234 não responde adequadamente ao que foi perguntado; Calcule 0,15 × 240 = 36 e faça 240 − 36."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-02-2",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Porcentagem",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Um produto de R$ 240 recebe desconto de 15%. Qual é o preço após o desconto? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "R$ 204",
+      "R$ 210",
+      "R$ 216",
+      "R$ 225",
+      "R$ 234"
+    ],
+    "answer": 0,
+    "explain": "15% de 240 é 36; subtraindo o desconto, o preço fica R$ 204.",
+    "reasoning": "Calcule 0,15 × 240 = 36 e faça 240 − 36.",
+    "tip": "Desconto percentual é subtraído do preço inicial.",
+    "whyOptions": [
+      "Correta: 15% de 240 é 36; subtraindo o desconto, o preço fica R$ 204.",
+      "Incorreta: R$ 210 não responde adequadamente ao que foi perguntado; Calcule 0,15 × 240 = 36 e faça 240 − 36.",
+      "Incorreta: R$ 216 não responde adequadamente ao que foi perguntado; Calcule 0,15 × 240 = 36 e faça 240 − 36.",
+      "Incorreta: R$ 225 não responde adequadamente ao que foi perguntado; Calcule 0,15 × 240 = 36 e faça 240 − 36.",
+      "Incorreta: R$ 234 não responde adequadamente ao que foi perguntado; Calcule 0,15 × 240 = 36 e faça 240 − 36."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-02-3",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Porcentagem",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Um produto de R$ 240 recebe desconto de 15%. Qual é o preço após o desconto? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "R$ 204",
+      "R$ 210",
+      "R$ 216",
+      "R$ 225",
+      "R$ 234"
+    ],
+    "answer": 0,
+    "explain": "15% de 240 é 36; subtraindo o desconto, o preço fica R$ 204.",
+    "reasoning": "Calcule 0,15 × 240 = 36 e faça 240 − 36.",
+    "tip": "Desconto percentual é subtraído do preço inicial.",
+    "whyOptions": [
+      "Correta: 15% de 240 é 36; subtraindo o desconto, o preço fica R$ 204.",
+      "Incorreta: R$ 210 não responde adequadamente ao que foi perguntado; Calcule 0,15 × 240 = 36 e faça 240 − 36.",
+      "Incorreta: R$ 216 não responde adequadamente ao que foi perguntado; Calcule 0,15 × 240 = 36 e faça 240 − 36.",
+      "Incorreta: R$ 225 não responde adequadamente ao que foi perguntado; Calcule 0,15 × 240 = 36 e faça 240 − 36.",
+      "Incorreta: R$ 234 não responde adequadamente ao que foi perguntado; Calcule 0,15 × 240 = 36 e faça 240 − 36."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-02-4",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Porcentagem",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Um produto de R$ 240 recebe desconto de 15%. Qual é o preço após o desconto? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "R$ 204",
+      "R$ 210",
+      "R$ 216",
+      "R$ 225",
+      "R$ 234"
+    ],
+    "answer": 0,
+    "explain": "15% de 240 é 36; subtraindo o desconto, o preço fica R$ 204.",
+    "reasoning": "Calcule 0,15 × 240 = 36 e faça 240 − 36.",
+    "tip": "Desconto percentual é subtraído do preço inicial.",
+    "whyOptions": [
+      "Correta: 15% de 240 é 36; subtraindo o desconto, o preço fica R$ 204.",
+      "Incorreta: R$ 210 não responde adequadamente ao que foi perguntado; Calcule 0,15 × 240 = 36 e faça 240 − 36.",
+      "Incorreta: R$ 216 não responde adequadamente ao que foi perguntado; Calcule 0,15 × 240 = 36 e faça 240 − 36.",
+      "Incorreta: R$ 225 não responde adequadamente ao que foi perguntado; Calcule 0,15 × 240 = 36 e faça 240 − 36.",
+      "Incorreta: R$ 234 não responde adequadamente ao que foi perguntado; Calcule 0,15 × 240 = 36 e faça 240 − 36."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-03-1",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Função afim",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Uma corrida cobra taxa fixa de R$ 6 mais R$ 2 por quilômetro. Qual expressão representa o custo C para x quilômetros?",
+    "options": [
+      "C=6x+2",
+      "C=2x+6",
+      "C=8x",
+      "C=x+8",
+      "C=2(x−6)"
+    ],
+    "answer": 1,
+    "explain": "A taxa fixa é o termo independente e o valor por quilômetro é o coeficiente de x.",
+    "reasoning": "O custo variável é 2x e soma-se à taxa fixa 6.",
+    "tip": "Identifique taxa fixa e taxa por unidade.",
+    "whyOptions": [
+      "Incorreta: C=6x+2 não responde adequadamente ao que foi perguntado; O custo variável é 2x e soma-se à taxa fixa 6.",
+      "Correta: A taxa fixa é o termo independente e o valor por quilômetro é o coeficiente de x.",
+      "Incorreta: C=8x não responde adequadamente ao que foi perguntado; O custo variável é 2x e soma-se à taxa fixa 6.",
+      "Incorreta: C=x+8 não responde adequadamente ao que foi perguntado; O custo variável é 2x e soma-se à taxa fixa 6.",
+      "Incorreta: C=2(x−6) não responde adequadamente ao que foi perguntado; O custo variável é 2x e soma-se à taxa fixa 6."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-03-2",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Função afim",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Uma corrida cobra taxa fixa de R$ 6 mais R$ 2 por quilômetro. Qual expressão representa o custo C para x quilômetros? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "C=6x+2",
+      "C=2x+6",
+      "C=8x",
+      "C=x+8",
+      "C=2(x−6)"
+    ],
+    "answer": 1,
+    "explain": "A taxa fixa é o termo independente e o valor por quilômetro é o coeficiente de x.",
+    "reasoning": "O custo variável é 2x e soma-se à taxa fixa 6.",
+    "tip": "Identifique taxa fixa e taxa por unidade.",
+    "whyOptions": [
+      "Incorreta: C=6x+2 não responde adequadamente ao que foi perguntado; O custo variável é 2x e soma-se à taxa fixa 6.",
+      "Correta: A taxa fixa é o termo independente e o valor por quilômetro é o coeficiente de x.",
+      "Incorreta: C=8x não responde adequadamente ao que foi perguntado; O custo variável é 2x e soma-se à taxa fixa 6.",
+      "Incorreta: C=x+8 não responde adequadamente ao que foi perguntado; O custo variável é 2x e soma-se à taxa fixa 6.",
+      "Incorreta: C=2(x−6) não responde adequadamente ao que foi perguntado; O custo variável é 2x e soma-se à taxa fixa 6."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-03-3",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Função afim",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Uma corrida cobra taxa fixa de R$ 6 mais R$ 2 por quilômetro. Qual expressão representa o custo C para x quilômetros? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "C=6x+2",
+      "C=2x+6",
+      "C=8x",
+      "C=x+8",
+      "C=2(x−6)"
+    ],
+    "answer": 1,
+    "explain": "A taxa fixa é o termo independente e o valor por quilômetro é o coeficiente de x.",
+    "reasoning": "O custo variável é 2x e soma-se à taxa fixa 6.",
+    "tip": "Identifique taxa fixa e taxa por unidade.",
+    "whyOptions": [
+      "Incorreta: C=6x+2 não responde adequadamente ao que foi perguntado; O custo variável é 2x e soma-se à taxa fixa 6.",
+      "Correta: A taxa fixa é o termo independente e o valor por quilômetro é o coeficiente de x.",
+      "Incorreta: C=8x não responde adequadamente ao que foi perguntado; O custo variável é 2x e soma-se à taxa fixa 6.",
+      "Incorreta: C=x+8 não responde adequadamente ao que foi perguntado; O custo variável é 2x e soma-se à taxa fixa 6.",
+      "Incorreta: C=2(x−6) não responde adequadamente ao que foi perguntado; O custo variável é 2x e soma-se à taxa fixa 6."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-03-4",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Função afim",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Uma corrida cobra taxa fixa de R$ 6 mais R$ 2 por quilômetro. Qual expressão representa o custo C para x quilômetros? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "C=6x+2",
+      "C=2x+6",
+      "C=8x",
+      "C=x+8",
+      "C=2(x−6)"
+    ],
+    "answer": 1,
+    "explain": "A taxa fixa é o termo independente e o valor por quilômetro é o coeficiente de x.",
+    "reasoning": "O custo variável é 2x e soma-se à taxa fixa 6.",
+    "tip": "Identifique taxa fixa e taxa por unidade.",
+    "whyOptions": [
+      "Incorreta: C=6x+2 não responde adequadamente ao que foi perguntado; O custo variável é 2x e soma-se à taxa fixa 6.",
+      "Correta: A taxa fixa é o termo independente e o valor por quilômetro é o coeficiente de x.",
+      "Incorreta: C=8x não responde adequadamente ao que foi perguntado; O custo variável é 2x e soma-se à taxa fixa 6.",
+      "Incorreta: C=x+8 não responde adequadamente ao que foi perguntado; O custo variável é 2x e soma-se à taxa fixa 6.",
+      "Incorreta: C=2(x−6) não responde adequadamente ao que foi perguntado; O custo variável é 2x e soma-se à taxa fixa 6."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-04-1",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Equação do 1º grau",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Uma quantidade acrescida de 7 resulta em 19. Qual é essa quantidade?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13",
+      "26"
+    ],
+    "answer": 2,
+    "explain": "Se x+7=19, então x=19−7=12.",
+    "reasoning": "Isole a incógnita realizando a operação inversa nos dois lados.",
+    "tip": "Passe o termo constante por operação inversa.",
+    "whyOptions": [
+      "Incorreta: 10 não responde adequadamente ao que foi perguntado; Isole a incógnita realizando a operação inversa nos dois lados.",
+      "Incorreta: 11 não responde adequadamente ao que foi perguntado; Isole a incógnita realizando a operação inversa nos dois lados.",
+      "Correta: Se x+7=19, então x=19−7=12.",
+      "Incorreta: 13 não responde adequadamente ao que foi perguntado; Isole a incógnita realizando a operação inversa nos dois lados.",
+      "Incorreta: 26 não responde adequadamente ao que foi perguntado; Isole a incógnita realizando a operação inversa nos dois lados."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-04-2",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Equação do 1º grau",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Uma quantidade acrescida de 7 resulta em 19. Qual é essa quantidade? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13",
+      "26"
+    ],
+    "answer": 2,
+    "explain": "Se x+7=19, então x=19−7=12.",
+    "reasoning": "Isole a incógnita realizando a operação inversa nos dois lados.",
+    "tip": "Passe o termo constante por operação inversa.",
+    "whyOptions": [
+      "Incorreta: 10 não responde adequadamente ao que foi perguntado; Isole a incógnita realizando a operação inversa nos dois lados.",
+      "Incorreta: 11 não responde adequadamente ao que foi perguntado; Isole a incógnita realizando a operação inversa nos dois lados.",
+      "Correta: Se x+7=19, então x=19−7=12.",
+      "Incorreta: 13 não responde adequadamente ao que foi perguntado; Isole a incógnita realizando a operação inversa nos dois lados.",
+      "Incorreta: 26 não responde adequadamente ao que foi perguntado; Isole a incógnita realizando a operação inversa nos dois lados."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-04-3",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Equação do 1º grau",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Uma quantidade acrescida de 7 resulta em 19. Qual é essa quantidade? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13",
+      "26"
+    ],
+    "answer": 2,
+    "explain": "Se x+7=19, então x=19−7=12.",
+    "reasoning": "Isole a incógnita realizando a operação inversa nos dois lados.",
+    "tip": "Passe o termo constante por operação inversa.",
+    "whyOptions": [
+      "Incorreta: 10 não responde adequadamente ao que foi perguntado; Isole a incógnita realizando a operação inversa nos dois lados.",
+      "Incorreta: 11 não responde adequadamente ao que foi perguntado; Isole a incógnita realizando a operação inversa nos dois lados.",
+      "Correta: Se x+7=19, então x=19−7=12.",
+      "Incorreta: 13 não responde adequadamente ao que foi perguntado; Isole a incógnita realizando a operação inversa nos dois lados.",
+      "Incorreta: 26 não responde adequadamente ao que foi perguntado; Isole a incógnita realizando a operação inversa nos dois lados."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-04-4",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Equação do 1º grau",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Uma quantidade acrescida de 7 resulta em 19. Qual é essa quantidade? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13",
+      "26"
+    ],
+    "answer": 2,
+    "explain": "Se x+7=19, então x=19−7=12.",
+    "reasoning": "Isole a incógnita realizando a operação inversa nos dois lados.",
+    "tip": "Passe o termo constante por operação inversa.",
+    "whyOptions": [
+      "Incorreta: 10 não responde adequadamente ao que foi perguntado; Isole a incógnita realizando a operação inversa nos dois lados.",
+      "Incorreta: 11 não responde adequadamente ao que foi perguntado; Isole a incógnita realizando a operação inversa nos dois lados.",
+      "Correta: Se x+7=19, então x=19−7=12.",
+      "Incorreta: 13 não responde adequadamente ao que foi perguntado; Isole a incógnita realizando a operação inversa nos dois lados.",
+      "Incorreta: 26 não responde adequadamente ao que foi perguntado; Isole a incógnita realizando a operação inversa nos dois lados."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-05-1",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Área de figuras",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Um retângulo tem lados de 8 cm e 5 cm. Qual é sua área?",
+    "options": [
+      "13 cm²",
+      "26 cm²",
+      "35 cm²",
+      "40 cm²",
+      "80 cm²"
+    ],
+    "answer": 3,
+    "explain": "A área do retângulo é base × altura: 8×5=40 cm².",
+    "reasoning": "Multiplique as medidas dos lados perpendiculares.",
+    "tip": "Área não é o perímetro; use produto dos lados.",
+    "whyOptions": [
+      "Incorreta: 13 cm² não responde adequadamente ao que foi perguntado; Multiplique as medidas dos lados perpendiculares.",
+      "Incorreta: 26 cm² não responde adequadamente ao que foi perguntado; Multiplique as medidas dos lados perpendiculares.",
+      "Incorreta: 35 cm² não responde adequadamente ao que foi perguntado; Multiplique as medidas dos lados perpendiculares.",
+      "Correta: A área do retângulo é base × altura: 8×5=40 cm².",
+      "Incorreta: 80 cm² não responde adequadamente ao que foi perguntado; Multiplique as medidas dos lados perpendiculares."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-05-2",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Área de figuras",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Um retângulo tem lados de 8 cm e 5 cm. Qual é sua área? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "13 cm²",
+      "26 cm²",
+      "35 cm²",
+      "40 cm²",
+      "80 cm²"
+    ],
+    "answer": 3,
+    "explain": "A área do retângulo é base × altura: 8×5=40 cm².",
+    "reasoning": "Multiplique as medidas dos lados perpendiculares.",
+    "tip": "Área não é o perímetro; use produto dos lados.",
+    "whyOptions": [
+      "Incorreta: 13 cm² não responde adequadamente ao que foi perguntado; Multiplique as medidas dos lados perpendiculares.",
+      "Incorreta: 26 cm² não responde adequadamente ao que foi perguntado; Multiplique as medidas dos lados perpendiculares.",
+      "Incorreta: 35 cm² não responde adequadamente ao que foi perguntado; Multiplique as medidas dos lados perpendiculares.",
+      "Correta: A área do retângulo é base × altura: 8×5=40 cm².",
+      "Incorreta: 80 cm² não responde adequadamente ao que foi perguntado; Multiplique as medidas dos lados perpendiculares."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-05-3",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Área de figuras",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Um retângulo tem lados de 8 cm e 5 cm. Qual é sua área? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "13 cm²",
+      "26 cm²",
+      "35 cm²",
+      "40 cm²",
+      "80 cm²"
+    ],
+    "answer": 3,
+    "explain": "A área do retângulo é base × altura: 8×5=40 cm².",
+    "reasoning": "Multiplique as medidas dos lados perpendiculares.",
+    "tip": "Área não é o perímetro; use produto dos lados.",
+    "whyOptions": [
+      "Incorreta: 13 cm² não responde adequadamente ao que foi perguntado; Multiplique as medidas dos lados perpendiculares.",
+      "Incorreta: 26 cm² não responde adequadamente ao que foi perguntado; Multiplique as medidas dos lados perpendiculares.",
+      "Incorreta: 35 cm² não responde adequadamente ao que foi perguntado; Multiplique as medidas dos lados perpendiculares.",
+      "Correta: A área do retângulo é base × altura: 8×5=40 cm².",
+      "Incorreta: 80 cm² não responde adequadamente ao que foi perguntado; Multiplique as medidas dos lados perpendiculares."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-05-4",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Área de figuras",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Um retângulo tem lados de 8 cm e 5 cm. Qual é sua área? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "13 cm²",
+      "26 cm²",
+      "35 cm²",
+      "40 cm²",
+      "80 cm²"
+    ],
+    "answer": 3,
+    "explain": "A área do retângulo é base × altura: 8×5=40 cm².",
+    "reasoning": "Multiplique as medidas dos lados perpendiculares.",
+    "tip": "Área não é o perímetro; use produto dos lados.",
+    "whyOptions": [
+      "Incorreta: 13 cm² não responde adequadamente ao que foi perguntado; Multiplique as medidas dos lados perpendiculares.",
+      "Incorreta: 26 cm² não responde adequadamente ao que foi perguntado; Multiplique as medidas dos lados perpendiculares.",
+      "Incorreta: 35 cm² não responde adequadamente ao que foi perguntado; Multiplique as medidas dos lados perpendiculares.",
+      "Correta: A área do retângulo é base × altura: 8×5=40 cm².",
+      "Incorreta: 80 cm² não responde adequadamente ao que foi perguntado; Multiplique as medidas dos lados perpendiculares."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-06-1",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Probabilidade",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Em uma caixa há 3 bolas vermelhas e 2 azuis. Retirando uma ao acaso, qual a probabilidade de ser azul?",
+    "options": [
+      "1/5",
+      "2/5",
+      "3/5",
+      "1/2",
+      "2/3"
+    ],
+    "answer": 1,
+    "explain": "Há 2 resultados favoráveis entre 5 bolas igualmente prováveis.",
+    "reasoning": "P(azul)=2/(3+2)=2/5.",
+    "tip": "Probabilidade é casos favoráveis divididos pelos possíveis.",
+    "whyOptions": [
+      "Incorreta: 1/5 não responde adequadamente ao que foi perguntado; P(azul)=2/(3+2)=2/5.",
+      "Correta: Há 2 resultados favoráveis entre 5 bolas igualmente prováveis.",
+      "Incorreta: 3/5 não responde adequadamente ao que foi perguntado; P(azul)=2/(3+2)=2/5.",
+      "Incorreta: 1/2 não responde adequadamente ao que foi perguntado; P(azul)=2/(3+2)=2/5.",
+      "Incorreta: 2/3 não responde adequadamente ao que foi perguntado; P(azul)=2/(3+2)=2/5."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-06-2",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Probabilidade",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Em uma caixa há 3 bolas vermelhas e 2 azuis. Retirando uma ao acaso, qual a probabilidade de ser azul? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "1/5",
+      "2/5",
+      "3/5",
+      "1/2",
+      "2/3"
+    ],
+    "answer": 1,
+    "explain": "Há 2 resultados favoráveis entre 5 bolas igualmente prováveis.",
+    "reasoning": "P(azul)=2/(3+2)=2/5.",
+    "tip": "Probabilidade é casos favoráveis divididos pelos possíveis.",
+    "whyOptions": [
+      "Incorreta: 1/5 não responde adequadamente ao que foi perguntado; P(azul)=2/(3+2)=2/5.",
+      "Correta: Há 2 resultados favoráveis entre 5 bolas igualmente prováveis.",
+      "Incorreta: 3/5 não responde adequadamente ao que foi perguntado; P(azul)=2/(3+2)=2/5.",
+      "Incorreta: 1/2 não responde adequadamente ao que foi perguntado; P(azul)=2/(3+2)=2/5.",
+      "Incorreta: 2/3 não responde adequadamente ao que foi perguntado; P(azul)=2/(3+2)=2/5."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-06-3",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Probabilidade",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Em uma caixa há 3 bolas vermelhas e 2 azuis. Retirando uma ao acaso, qual a probabilidade de ser azul? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "1/5",
+      "2/5",
+      "3/5",
+      "1/2",
+      "2/3"
+    ],
+    "answer": 1,
+    "explain": "Há 2 resultados favoráveis entre 5 bolas igualmente prováveis.",
+    "reasoning": "P(azul)=2/(3+2)=2/5.",
+    "tip": "Probabilidade é casos favoráveis divididos pelos possíveis.",
+    "whyOptions": [
+      "Incorreta: 1/5 não responde adequadamente ao que foi perguntado; P(azul)=2/(3+2)=2/5.",
+      "Correta: Há 2 resultados favoráveis entre 5 bolas igualmente prováveis.",
+      "Incorreta: 3/5 não responde adequadamente ao que foi perguntado; P(azul)=2/(3+2)=2/5.",
+      "Incorreta: 1/2 não responde adequadamente ao que foi perguntado; P(azul)=2/(3+2)=2/5.",
+      "Incorreta: 2/3 não responde adequadamente ao que foi perguntado; P(azul)=2/(3+2)=2/5."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-06-4",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Probabilidade",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Em uma caixa há 3 bolas vermelhas e 2 azuis. Retirando uma ao acaso, qual a probabilidade de ser azul? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "1/5",
+      "2/5",
+      "3/5",
+      "1/2",
+      "2/3"
+    ],
+    "answer": 1,
+    "explain": "Há 2 resultados favoráveis entre 5 bolas igualmente prováveis.",
+    "reasoning": "P(azul)=2/(3+2)=2/5.",
+    "tip": "Probabilidade é casos favoráveis divididos pelos possíveis.",
+    "whyOptions": [
+      "Incorreta: 1/5 não responde adequadamente ao que foi perguntado; P(azul)=2/(3+2)=2/5.",
+      "Correta: Há 2 resultados favoráveis entre 5 bolas igualmente prováveis.",
+      "Incorreta: 3/5 não responde adequadamente ao que foi perguntado; P(azul)=2/(3+2)=2/5.",
+      "Incorreta: 1/2 não responde adequadamente ao que foi perguntado; P(azul)=2/(3+2)=2/5.",
+      "Incorreta: 2/3 não responde adequadamente ao que foi perguntado; P(azul)=2/(3+2)=2/5."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-07-1",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Teorema de Pitágoras",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Um triângulo retângulo tem catetos 6 e 8. Qual é a hipotenusa?",
+    "options": [
+      "7",
+      "9",
+      "10",
+      "12",
+      "14"
+    ],
+    "answer": 2,
+    "explain": "Pelo teorema de Pitágoras, c²=6²+8²=100, logo c=10.",
+    "reasoning": "A hipotenusa é a raiz quadrada da soma dos quadrados dos catetos.",
+    "tip": "Aplique a relação apenas ao triângulo retângulo.",
+    "whyOptions": [
+      "Incorreta: 7 não responde adequadamente ao que foi perguntado; A hipotenusa é a raiz quadrada da soma dos quadrados dos catetos.",
+      "Incorreta: 9 não responde adequadamente ao que foi perguntado; A hipotenusa é a raiz quadrada da soma dos quadrados dos catetos.",
+      "Correta: Pelo teorema de Pitágoras, c²=6²+8²=100, logo c=10.",
+      "Incorreta: 12 não responde adequadamente ao que foi perguntado; A hipotenusa é a raiz quadrada da soma dos quadrados dos catetos.",
+      "Incorreta: 14 não responde adequadamente ao que foi perguntado; A hipotenusa é a raiz quadrada da soma dos quadrados dos catetos."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-07-2",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Teorema de Pitágoras",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Um triângulo retângulo tem catetos 6 e 8. Qual é a hipotenusa? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "7",
+      "9",
+      "10",
+      "12",
+      "14"
+    ],
+    "answer": 2,
+    "explain": "Pelo teorema de Pitágoras, c²=6²+8²=100, logo c=10.",
+    "reasoning": "A hipotenusa é a raiz quadrada da soma dos quadrados dos catetos.",
+    "tip": "Aplique a relação apenas ao triângulo retângulo.",
+    "whyOptions": [
+      "Incorreta: 7 não responde adequadamente ao que foi perguntado; A hipotenusa é a raiz quadrada da soma dos quadrados dos catetos.",
+      "Incorreta: 9 não responde adequadamente ao que foi perguntado; A hipotenusa é a raiz quadrada da soma dos quadrados dos catetos.",
+      "Correta: Pelo teorema de Pitágoras, c²=6²+8²=100, logo c=10.",
+      "Incorreta: 12 não responde adequadamente ao que foi perguntado; A hipotenusa é a raiz quadrada da soma dos quadrados dos catetos.",
+      "Incorreta: 14 não responde adequadamente ao que foi perguntado; A hipotenusa é a raiz quadrada da soma dos quadrados dos catetos."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-07-3",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Teorema de Pitágoras",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Um triângulo retângulo tem catetos 6 e 8. Qual é a hipotenusa? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "7",
+      "9",
+      "10",
+      "12",
+      "14"
+    ],
+    "answer": 2,
+    "explain": "Pelo teorema de Pitágoras, c²=6²+8²=100, logo c=10.",
+    "reasoning": "A hipotenusa é a raiz quadrada da soma dos quadrados dos catetos.",
+    "tip": "Aplique a relação apenas ao triângulo retângulo.",
+    "whyOptions": [
+      "Incorreta: 7 não responde adequadamente ao que foi perguntado; A hipotenusa é a raiz quadrada da soma dos quadrados dos catetos.",
+      "Incorreta: 9 não responde adequadamente ao que foi perguntado; A hipotenusa é a raiz quadrada da soma dos quadrados dos catetos.",
+      "Correta: Pelo teorema de Pitágoras, c²=6²+8²=100, logo c=10.",
+      "Incorreta: 12 não responde adequadamente ao que foi perguntado; A hipotenusa é a raiz quadrada da soma dos quadrados dos catetos.",
+      "Incorreta: 14 não responde adequadamente ao que foi perguntado; A hipotenusa é a raiz quadrada da soma dos quadrados dos catetos."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-07-4",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Teorema de Pitágoras",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Um triângulo retângulo tem catetos 6 e 8. Qual é a hipotenusa? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "7",
+      "9",
+      "10",
+      "12",
+      "14"
+    ],
+    "answer": 2,
+    "explain": "Pelo teorema de Pitágoras, c²=6²+8²=100, logo c=10.",
+    "reasoning": "A hipotenusa é a raiz quadrada da soma dos quadrados dos catetos.",
+    "tip": "Aplique a relação apenas ao triângulo retângulo.",
+    "whyOptions": [
+      "Incorreta: 7 não responde adequadamente ao que foi perguntado; A hipotenusa é a raiz quadrada da soma dos quadrados dos catetos.",
+      "Incorreta: 9 não responde adequadamente ao que foi perguntado; A hipotenusa é a raiz quadrada da soma dos quadrados dos catetos.",
+      "Correta: Pelo teorema de Pitágoras, c²=6²+8²=100, logo c=10.",
+      "Incorreta: 12 não responde adequadamente ao que foi perguntado; A hipotenusa é a raiz quadrada da soma dos quadrados dos catetos.",
+      "Incorreta: 14 não responde adequadamente ao que foi perguntado; A hipotenusa é a raiz quadrada da soma dos quadrados dos catetos."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-08-1",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Média aritmética",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: As notas 6, 7, 8 e 9 têm qual média aritmética?",
+    "options": [
+      "7",
+      "7,25",
+      "7,5",
+      "8",
+      "8,5"
+    ],
+    "answer": 2,
+    "explain": "A soma é 30 e há quatro notas; 30/4=7,5.",
+    "reasoning": "Some todos os valores e divida pela quantidade.",
+    "tip": "Média simples atribui o mesmo peso a cada valor.",
+    "whyOptions": [
+      "Incorreta: 7 não responde adequadamente ao que foi perguntado; Some todos os valores e divida pela quantidade.",
+      "Incorreta: 7,25 não responde adequadamente ao que foi perguntado; Some todos os valores e divida pela quantidade.",
+      "Correta: A soma é 30 e há quatro notas; 30/4=7,5.",
+      "Incorreta: 8 não responde adequadamente ao que foi perguntado; Some todos os valores e divida pela quantidade.",
+      "Incorreta: 8,5 não responde adequadamente ao que foi perguntado; Some todos os valores e divida pela quantidade."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-08-2",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Média aritmética",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: As notas 6, 7, 8 e 9 têm qual média aritmética? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "7",
+      "7,25",
+      "7,5",
+      "8",
+      "8,5"
+    ],
+    "answer": 2,
+    "explain": "A soma é 30 e há quatro notas; 30/4=7,5.",
+    "reasoning": "Some todos os valores e divida pela quantidade.",
+    "tip": "Média simples atribui o mesmo peso a cada valor.",
+    "whyOptions": [
+      "Incorreta: 7 não responde adequadamente ao que foi perguntado; Some todos os valores e divida pela quantidade.",
+      "Incorreta: 7,25 não responde adequadamente ao que foi perguntado; Some todos os valores e divida pela quantidade.",
+      "Correta: A soma é 30 e há quatro notas; 30/4=7,5.",
+      "Incorreta: 8 não responde adequadamente ao que foi perguntado; Some todos os valores e divida pela quantidade.",
+      "Incorreta: 8,5 não responde adequadamente ao que foi perguntado; Some todos os valores e divida pela quantidade."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-08-3",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Média aritmética",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: As notas 6, 7, 8 e 9 têm qual média aritmética? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "7",
+      "7,25",
+      "7,5",
+      "8",
+      "8,5"
+    ],
+    "answer": 2,
+    "explain": "A soma é 30 e há quatro notas; 30/4=7,5.",
+    "reasoning": "Some todos os valores e divida pela quantidade.",
+    "tip": "Média simples atribui o mesmo peso a cada valor.",
+    "whyOptions": [
+      "Incorreta: 7 não responde adequadamente ao que foi perguntado; Some todos os valores e divida pela quantidade.",
+      "Incorreta: 7,25 não responde adequadamente ao que foi perguntado; Some todos os valores e divida pela quantidade.",
+      "Correta: A soma é 30 e há quatro notas; 30/4=7,5.",
+      "Incorreta: 8 não responde adequadamente ao que foi perguntado; Some todos os valores e divida pela quantidade.",
+      "Incorreta: 8,5 não responde adequadamente ao que foi perguntado; Some todos os valores e divida pela quantidade."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-08-4",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Média aritmética",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: As notas 6, 7, 8 e 9 têm qual média aritmética? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "7",
+      "7,25",
+      "7,5",
+      "8",
+      "8,5"
+    ],
+    "answer": 2,
+    "explain": "A soma é 30 e há quatro notas; 30/4=7,5.",
+    "reasoning": "Some todos os valores e divida pela quantidade.",
+    "tip": "Média simples atribui o mesmo peso a cada valor.",
+    "whyOptions": [
+      "Incorreta: 7 não responde adequadamente ao que foi perguntado; Some todos os valores e divida pela quantidade.",
+      "Incorreta: 7,25 não responde adequadamente ao que foi perguntado; Some todos os valores e divida pela quantidade.",
+      "Correta: A soma é 30 e há quatro notas; 30/4=7,5.",
+      "Incorreta: 8 não responde adequadamente ao que foi perguntado; Some todos os valores e divida pela quantidade.",
+      "Incorreta: 8,5 não responde adequadamente ao que foi perguntado; Some todos os valores e divida pela quantidade."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-09-1",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Progressão aritmética",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Na sequência 4, 7, 10, 13,..., qual é o sexto termo?",
+    "options": [
+      "16",
+      "17",
+      "18",
+      "19",
+      "21"
+    ],
+    "answer": 3,
+    "explain": "A razão é 3; o sexto termo é 4+5×3=19.",
+    "reasoning": "Em uma PA, some a razão cinco vezes ao primeiro termo.",
+    "tip": "Do primeiro ao sexto termo existem cinco intervalos.",
+    "whyOptions": [
+      "Incorreta: 16 não responde adequadamente ao que foi perguntado; Em uma PA, some a razão cinco vezes ao primeiro termo.",
+      "Incorreta: 17 não responde adequadamente ao que foi perguntado; Em uma PA, some a razão cinco vezes ao primeiro termo.",
+      "Incorreta: 18 não responde adequadamente ao que foi perguntado; Em uma PA, some a razão cinco vezes ao primeiro termo.",
+      "Correta: A razão é 3; o sexto termo é 4+5×3=19.",
+      "Incorreta: 21 não responde adequadamente ao que foi perguntado; Em uma PA, some a razão cinco vezes ao primeiro termo."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-09-2",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Progressão aritmética",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Na sequência 4, 7, 10, 13,..., qual é o sexto termo? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "16",
+      "17",
+      "18",
+      "19",
+      "21"
+    ],
+    "answer": 3,
+    "explain": "A razão é 3; o sexto termo é 4+5×3=19.",
+    "reasoning": "Em uma PA, some a razão cinco vezes ao primeiro termo.",
+    "tip": "Do primeiro ao sexto termo existem cinco intervalos.",
+    "whyOptions": [
+      "Incorreta: 16 não responde adequadamente ao que foi perguntado; Em uma PA, some a razão cinco vezes ao primeiro termo.",
+      "Incorreta: 17 não responde adequadamente ao que foi perguntado; Em uma PA, some a razão cinco vezes ao primeiro termo.",
+      "Incorreta: 18 não responde adequadamente ao que foi perguntado; Em uma PA, some a razão cinco vezes ao primeiro termo.",
+      "Correta: A razão é 3; o sexto termo é 4+5×3=19.",
+      "Incorreta: 21 não responde adequadamente ao que foi perguntado; Em uma PA, some a razão cinco vezes ao primeiro termo."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-09-3",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Progressão aritmética",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Na sequência 4, 7, 10, 13,..., qual é o sexto termo? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "16",
+      "17",
+      "18",
+      "19",
+      "21"
+    ],
+    "answer": 3,
+    "explain": "A razão é 3; o sexto termo é 4+5×3=19.",
+    "reasoning": "Em uma PA, some a razão cinco vezes ao primeiro termo.",
+    "tip": "Do primeiro ao sexto termo existem cinco intervalos.",
+    "whyOptions": [
+      "Incorreta: 16 não responde adequadamente ao que foi perguntado; Em uma PA, some a razão cinco vezes ao primeiro termo.",
+      "Incorreta: 17 não responde adequadamente ao que foi perguntado; Em uma PA, some a razão cinco vezes ao primeiro termo.",
+      "Incorreta: 18 não responde adequadamente ao que foi perguntado; Em uma PA, some a razão cinco vezes ao primeiro termo.",
+      "Correta: A razão é 3; o sexto termo é 4+5×3=19.",
+      "Incorreta: 21 não responde adequadamente ao que foi perguntado; Em uma PA, some a razão cinco vezes ao primeiro termo."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-09-4",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Progressão aritmética",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Na sequência 4, 7, 10, 13,..., qual é o sexto termo? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "16",
+      "17",
+      "18",
+      "19",
+      "21"
+    ],
+    "answer": 3,
+    "explain": "A razão é 3; o sexto termo é 4+5×3=19.",
+    "reasoning": "Em uma PA, some a razão cinco vezes ao primeiro termo.",
+    "tip": "Do primeiro ao sexto termo existem cinco intervalos.",
+    "whyOptions": [
+      "Incorreta: 16 não responde adequadamente ao que foi perguntado; Em uma PA, some a razão cinco vezes ao primeiro termo.",
+      "Incorreta: 17 não responde adequadamente ao que foi perguntado; Em uma PA, some a razão cinco vezes ao primeiro termo.",
+      "Incorreta: 18 não responde adequadamente ao que foi perguntado; Em uma PA, some a razão cinco vezes ao primeiro termo.",
+      "Correta: A razão é 3; o sexto termo é 4+5×3=19.",
+      "Incorreta: 21 não responde adequadamente ao que foi perguntado; Em uma PA, some a razão cinco vezes ao primeiro termo."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-10-1",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Sistema linear",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Se x+y=10 e x−y=2, qual é o valor de x?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "8",
+      "12"
+    ],
+    "answer": 2,
+    "explain": "Somando as equações, 2x=12, então x=6.",
+    "reasoning": "A adição elimina y e permite encontrar x diretamente.",
+    "tip": "Some membro a membro para eliminar a incógnita oposta.",
+    "whyOptions": [
+      "Incorreta: 4 não responde adequadamente ao que foi perguntado; A adição elimina y e permite encontrar x diretamente.",
+      "Incorreta: 5 não responde adequadamente ao que foi perguntado; A adição elimina y e permite encontrar x diretamente.",
+      "Correta: Somando as equações, 2x=12, então x=6.",
+      "Incorreta: 8 não responde adequadamente ao que foi perguntado; A adição elimina y e permite encontrar x diretamente.",
+      "Incorreta: 12 não responde adequadamente ao que foi perguntado; A adição elimina y e permite encontrar x diretamente."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-10-2",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Sistema linear",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Se x+y=10 e x−y=2, qual é o valor de x? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "8",
+      "12"
+    ],
+    "answer": 2,
+    "explain": "Somando as equações, 2x=12, então x=6.",
+    "reasoning": "A adição elimina y e permite encontrar x diretamente.",
+    "tip": "Some membro a membro para eliminar a incógnita oposta.",
+    "whyOptions": [
+      "Incorreta: 4 não responde adequadamente ao que foi perguntado; A adição elimina y e permite encontrar x diretamente.",
+      "Incorreta: 5 não responde adequadamente ao que foi perguntado; A adição elimina y e permite encontrar x diretamente.",
+      "Correta: Somando as equações, 2x=12, então x=6.",
+      "Incorreta: 8 não responde adequadamente ao que foi perguntado; A adição elimina y e permite encontrar x diretamente.",
+      "Incorreta: 12 não responde adequadamente ao que foi perguntado; A adição elimina y e permite encontrar x diretamente."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-10-3",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Sistema linear",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Se x+y=10 e x−y=2, qual é o valor de x? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "8",
+      "12"
+    ],
+    "answer": 2,
+    "explain": "Somando as equações, 2x=12, então x=6.",
+    "reasoning": "A adição elimina y e permite encontrar x diretamente.",
+    "tip": "Some membro a membro para eliminar a incógnita oposta.",
+    "whyOptions": [
+      "Incorreta: 4 não responde adequadamente ao que foi perguntado; A adição elimina y e permite encontrar x diretamente.",
+      "Incorreta: 5 não responde adequadamente ao que foi perguntado; A adição elimina y e permite encontrar x diretamente.",
+      "Correta: Somando as equações, 2x=12, então x=6.",
+      "Incorreta: 8 não responde adequadamente ao que foi perguntado; A adição elimina y e permite encontrar x diretamente.",
+      "Incorreta: 12 não responde adequadamente ao que foi perguntado; A adição elimina y e permite encontrar x diretamente."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-10-4",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Sistema linear",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Se x+y=10 e x−y=2, qual é o valor de x? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "8",
+      "12"
+    ],
+    "answer": 2,
+    "explain": "Somando as equações, 2x=12, então x=6.",
+    "reasoning": "A adição elimina y e permite encontrar x diretamente.",
+    "tip": "Some membro a membro para eliminar a incógnita oposta.",
+    "whyOptions": [
+      "Incorreta: 4 não responde adequadamente ao que foi perguntado; A adição elimina y e permite encontrar x diretamente.",
+      "Incorreta: 5 não responde adequadamente ao que foi perguntado; A adição elimina y e permite encontrar x diretamente.",
+      "Correta: Somando as equações, 2x=12, então x=6.",
+      "Incorreta: 8 não responde adequadamente ao que foi perguntado; A adição elimina y e permite encontrar x diretamente.",
+      "Incorreta: 12 não responde adequadamente ao que foi perguntado; A adição elimina y e permite encontrar x diretamente."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-11-1",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Volume de prisma",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Um prisma reto tem área da base 12 cm² e altura 5 cm. Qual é seu volume?",
+    "options": [
+      "17 cm³",
+      "30 cm³",
+      "50 cm³",
+      "60 cm³",
+      "120 cm³"
+    ],
+    "answer": 3,
+    "explain": "O volume é área da base vezes altura: 12×5=60 cm³.",
+    "reasoning": "V=Ab·h.",
+    "tip": "Não confunda área lateral com volume.",
+    "whyOptions": [
+      "Incorreta: 17 cm³ não responde adequadamente ao que foi perguntado; V=Ab·h.",
+      "Incorreta: 30 cm³ não responde adequadamente ao que foi perguntado; V=Ab·h.",
+      "Incorreta: 50 cm³ não responde adequadamente ao que foi perguntado; V=Ab·h.",
+      "Correta: O volume é área da base vezes altura: 12×5=60 cm³.",
+      "Incorreta: 120 cm³ não responde adequadamente ao que foi perguntado; V=Ab·h."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-11-2",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Volume de prisma",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Um prisma reto tem área da base 12 cm² e altura 5 cm. Qual é seu volume? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "17 cm³",
+      "30 cm³",
+      "50 cm³",
+      "60 cm³",
+      "120 cm³"
+    ],
+    "answer": 3,
+    "explain": "O volume é área da base vezes altura: 12×5=60 cm³.",
+    "reasoning": "V=Ab·h.",
+    "tip": "Não confunda área lateral com volume.",
+    "whyOptions": [
+      "Incorreta: 17 cm³ não responde adequadamente ao que foi perguntado; V=Ab·h.",
+      "Incorreta: 30 cm³ não responde adequadamente ao que foi perguntado; V=Ab·h.",
+      "Incorreta: 50 cm³ não responde adequadamente ao que foi perguntado; V=Ab·h.",
+      "Correta: O volume é área da base vezes altura: 12×5=60 cm³.",
+      "Incorreta: 120 cm³ não responde adequadamente ao que foi perguntado; V=Ab·h."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-11-3",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Volume de prisma",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Um prisma reto tem área da base 12 cm² e altura 5 cm. Qual é seu volume? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "17 cm³",
+      "30 cm³",
+      "50 cm³",
+      "60 cm³",
+      "120 cm³"
+    ],
+    "answer": 3,
+    "explain": "O volume é área da base vezes altura: 12×5=60 cm³.",
+    "reasoning": "V=Ab·h.",
+    "tip": "Não confunda área lateral com volume.",
+    "whyOptions": [
+      "Incorreta: 17 cm³ não responde adequadamente ao que foi perguntado; V=Ab·h.",
+      "Incorreta: 30 cm³ não responde adequadamente ao que foi perguntado; V=Ab·h.",
+      "Incorreta: 50 cm³ não responde adequadamente ao que foi perguntado; V=Ab·h.",
+      "Correta: O volume é área da base vezes altura: 12×5=60 cm³.",
+      "Incorreta: 120 cm³ não responde adequadamente ao que foi perguntado; V=Ab·h."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-11-4",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Volume de prisma",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Um prisma reto tem área da base 12 cm² e altura 5 cm. Qual é seu volume? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "17 cm³",
+      "30 cm³",
+      "50 cm³",
+      "60 cm³",
+      "120 cm³"
+    ],
+    "answer": 3,
+    "explain": "O volume é área da base vezes altura: 12×5=60 cm³.",
+    "reasoning": "V=Ab·h.",
+    "tip": "Não confunda área lateral com volume.",
+    "whyOptions": [
+      "Incorreta: 17 cm³ não responde adequadamente ao que foi perguntado; V=Ab·h.",
+      "Incorreta: 30 cm³ não responde adequadamente ao que foi perguntado; V=Ab·h.",
+      "Incorreta: 50 cm³ não responde adequadamente ao que foi perguntado; V=Ab·h.",
+      "Correta: O volume é área da base vezes altura: 12×5=60 cm³.",
+      "Incorreta: 120 cm³ não responde adequadamente ao que foi perguntado; V=Ab·h."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-12-1",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Exponenciação",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Quanto vale 2³ × 2²?",
+    "options": [
+      "2⁵",
+      "2⁶",
+      "4⁵",
+      "2¹",
+      "2"
+    ],
+    "answer": 0,
+    "explain": "Na multiplicação de potências de mesma base, somam-se os expoentes: 2⁵=32.",
+    "reasoning": "A propriedade aᵐ·aⁿ=aᵐ⁺ⁿ resulta da contagem dos fatores iguais.",
+    "tip": "Mantenha a base e some os expoentes.",
+    "whyOptions": [
+      "Correta: Na multiplicação de potências de mesma base, somam-se os expoentes: 2⁵=32.",
+      "Incorreta: 2⁶ não responde adequadamente ao que foi perguntado; A propriedade aᵐ·aⁿ=aᵐ⁺ⁿ resulta da contagem dos fatores iguais.",
+      "Incorreta: 4⁵ não responde adequadamente ao que foi perguntado; A propriedade aᵐ·aⁿ=aᵐ⁺ⁿ resulta da contagem dos fatores iguais.",
+      "Incorreta: 2¹ não responde adequadamente ao que foi perguntado; A propriedade aᵐ·aⁿ=aᵐ⁺ⁿ resulta da contagem dos fatores iguais.",
+      "Incorreta: 2 não responde adequadamente ao que foi perguntado; A propriedade aᵐ·aⁿ=aᵐ⁺ⁿ resulta da contagem dos fatores iguais."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-12-2",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Exponenciação",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Quanto vale 2³ × 2²? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "2⁵",
+      "2⁶",
+      "4⁵",
+      "2¹",
+      "2"
+    ],
+    "answer": 0,
+    "explain": "Na multiplicação de potências de mesma base, somam-se os expoentes: 2⁵=32.",
+    "reasoning": "A propriedade aᵐ·aⁿ=aᵐ⁺ⁿ resulta da contagem dos fatores iguais.",
+    "tip": "Mantenha a base e some os expoentes.",
+    "whyOptions": [
+      "Correta: Na multiplicação de potências de mesma base, somam-se os expoentes: 2⁵=32.",
+      "Incorreta: 2⁶ não responde adequadamente ao que foi perguntado; A propriedade aᵐ·aⁿ=aᵐ⁺ⁿ resulta da contagem dos fatores iguais.",
+      "Incorreta: 4⁵ não responde adequadamente ao que foi perguntado; A propriedade aᵐ·aⁿ=aᵐ⁺ⁿ resulta da contagem dos fatores iguais.",
+      "Incorreta: 2¹ não responde adequadamente ao que foi perguntado; A propriedade aᵐ·aⁿ=aᵐ⁺ⁿ resulta da contagem dos fatores iguais.",
+      "Incorreta: 2 não responde adequadamente ao que foi perguntado; A propriedade aᵐ·aⁿ=aᵐ⁺ⁿ resulta da contagem dos fatores iguais."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-12-3",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Exponenciação",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Quanto vale 2³ × 2²? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "2⁵",
+      "2⁶",
+      "4⁵",
+      "2¹",
+      "2"
+    ],
+    "answer": 0,
+    "explain": "Na multiplicação de potências de mesma base, somam-se os expoentes: 2⁵=32.",
+    "reasoning": "A propriedade aᵐ·aⁿ=aᵐ⁺ⁿ resulta da contagem dos fatores iguais.",
+    "tip": "Mantenha a base e some os expoentes.",
+    "whyOptions": [
+      "Correta: Na multiplicação de potências de mesma base, somam-se os expoentes: 2⁵=32.",
+      "Incorreta: 2⁶ não responde adequadamente ao que foi perguntado; A propriedade aᵐ·aⁿ=aᵐ⁺ⁿ resulta da contagem dos fatores iguais.",
+      "Incorreta: 4⁵ não responde adequadamente ao que foi perguntado; A propriedade aᵐ·aⁿ=aᵐ⁺ⁿ resulta da contagem dos fatores iguais.",
+      "Incorreta: 2¹ não responde adequadamente ao que foi perguntado; A propriedade aᵐ·aⁿ=aᵐ⁺ⁿ resulta da contagem dos fatores iguais.",
+      "Incorreta: 2 não responde adequadamente ao que foi perguntado; A propriedade aᵐ·aⁿ=aᵐ⁺ⁿ resulta da contagem dos fatores iguais."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-12-4",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Exponenciação",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Quanto vale 2³ × 2²? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "2⁵",
+      "2⁶",
+      "4⁵",
+      "2¹",
+      "2"
+    ],
+    "answer": 0,
+    "explain": "Na multiplicação de potências de mesma base, somam-se os expoentes: 2⁵=32.",
+    "reasoning": "A propriedade aᵐ·aⁿ=aᵐ⁺ⁿ resulta da contagem dos fatores iguais.",
+    "tip": "Mantenha a base e some os expoentes.",
+    "whyOptions": [
+      "Correta: Na multiplicação de potências de mesma base, somam-se os expoentes: 2⁵=32.",
+      "Incorreta: 2⁶ não responde adequadamente ao que foi perguntado; A propriedade aᵐ·aⁿ=aᵐ⁺ⁿ resulta da contagem dos fatores iguais.",
+      "Incorreta: 4⁵ não responde adequadamente ao que foi perguntado; A propriedade aᵐ·aⁿ=aᵐ⁺ⁿ resulta da contagem dos fatores iguais.",
+      "Incorreta: 2¹ não responde adequadamente ao que foi perguntado; A propriedade aᵐ·aⁿ=aᵐ⁺ⁿ resulta da contagem dos fatores iguais.",
+      "Incorreta: 2 não responde adequadamente ao que foi perguntado; A propriedade aᵐ·aⁿ=aᵐ⁺ⁿ resulta da contagem dos fatores iguais."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-13-1",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Análise combinatória",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Uma senha tem 2 algarismos distintos escolhidos entre 1, 2 e 3. Quantas senhas ordenadas podem ser formadas?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "9"
+    ],
+    "answer": 3,
+    "explain": "Há 3 escolhas para a primeira posição e 2 para a segunda: 3×2=6.",
+    "reasoning": "A ordem importa e não há repetição.",
+    "tip": "Use o princípio multiplicativo: 3 opções e depois 2.",
+    "whyOptions": [
+      "Incorreta: 3 não responde adequadamente ao que foi perguntado; A ordem importa e não há repetição.",
+      "Incorreta: 4 não responde adequadamente ao que foi perguntado; A ordem importa e não há repetição.",
+      "Incorreta: 5 não responde adequadamente ao que foi perguntado; A ordem importa e não há repetição.",
+      "Correta: Há 3 escolhas para a primeira posição e 2 para a segunda: 3×2=6.",
+      "Incorreta: 9 não responde adequadamente ao que foi perguntado; A ordem importa e não há repetição."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-13-2",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Análise combinatória",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Uma senha tem 2 algarismos distintos escolhidos entre 1, 2 e 3. Quantas senhas ordenadas podem ser formadas? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "9"
+    ],
+    "answer": 3,
+    "explain": "Há 3 escolhas para a primeira posição e 2 para a segunda: 3×2=6.",
+    "reasoning": "A ordem importa e não há repetição.",
+    "tip": "Use o princípio multiplicativo: 3 opções e depois 2.",
+    "whyOptions": [
+      "Incorreta: 3 não responde adequadamente ao que foi perguntado; A ordem importa e não há repetição.",
+      "Incorreta: 4 não responde adequadamente ao que foi perguntado; A ordem importa e não há repetição.",
+      "Incorreta: 5 não responde adequadamente ao que foi perguntado; A ordem importa e não há repetição.",
+      "Correta: Há 3 escolhas para a primeira posição e 2 para a segunda: 3×2=6.",
+      "Incorreta: 9 não responde adequadamente ao que foi perguntado; A ordem importa e não há repetição."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-13-3",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Análise combinatória",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Uma senha tem 2 algarismos distintos escolhidos entre 1, 2 e 3. Quantas senhas ordenadas podem ser formadas? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "9"
+    ],
+    "answer": 3,
+    "explain": "Há 3 escolhas para a primeira posição e 2 para a segunda: 3×2=6.",
+    "reasoning": "A ordem importa e não há repetição.",
+    "tip": "Use o princípio multiplicativo: 3 opções e depois 2.",
+    "whyOptions": [
+      "Incorreta: 3 não responde adequadamente ao que foi perguntado; A ordem importa e não há repetição.",
+      "Incorreta: 4 não responde adequadamente ao que foi perguntado; A ordem importa e não há repetição.",
+      "Incorreta: 5 não responde adequadamente ao que foi perguntado; A ordem importa e não há repetição.",
+      "Correta: Há 3 escolhas para a primeira posição e 2 para a segunda: 3×2=6.",
+      "Incorreta: 9 não responde adequadamente ao que foi perguntado; A ordem importa e não há repetição."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-mate-13-4",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Matemática",
+    "topic": "Análise combinatória",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Uma senha tem 2 algarismos distintos escolhidos entre 1, 2 e 3. Quantas senhas ordenadas podem ser formadas? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "9"
+    ],
+    "answer": 3,
+    "explain": "Há 3 escolhas para a primeira posição e 2 para a segunda: 3×2=6.",
+    "reasoning": "A ordem importa e não há repetição.",
+    "tip": "Use o princípio multiplicativo: 3 opções e depois 2.",
+    "whyOptions": [
+      "Incorreta: 3 não responde adequadamente ao que foi perguntado; A ordem importa e não há repetição.",
+      "Incorreta: 4 não responde adequadamente ao que foi perguntado; A ordem importa e não há repetição.",
+      "Incorreta: 5 não responde adequadamente ao que foi perguntado; A ordem importa e não há repetição.",
+      "Correta: Há 3 escolhas para a primeira posição e 2 para a segunda: 3×2=6.",
+      "Incorreta: 9 não responde adequadamente ao que foi perguntado; A ordem importa e não há repetição."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-01-1",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Velocidade média",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Um ciclista percorre 30 km em 2 h. Qual é a velocidade média?",
+    "options": [
+      "10 km/h",
+      "12 km/h",
+      "15 km/h",
+      "20 km/h",
+      "60 km/h"
+    ],
+    "answer": 2,
+    "explain": "Velocidade média é distância dividida pelo tempo: 30/2=15 km/h.",
+    "reasoning": "Use vm=Δs/Δt.",
+    "tip": "Converta unidades se distância e tempo estiverem em padrões diferentes.",
+    "whyOptions": [
+      "Incorreta: 10 km/h não responde adequadamente ao que foi perguntado; Use vm=Δs/Δt.",
+      "Incorreta: 12 km/h não responde adequadamente ao que foi perguntado; Use vm=Δs/Δt.",
+      "Correta: Velocidade média é distância dividida pelo tempo: 30/2=15 km/h.",
+      "Incorreta: 20 km/h não responde adequadamente ao que foi perguntado; Use vm=Δs/Δt.",
+      "Incorreta: 60 km/h não responde adequadamente ao que foi perguntado; Use vm=Δs/Δt."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-01-2",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Velocidade média",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Um ciclista percorre 30 km em 2 h. Qual é a velocidade média? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "10 km/h",
+      "12 km/h",
+      "15 km/h",
+      "20 km/h",
+      "60 km/h"
+    ],
+    "answer": 2,
+    "explain": "Velocidade média é distância dividida pelo tempo: 30/2=15 km/h.",
+    "reasoning": "Use vm=Δs/Δt.",
+    "tip": "Converta unidades se distância e tempo estiverem em padrões diferentes.",
+    "whyOptions": [
+      "Incorreta: 10 km/h não responde adequadamente ao que foi perguntado; Use vm=Δs/Δt.",
+      "Incorreta: 12 km/h não responde adequadamente ao que foi perguntado; Use vm=Δs/Δt.",
+      "Correta: Velocidade média é distância dividida pelo tempo: 30/2=15 km/h.",
+      "Incorreta: 20 km/h não responde adequadamente ao que foi perguntado; Use vm=Δs/Δt.",
+      "Incorreta: 60 km/h não responde adequadamente ao que foi perguntado; Use vm=Δs/Δt."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-01-3",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Velocidade média",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Um ciclista percorre 30 km em 2 h. Qual é a velocidade média? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "10 km/h",
+      "12 km/h",
+      "15 km/h",
+      "20 km/h",
+      "60 km/h"
+    ],
+    "answer": 2,
+    "explain": "Velocidade média é distância dividida pelo tempo: 30/2=15 km/h.",
+    "reasoning": "Use vm=Δs/Δt.",
+    "tip": "Converta unidades se distância e tempo estiverem em padrões diferentes.",
+    "whyOptions": [
+      "Incorreta: 10 km/h não responde adequadamente ao que foi perguntado; Use vm=Δs/Δt.",
+      "Incorreta: 12 km/h não responde adequadamente ao que foi perguntado; Use vm=Δs/Δt.",
+      "Correta: Velocidade média é distância dividida pelo tempo: 30/2=15 km/h.",
+      "Incorreta: 20 km/h não responde adequadamente ao que foi perguntado; Use vm=Δs/Δt.",
+      "Incorreta: 60 km/h não responde adequadamente ao que foi perguntado; Use vm=Δs/Δt."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-01-4",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Velocidade média",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Um ciclista percorre 30 km em 2 h. Qual é a velocidade média? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "10 km/h",
+      "12 km/h",
+      "15 km/h",
+      "20 km/h",
+      "60 km/h"
+    ],
+    "answer": 2,
+    "explain": "Velocidade média é distância dividida pelo tempo: 30/2=15 km/h.",
+    "reasoning": "Use vm=Δs/Δt.",
+    "tip": "Converta unidades se distância e tempo estiverem em padrões diferentes.",
+    "whyOptions": [
+      "Incorreta: 10 km/h não responde adequadamente ao que foi perguntado; Use vm=Δs/Δt.",
+      "Incorreta: 12 km/h não responde adequadamente ao que foi perguntado; Use vm=Δs/Δt.",
+      "Correta: Velocidade média é distância dividida pelo tempo: 30/2=15 km/h.",
+      "Incorreta: 20 km/h não responde adequadamente ao que foi perguntado; Use vm=Δs/Δt.",
+      "Incorreta: 60 km/h não responde adequadamente ao que foi perguntado; Use vm=Δs/Δt."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-02-1",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Leis de Newton",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Um corpo mantém repouso ou movimento retilíneo uniforme quando a força resultante é nula. Isso expressa a:",
+    "options": [
+      "Lei da gravitação",
+      "Primeira lei de Newton",
+      "Segunda lei de Newton",
+      "Terceira lei de Newton",
+      "Lei de Ohm"
+    ],
+    "answer": 1,
+    "explain": "A primeira lei, ou princípio da inércia, descreve a manutenção do estado de movimento quando a resultante é zero.",
+    "reasoning": "Sem força resultante, não há aceleração.",
+    "tip": "Associe inércia à primeira lei.",
+    "whyOptions": [
+      "Incorreta: Lei da gravitação não responde adequadamente ao que foi perguntado; Sem força resultante, não há aceleração.",
+      "Correta: A primeira lei, ou princípio da inércia, descreve a manutenção do estado de movimento quando a resultante é zero.",
+      "Incorreta: Segunda lei de Newton não responde adequadamente ao que foi perguntado; Sem força resultante, não há aceleração.",
+      "Incorreta: Terceira lei de Newton não responde adequadamente ao que foi perguntado; Sem força resultante, não há aceleração.",
+      "Incorreta: Lei de Ohm não responde adequadamente ao que foi perguntado; Sem força resultante, não há aceleração."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-02-2",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Leis de Newton",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Um corpo mantém repouso ou movimento retilíneo uniforme quando a força resultante é nula. Isso expressa a: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Lei da gravitação",
+      "Primeira lei de Newton",
+      "Segunda lei de Newton",
+      "Terceira lei de Newton",
+      "Lei de Ohm"
+    ],
+    "answer": 1,
+    "explain": "A primeira lei, ou princípio da inércia, descreve a manutenção do estado de movimento quando a resultante é zero.",
+    "reasoning": "Sem força resultante, não há aceleração.",
+    "tip": "Associe inércia à primeira lei.",
+    "whyOptions": [
+      "Incorreta: Lei da gravitação não responde adequadamente ao que foi perguntado; Sem força resultante, não há aceleração.",
+      "Correta: A primeira lei, ou princípio da inércia, descreve a manutenção do estado de movimento quando a resultante é zero.",
+      "Incorreta: Segunda lei de Newton não responde adequadamente ao que foi perguntado; Sem força resultante, não há aceleração.",
+      "Incorreta: Terceira lei de Newton não responde adequadamente ao que foi perguntado; Sem força resultante, não há aceleração.",
+      "Incorreta: Lei de Ohm não responde adequadamente ao que foi perguntado; Sem força resultante, não há aceleração."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-02-3",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Leis de Newton",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Um corpo mantém repouso ou movimento retilíneo uniforme quando a força resultante é nula. Isso expressa a: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Lei da gravitação",
+      "Primeira lei de Newton",
+      "Segunda lei de Newton",
+      "Terceira lei de Newton",
+      "Lei de Ohm"
+    ],
+    "answer": 1,
+    "explain": "A primeira lei, ou princípio da inércia, descreve a manutenção do estado de movimento quando a resultante é zero.",
+    "reasoning": "Sem força resultante, não há aceleração.",
+    "tip": "Associe inércia à primeira lei.",
+    "whyOptions": [
+      "Incorreta: Lei da gravitação não responde adequadamente ao que foi perguntado; Sem força resultante, não há aceleração.",
+      "Correta: A primeira lei, ou princípio da inércia, descreve a manutenção do estado de movimento quando a resultante é zero.",
+      "Incorreta: Segunda lei de Newton não responde adequadamente ao que foi perguntado; Sem força resultante, não há aceleração.",
+      "Incorreta: Terceira lei de Newton não responde adequadamente ao que foi perguntado; Sem força resultante, não há aceleração.",
+      "Incorreta: Lei de Ohm não responde adequadamente ao que foi perguntado; Sem força resultante, não há aceleração."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-02-4",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Leis de Newton",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Um corpo mantém repouso ou movimento retilíneo uniforme quando a força resultante é nula. Isso expressa a: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Lei da gravitação",
+      "Primeira lei de Newton",
+      "Segunda lei de Newton",
+      "Terceira lei de Newton",
+      "Lei de Ohm"
+    ],
+    "answer": 1,
+    "explain": "A primeira lei, ou princípio da inércia, descreve a manutenção do estado de movimento quando a resultante é zero.",
+    "reasoning": "Sem força resultante, não há aceleração.",
+    "tip": "Associe inércia à primeira lei.",
+    "whyOptions": [
+      "Incorreta: Lei da gravitação não responde adequadamente ao que foi perguntado; Sem força resultante, não há aceleração.",
+      "Correta: A primeira lei, ou princípio da inércia, descreve a manutenção do estado de movimento quando a resultante é zero.",
+      "Incorreta: Segunda lei de Newton não responde adequadamente ao que foi perguntado; Sem força resultante, não há aceleração.",
+      "Incorreta: Terceira lei de Newton não responde adequadamente ao que foi perguntado; Sem força resultante, não há aceleração.",
+      "Incorreta: Lei de Ohm não responde adequadamente ao que foi perguntado; Sem força resultante, não há aceleração."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-03-1",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Densidade",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Um objeto tem massa de 200 g e volume de 50 cm³. Qual é sua densidade?",
+    "options": [
+      "0,25 g/cm³",
+      "2 g/cm³",
+      "4 g/cm³",
+      "10 g/cm³",
+      "250 g/cm³"
+    ],
+    "answer": 2,
+    "explain": "Densidade é massa/volume: 200/50=4 g/cm³.",
+    "reasoning": "Use d=m/V.",
+    "tip": "Divida a massa pelo volume, não o contrário.",
+    "whyOptions": [
+      "Incorreta: 0,25 g/cm³ não responde adequadamente ao que foi perguntado; Use d=m/V.",
+      "Incorreta: 2 g/cm³ não responde adequadamente ao que foi perguntado; Use d=m/V.",
+      "Correta: Densidade é massa/volume: 200/50=4 g/cm³.",
+      "Incorreta: 10 g/cm³ não responde adequadamente ao que foi perguntado; Use d=m/V.",
+      "Incorreta: 250 g/cm³ não responde adequadamente ao que foi perguntado; Use d=m/V."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-03-2",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Densidade",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Um objeto tem massa de 200 g e volume de 50 cm³. Qual é sua densidade? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "0,25 g/cm³",
+      "2 g/cm³",
+      "4 g/cm³",
+      "10 g/cm³",
+      "250 g/cm³"
+    ],
+    "answer": 2,
+    "explain": "Densidade é massa/volume: 200/50=4 g/cm³.",
+    "reasoning": "Use d=m/V.",
+    "tip": "Divida a massa pelo volume, não o contrário.",
+    "whyOptions": [
+      "Incorreta: 0,25 g/cm³ não responde adequadamente ao que foi perguntado; Use d=m/V.",
+      "Incorreta: 2 g/cm³ não responde adequadamente ao que foi perguntado; Use d=m/V.",
+      "Correta: Densidade é massa/volume: 200/50=4 g/cm³.",
+      "Incorreta: 10 g/cm³ não responde adequadamente ao que foi perguntado; Use d=m/V.",
+      "Incorreta: 250 g/cm³ não responde adequadamente ao que foi perguntado; Use d=m/V."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-03-3",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Densidade",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Um objeto tem massa de 200 g e volume de 50 cm³. Qual é sua densidade? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "0,25 g/cm³",
+      "2 g/cm³",
+      "4 g/cm³",
+      "10 g/cm³",
+      "250 g/cm³"
+    ],
+    "answer": 2,
+    "explain": "Densidade é massa/volume: 200/50=4 g/cm³.",
+    "reasoning": "Use d=m/V.",
+    "tip": "Divida a massa pelo volume, não o contrário.",
+    "whyOptions": [
+      "Incorreta: 0,25 g/cm³ não responde adequadamente ao que foi perguntado; Use d=m/V.",
+      "Incorreta: 2 g/cm³ não responde adequadamente ao que foi perguntado; Use d=m/V.",
+      "Correta: Densidade é massa/volume: 200/50=4 g/cm³.",
+      "Incorreta: 10 g/cm³ não responde adequadamente ao que foi perguntado; Use d=m/V.",
+      "Incorreta: 250 g/cm³ não responde adequadamente ao que foi perguntado; Use d=m/V."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-03-4",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Densidade",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Um objeto tem massa de 200 g e volume de 50 cm³. Qual é sua densidade? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "0,25 g/cm³",
+      "2 g/cm³",
+      "4 g/cm³",
+      "10 g/cm³",
+      "250 g/cm³"
+    ],
+    "answer": 2,
+    "explain": "Densidade é massa/volume: 200/50=4 g/cm³.",
+    "reasoning": "Use d=m/V.",
+    "tip": "Divida a massa pelo volume, não o contrário.",
+    "whyOptions": [
+      "Incorreta: 0,25 g/cm³ não responde adequadamente ao que foi perguntado; Use d=m/V.",
+      "Incorreta: 2 g/cm³ não responde adequadamente ao que foi perguntado; Use d=m/V.",
+      "Correta: Densidade é massa/volume: 200/50=4 g/cm³.",
+      "Incorreta: 10 g/cm³ não responde adequadamente ao que foi perguntado; Use d=m/V.",
+      "Incorreta: 250 g/cm³ não responde adequadamente ao que foi perguntado; Use d=m/V."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-04-1",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Energia potencial gravitacional",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Um livro é elevado a uma prateleira mais alta. O que acontece com sua energia potencial gravitacional?",
+    "options": [
+      "Diminui",
+      "Aumenta",
+      "Permanece sempre nula",
+      "Transforma-se integralmente em massa",
+      "Independe da altura"
+    ],
+    "answer": 1,
+    "explain": "Próximo à superfície terrestre, U=mgh; elevar o livro aumenta h e, portanto, U.",
+    "reasoning": "A energia potencial gravitacional depende da altura em relação a um referencial.",
+    "tip": "Compare a altura inicial e final.",
+    "whyOptions": [
+      "Incorreta: Diminui não responde adequadamente ao que foi perguntado; A energia potencial gravitacional depende da altura em relação a um referencial.",
+      "Correta: Próximo à superfície terrestre, U=mgh; elevar o livro aumenta h e, portanto, U.",
+      "Incorreta: Permanece sempre nula não responde adequadamente ao que foi perguntado; A energia potencial gravitacional depende da altura em relação a um referencial.",
+      "Incorreta: Transforma-se integralmente em massa não responde adequadamente ao que foi perguntado; A energia potencial gravitacional depende da altura em relação a um referencial.",
+      "Incorreta: Independe da altura não responde adequadamente ao que foi perguntado; A energia potencial gravitacional depende da altura em relação a um referencial."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-04-2",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Energia potencial gravitacional",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Um livro é elevado a uma prateleira mais alta. O que acontece com sua energia potencial gravitacional? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Diminui",
+      "Aumenta",
+      "Permanece sempre nula",
+      "Transforma-se integralmente em massa",
+      "Independe da altura"
+    ],
+    "answer": 1,
+    "explain": "Próximo à superfície terrestre, U=mgh; elevar o livro aumenta h e, portanto, U.",
+    "reasoning": "A energia potencial gravitacional depende da altura em relação a um referencial.",
+    "tip": "Compare a altura inicial e final.",
+    "whyOptions": [
+      "Incorreta: Diminui não responde adequadamente ao que foi perguntado; A energia potencial gravitacional depende da altura em relação a um referencial.",
+      "Correta: Próximo à superfície terrestre, U=mgh; elevar o livro aumenta h e, portanto, U.",
+      "Incorreta: Permanece sempre nula não responde adequadamente ao que foi perguntado; A energia potencial gravitacional depende da altura em relação a um referencial.",
+      "Incorreta: Transforma-se integralmente em massa não responde adequadamente ao que foi perguntado; A energia potencial gravitacional depende da altura em relação a um referencial.",
+      "Incorreta: Independe da altura não responde adequadamente ao que foi perguntado; A energia potencial gravitacional depende da altura em relação a um referencial."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-04-3",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Energia potencial gravitacional",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Um livro é elevado a uma prateleira mais alta. O que acontece com sua energia potencial gravitacional? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Diminui",
+      "Aumenta",
+      "Permanece sempre nula",
+      "Transforma-se integralmente em massa",
+      "Independe da altura"
+    ],
+    "answer": 1,
+    "explain": "Próximo à superfície terrestre, U=mgh; elevar o livro aumenta h e, portanto, U.",
+    "reasoning": "A energia potencial gravitacional depende da altura em relação a um referencial.",
+    "tip": "Compare a altura inicial e final.",
+    "whyOptions": [
+      "Incorreta: Diminui não responde adequadamente ao que foi perguntado; A energia potencial gravitacional depende da altura em relação a um referencial.",
+      "Correta: Próximo à superfície terrestre, U=mgh; elevar o livro aumenta h e, portanto, U.",
+      "Incorreta: Permanece sempre nula não responde adequadamente ao que foi perguntado; A energia potencial gravitacional depende da altura em relação a um referencial.",
+      "Incorreta: Transforma-se integralmente em massa não responde adequadamente ao que foi perguntado; A energia potencial gravitacional depende da altura em relação a um referencial.",
+      "Incorreta: Independe da altura não responde adequadamente ao que foi perguntado; A energia potencial gravitacional depende da altura em relação a um referencial."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-04-4",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Energia potencial gravitacional",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Um livro é elevado a uma prateleira mais alta. O que acontece com sua energia potencial gravitacional? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Diminui",
+      "Aumenta",
+      "Permanece sempre nula",
+      "Transforma-se integralmente em massa",
+      "Independe da altura"
+    ],
+    "answer": 1,
+    "explain": "Próximo à superfície terrestre, U=mgh; elevar o livro aumenta h e, portanto, U.",
+    "reasoning": "A energia potencial gravitacional depende da altura em relação a um referencial.",
+    "tip": "Compare a altura inicial e final.",
+    "whyOptions": [
+      "Incorreta: Diminui não responde adequadamente ao que foi perguntado; A energia potencial gravitacional depende da altura em relação a um referencial.",
+      "Correta: Próximo à superfície terrestre, U=mgh; elevar o livro aumenta h e, portanto, U.",
+      "Incorreta: Permanece sempre nula não responde adequadamente ao que foi perguntado; A energia potencial gravitacional depende da altura em relação a um referencial.",
+      "Incorreta: Transforma-se integralmente em massa não responde adequadamente ao que foi perguntado; A energia potencial gravitacional depende da altura em relação a um referencial.",
+      "Incorreta: Independe da altura não responde adequadamente ao que foi perguntado; A energia potencial gravitacional depende da altura em relação a um referencial."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-05-1",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Circuitos elétricos",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Em um resistor ôhmico de 6 Ω ligado a 12 V, qual corrente passa pelo resistor?",
+    "options": [
+      "0,5 A",
+      "1 A",
+      "2 A",
+      "6 A",
+      "72 A"
+    ],
+    "answer": 2,
+    "explain": "Pela lei de Ohm, I=V/R=12/6=2 A.",
+    "reasoning": "A corrente é a tensão dividida pela resistência.",
+    "tip": "Use unidades coerentes: volt e ohm resultam em ampère.",
+    "whyOptions": [
+      "Incorreta: 0,5 A não responde adequadamente ao que foi perguntado; A corrente é a tensão dividida pela resistência.",
+      "Incorreta: 1 A não responde adequadamente ao que foi perguntado; A corrente é a tensão dividida pela resistência.",
+      "Correta: Pela lei de Ohm, I=V/R=12/6=2 A.",
+      "Incorreta: 6 A não responde adequadamente ao que foi perguntado; A corrente é a tensão dividida pela resistência.",
+      "Incorreta: 72 A não responde adequadamente ao que foi perguntado; A corrente é a tensão dividida pela resistência."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-05-2",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Circuitos elétricos",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Em um resistor ôhmico de 6 Ω ligado a 12 V, qual corrente passa pelo resistor? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "0,5 A",
+      "1 A",
+      "2 A",
+      "6 A",
+      "72 A"
+    ],
+    "answer": 2,
+    "explain": "Pela lei de Ohm, I=V/R=12/6=2 A.",
+    "reasoning": "A corrente é a tensão dividida pela resistência.",
+    "tip": "Use unidades coerentes: volt e ohm resultam em ampère.",
+    "whyOptions": [
+      "Incorreta: 0,5 A não responde adequadamente ao que foi perguntado; A corrente é a tensão dividida pela resistência.",
+      "Incorreta: 1 A não responde adequadamente ao que foi perguntado; A corrente é a tensão dividida pela resistência.",
+      "Correta: Pela lei de Ohm, I=V/R=12/6=2 A.",
+      "Incorreta: 6 A não responde adequadamente ao que foi perguntado; A corrente é a tensão dividida pela resistência.",
+      "Incorreta: 72 A não responde adequadamente ao que foi perguntado; A corrente é a tensão dividida pela resistência."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-05-3",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Circuitos elétricos",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Em um resistor ôhmico de 6 Ω ligado a 12 V, qual corrente passa pelo resistor? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "0,5 A",
+      "1 A",
+      "2 A",
+      "6 A",
+      "72 A"
+    ],
+    "answer": 2,
+    "explain": "Pela lei de Ohm, I=V/R=12/6=2 A.",
+    "reasoning": "A corrente é a tensão dividida pela resistência.",
+    "tip": "Use unidades coerentes: volt e ohm resultam em ampère.",
+    "whyOptions": [
+      "Incorreta: 0,5 A não responde adequadamente ao que foi perguntado; A corrente é a tensão dividida pela resistência.",
+      "Incorreta: 1 A não responde adequadamente ao que foi perguntado; A corrente é a tensão dividida pela resistência.",
+      "Correta: Pela lei de Ohm, I=V/R=12/6=2 A.",
+      "Incorreta: 6 A não responde adequadamente ao que foi perguntado; A corrente é a tensão dividida pela resistência.",
+      "Incorreta: 72 A não responde adequadamente ao que foi perguntado; A corrente é a tensão dividida pela resistência."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-05-4",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Circuitos elétricos",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Em um resistor ôhmico de 6 Ω ligado a 12 V, qual corrente passa pelo resistor? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "0,5 A",
+      "1 A",
+      "2 A",
+      "6 A",
+      "72 A"
+    ],
+    "answer": 2,
+    "explain": "Pela lei de Ohm, I=V/R=12/6=2 A.",
+    "reasoning": "A corrente é a tensão dividida pela resistência.",
+    "tip": "Use unidades coerentes: volt e ohm resultam em ampère.",
+    "whyOptions": [
+      "Incorreta: 0,5 A não responde adequadamente ao que foi perguntado; A corrente é a tensão dividida pela resistência.",
+      "Incorreta: 1 A não responde adequadamente ao que foi perguntado; A corrente é a tensão dividida pela resistência.",
+      "Correta: Pela lei de Ohm, I=V/R=12/6=2 A.",
+      "Incorreta: 6 A não responde adequadamente ao que foi perguntado; A corrente é a tensão dividida pela resistência.",
+      "Incorreta: 72 A não responde adequadamente ao que foi perguntado; A corrente é a tensão dividida pela resistência."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-06-1",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Ondas",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: O som não se propaga no vácuo porque:",
+    "options": [
+      "Tem frequência baixa",
+      "É uma onda mecânica e precisa de meio material",
+      "É sempre transversal",
+      "Não transporta energia",
+      "Sua velocidade é infinita"
+    ],
+    "answer": 1,
+    "explain": "O som depende da vibração de partículas de um meio material para transmitir a perturbação.",
+    "reasoning": "Ondas mecânicas precisam de matéria; ondas eletromagnéticas podem se propagar no vácuo.",
+    "tip": "Diferencie ondas mecânicas de eletromagnéticas.",
+    "whyOptions": [
+      "Incorreta: Tem frequência baixa não responde adequadamente ao que foi perguntado; Ondas mecânicas precisam de matéria; ondas eletromagnéticas podem se propagar no vácuo.",
+      "Correta: O som depende da vibração de partículas de um meio material para transmitir a perturbação.",
+      "Incorreta: É sempre transversal não responde adequadamente ao que foi perguntado; Ondas mecânicas precisam de matéria; ondas eletromagnéticas podem se propagar no vácuo.",
+      "Incorreta: Não transporta energia não responde adequadamente ao que foi perguntado; Ondas mecânicas precisam de matéria; ondas eletromagnéticas podem se propagar no vácuo.",
+      "Incorreta: Sua velocidade é infinita não responde adequadamente ao que foi perguntado; Ondas mecânicas precisam de matéria; ondas eletromagnéticas podem se propagar no vácuo."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-06-2",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Ondas",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: O som não se propaga no vácuo porque: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Tem frequência baixa",
+      "É uma onda mecânica e precisa de meio material",
+      "É sempre transversal",
+      "Não transporta energia",
+      "Sua velocidade é infinita"
+    ],
+    "answer": 1,
+    "explain": "O som depende da vibração de partículas de um meio material para transmitir a perturbação.",
+    "reasoning": "Ondas mecânicas precisam de matéria; ondas eletromagnéticas podem se propagar no vácuo.",
+    "tip": "Diferencie ondas mecânicas de eletromagnéticas.",
+    "whyOptions": [
+      "Incorreta: Tem frequência baixa não responde adequadamente ao que foi perguntado; Ondas mecânicas precisam de matéria; ondas eletromagnéticas podem se propagar no vácuo.",
+      "Correta: O som depende da vibração de partículas de um meio material para transmitir a perturbação.",
+      "Incorreta: É sempre transversal não responde adequadamente ao que foi perguntado; Ondas mecânicas precisam de matéria; ondas eletromagnéticas podem se propagar no vácuo.",
+      "Incorreta: Não transporta energia não responde adequadamente ao que foi perguntado; Ondas mecânicas precisam de matéria; ondas eletromagnéticas podem se propagar no vácuo.",
+      "Incorreta: Sua velocidade é infinita não responde adequadamente ao que foi perguntado; Ondas mecânicas precisam de matéria; ondas eletromagnéticas podem se propagar no vácuo."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-06-3",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Ondas",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: O som não se propaga no vácuo porque: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Tem frequência baixa",
+      "É uma onda mecânica e precisa de meio material",
+      "É sempre transversal",
+      "Não transporta energia",
+      "Sua velocidade é infinita"
+    ],
+    "answer": 1,
+    "explain": "O som depende da vibração de partículas de um meio material para transmitir a perturbação.",
+    "reasoning": "Ondas mecânicas precisam de matéria; ondas eletromagnéticas podem se propagar no vácuo.",
+    "tip": "Diferencie ondas mecânicas de eletromagnéticas.",
+    "whyOptions": [
+      "Incorreta: Tem frequência baixa não responde adequadamente ao que foi perguntado; Ondas mecânicas precisam de matéria; ondas eletromagnéticas podem se propagar no vácuo.",
+      "Correta: O som depende da vibração de partículas de um meio material para transmitir a perturbação.",
+      "Incorreta: É sempre transversal não responde adequadamente ao que foi perguntado; Ondas mecânicas precisam de matéria; ondas eletromagnéticas podem se propagar no vácuo.",
+      "Incorreta: Não transporta energia não responde adequadamente ao que foi perguntado; Ondas mecânicas precisam de matéria; ondas eletromagnéticas podem se propagar no vácuo.",
+      "Incorreta: Sua velocidade é infinita não responde adequadamente ao que foi perguntado; Ondas mecânicas precisam de matéria; ondas eletromagnéticas podem se propagar no vácuo."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-06-4",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Ondas",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: O som não se propaga no vácuo porque: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Tem frequência baixa",
+      "É uma onda mecânica e precisa de meio material",
+      "É sempre transversal",
+      "Não transporta energia",
+      "Sua velocidade é infinita"
+    ],
+    "answer": 1,
+    "explain": "O som depende da vibração de partículas de um meio material para transmitir a perturbação.",
+    "reasoning": "Ondas mecânicas precisam de matéria; ondas eletromagnéticas podem se propagar no vácuo.",
+    "tip": "Diferencie ondas mecânicas de eletromagnéticas.",
+    "whyOptions": [
+      "Incorreta: Tem frequência baixa não responde adequadamente ao que foi perguntado; Ondas mecânicas precisam de matéria; ondas eletromagnéticas podem se propagar no vácuo.",
+      "Correta: O som depende da vibração de partículas de um meio material para transmitir a perturbação.",
+      "Incorreta: É sempre transversal não responde adequadamente ao que foi perguntado; Ondas mecânicas precisam de matéria; ondas eletromagnéticas podem se propagar no vácuo.",
+      "Incorreta: Não transporta energia não responde adequadamente ao que foi perguntado; Ondas mecânicas precisam de matéria; ondas eletromagnéticas podem se propagar no vácuo.",
+      "Incorreta: Sua velocidade é infinita não responde adequadamente ao que foi perguntado; Ondas mecânicas precisam de matéria; ondas eletromagnéticas podem se propagar no vácuo."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-07-1",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Calorimetria",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Ao aquecer 100 g de água em 10 °C, usando c=1 cal/(g·°C), quanto calor é absorvido?",
+    "options": [
+      "10 cal",
+      "100 cal",
+      "500 cal",
+      "1.000 cal",
+      "10.000 cal"
+    ],
+    "answer": 3,
+    "explain": "Q=mcΔT=100×1×10=1.000 cal.",
+    "reasoning": "Multiplique massa, calor específico e variação de temperatura.",
+    "tip": "A variação é final menos inicial.",
+    "whyOptions": [
+      "Incorreta: 10 cal não responde adequadamente ao que foi perguntado; Multiplique massa, calor específico e variação de temperatura.",
+      "Incorreta: 100 cal não responde adequadamente ao que foi perguntado; Multiplique massa, calor específico e variação de temperatura.",
+      "Incorreta: 500 cal não responde adequadamente ao que foi perguntado; Multiplique massa, calor específico e variação de temperatura.",
+      "Correta: Q=mcΔT=100×1×10=1.000 cal.",
+      "Incorreta: 10.000 cal não responde adequadamente ao que foi perguntado; Multiplique massa, calor específico e variação de temperatura."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-07-2",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Calorimetria",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Ao aquecer 100 g de água em 10 °C, usando c=1 cal/(g·°C), quanto calor é absorvido? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "10 cal",
+      "100 cal",
+      "500 cal",
+      "1.000 cal",
+      "10.000 cal"
+    ],
+    "answer": 3,
+    "explain": "Q=mcΔT=100×1×10=1.000 cal.",
+    "reasoning": "Multiplique massa, calor específico e variação de temperatura.",
+    "tip": "A variação é final menos inicial.",
+    "whyOptions": [
+      "Incorreta: 10 cal não responde adequadamente ao que foi perguntado; Multiplique massa, calor específico e variação de temperatura.",
+      "Incorreta: 100 cal não responde adequadamente ao que foi perguntado; Multiplique massa, calor específico e variação de temperatura.",
+      "Incorreta: 500 cal não responde adequadamente ao que foi perguntado; Multiplique massa, calor específico e variação de temperatura.",
+      "Correta: Q=mcΔT=100×1×10=1.000 cal.",
+      "Incorreta: 10.000 cal não responde adequadamente ao que foi perguntado; Multiplique massa, calor específico e variação de temperatura."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-07-3",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Calorimetria",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Ao aquecer 100 g de água em 10 °C, usando c=1 cal/(g·°C), quanto calor é absorvido? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "10 cal",
+      "100 cal",
+      "500 cal",
+      "1.000 cal",
+      "10.000 cal"
+    ],
+    "answer": 3,
+    "explain": "Q=mcΔT=100×1×10=1.000 cal.",
+    "reasoning": "Multiplique massa, calor específico e variação de temperatura.",
+    "tip": "A variação é final menos inicial.",
+    "whyOptions": [
+      "Incorreta: 10 cal não responde adequadamente ao que foi perguntado; Multiplique massa, calor específico e variação de temperatura.",
+      "Incorreta: 100 cal não responde adequadamente ao que foi perguntado; Multiplique massa, calor específico e variação de temperatura.",
+      "Incorreta: 500 cal não responde adequadamente ao que foi perguntado; Multiplique massa, calor específico e variação de temperatura.",
+      "Correta: Q=mcΔT=100×1×10=1.000 cal.",
+      "Incorreta: 10.000 cal não responde adequadamente ao que foi perguntado; Multiplique massa, calor específico e variação de temperatura."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-07-4",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Calorimetria",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Ao aquecer 100 g de água em 10 °C, usando c=1 cal/(g·°C), quanto calor é absorvido? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "10 cal",
+      "100 cal",
+      "500 cal",
+      "1.000 cal",
+      "10.000 cal"
+    ],
+    "answer": 3,
+    "explain": "Q=mcΔT=100×1×10=1.000 cal.",
+    "reasoning": "Multiplique massa, calor específico e variação de temperatura.",
+    "tip": "A variação é final menos inicial.",
+    "whyOptions": [
+      "Incorreta: 10 cal não responde adequadamente ao que foi perguntado; Multiplique massa, calor específico e variação de temperatura.",
+      "Incorreta: 100 cal não responde adequadamente ao que foi perguntado; Multiplique massa, calor específico e variação de temperatura.",
+      "Incorreta: 500 cal não responde adequadamente ao que foi perguntado; Multiplique massa, calor específico e variação de temperatura.",
+      "Correta: Q=mcΔT=100×1×10=1.000 cal.",
+      "Incorreta: 10.000 cal não responde adequadamente ao que foi perguntado; Multiplique massa, calor específico e variação de temperatura."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-08-1",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Óptica",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Um espelho plano forma uma imagem que é:",
+    "options": [
+      "Real e invertida",
+      "Virtual, direita e do mesmo tamanho",
+      "Real e maior",
+      "Virtual e invertida",
+      "Sempre reduzida"
+    ],
+    "answer": 1,
+    "explain": "A imagem em espelho plano é virtual, direita, simétrica e tem o mesmo tamanho do objeto.",
+    "reasoning": "A imagem parece estar atrás do espelho, à mesma distância que o objeto está à frente.",
+    "tip": "Lembre-se das propriedades do espelho plano.",
+    "whyOptions": [
+      "Incorreta: Real e invertida não responde adequadamente ao que foi perguntado; A imagem parece estar atrás do espelho, à mesma distância que o objeto está à frente.",
+      "Correta: A imagem em espelho plano é virtual, direita, simétrica e tem o mesmo tamanho do objeto.",
+      "Incorreta: Real e maior não responde adequadamente ao que foi perguntado; A imagem parece estar atrás do espelho, à mesma distância que o objeto está à frente.",
+      "Incorreta: Virtual e invertida não responde adequadamente ao que foi perguntado; A imagem parece estar atrás do espelho, à mesma distância que o objeto está à frente.",
+      "Incorreta: Sempre reduzida não responde adequadamente ao que foi perguntado; A imagem parece estar atrás do espelho, à mesma distância que o objeto está à frente."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-08-2",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Óptica",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Um espelho plano forma uma imagem que é: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Real e invertida",
+      "Virtual, direita e do mesmo tamanho",
+      "Real e maior",
+      "Virtual e invertida",
+      "Sempre reduzida"
+    ],
+    "answer": 1,
+    "explain": "A imagem em espelho plano é virtual, direita, simétrica e tem o mesmo tamanho do objeto.",
+    "reasoning": "A imagem parece estar atrás do espelho, à mesma distância que o objeto está à frente.",
+    "tip": "Lembre-se das propriedades do espelho plano.",
+    "whyOptions": [
+      "Incorreta: Real e invertida não responde adequadamente ao que foi perguntado; A imagem parece estar atrás do espelho, à mesma distância que o objeto está à frente.",
+      "Correta: A imagem em espelho plano é virtual, direita, simétrica e tem o mesmo tamanho do objeto.",
+      "Incorreta: Real e maior não responde adequadamente ao que foi perguntado; A imagem parece estar atrás do espelho, à mesma distância que o objeto está à frente.",
+      "Incorreta: Virtual e invertida não responde adequadamente ao que foi perguntado; A imagem parece estar atrás do espelho, à mesma distância que o objeto está à frente.",
+      "Incorreta: Sempre reduzida não responde adequadamente ao que foi perguntado; A imagem parece estar atrás do espelho, à mesma distância que o objeto está à frente."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-08-3",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Óptica",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Um espelho plano forma uma imagem que é: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Real e invertida",
+      "Virtual, direita e do mesmo tamanho",
+      "Real e maior",
+      "Virtual e invertida",
+      "Sempre reduzida"
+    ],
+    "answer": 1,
+    "explain": "A imagem em espelho plano é virtual, direita, simétrica e tem o mesmo tamanho do objeto.",
+    "reasoning": "A imagem parece estar atrás do espelho, à mesma distância que o objeto está à frente.",
+    "tip": "Lembre-se das propriedades do espelho plano.",
+    "whyOptions": [
+      "Incorreta: Real e invertida não responde adequadamente ao que foi perguntado; A imagem parece estar atrás do espelho, à mesma distância que o objeto está à frente.",
+      "Correta: A imagem em espelho plano é virtual, direita, simétrica e tem o mesmo tamanho do objeto.",
+      "Incorreta: Real e maior não responde adequadamente ao que foi perguntado; A imagem parece estar atrás do espelho, à mesma distância que o objeto está à frente.",
+      "Incorreta: Virtual e invertida não responde adequadamente ao que foi perguntado; A imagem parece estar atrás do espelho, à mesma distância que o objeto está à frente.",
+      "Incorreta: Sempre reduzida não responde adequadamente ao que foi perguntado; A imagem parece estar atrás do espelho, à mesma distância que o objeto está à frente."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-08-4",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Óptica",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Um espelho plano forma uma imagem que é: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Real e invertida",
+      "Virtual, direita e do mesmo tamanho",
+      "Real e maior",
+      "Virtual e invertida",
+      "Sempre reduzida"
+    ],
+    "answer": 1,
+    "explain": "A imagem em espelho plano é virtual, direita, simétrica e tem o mesmo tamanho do objeto.",
+    "reasoning": "A imagem parece estar atrás do espelho, à mesma distância que o objeto está à frente.",
+    "tip": "Lembre-se das propriedades do espelho plano.",
+    "whyOptions": [
+      "Incorreta: Real e invertida não responde adequadamente ao que foi perguntado; A imagem parece estar atrás do espelho, à mesma distância que o objeto está à frente.",
+      "Correta: A imagem em espelho plano é virtual, direita, simétrica e tem o mesmo tamanho do objeto.",
+      "Incorreta: Real e maior não responde adequadamente ao que foi perguntado; A imagem parece estar atrás do espelho, à mesma distância que o objeto está à frente.",
+      "Incorreta: Virtual e invertida não responde adequadamente ao que foi perguntado; A imagem parece estar atrás do espelho, à mesma distância que o objeto está à frente.",
+      "Incorreta: Sempre reduzida não responde adequadamente ao que foi perguntado; A imagem parece estar atrás do espelho, à mesma distância que o objeto está à frente."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-09-1",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Trabalho mecânico",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Uma força constante de 10 N desloca um objeto 3 m na mesma direção. Qual é o trabalho?",
+    "options": [
+      "3 J",
+      "10 J",
+      "13 J",
+      "30 J",
+      "300 J"
+    ],
+    "answer": 3,
+    "explain": "W=F·d·cos0°=10×3=30 J.",
+    "reasoning": "Como força e deslocamento têm a mesma direção, o cosseno é 1.",
+    "tip": "Trabalho depende da componente da força na direção do deslocamento.",
+    "whyOptions": [
+      "Incorreta: 3 J não responde adequadamente ao que foi perguntado; Como força e deslocamento têm a mesma direção, o cosseno é 1.",
+      "Incorreta: 10 J não responde adequadamente ao que foi perguntado; Como força e deslocamento têm a mesma direção, o cosseno é 1.",
+      "Incorreta: 13 J não responde adequadamente ao que foi perguntado; Como força e deslocamento têm a mesma direção, o cosseno é 1.",
+      "Correta: W=F·d·cos0°=10×3=30 J.",
+      "Incorreta: 300 J não responde adequadamente ao que foi perguntado; Como força e deslocamento têm a mesma direção, o cosseno é 1."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-09-2",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Trabalho mecânico",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Uma força constante de 10 N desloca um objeto 3 m na mesma direção. Qual é o trabalho? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "3 J",
+      "10 J",
+      "13 J",
+      "30 J",
+      "300 J"
+    ],
+    "answer": 3,
+    "explain": "W=F·d·cos0°=10×3=30 J.",
+    "reasoning": "Como força e deslocamento têm a mesma direção, o cosseno é 1.",
+    "tip": "Trabalho depende da componente da força na direção do deslocamento.",
+    "whyOptions": [
+      "Incorreta: 3 J não responde adequadamente ao que foi perguntado; Como força e deslocamento têm a mesma direção, o cosseno é 1.",
+      "Incorreta: 10 J não responde adequadamente ao que foi perguntado; Como força e deslocamento têm a mesma direção, o cosseno é 1.",
+      "Incorreta: 13 J não responde adequadamente ao que foi perguntado; Como força e deslocamento têm a mesma direção, o cosseno é 1.",
+      "Correta: W=F·d·cos0°=10×3=30 J.",
+      "Incorreta: 300 J não responde adequadamente ao que foi perguntado; Como força e deslocamento têm a mesma direção, o cosseno é 1."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-09-3",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Trabalho mecânico",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Uma força constante de 10 N desloca um objeto 3 m na mesma direção. Qual é o trabalho? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "3 J",
+      "10 J",
+      "13 J",
+      "30 J",
+      "300 J"
+    ],
+    "answer": 3,
+    "explain": "W=F·d·cos0°=10×3=30 J.",
+    "reasoning": "Como força e deslocamento têm a mesma direção, o cosseno é 1.",
+    "tip": "Trabalho depende da componente da força na direção do deslocamento.",
+    "whyOptions": [
+      "Incorreta: 3 J não responde adequadamente ao que foi perguntado; Como força e deslocamento têm a mesma direção, o cosseno é 1.",
+      "Incorreta: 10 J não responde adequadamente ao que foi perguntado; Como força e deslocamento têm a mesma direção, o cosseno é 1.",
+      "Incorreta: 13 J não responde adequadamente ao que foi perguntado; Como força e deslocamento têm a mesma direção, o cosseno é 1.",
+      "Correta: W=F·d·cos0°=10×3=30 J.",
+      "Incorreta: 300 J não responde adequadamente ao que foi perguntado; Como força e deslocamento têm a mesma direção, o cosseno é 1."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-09-4",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Trabalho mecânico",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Uma força constante de 10 N desloca um objeto 3 m na mesma direção. Qual é o trabalho? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "3 J",
+      "10 J",
+      "13 J",
+      "30 J",
+      "300 J"
+    ],
+    "answer": 3,
+    "explain": "W=F·d·cos0°=10×3=30 J.",
+    "reasoning": "Como força e deslocamento têm a mesma direção, o cosseno é 1.",
+    "tip": "Trabalho depende da componente da força na direção do deslocamento.",
+    "whyOptions": [
+      "Incorreta: 3 J não responde adequadamente ao que foi perguntado; Como força e deslocamento têm a mesma direção, o cosseno é 1.",
+      "Incorreta: 10 J não responde adequadamente ao que foi perguntado; Como força e deslocamento têm a mesma direção, o cosseno é 1.",
+      "Incorreta: 13 J não responde adequadamente ao que foi perguntado; Como força e deslocamento têm a mesma direção, o cosseno é 1.",
+      "Correta: W=F·d·cos0°=10×3=30 J.",
+      "Incorreta: 300 J não responde adequadamente ao que foi perguntado; Como força e deslocamento têm a mesma direção, o cosseno é 1."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-10-1",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Quantidade de movimento",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Se a massa de um corpo dobra e sua velocidade permanece constante, seu momento linear:",
+    "options": [
+      "Cai pela metade",
+      "Dobra",
+      "Triplica",
+      "Não se altera",
+      "Fica nulo"
+    ],
+    "answer": 1,
+    "explain": "A quantidade de movimento é p=mv; dobrando m com v constante, p dobra.",
+    "reasoning": "A relação é diretamente proporcional à massa.",
+    "tip": "Observe quais grandezas permanecem constantes.",
+    "whyOptions": [
+      "Incorreta: Cai pela metade não responde adequadamente ao que foi perguntado; A relação é diretamente proporcional à massa.",
+      "Correta: A quantidade de movimento é p=mv; dobrando m com v constante, p dobra.",
+      "Incorreta: Triplica não responde adequadamente ao que foi perguntado; A relação é diretamente proporcional à massa.",
+      "Incorreta: Não se altera não responde adequadamente ao que foi perguntado; A relação é diretamente proporcional à massa.",
+      "Incorreta: Fica nulo não responde adequadamente ao que foi perguntado; A relação é diretamente proporcional à massa."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-10-2",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Quantidade de movimento",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Se a massa de um corpo dobra e sua velocidade permanece constante, seu momento linear: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Cai pela metade",
+      "Dobra",
+      "Triplica",
+      "Não se altera",
+      "Fica nulo"
+    ],
+    "answer": 1,
+    "explain": "A quantidade de movimento é p=mv; dobrando m com v constante, p dobra.",
+    "reasoning": "A relação é diretamente proporcional à massa.",
+    "tip": "Observe quais grandezas permanecem constantes.",
+    "whyOptions": [
+      "Incorreta: Cai pela metade não responde adequadamente ao que foi perguntado; A relação é diretamente proporcional à massa.",
+      "Correta: A quantidade de movimento é p=mv; dobrando m com v constante, p dobra.",
+      "Incorreta: Triplica não responde adequadamente ao que foi perguntado; A relação é diretamente proporcional à massa.",
+      "Incorreta: Não se altera não responde adequadamente ao que foi perguntado; A relação é diretamente proporcional à massa.",
+      "Incorreta: Fica nulo não responde adequadamente ao que foi perguntado; A relação é diretamente proporcional à massa."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-10-3",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Quantidade de movimento",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Se a massa de um corpo dobra e sua velocidade permanece constante, seu momento linear: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Cai pela metade",
+      "Dobra",
+      "Triplica",
+      "Não se altera",
+      "Fica nulo"
+    ],
+    "answer": 1,
+    "explain": "A quantidade de movimento é p=mv; dobrando m com v constante, p dobra.",
+    "reasoning": "A relação é diretamente proporcional à massa.",
+    "tip": "Observe quais grandezas permanecem constantes.",
+    "whyOptions": [
+      "Incorreta: Cai pela metade não responde adequadamente ao que foi perguntado; A relação é diretamente proporcional à massa.",
+      "Correta: A quantidade de movimento é p=mv; dobrando m com v constante, p dobra.",
+      "Incorreta: Triplica não responde adequadamente ao que foi perguntado; A relação é diretamente proporcional à massa.",
+      "Incorreta: Não se altera não responde adequadamente ao que foi perguntado; A relação é diretamente proporcional à massa.",
+      "Incorreta: Fica nulo não responde adequadamente ao que foi perguntado; A relação é diretamente proporcional à massa."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-10-4",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Quantidade de movimento",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Se a massa de um corpo dobra e sua velocidade permanece constante, seu momento linear: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Cai pela metade",
+      "Dobra",
+      "Triplica",
+      "Não se altera",
+      "Fica nulo"
+    ],
+    "answer": 1,
+    "explain": "A quantidade de movimento é p=mv; dobrando m com v constante, p dobra.",
+    "reasoning": "A relação é diretamente proporcional à massa.",
+    "tip": "Observe quais grandezas permanecem constantes.",
+    "whyOptions": [
+      "Incorreta: Cai pela metade não responde adequadamente ao que foi perguntado; A relação é diretamente proporcional à massa.",
+      "Correta: A quantidade de movimento é p=mv; dobrando m com v constante, p dobra.",
+      "Incorreta: Triplica não responde adequadamente ao que foi perguntado; A relação é diretamente proporcional à massa.",
+      "Incorreta: Não se altera não responde adequadamente ao que foi perguntado; A relação é diretamente proporcional à massa.",
+      "Incorreta: Fica nulo não responde adequadamente ao que foi perguntado; A relação é diretamente proporcional à massa."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-11-1",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Associação de resistores",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Dois resistores de 2 Ω e 3 Ω estão em série. A resistência equivalente é:",
+    "options": [
+      "1,2 Ω",
+      "2,5 Ω",
+      "5 Ω",
+      "6 Ω",
+      "12 Ω"
+    ],
+    "answer": 2,
+    "explain": "Em série, as resistências se somam: 2+3=5 Ω.",
+    "reasoning": "A mesma corrente atravessa os dois resistores em série.",
+    "tip": "Série: soma; paralelo: soma dos inversos.",
+    "whyOptions": [
+      "Incorreta: 1,2 Ω não responde adequadamente ao que foi perguntado; A mesma corrente atravessa os dois resistores em série.",
+      "Incorreta: 2,5 Ω não responde adequadamente ao que foi perguntado; A mesma corrente atravessa os dois resistores em série.",
+      "Correta: Em série, as resistências se somam: 2+3=5 Ω.",
+      "Incorreta: 6 Ω não responde adequadamente ao que foi perguntado; A mesma corrente atravessa os dois resistores em série.",
+      "Incorreta: 12 Ω não responde adequadamente ao que foi perguntado; A mesma corrente atravessa os dois resistores em série."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-11-2",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Associação de resistores",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Dois resistores de 2 Ω e 3 Ω estão em série. A resistência equivalente é: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "1,2 Ω",
+      "2,5 Ω",
+      "5 Ω",
+      "6 Ω",
+      "12 Ω"
+    ],
+    "answer": 2,
+    "explain": "Em série, as resistências se somam: 2+3=5 Ω.",
+    "reasoning": "A mesma corrente atravessa os dois resistores em série.",
+    "tip": "Série: soma; paralelo: soma dos inversos.",
+    "whyOptions": [
+      "Incorreta: 1,2 Ω não responde adequadamente ao que foi perguntado; A mesma corrente atravessa os dois resistores em série.",
+      "Incorreta: 2,5 Ω não responde adequadamente ao que foi perguntado; A mesma corrente atravessa os dois resistores em série.",
+      "Correta: Em série, as resistências se somam: 2+3=5 Ω.",
+      "Incorreta: 6 Ω não responde adequadamente ao que foi perguntado; A mesma corrente atravessa os dois resistores em série.",
+      "Incorreta: 12 Ω não responde adequadamente ao que foi perguntado; A mesma corrente atravessa os dois resistores em série."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-11-3",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Associação de resistores",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Dois resistores de 2 Ω e 3 Ω estão em série. A resistência equivalente é: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "1,2 Ω",
+      "2,5 Ω",
+      "5 Ω",
+      "6 Ω",
+      "12 Ω"
+    ],
+    "answer": 2,
+    "explain": "Em série, as resistências se somam: 2+3=5 Ω.",
+    "reasoning": "A mesma corrente atravessa os dois resistores em série.",
+    "tip": "Série: soma; paralelo: soma dos inversos.",
+    "whyOptions": [
+      "Incorreta: 1,2 Ω não responde adequadamente ao que foi perguntado; A mesma corrente atravessa os dois resistores em série.",
+      "Incorreta: 2,5 Ω não responde adequadamente ao que foi perguntado; A mesma corrente atravessa os dois resistores em série.",
+      "Correta: Em série, as resistências se somam: 2+3=5 Ω.",
+      "Incorreta: 6 Ω não responde adequadamente ao que foi perguntado; A mesma corrente atravessa os dois resistores em série.",
+      "Incorreta: 12 Ω não responde adequadamente ao que foi perguntado; A mesma corrente atravessa os dois resistores em série."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-11-4",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Associação de resistores",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Dois resistores de 2 Ω e 3 Ω estão em série. A resistência equivalente é: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "1,2 Ω",
+      "2,5 Ω",
+      "5 Ω",
+      "6 Ω",
+      "12 Ω"
+    ],
+    "answer": 2,
+    "explain": "Em série, as resistências se somam: 2+3=5 Ω.",
+    "reasoning": "A mesma corrente atravessa os dois resistores em série.",
+    "tip": "Série: soma; paralelo: soma dos inversos.",
+    "whyOptions": [
+      "Incorreta: 1,2 Ω não responde adequadamente ao que foi perguntado; A mesma corrente atravessa os dois resistores em série.",
+      "Incorreta: 2,5 Ω não responde adequadamente ao que foi perguntado; A mesma corrente atravessa os dois resistores em série.",
+      "Correta: Em série, as resistências se somam: 2+3=5 Ω.",
+      "Incorreta: 6 Ω não responde adequadamente ao que foi perguntado; A mesma corrente atravessa os dois resistores em série.",
+      "Incorreta: 12 Ω não responde adequadamente ao que foi perguntado; A mesma corrente atravessa os dois resistores em série."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-12-1",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Frequência",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Uma onda realiza 20 oscilações em 4 s. Qual é sua frequência?",
+    "options": [
+      "0,2 Hz",
+      "4 Hz",
+      "5 Hz",
+      "16 Hz",
+      "80 Hz"
+    ],
+    "answer": 2,
+    "explain": "Frequência é número de oscilações por tempo: 20/4=5 Hz.",
+    "reasoning": "f=N/Δt.",
+    "tip": "Hertz significa oscilações por segundo.",
+    "whyOptions": [
+      "Incorreta: 0,2 Hz não responde adequadamente ao que foi perguntado; f=N/Δt.",
+      "Incorreta: 4 Hz não responde adequadamente ao que foi perguntado; f=N/Δt.",
+      "Correta: Frequência é número de oscilações por tempo: 20/4=5 Hz.",
+      "Incorreta: 16 Hz não responde adequadamente ao que foi perguntado; f=N/Δt.",
+      "Incorreta: 80 Hz não responde adequadamente ao que foi perguntado; f=N/Δt."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-12-2",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Frequência",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Uma onda realiza 20 oscilações em 4 s. Qual é sua frequência? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "0,2 Hz",
+      "4 Hz",
+      "5 Hz",
+      "16 Hz",
+      "80 Hz"
+    ],
+    "answer": 2,
+    "explain": "Frequência é número de oscilações por tempo: 20/4=5 Hz.",
+    "reasoning": "f=N/Δt.",
+    "tip": "Hertz significa oscilações por segundo.",
+    "whyOptions": [
+      "Incorreta: 0,2 Hz não responde adequadamente ao que foi perguntado; f=N/Δt.",
+      "Incorreta: 4 Hz não responde adequadamente ao que foi perguntado; f=N/Δt.",
+      "Correta: Frequência é número de oscilações por tempo: 20/4=5 Hz.",
+      "Incorreta: 16 Hz não responde adequadamente ao que foi perguntado; f=N/Δt.",
+      "Incorreta: 80 Hz não responde adequadamente ao que foi perguntado; f=N/Δt."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-12-3",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Frequência",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Uma onda realiza 20 oscilações em 4 s. Qual é sua frequência? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "0,2 Hz",
+      "4 Hz",
+      "5 Hz",
+      "16 Hz",
+      "80 Hz"
+    ],
+    "answer": 2,
+    "explain": "Frequência é número de oscilações por tempo: 20/4=5 Hz.",
+    "reasoning": "f=N/Δt.",
+    "tip": "Hertz significa oscilações por segundo.",
+    "whyOptions": [
+      "Incorreta: 0,2 Hz não responde adequadamente ao que foi perguntado; f=N/Δt.",
+      "Incorreta: 4 Hz não responde adequadamente ao que foi perguntado; f=N/Δt.",
+      "Correta: Frequência é número de oscilações por tempo: 20/4=5 Hz.",
+      "Incorreta: 16 Hz não responde adequadamente ao que foi perguntado; f=N/Δt.",
+      "Incorreta: 80 Hz não responde adequadamente ao que foi perguntado; f=N/Δt."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-12-4",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Frequência",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Uma onda realiza 20 oscilações em 4 s. Qual é sua frequência? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "0,2 Hz",
+      "4 Hz",
+      "5 Hz",
+      "16 Hz",
+      "80 Hz"
+    ],
+    "answer": 2,
+    "explain": "Frequência é número de oscilações por tempo: 20/4=5 Hz.",
+    "reasoning": "f=N/Δt.",
+    "tip": "Hertz significa oscilações por segundo.",
+    "whyOptions": [
+      "Incorreta: 0,2 Hz não responde adequadamente ao que foi perguntado; f=N/Δt.",
+      "Incorreta: 4 Hz não responde adequadamente ao que foi perguntado; f=N/Δt.",
+      "Correta: Frequência é número de oscilações por tempo: 20/4=5 Hz.",
+      "Incorreta: 16 Hz não responde adequadamente ao que foi perguntado; f=N/Δt.",
+      "Incorreta: 80 Hz não responde adequadamente ao que foi perguntado; f=N/Δt."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-13-1",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Impulso",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Uma força resultante de 8 N atua durante 2 s. Qual é o módulo do impulso?",
+    "options": [
+      "4 N·s",
+      "8 N·s",
+      "10 N·s",
+      "16 N·s",
+      "32 N·s"
+    ],
+    "answer": 3,
+    "explain": "Para força constante, impulso I=FΔt=8×2=16 N·s.",
+    "reasoning": "O impulso corresponde à variação da quantidade de movimento.",
+    "tip": "Multiplique força pelo intervalo de tempo.",
+    "whyOptions": [
+      "Incorreta: 4 N·s não responde adequadamente ao que foi perguntado; O impulso corresponde à variação da quantidade de movimento.",
+      "Incorreta: 8 N·s não responde adequadamente ao que foi perguntado; O impulso corresponde à variação da quantidade de movimento.",
+      "Incorreta: 10 N·s não responde adequadamente ao que foi perguntado; O impulso corresponde à variação da quantidade de movimento.",
+      "Correta: Para força constante, impulso I=FΔt=8×2=16 N·s.",
+      "Incorreta: 32 N·s não responde adequadamente ao que foi perguntado; O impulso corresponde à variação da quantidade de movimento."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-13-2",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Impulso",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Uma força resultante de 8 N atua durante 2 s. Qual é o módulo do impulso? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "4 N·s",
+      "8 N·s",
+      "10 N·s",
+      "16 N·s",
+      "32 N·s"
+    ],
+    "answer": 3,
+    "explain": "Para força constante, impulso I=FΔt=8×2=16 N·s.",
+    "reasoning": "O impulso corresponde à variação da quantidade de movimento.",
+    "tip": "Multiplique força pelo intervalo de tempo.",
+    "whyOptions": [
+      "Incorreta: 4 N·s não responde adequadamente ao que foi perguntado; O impulso corresponde à variação da quantidade de movimento.",
+      "Incorreta: 8 N·s não responde adequadamente ao que foi perguntado; O impulso corresponde à variação da quantidade de movimento.",
+      "Incorreta: 10 N·s não responde adequadamente ao que foi perguntado; O impulso corresponde à variação da quantidade de movimento.",
+      "Correta: Para força constante, impulso I=FΔt=8×2=16 N·s.",
+      "Incorreta: 32 N·s não responde adequadamente ao que foi perguntado; O impulso corresponde à variação da quantidade de movimento."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-13-3",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Impulso",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Uma força resultante de 8 N atua durante 2 s. Qual é o módulo do impulso? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "4 N·s",
+      "8 N·s",
+      "10 N·s",
+      "16 N·s",
+      "32 N·s"
+    ],
+    "answer": 3,
+    "explain": "Para força constante, impulso I=FΔt=8×2=16 N·s.",
+    "reasoning": "O impulso corresponde à variação da quantidade de movimento.",
+    "tip": "Multiplique força pelo intervalo de tempo.",
+    "whyOptions": [
+      "Incorreta: 4 N·s não responde adequadamente ao que foi perguntado; O impulso corresponde à variação da quantidade de movimento.",
+      "Incorreta: 8 N·s não responde adequadamente ao que foi perguntado; O impulso corresponde à variação da quantidade de movimento.",
+      "Incorreta: 10 N·s não responde adequadamente ao que foi perguntado; O impulso corresponde à variação da quantidade de movimento.",
+      "Correta: Para força constante, impulso I=FΔt=8×2=16 N·s.",
+      "Incorreta: 32 N·s não responde adequadamente ao que foi perguntado; O impulso corresponde à variação da quantidade de movimento."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-fsic-13-4",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Física",
+    "topic": "Impulso",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Uma força resultante de 8 N atua durante 2 s. Qual é o módulo do impulso? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "4 N·s",
+      "8 N·s",
+      "10 N·s",
+      "16 N·s",
+      "32 N·s"
+    ],
+    "answer": 3,
+    "explain": "Para força constante, impulso I=FΔt=8×2=16 N·s.",
+    "reasoning": "O impulso corresponde à variação da quantidade de movimento.",
+    "tip": "Multiplique força pelo intervalo de tempo.",
+    "whyOptions": [
+      "Incorreta: 4 N·s não responde adequadamente ao que foi perguntado; O impulso corresponde à variação da quantidade de movimento.",
+      "Incorreta: 8 N·s não responde adequadamente ao que foi perguntado; O impulso corresponde à variação da quantidade de movimento.",
+      "Incorreta: 10 N·s não responde adequadamente ao que foi perguntado; O impulso corresponde à variação da quantidade de movimento.",
+      "Correta: Para força constante, impulso I=FΔt=8×2=16 N·s.",
+      "Incorreta: 32 N·s não responde adequadamente ao que foi perguntado; O impulso corresponde à variação da quantidade de movimento."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-01-1",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Separação de misturas",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Para separar areia da água, uma técnica adequada é:",
+    "options": [
+      "Destilação fracionada",
+      "Filtração",
+      "Cromatografia gasosa",
+      "Liquefação",
+      "Fusão"
+    ],
+    "answer": 1,
+    "explain": "A areia é um sólido insolúvel; o filtro retém suas partículas e deixa a água passar.",
+    "reasoning": "A filtração separa sólido não dissolvido de líquido.",
+    "tip": "Escolha o método considerando o estado físico e a solubilidade.",
+    "whyOptions": [
+      "Incorreta: Destilação fracionada não responde adequadamente ao que foi perguntado; A filtração separa sólido não dissolvido de líquido.",
+      "Correta: A areia é um sólido insolúvel; o filtro retém suas partículas e deixa a água passar.",
+      "Incorreta: Cromatografia gasosa não responde adequadamente ao que foi perguntado; A filtração separa sólido não dissolvido de líquido.",
+      "Incorreta: Liquefação não responde adequadamente ao que foi perguntado; A filtração separa sólido não dissolvido de líquido.",
+      "Incorreta: Fusão não responde adequadamente ao que foi perguntado; A filtração separa sólido não dissolvido de líquido."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-01-2",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Separação de misturas",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Para separar areia da água, uma técnica adequada é: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Destilação fracionada",
+      "Filtração",
+      "Cromatografia gasosa",
+      "Liquefação",
+      "Fusão"
+    ],
+    "answer": 1,
+    "explain": "A areia é um sólido insolúvel; o filtro retém suas partículas e deixa a água passar.",
+    "reasoning": "A filtração separa sólido não dissolvido de líquido.",
+    "tip": "Escolha o método considerando o estado físico e a solubilidade.",
+    "whyOptions": [
+      "Incorreta: Destilação fracionada não responde adequadamente ao que foi perguntado; A filtração separa sólido não dissolvido de líquido.",
+      "Correta: A areia é um sólido insolúvel; o filtro retém suas partículas e deixa a água passar.",
+      "Incorreta: Cromatografia gasosa não responde adequadamente ao que foi perguntado; A filtração separa sólido não dissolvido de líquido.",
+      "Incorreta: Liquefação não responde adequadamente ao que foi perguntado; A filtração separa sólido não dissolvido de líquido.",
+      "Incorreta: Fusão não responde adequadamente ao que foi perguntado; A filtração separa sólido não dissolvido de líquido."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-01-3",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Separação de misturas",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Para separar areia da água, uma técnica adequada é: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Destilação fracionada",
+      "Filtração",
+      "Cromatografia gasosa",
+      "Liquefação",
+      "Fusão"
+    ],
+    "answer": 1,
+    "explain": "A areia é um sólido insolúvel; o filtro retém suas partículas e deixa a água passar.",
+    "reasoning": "A filtração separa sólido não dissolvido de líquido.",
+    "tip": "Escolha o método considerando o estado físico e a solubilidade.",
+    "whyOptions": [
+      "Incorreta: Destilação fracionada não responde adequadamente ao que foi perguntado; A filtração separa sólido não dissolvido de líquido.",
+      "Correta: A areia é um sólido insolúvel; o filtro retém suas partículas e deixa a água passar.",
+      "Incorreta: Cromatografia gasosa não responde adequadamente ao que foi perguntado; A filtração separa sólido não dissolvido de líquido.",
+      "Incorreta: Liquefação não responde adequadamente ao que foi perguntado; A filtração separa sólido não dissolvido de líquido.",
+      "Incorreta: Fusão não responde adequadamente ao que foi perguntado; A filtração separa sólido não dissolvido de líquido."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-01-4",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Separação de misturas",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Para separar areia da água, uma técnica adequada é: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Destilação fracionada",
+      "Filtração",
+      "Cromatografia gasosa",
+      "Liquefação",
+      "Fusão"
+    ],
+    "answer": 1,
+    "explain": "A areia é um sólido insolúvel; o filtro retém suas partículas e deixa a água passar.",
+    "reasoning": "A filtração separa sólido não dissolvido de líquido.",
+    "tip": "Escolha o método considerando o estado físico e a solubilidade.",
+    "whyOptions": [
+      "Incorreta: Destilação fracionada não responde adequadamente ao que foi perguntado; A filtração separa sólido não dissolvido de líquido.",
+      "Correta: A areia é um sólido insolúvel; o filtro retém suas partículas e deixa a água passar.",
+      "Incorreta: Cromatografia gasosa não responde adequadamente ao que foi perguntado; A filtração separa sólido não dissolvido de líquido.",
+      "Incorreta: Liquefação não responde adequadamente ao que foi perguntado; A filtração separa sólido não dissolvido de líquido.",
+      "Incorreta: Fusão não responde adequadamente ao que foi perguntado; A filtração separa sólido não dissolvido de líquido."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-02-1",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Tabela periódica",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Elementos de uma mesma família da tabela periódica tendem a apresentar propriedades químicas semelhantes porque possuem:",
+    "options": [
+      "Mesmo número de nêutrons",
+      "Configuração semelhante na camada de valência",
+      "Mesma massa atômica",
+      "Mesmo número de camadas",
+      "Núcleos idênticos"
+    ],
+    "answer": 1,
+    "explain": "A semelhança dos elétrons de valência explica padrões de reatividade dentro de uma família.",
+    "reasoning": "Os elétrons mais externos participam das ligações químicas.",
+    "tip": "Relacione família com elétrons de valência.",
+    "whyOptions": [
+      "Incorreta: Mesmo número de nêutrons não responde adequadamente ao que foi perguntado; Os elétrons mais externos participam das ligações químicas.",
+      "Correta: A semelhança dos elétrons de valência explica padrões de reatividade dentro de uma família.",
+      "Incorreta: Mesma massa atômica não responde adequadamente ao que foi perguntado; Os elétrons mais externos participam das ligações químicas.",
+      "Incorreta: Mesmo número de camadas não responde adequadamente ao que foi perguntado; Os elétrons mais externos participam das ligações químicas.",
+      "Incorreta: Núcleos idênticos não responde adequadamente ao que foi perguntado; Os elétrons mais externos participam das ligações químicas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-02-2",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Tabela periódica",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Elementos de uma mesma família da tabela periódica tendem a apresentar propriedades químicas semelhantes porque possuem: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Mesmo número de nêutrons",
+      "Configuração semelhante na camada de valência",
+      "Mesma massa atômica",
+      "Mesmo número de camadas",
+      "Núcleos idênticos"
+    ],
+    "answer": 1,
+    "explain": "A semelhança dos elétrons de valência explica padrões de reatividade dentro de uma família.",
+    "reasoning": "Os elétrons mais externos participam das ligações químicas.",
+    "tip": "Relacione família com elétrons de valência.",
+    "whyOptions": [
+      "Incorreta: Mesmo número de nêutrons não responde adequadamente ao que foi perguntado; Os elétrons mais externos participam das ligações químicas.",
+      "Correta: A semelhança dos elétrons de valência explica padrões de reatividade dentro de uma família.",
+      "Incorreta: Mesma massa atômica não responde adequadamente ao que foi perguntado; Os elétrons mais externos participam das ligações químicas.",
+      "Incorreta: Mesmo número de camadas não responde adequadamente ao que foi perguntado; Os elétrons mais externos participam das ligações químicas.",
+      "Incorreta: Núcleos idênticos não responde adequadamente ao que foi perguntado; Os elétrons mais externos participam das ligações químicas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-02-3",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Tabela periódica",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Elementos de uma mesma família da tabela periódica tendem a apresentar propriedades químicas semelhantes porque possuem: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Mesmo número de nêutrons",
+      "Configuração semelhante na camada de valência",
+      "Mesma massa atômica",
+      "Mesmo número de camadas",
+      "Núcleos idênticos"
+    ],
+    "answer": 1,
+    "explain": "A semelhança dos elétrons de valência explica padrões de reatividade dentro de uma família.",
+    "reasoning": "Os elétrons mais externos participam das ligações químicas.",
+    "tip": "Relacione família com elétrons de valência.",
+    "whyOptions": [
+      "Incorreta: Mesmo número de nêutrons não responde adequadamente ao que foi perguntado; Os elétrons mais externos participam das ligações químicas.",
+      "Correta: A semelhança dos elétrons de valência explica padrões de reatividade dentro de uma família.",
+      "Incorreta: Mesma massa atômica não responde adequadamente ao que foi perguntado; Os elétrons mais externos participam das ligações químicas.",
+      "Incorreta: Mesmo número de camadas não responde adequadamente ao que foi perguntado; Os elétrons mais externos participam das ligações químicas.",
+      "Incorreta: Núcleos idênticos não responde adequadamente ao que foi perguntado; Os elétrons mais externos participam das ligações químicas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-02-4",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Tabela periódica",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Elementos de uma mesma família da tabela periódica tendem a apresentar propriedades químicas semelhantes porque possuem: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Mesmo número de nêutrons",
+      "Configuração semelhante na camada de valência",
+      "Mesma massa atômica",
+      "Mesmo número de camadas",
+      "Núcleos idênticos"
+    ],
+    "answer": 1,
+    "explain": "A semelhança dos elétrons de valência explica padrões de reatividade dentro de uma família.",
+    "reasoning": "Os elétrons mais externos participam das ligações químicas.",
+    "tip": "Relacione família com elétrons de valência.",
+    "whyOptions": [
+      "Incorreta: Mesmo número de nêutrons não responde adequadamente ao que foi perguntado; Os elétrons mais externos participam das ligações químicas.",
+      "Correta: A semelhança dos elétrons de valência explica padrões de reatividade dentro de uma família.",
+      "Incorreta: Mesma massa atômica não responde adequadamente ao que foi perguntado; Os elétrons mais externos participam das ligações químicas.",
+      "Incorreta: Mesmo número de camadas não responde adequadamente ao que foi perguntado; Os elétrons mais externos participam das ligações químicas.",
+      "Incorreta: Núcleos idênticos não responde adequadamente ao que foi perguntado; Os elétrons mais externos participam das ligações químicas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-03-1",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Ligações químicas",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A ligação predominante no cloreto de sódio sólido é:",
+    "options": [
+      "Metálica",
+      "Covalente apolar",
+      "Iônica",
+      "Ponte de hidrogênio",
+      "Covalente coordenada"
+    ],
+    "answer": 2,
+    "explain": "O sódio transfere elétron ao cloro, formando íons de cargas opostas que se atraem.",
+    "reasoning": "A atração eletrostática entre Na⁺ e Cl⁻ caracteriza a ligação iônica.",
+    "tip": "Metal com ametal frequentemente forma composto iônico.",
+    "whyOptions": [
+      "Incorreta: Metálica não responde adequadamente ao que foi perguntado; A atração eletrostática entre Na⁺ e Cl⁻ caracteriza a ligação iônica.",
+      "Incorreta: Covalente apolar não responde adequadamente ao que foi perguntado; A atração eletrostática entre Na⁺ e Cl⁻ caracteriza a ligação iônica.",
+      "Correta: O sódio transfere elétron ao cloro, formando íons de cargas opostas que se atraem.",
+      "Incorreta: Ponte de hidrogênio não responde adequadamente ao que foi perguntado; A atração eletrostática entre Na⁺ e Cl⁻ caracteriza a ligação iônica.",
+      "Incorreta: Covalente coordenada não responde adequadamente ao que foi perguntado; A atração eletrostática entre Na⁺ e Cl⁻ caracteriza a ligação iônica."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-03-2",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Ligações químicas",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A ligação predominante no cloreto de sódio sólido é: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Metálica",
+      "Covalente apolar",
+      "Iônica",
+      "Ponte de hidrogênio",
+      "Covalente coordenada"
+    ],
+    "answer": 2,
+    "explain": "O sódio transfere elétron ao cloro, formando íons de cargas opostas que se atraem.",
+    "reasoning": "A atração eletrostática entre Na⁺ e Cl⁻ caracteriza a ligação iônica.",
+    "tip": "Metal com ametal frequentemente forma composto iônico.",
+    "whyOptions": [
+      "Incorreta: Metálica não responde adequadamente ao que foi perguntado; A atração eletrostática entre Na⁺ e Cl⁻ caracteriza a ligação iônica.",
+      "Incorreta: Covalente apolar não responde adequadamente ao que foi perguntado; A atração eletrostática entre Na⁺ e Cl⁻ caracteriza a ligação iônica.",
+      "Correta: O sódio transfere elétron ao cloro, formando íons de cargas opostas que se atraem.",
+      "Incorreta: Ponte de hidrogênio não responde adequadamente ao que foi perguntado; A atração eletrostática entre Na⁺ e Cl⁻ caracteriza a ligação iônica.",
+      "Incorreta: Covalente coordenada não responde adequadamente ao que foi perguntado; A atração eletrostática entre Na⁺ e Cl⁻ caracteriza a ligação iônica."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-03-3",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Ligações químicas",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A ligação predominante no cloreto de sódio sólido é: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Metálica",
+      "Covalente apolar",
+      "Iônica",
+      "Ponte de hidrogênio",
+      "Covalente coordenada"
+    ],
+    "answer": 2,
+    "explain": "O sódio transfere elétron ao cloro, formando íons de cargas opostas que se atraem.",
+    "reasoning": "A atração eletrostática entre Na⁺ e Cl⁻ caracteriza a ligação iônica.",
+    "tip": "Metal com ametal frequentemente forma composto iônico.",
+    "whyOptions": [
+      "Incorreta: Metálica não responde adequadamente ao que foi perguntado; A atração eletrostática entre Na⁺ e Cl⁻ caracteriza a ligação iônica.",
+      "Incorreta: Covalente apolar não responde adequadamente ao que foi perguntado; A atração eletrostática entre Na⁺ e Cl⁻ caracteriza a ligação iônica.",
+      "Correta: O sódio transfere elétron ao cloro, formando íons de cargas opostas que se atraem.",
+      "Incorreta: Ponte de hidrogênio não responde adequadamente ao que foi perguntado; A atração eletrostática entre Na⁺ e Cl⁻ caracteriza a ligação iônica.",
+      "Incorreta: Covalente coordenada não responde adequadamente ao que foi perguntado; A atração eletrostática entre Na⁺ e Cl⁻ caracteriza a ligação iônica."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-03-4",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Ligações químicas",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A ligação predominante no cloreto de sódio sólido é: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Metálica",
+      "Covalente apolar",
+      "Iônica",
+      "Ponte de hidrogênio",
+      "Covalente coordenada"
+    ],
+    "answer": 2,
+    "explain": "O sódio transfere elétron ao cloro, formando íons de cargas opostas que se atraem.",
+    "reasoning": "A atração eletrostática entre Na⁺ e Cl⁻ caracteriza a ligação iônica.",
+    "tip": "Metal com ametal frequentemente forma composto iônico.",
+    "whyOptions": [
+      "Incorreta: Metálica não responde adequadamente ao que foi perguntado; A atração eletrostática entre Na⁺ e Cl⁻ caracteriza a ligação iônica.",
+      "Incorreta: Covalente apolar não responde adequadamente ao que foi perguntado; A atração eletrostática entre Na⁺ e Cl⁻ caracteriza a ligação iônica.",
+      "Correta: O sódio transfere elétron ao cloro, formando íons de cargas opostas que se atraem.",
+      "Incorreta: Ponte de hidrogênio não responde adequadamente ao que foi perguntado; A atração eletrostática entre Na⁺ e Cl⁻ caracteriza a ligação iônica.",
+      "Incorreta: Covalente coordenada não responde adequadamente ao que foi perguntado; A atração eletrostática entre Na⁺ e Cl⁻ caracteriza a ligação iônica."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-04-1",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "pH",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Uma solução com pH 3, a 25 °C, é classificada como:",
+    "options": [
+      "Ácida",
+      "Neutra",
+      "Básica",
+      "Sempre salina",
+      "Sem íons"
+    ],
+    "answer": 0,
+    "explain": "Em condições usuais, pH menor que 7 indica solução ácida.",
+    "reasoning": "A escala de pH relaciona-se à concentração de H₃O⁺.",
+    "tip": "Compare o valor com 7.",
+    "whyOptions": [
+      "Correta: Em condições usuais, pH menor que 7 indica solução ácida.",
+      "Incorreta: Neutra não responde adequadamente ao que foi perguntado; A escala de pH relaciona-se à concentração de H₃O⁺.",
+      "Incorreta: Básica não responde adequadamente ao que foi perguntado; A escala de pH relaciona-se à concentração de H₃O⁺.",
+      "Incorreta: Sempre salina não responde adequadamente ao que foi perguntado; A escala de pH relaciona-se à concentração de H₃O⁺.",
+      "Incorreta: Sem íons não responde adequadamente ao que foi perguntado; A escala de pH relaciona-se à concentração de H₃O⁺."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-04-2",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "pH",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Uma solução com pH 3, a 25 °C, é classificada como: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Ácida",
+      "Neutra",
+      "Básica",
+      "Sempre salina",
+      "Sem íons"
+    ],
+    "answer": 0,
+    "explain": "Em condições usuais, pH menor que 7 indica solução ácida.",
+    "reasoning": "A escala de pH relaciona-se à concentração de H₃O⁺.",
+    "tip": "Compare o valor com 7.",
+    "whyOptions": [
+      "Correta: Em condições usuais, pH menor que 7 indica solução ácida.",
+      "Incorreta: Neutra não responde adequadamente ao que foi perguntado; A escala de pH relaciona-se à concentração de H₃O⁺.",
+      "Incorreta: Básica não responde adequadamente ao que foi perguntado; A escala de pH relaciona-se à concentração de H₃O⁺.",
+      "Incorreta: Sempre salina não responde adequadamente ao que foi perguntado; A escala de pH relaciona-se à concentração de H₃O⁺.",
+      "Incorreta: Sem íons não responde adequadamente ao que foi perguntado; A escala de pH relaciona-se à concentração de H₃O⁺."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-04-3",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "pH",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Uma solução com pH 3, a 25 °C, é classificada como: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Ácida",
+      "Neutra",
+      "Básica",
+      "Sempre salina",
+      "Sem íons"
+    ],
+    "answer": 0,
+    "explain": "Em condições usuais, pH menor que 7 indica solução ácida.",
+    "reasoning": "A escala de pH relaciona-se à concentração de H₃O⁺.",
+    "tip": "Compare o valor com 7.",
+    "whyOptions": [
+      "Correta: Em condições usuais, pH menor que 7 indica solução ácida.",
+      "Incorreta: Neutra não responde adequadamente ao que foi perguntado; A escala de pH relaciona-se à concentração de H₃O⁺.",
+      "Incorreta: Básica não responde adequadamente ao que foi perguntado; A escala de pH relaciona-se à concentração de H₃O⁺.",
+      "Incorreta: Sempre salina não responde adequadamente ao que foi perguntado; A escala de pH relaciona-se à concentração de H₃O⁺.",
+      "Incorreta: Sem íons não responde adequadamente ao que foi perguntado; A escala de pH relaciona-se à concentração de H₃O⁺."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-04-4",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "pH",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Uma solução com pH 3, a 25 °C, é classificada como: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Ácida",
+      "Neutra",
+      "Básica",
+      "Sempre salina",
+      "Sem íons"
+    ],
+    "answer": 0,
+    "explain": "Em condições usuais, pH menor que 7 indica solução ácida.",
+    "reasoning": "A escala de pH relaciona-se à concentração de H₃O⁺.",
+    "tip": "Compare o valor com 7.",
+    "whyOptions": [
+      "Correta: Em condições usuais, pH menor que 7 indica solução ácida.",
+      "Incorreta: Neutra não responde adequadamente ao que foi perguntado; A escala de pH relaciona-se à concentração de H₃O⁺.",
+      "Incorreta: Básica não responde adequadamente ao que foi perguntado; A escala de pH relaciona-se à concentração de H₃O⁺.",
+      "Incorreta: Sempre salina não responde adequadamente ao que foi perguntado; A escala de pH relaciona-se à concentração de H₃O⁺.",
+      "Incorreta: Sem íons não responde adequadamente ao que foi perguntado; A escala de pH relaciona-se à concentração de H₃O⁺."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-05-1",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Estequiometria",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Na reação 2H₂ + O₂ → 2H₂O, quantos mols de água são formados a partir de 2 mol de H₂, com O₂ suficiente?",
+    "options": [
+      "1 mol",
+      "2 mol",
+      "3 mol",
+      "4 mol",
+      "6 mol"
+    ],
+    "answer": 1,
+    "explain": "A proporção estequiométrica entre H₂ e H₂O é 2:2, ou 1:1.",
+    "reasoning": "Os coeficientes balanceados indicam as proporções em mol.",
+    "tip": "Use os coeficientes da equação balanceada.",
+    "whyOptions": [
+      "Incorreta: 1 mol não responde adequadamente ao que foi perguntado; Os coeficientes balanceados indicam as proporções em mol.",
+      "Correta: A proporção estequiométrica entre H₂ e H₂O é 2:2, ou 1:1.",
+      "Incorreta: 3 mol não responde adequadamente ao que foi perguntado; Os coeficientes balanceados indicam as proporções em mol.",
+      "Incorreta: 4 mol não responde adequadamente ao que foi perguntado; Os coeficientes balanceados indicam as proporções em mol.",
+      "Incorreta: 6 mol não responde adequadamente ao que foi perguntado; Os coeficientes balanceados indicam as proporções em mol."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-05-2",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Estequiometria",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Na reação 2H₂ + O₂ → 2H₂O, quantos mols de água são formados a partir de 2 mol de H₂, com O₂ suficiente? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "1 mol",
+      "2 mol",
+      "3 mol",
+      "4 mol",
+      "6 mol"
+    ],
+    "answer": 1,
+    "explain": "A proporção estequiométrica entre H₂ e H₂O é 2:2, ou 1:1.",
+    "reasoning": "Os coeficientes balanceados indicam as proporções em mol.",
+    "tip": "Use os coeficientes da equação balanceada.",
+    "whyOptions": [
+      "Incorreta: 1 mol não responde adequadamente ao que foi perguntado; Os coeficientes balanceados indicam as proporções em mol.",
+      "Correta: A proporção estequiométrica entre H₂ e H₂O é 2:2, ou 1:1.",
+      "Incorreta: 3 mol não responde adequadamente ao que foi perguntado; Os coeficientes balanceados indicam as proporções em mol.",
+      "Incorreta: 4 mol não responde adequadamente ao que foi perguntado; Os coeficientes balanceados indicam as proporções em mol.",
+      "Incorreta: 6 mol não responde adequadamente ao que foi perguntado; Os coeficientes balanceados indicam as proporções em mol."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-05-3",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Estequiometria",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Na reação 2H₂ + O₂ → 2H₂O, quantos mols de água são formados a partir de 2 mol de H₂, com O₂ suficiente? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "1 mol",
+      "2 mol",
+      "3 mol",
+      "4 mol",
+      "6 mol"
+    ],
+    "answer": 1,
+    "explain": "A proporção estequiométrica entre H₂ e H₂O é 2:2, ou 1:1.",
+    "reasoning": "Os coeficientes balanceados indicam as proporções em mol.",
+    "tip": "Use os coeficientes da equação balanceada.",
+    "whyOptions": [
+      "Incorreta: 1 mol não responde adequadamente ao que foi perguntado; Os coeficientes balanceados indicam as proporções em mol.",
+      "Correta: A proporção estequiométrica entre H₂ e H₂O é 2:2, ou 1:1.",
+      "Incorreta: 3 mol não responde adequadamente ao que foi perguntado; Os coeficientes balanceados indicam as proporções em mol.",
+      "Incorreta: 4 mol não responde adequadamente ao que foi perguntado; Os coeficientes balanceados indicam as proporções em mol.",
+      "Incorreta: 6 mol não responde adequadamente ao que foi perguntado; Os coeficientes balanceados indicam as proporções em mol."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-05-4",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Estequiometria",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Na reação 2H₂ + O₂ → 2H₂O, quantos mols de água são formados a partir de 2 mol de H₂, com O₂ suficiente? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "1 mol",
+      "2 mol",
+      "3 mol",
+      "4 mol",
+      "6 mol"
+    ],
+    "answer": 1,
+    "explain": "A proporção estequiométrica entre H₂ e H₂O é 2:2, ou 1:1.",
+    "reasoning": "Os coeficientes balanceados indicam as proporções em mol.",
+    "tip": "Use os coeficientes da equação balanceada.",
+    "whyOptions": [
+      "Incorreta: 1 mol não responde adequadamente ao que foi perguntado; Os coeficientes balanceados indicam as proporções em mol.",
+      "Correta: A proporção estequiométrica entre H₂ e H₂O é 2:2, ou 1:1.",
+      "Incorreta: 3 mol não responde adequadamente ao que foi perguntado; Os coeficientes balanceados indicam as proporções em mol.",
+      "Incorreta: 4 mol não responde adequadamente ao que foi perguntado; Os coeficientes balanceados indicam as proporções em mol.",
+      "Incorreta: 6 mol não responde adequadamente ao que foi perguntado; Os coeficientes balanceados indicam as proporções em mol."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-06-1",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Transformações físicas",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A passagem da água líquida para vapor é chamada:",
+    "options": [
+      "Solidificação",
+      "Condensação",
+      "Vaporização",
+      "Sublimação",
+      "Fusão"
+    ],
+    "answer": 2,
+    "explain": "Vaporização é a mudança do estado líquido para o gasoso.",
+    "reasoning": "Evaporação e ebulição são formas de vaporização.",
+    "tip": "Identifique o estado inicial e o final.",
+    "whyOptions": [
+      "Incorreta: Solidificação não responde adequadamente ao que foi perguntado; Evaporação e ebulição são formas de vaporização.",
+      "Incorreta: Condensação não responde adequadamente ao que foi perguntado; Evaporação e ebulição são formas de vaporização.",
+      "Correta: Vaporização é a mudança do estado líquido para o gasoso.",
+      "Incorreta: Sublimação não responde adequadamente ao que foi perguntado; Evaporação e ebulição são formas de vaporização.",
+      "Incorreta: Fusão não responde adequadamente ao que foi perguntado; Evaporação e ebulição são formas de vaporização."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-06-2",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Transformações físicas",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A passagem da água líquida para vapor é chamada: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Solidificação",
+      "Condensação",
+      "Vaporização",
+      "Sublimação",
+      "Fusão"
+    ],
+    "answer": 2,
+    "explain": "Vaporização é a mudança do estado líquido para o gasoso.",
+    "reasoning": "Evaporação e ebulição são formas de vaporização.",
+    "tip": "Identifique o estado inicial e o final.",
+    "whyOptions": [
+      "Incorreta: Solidificação não responde adequadamente ao que foi perguntado; Evaporação e ebulição são formas de vaporização.",
+      "Incorreta: Condensação não responde adequadamente ao que foi perguntado; Evaporação e ebulição são formas de vaporização.",
+      "Correta: Vaporização é a mudança do estado líquido para o gasoso.",
+      "Incorreta: Sublimação não responde adequadamente ao que foi perguntado; Evaporação e ebulição são formas de vaporização.",
+      "Incorreta: Fusão não responde adequadamente ao que foi perguntado; Evaporação e ebulição são formas de vaporização."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-06-3",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Transformações físicas",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A passagem da água líquida para vapor é chamada: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Solidificação",
+      "Condensação",
+      "Vaporização",
+      "Sublimação",
+      "Fusão"
+    ],
+    "answer": 2,
+    "explain": "Vaporização é a mudança do estado líquido para o gasoso.",
+    "reasoning": "Evaporação e ebulição são formas de vaporização.",
+    "tip": "Identifique o estado inicial e o final.",
+    "whyOptions": [
+      "Incorreta: Solidificação não responde adequadamente ao que foi perguntado; Evaporação e ebulição são formas de vaporização.",
+      "Incorreta: Condensação não responde adequadamente ao que foi perguntado; Evaporação e ebulição são formas de vaporização.",
+      "Correta: Vaporização é a mudança do estado líquido para o gasoso.",
+      "Incorreta: Sublimação não responde adequadamente ao que foi perguntado; Evaporação e ebulição são formas de vaporização.",
+      "Incorreta: Fusão não responde adequadamente ao que foi perguntado; Evaporação e ebulição são formas de vaporização."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-06-4",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Transformações físicas",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A passagem da água líquida para vapor é chamada: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Solidificação",
+      "Condensação",
+      "Vaporização",
+      "Sublimação",
+      "Fusão"
+    ],
+    "answer": 2,
+    "explain": "Vaporização é a mudança do estado líquido para o gasoso.",
+    "reasoning": "Evaporação e ebulição são formas de vaporização.",
+    "tip": "Identifique o estado inicial e o final.",
+    "whyOptions": [
+      "Incorreta: Solidificação não responde adequadamente ao que foi perguntado; Evaporação e ebulição são formas de vaporização.",
+      "Incorreta: Condensação não responde adequadamente ao que foi perguntado; Evaporação e ebulição são formas de vaporização.",
+      "Correta: Vaporização é a mudança do estado líquido para o gasoso.",
+      "Incorreta: Sublimação não responde adequadamente ao que foi perguntado; Evaporação e ebulição são formas de vaporização.",
+      "Incorreta: Fusão não responde adequadamente ao que foi perguntado; Evaporação e ebulição são formas de vaporização."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-07-1",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Oxidação e redução",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Em uma reação química, uma espécie que perde elétrons sofre:",
+    "options": [
+      "Redução",
+      "Oxidação",
+      "Neutralização",
+      "Hidrólise",
+      "Precipitação"
+    ],
+    "answer": 1,
+    "explain": "Perder elétrons aumenta o número de oxidação; isso define oxidação.",
+    "reasoning": "Oxidação é perda de elétrons; redução é ganho.",
+    "tip": "Use a regra 'perdeu elétron, oxidou'.",
+    "whyOptions": [
+      "Incorreta: Redução não responde adequadamente ao que foi perguntado; Oxidação é perda de elétrons; redução é ganho.",
+      "Correta: Perder elétrons aumenta o número de oxidação; isso define oxidação.",
+      "Incorreta: Neutralização não responde adequadamente ao que foi perguntado; Oxidação é perda de elétrons; redução é ganho.",
+      "Incorreta: Hidrólise não responde adequadamente ao que foi perguntado; Oxidação é perda de elétrons; redução é ganho.",
+      "Incorreta: Precipitação não responde adequadamente ao que foi perguntado; Oxidação é perda de elétrons; redução é ganho."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-07-2",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Oxidação e redução",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Em uma reação química, uma espécie que perde elétrons sofre: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Redução",
+      "Oxidação",
+      "Neutralização",
+      "Hidrólise",
+      "Precipitação"
+    ],
+    "answer": 1,
+    "explain": "Perder elétrons aumenta o número de oxidação; isso define oxidação.",
+    "reasoning": "Oxidação é perda de elétrons; redução é ganho.",
+    "tip": "Use a regra 'perdeu elétron, oxidou'.",
+    "whyOptions": [
+      "Incorreta: Redução não responde adequadamente ao que foi perguntado; Oxidação é perda de elétrons; redução é ganho.",
+      "Correta: Perder elétrons aumenta o número de oxidação; isso define oxidação.",
+      "Incorreta: Neutralização não responde adequadamente ao que foi perguntado; Oxidação é perda de elétrons; redução é ganho.",
+      "Incorreta: Hidrólise não responde adequadamente ao que foi perguntado; Oxidação é perda de elétrons; redução é ganho.",
+      "Incorreta: Precipitação não responde adequadamente ao que foi perguntado; Oxidação é perda de elétrons; redução é ganho."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-07-3",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Oxidação e redução",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Em uma reação química, uma espécie que perde elétrons sofre: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Redução",
+      "Oxidação",
+      "Neutralização",
+      "Hidrólise",
+      "Precipitação"
+    ],
+    "answer": 1,
+    "explain": "Perder elétrons aumenta o número de oxidação; isso define oxidação.",
+    "reasoning": "Oxidação é perda de elétrons; redução é ganho.",
+    "tip": "Use a regra 'perdeu elétron, oxidou'.",
+    "whyOptions": [
+      "Incorreta: Redução não responde adequadamente ao que foi perguntado; Oxidação é perda de elétrons; redução é ganho.",
+      "Correta: Perder elétrons aumenta o número de oxidação; isso define oxidação.",
+      "Incorreta: Neutralização não responde adequadamente ao que foi perguntado; Oxidação é perda de elétrons; redução é ganho.",
+      "Incorreta: Hidrólise não responde adequadamente ao que foi perguntado; Oxidação é perda de elétrons; redução é ganho.",
+      "Incorreta: Precipitação não responde adequadamente ao que foi perguntado; Oxidação é perda de elétrons; redução é ganho."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-07-4",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Oxidação e redução",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Em uma reação química, uma espécie que perde elétrons sofre: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Redução",
+      "Oxidação",
+      "Neutralização",
+      "Hidrólise",
+      "Precipitação"
+    ],
+    "answer": 1,
+    "explain": "Perder elétrons aumenta o número de oxidação; isso define oxidação.",
+    "reasoning": "Oxidação é perda de elétrons; redução é ganho.",
+    "tip": "Use a regra 'perdeu elétron, oxidou'.",
+    "whyOptions": [
+      "Incorreta: Redução não responde adequadamente ao que foi perguntado; Oxidação é perda de elétrons; redução é ganho.",
+      "Correta: Perder elétrons aumenta o número de oxidação; isso define oxidação.",
+      "Incorreta: Neutralização não responde adequadamente ao que foi perguntado; Oxidação é perda de elétrons; redução é ganho.",
+      "Incorreta: Hidrólise não responde adequadamente ao que foi perguntado; Oxidação é perda de elétrons; redução é ganho.",
+      "Incorreta: Precipitação não responde adequadamente ao que foi perguntado; Oxidação é perda de elétrons; redução é ganho."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-08-1",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Funções orgânicas",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: O grupo funcional característico dos álcoois é:",
+    "options": [
+      "Carboxila",
+      "Carbonila terminal",
+      "Hidroxila ligada a carbono saturado",
+      "Amina",
+      "Éster"
+    ],
+    "answer": 2,
+    "explain": "Álcoois apresentam grupo –OH ligado a carbono saturado.",
+    "reasoning": "A hidroxila é o grupo funcional que identifica os álcoois.",
+    "tip": "Diferencie álcool de fenol e ácido carboxílico.",
+    "whyOptions": [
+      "Incorreta: Carboxila não responde adequadamente ao que foi perguntado; A hidroxila é o grupo funcional que identifica os álcoois.",
+      "Incorreta: Carbonila terminal não responde adequadamente ao que foi perguntado; A hidroxila é o grupo funcional que identifica os álcoois.",
+      "Correta: Álcoois apresentam grupo –OH ligado a carbono saturado.",
+      "Incorreta: Amina não responde adequadamente ao que foi perguntado; A hidroxila é o grupo funcional que identifica os álcoois.",
+      "Incorreta: Éster não responde adequadamente ao que foi perguntado; A hidroxila é o grupo funcional que identifica os álcoois."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-08-2",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Funções orgânicas",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: O grupo funcional característico dos álcoois é: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Carboxila",
+      "Carbonila terminal",
+      "Hidroxila ligada a carbono saturado",
+      "Amina",
+      "Éster"
+    ],
+    "answer": 2,
+    "explain": "Álcoois apresentam grupo –OH ligado a carbono saturado.",
+    "reasoning": "A hidroxila é o grupo funcional que identifica os álcoois.",
+    "tip": "Diferencie álcool de fenol e ácido carboxílico.",
+    "whyOptions": [
+      "Incorreta: Carboxila não responde adequadamente ao que foi perguntado; A hidroxila é o grupo funcional que identifica os álcoois.",
+      "Incorreta: Carbonila terminal não responde adequadamente ao que foi perguntado; A hidroxila é o grupo funcional que identifica os álcoois.",
+      "Correta: Álcoois apresentam grupo –OH ligado a carbono saturado.",
+      "Incorreta: Amina não responde adequadamente ao que foi perguntado; A hidroxila é o grupo funcional que identifica os álcoois.",
+      "Incorreta: Éster não responde adequadamente ao que foi perguntado; A hidroxila é o grupo funcional que identifica os álcoois."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-08-3",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Funções orgânicas",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: O grupo funcional característico dos álcoois é: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Carboxila",
+      "Carbonila terminal",
+      "Hidroxila ligada a carbono saturado",
+      "Amina",
+      "Éster"
+    ],
+    "answer": 2,
+    "explain": "Álcoois apresentam grupo –OH ligado a carbono saturado.",
+    "reasoning": "A hidroxila é o grupo funcional que identifica os álcoois.",
+    "tip": "Diferencie álcool de fenol e ácido carboxílico.",
+    "whyOptions": [
+      "Incorreta: Carboxila não responde adequadamente ao que foi perguntado; A hidroxila é o grupo funcional que identifica os álcoois.",
+      "Incorreta: Carbonila terminal não responde adequadamente ao que foi perguntado; A hidroxila é o grupo funcional que identifica os álcoois.",
+      "Correta: Álcoois apresentam grupo –OH ligado a carbono saturado.",
+      "Incorreta: Amina não responde adequadamente ao que foi perguntado; A hidroxila é o grupo funcional que identifica os álcoois.",
+      "Incorreta: Éster não responde adequadamente ao que foi perguntado; A hidroxila é o grupo funcional que identifica os álcoois."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-08-4",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Funções orgânicas",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: O grupo funcional característico dos álcoois é: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Carboxila",
+      "Carbonila terminal",
+      "Hidroxila ligada a carbono saturado",
+      "Amina",
+      "Éster"
+    ],
+    "answer": 2,
+    "explain": "Álcoois apresentam grupo –OH ligado a carbono saturado.",
+    "reasoning": "A hidroxila é o grupo funcional que identifica os álcoois.",
+    "tip": "Diferencie álcool de fenol e ácido carboxílico.",
+    "whyOptions": [
+      "Incorreta: Carboxila não responde adequadamente ao que foi perguntado; A hidroxila é o grupo funcional que identifica os álcoois.",
+      "Incorreta: Carbonila terminal não responde adequadamente ao que foi perguntado; A hidroxila é o grupo funcional que identifica os álcoois.",
+      "Correta: Álcoois apresentam grupo –OH ligado a carbono saturado.",
+      "Incorreta: Amina não responde adequadamente ao que foi perguntado; A hidroxila é o grupo funcional que identifica os álcoois.",
+      "Incorreta: Éster não responde adequadamente ao que foi perguntado; A hidroxila é o grupo funcional que identifica os álcoois."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-09-1",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Concentração comum",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Uma solução contém 20 g de soluto em 2 L de solução. Qual é a concentração comum?",
+    "options": [
+      "5 g/L",
+      "10 g/L",
+      "20 g/L",
+      "22 g/L",
+      "40 g/L"
+    ],
+    "answer": 1,
+    "explain": "C=m/V=20/2=10 g/L.",
+    "reasoning": "Divida a massa do soluto pelo volume da solução.",
+    "tip": "A unidade g/L indica massa por volume.",
+    "whyOptions": [
+      "Incorreta: 5 g/L não responde adequadamente ao que foi perguntado; Divida a massa do soluto pelo volume da solução.",
+      "Correta: C=m/V=20/2=10 g/L.",
+      "Incorreta: 20 g/L não responde adequadamente ao que foi perguntado; Divida a massa do soluto pelo volume da solução.",
+      "Incorreta: 22 g/L não responde adequadamente ao que foi perguntado; Divida a massa do soluto pelo volume da solução.",
+      "Incorreta: 40 g/L não responde adequadamente ao que foi perguntado; Divida a massa do soluto pelo volume da solução."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-09-2",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Concentração comum",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Uma solução contém 20 g de soluto em 2 L de solução. Qual é a concentração comum? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "5 g/L",
+      "10 g/L",
+      "20 g/L",
+      "22 g/L",
+      "40 g/L"
+    ],
+    "answer": 1,
+    "explain": "C=m/V=20/2=10 g/L.",
+    "reasoning": "Divida a massa do soluto pelo volume da solução.",
+    "tip": "A unidade g/L indica massa por volume.",
+    "whyOptions": [
+      "Incorreta: 5 g/L não responde adequadamente ao que foi perguntado; Divida a massa do soluto pelo volume da solução.",
+      "Correta: C=m/V=20/2=10 g/L.",
+      "Incorreta: 20 g/L não responde adequadamente ao que foi perguntado; Divida a massa do soluto pelo volume da solução.",
+      "Incorreta: 22 g/L não responde adequadamente ao que foi perguntado; Divida a massa do soluto pelo volume da solução.",
+      "Incorreta: 40 g/L não responde adequadamente ao que foi perguntado; Divida a massa do soluto pelo volume da solução."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-09-3",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Concentração comum",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Uma solução contém 20 g de soluto em 2 L de solução. Qual é a concentração comum? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "5 g/L",
+      "10 g/L",
+      "20 g/L",
+      "22 g/L",
+      "40 g/L"
+    ],
+    "answer": 1,
+    "explain": "C=m/V=20/2=10 g/L.",
+    "reasoning": "Divida a massa do soluto pelo volume da solução.",
+    "tip": "A unidade g/L indica massa por volume.",
+    "whyOptions": [
+      "Incorreta: 5 g/L não responde adequadamente ao que foi perguntado; Divida a massa do soluto pelo volume da solução.",
+      "Correta: C=m/V=20/2=10 g/L.",
+      "Incorreta: 20 g/L não responde adequadamente ao que foi perguntado; Divida a massa do soluto pelo volume da solução.",
+      "Incorreta: 22 g/L não responde adequadamente ao que foi perguntado; Divida a massa do soluto pelo volume da solução.",
+      "Incorreta: 40 g/L não responde adequadamente ao que foi perguntado; Divida a massa do soluto pelo volume da solução."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-09-4",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Concentração comum",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Uma solução contém 20 g de soluto em 2 L de solução. Qual é a concentração comum? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "5 g/L",
+      "10 g/L",
+      "20 g/L",
+      "22 g/L",
+      "40 g/L"
+    ],
+    "answer": 1,
+    "explain": "C=m/V=20/2=10 g/L.",
+    "reasoning": "Divida a massa do soluto pelo volume da solução.",
+    "tip": "A unidade g/L indica massa por volume.",
+    "whyOptions": [
+      "Incorreta: 5 g/L não responde adequadamente ao que foi perguntado; Divida a massa do soluto pelo volume da solução.",
+      "Correta: C=m/V=20/2=10 g/L.",
+      "Incorreta: 20 g/L não responde adequadamente ao que foi perguntado; Divida a massa do soluto pelo volume da solução.",
+      "Incorreta: 22 g/L não responde adequadamente ao que foi perguntado; Divida a massa do soluto pelo volume da solução.",
+      "Incorreta: 40 g/L não responde adequadamente ao que foi perguntado; Divida a massa do soluto pelo volume da solução."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-10-1",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Gases",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Mantida a temperatura, se o volume de um gás ideal diminui à metade, sua pressão:",
+    "options": [
+      "Diminui à metade",
+      "Dobra",
+      "Permanece igual",
+      "Triplica",
+      "Torna-se zero"
+    ],
+    "answer": 1,
+    "explain": "Pela lei de Boyle, P·V é constante; reduzir V à metade dobra P.",
+    "reasoning": "Pressão e volume são inversamente proporcionais a temperatura constante.",
+    "tip": "Use P₁V₁=P₂V₂.",
+    "whyOptions": [
+      "Incorreta: Diminui à metade não responde adequadamente ao que foi perguntado; Pressão e volume são inversamente proporcionais a temperatura constante.",
+      "Correta: Pela lei de Boyle, P·V é constante; reduzir V à metade dobra P.",
+      "Incorreta: Permanece igual não responde adequadamente ao que foi perguntado; Pressão e volume são inversamente proporcionais a temperatura constante.",
+      "Incorreta: Triplica não responde adequadamente ao que foi perguntado; Pressão e volume são inversamente proporcionais a temperatura constante.",
+      "Incorreta: Torna-se zero não responde adequadamente ao que foi perguntado; Pressão e volume são inversamente proporcionais a temperatura constante."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-10-2",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Gases",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Mantida a temperatura, se o volume de um gás ideal diminui à metade, sua pressão: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Diminui à metade",
+      "Dobra",
+      "Permanece igual",
+      "Triplica",
+      "Torna-se zero"
+    ],
+    "answer": 1,
+    "explain": "Pela lei de Boyle, P·V é constante; reduzir V à metade dobra P.",
+    "reasoning": "Pressão e volume são inversamente proporcionais a temperatura constante.",
+    "tip": "Use P₁V₁=P₂V₂.",
+    "whyOptions": [
+      "Incorreta: Diminui à metade não responde adequadamente ao que foi perguntado; Pressão e volume são inversamente proporcionais a temperatura constante.",
+      "Correta: Pela lei de Boyle, P·V é constante; reduzir V à metade dobra P.",
+      "Incorreta: Permanece igual não responde adequadamente ao que foi perguntado; Pressão e volume são inversamente proporcionais a temperatura constante.",
+      "Incorreta: Triplica não responde adequadamente ao que foi perguntado; Pressão e volume são inversamente proporcionais a temperatura constante.",
+      "Incorreta: Torna-se zero não responde adequadamente ao que foi perguntado; Pressão e volume são inversamente proporcionais a temperatura constante."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-10-3",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Gases",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Mantida a temperatura, se o volume de um gás ideal diminui à metade, sua pressão: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Diminui à metade",
+      "Dobra",
+      "Permanece igual",
+      "Triplica",
+      "Torna-se zero"
+    ],
+    "answer": 1,
+    "explain": "Pela lei de Boyle, P·V é constante; reduzir V à metade dobra P.",
+    "reasoning": "Pressão e volume são inversamente proporcionais a temperatura constante.",
+    "tip": "Use P₁V₁=P₂V₂.",
+    "whyOptions": [
+      "Incorreta: Diminui à metade não responde adequadamente ao que foi perguntado; Pressão e volume são inversamente proporcionais a temperatura constante.",
+      "Correta: Pela lei de Boyle, P·V é constante; reduzir V à metade dobra P.",
+      "Incorreta: Permanece igual não responde adequadamente ao que foi perguntado; Pressão e volume são inversamente proporcionais a temperatura constante.",
+      "Incorreta: Triplica não responde adequadamente ao que foi perguntado; Pressão e volume são inversamente proporcionais a temperatura constante.",
+      "Incorreta: Torna-se zero não responde adequadamente ao que foi perguntado; Pressão e volume são inversamente proporcionais a temperatura constante."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-10-4",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Gases",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Mantida a temperatura, se o volume de um gás ideal diminui à metade, sua pressão: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Diminui à metade",
+      "Dobra",
+      "Permanece igual",
+      "Triplica",
+      "Torna-se zero"
+    ],
+    "answer": 1,
+    "explain": "Pela lei de Boyle, P·V é constante; reduzir V à metade dobra P.",
+    "reasoning": "Pressão e volume são inversamente proporcionais a temperatura constante.",
+    "tip": "Use P₁V₁=P₂V₂.",
+    "whyOptions": [
+      "Incorreta: Diminui à metade não responde adequadamente ao que foi perguntado; Pressão e volume são inversamente proporcionais a temperatura constante.",
+      "Correta: Pela lei de Boyle, P·V é constante; reduzir V à metade dobra P.",
+      "Incorreta: Permanece igual não responde adequadamente ao que foi perguntado; Pressão e volume são inversamente proporcionais a temperatura constante.",
+      "Incorreta: Triplica não responde adequadamente ao que foi perguntado; Pressão e volume são inversamente proporcionais a temperatura constante.",
+      "Incorreta: Torna-se zero não responde adequadamente ao que foi perguntado; Pressão e volume são inversamente proporcionais a temperatura constante."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-11-1",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Cinética química",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Aumentar a temperatura geralmente acelera uma reação porque:",
+    "options": [
+      "Diminui a energia cinética média",
+      "Aumenta a fração de colisões com energia suficiente",
+      "Elimina o reagente limitante",
+      "Reduz todas as colisões",
+      "Impede a formação do complexo ativado"
+    ],
+    "answer": 1,
+    "explain": "Com maior temperatura, cresce a energia cinética e a frequência de colisões eficazes.",
+    "reasoning": "Mais partículas superam a energia de ativação por unidade de tempo.",
+    "tip": "Relacione temperatura à energia das partículas.",
+    "whyOptions": [
+      "Incorreta: Diminui a energia cinética média não responde adequadamente ao que foi perguntado; Mais partículas superam a energia de ativação por unidade de tempo.",
+      "Correta: Com maior temperatura, cresce a energia cinética e a frequência de colisões eficazes.",
+      "Incorreta: Elimina o reagente limitante não responde adequadamente ao que foi perguntado; Mais partículas superam a energia de ativação por unidade de tempo.",
+      "Incorreta: Reduz todas as colisões não responde adequadamente ao que foi perguntado; Mais partículas superam a energia de ativação por unidade de tempo.",
+      "Incorreta: Impede a formação do complexo ativado não responde adequadamente ao que foi perguntado; Mais partículas superam a energia de ativação por unidade de tempo."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-11-2",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Cinética química",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Aumentar a temperatura geralmente acelera uma reação porque: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Diminui a energia cinética média",
+      "Aumenta a fração de colisões com energia suficiente",
+      "Elimina o reagente limitante",
+      "Reduz todas as colisões",
+      "Impede a formação do complexo ativado"
+    ],
+    "answer": 1,
+    "explain": "Com maior temperatura, cresce a energia cinética e a frequência de colisões eficazes.",
+    "reasoning": "Mais partículas superam a energia de ativação por unidade de tempo.",
+    "tip": "Relacione temperatura à energia das partículas.",
+    "whyOptions": [
+      "Incorreta: Diminui a energia cinética média não responde adequadamente ao que foi perguntado; Mais partículas superam a energia de ativação por unidade de tempo.",
+      "Correta: Com maior temperatura, cresce a energia cinética e a frequência de colisões eficazes.",
+      "Incorreta: Elimina o reagente limitante não responde adequadamente ao que foi perguntado; Mais partículas superam a energia de ativação por unidade de tempo.",
+      "Incorreta: Reduz todas as colisões não responde adequadamente ao que foi perguntado; Mais partículas superam a energia de ativação por unidade de tempo.",
+      "Incorreta: Impede a formação do complexo ativado não responde adequadamente ao que foi perguntado; Mais partículas superam a energia de ativação por unidade de tempo."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-11-3",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Cinética química",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Aumentar a temperatura geralmente acelera uma reação porque: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Diminui a energia cinética média",
+      "Aumenta a fração de colisões com energia suficiente",
+      "Elimina o reagente limitante",
+      "Reduz todas as colisões",
+      "Impede a formação do complexo ativado"
+    ],
+    "answer": 1,
+    "explain": "Com maior temperatura, cresce a energia cinética e a frequência de colisões eficazes.",
+    "reasoning": "Mais partículas superam a energia de ativação por unidade de tempo.",
+    "tip": "Relacione temperatura à energia das partículas.",
+    "whyOptions": [
+      "Incorreta: Diminui a energia cinética média não responde adequadamente ao que foi perguntado; Mais partículas superam a energia de ativação por unidade de tempo.",
+      "Correta: Com maior temperatura, cresce a energia cinética e a frequência de colisões eficazes.",
+      "Incorreta: Elimina o reagente limitante não responde adequadamente ao que foi perguntado; Mais partículas superam a energia de ativação por unidade de tempo.",
+      "Incorreta: Reduz todas as colisões não responde adequadamente ao que foi perguntado; Mais partículas superam a energia de ativação por unidade de tempo.",
+      "Incorreta: Impede a formação do complexo ativado não responde adequadamente ao que foi perguntado; Mais partículas superam a energia de ativação por unidade de tempo."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-11-4",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Cinética química",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Aumentar a temperatura geralmente acelera uma reação porque: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Diminui a energia cinética média",
+      "Aumenta a fração de colisões com energia suficiente",
+      "Elimina o reagente limitante",
+      "Reduz todas as colisões",
+      "Impede a formação do complexo ativado"
+    ],
+    "answer": 1,
+    "explain": "Com maior temperatura, cresce a energia cinética e a frequência de colisões eficazes.",
+    "reasoning": "Mais partículas superam a energia de ativação por unidade de tempo.",
+    "tip": "Relacione temperatura à energia das partículas.",
+    "whyOptions": [
+      "Incorreta: Diminui a energia cinética média não responde adequadamente ao que foi perguntado; Mais partículas superam a energia de ativação por unidade de tempo.",
+      "Correta: Com maior temperatura, cresce a energia cinética e a frequência de colisões eficazes.",
+      "Incorreta: Elimina o reagente limitante não responde adequadamente ao que foi perguntado; Mais partículas superam a energia de ativação por unidade de tempo.",
+      "Incorreta: Reduz todas as colisões não responde adequadamente ao que foi perguntado; Mais partículas superam a energia de ativação por unidade de tempo.",
+      "Incorreta: Impede a formação do complexo ativado não responde adequadamente ao que foi perguntado; Mais partículas superam a energia de ativação por unidade de tempo."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-12-1",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Equilíbrio químico",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Adicionar reagente a um sistema em equilíbrio tende a deslocá-lo no sentido de:",
+    "options": [
+      "Consumir o reagente adicionado",
+      "Formar mais reagente",
+      "Eliminar o catalisador",
+      "Diminuir a temperatura automaticamente",
+      "Parar a reação"
+    ],
+    "answer": 0,
+    "explain": "Pelo princípio de Le Chatelier, o sistema responde à perturbação favorecendo o consumo do reagente adicionado.",
+    "reasoning": "O equilíbrio se desloca no sentido que reduz o efeito da alteração.",
+    "tip": "Pense em como o sistema minimiza a perturbação.",
+    "whyOptions": [
+      "Correta: Pelo princípio de Le Chatelier, o sistema responde à perturbação favorecendo o consumo do reagente adicionado.",
+      "Incorreta: Formar mais reagente não responde adequadamente ao que foi perguntado; O equilíbrio se desloca no sentido que reduz o efeito da alteração.",
+      "Incorreta: Eliminar o catalisador não responde adequadamente ao que foi perguntado; O equilíbrio se desloca no sentido que reduz o efeito da alteração.",
+      "Incorreta: Diminuir a temperatura automaticamente não responde adequadamente ao que foi perguntado; O equilíbrio se desloca no sentido que reduz o efeito da alteração.",
+      "Incorreta: Parar a reação não responde adequadamente ao que foi perguntado; O equilíbrio se desloca no sentido que reduz o efeito da alteração."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-12-2",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Equilíbrio químico",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Adicionar reagente a um sistema em equilíbrio tende a deslocá-lo no sentido de: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Consumir o reagente adicionado",
+      "Formar mais reagente",
+      "Eliminar o catalisador",
+      "Diminuir a temperatura automaticamente",
+      "Parar a reação"
+    ],
+    "answer": 0,
+    "explain": "Pelo princípio de Le Chatelier, o sistema responde à perturbação favorecendo o consumo do reagente adicionado.",
+    "reasoning": "O equilíbrio se desloca no sentido que reduz o efeito da alteração.",
+    "tip": "Pense em como o sistema minimiza a perturbação.",
+    "whyOptions": [
+      "Correta: Pelo princípio de Le Chatelier, o sistema responde à perturbação favorecendo o consumo do reagente adicionado.",
+      "Incorreta: Formar mais reagente não responde adequadamente ao que foi perguntado; O equilíbrio se desloca no sentido que reduz o efeito da alteração.",
+      "Incorreta: Eliminar o catalisador não responde adequadamente ao que foi perguntado; O equilíbrio se desloca no sentido que reduz o efeito da alteração.",
+      "Incorreta: Diminuir a temperatura automaticamente não responde adequadamente ao que foi perguntado; O equilíbrio se desloca no sentido que reduz o efeito da alteração.",
+      "Incorreta: Parar a reação não responde adequadamente ao que foi perguntado; O equilíbrio se desloca no sentido que reduz o efeito da alteração."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-12-3",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Equilíbrio químico",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Adicionar reagente a um sistema em equilíbrio tende a deslocá-lo no sentido de: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Consumir o reagente adicionado",
+      "Formar mais reagente",
+      "Eliminar o catalisador",
+      "Diminuir a temperatura automaticamente",
+      "Parar a reação"
+    ],
+    "answer": 0,
+    "explain": "Pelo princípio de Le Chatelier, o sistema responde à perturbação favorecendo o consumo do reagente adicionado.",
+    "reasoning": "O equilíbrio se desloca no sentido que reduz o efeito da alteração.",
+    "tip": "Pense em como o sistema minimiza a perturbação.",
+    "whyOptions": [
+      "Correta: Pelo princípio de Le Chatelier, o sistema responde à perturbação favorecendo o consumo do reagente adicionado.",
+      "Incorreta: Formar mais reagente não responde adequadamente ao que foi perguntado; O equilíbrio se desloca no sentido que reduz o efeito da alteração.",
+      "Incorreta: Eliminar o catalisador não responde adequadamente ao que foi perguntado; O equilíbrio se desloca no sentido que reduz o efeito da alteração.",
+      "Incorreta: Diminuir a temperatura automaticamente não responde adequadamente ao que foi perguntado; O equilíbrio se desloca no sentido que reduz o efeito da alteração.",
+      "Incorreta: Parar a reação não responde adequadamente ao que foi perguntado; O equilíbrio se desloca no sentido que reduz o efeito da alteração."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-12-4",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Equilíbrio químico",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Adicionar reagente a um sistema em equilíbrio tende a deslocá-lo no sentido de: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Consumir o reagente adicionado",
+      "Formar mais reagente",
+      "Eliminar o catalisador",
+      "Diminuir a temperatura automaticamente",
+      "Parar a reação"
+    ],
+    "answer": 0,
+    "explain": "Pelo princípio de Le Chatelier, o sistema responde à perturbação favorecendo o consumo do reagente adicionado.",
+    "reasoning": "O equilíbrio se desloca no sentido que reduz o efeito da alteração.",
+    "tip": "Pense em como o sistema minimiza a perturbação.",
+    "whyOptions": [
+      "Correta: Pelo princípio de Le Chatelier, o sistema responde à perturbação favorecendo o consumo do reagente adicionado.",
+      "Incorreta: Formar mais reagente não responde adequadamente ao que foi perguntado; O equilíbrio se desloca no sentido que reduz o efeito da alteração.",
+      "Incorreta: Eliminar o catalisador não responde adequadamente ao que foi perguntado; O equilíbrio se desloca no sentido que reduz o efeito da alteração.",
+      "Incorreta: Diminuir a temperatura automaticamente não responde adequadamente ao que foi perguntado; O equilíbrio se desloca no sentido que reduz o efeito da alteração.",
+      "Incorreta: Parar a reação não responde adequadamente ao que foi perguntado; O equilíbrio se desloca no sentido que reduz o efeito da alteração."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-13-1",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Polímeros",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: O polietileno é produzido pela polimerização de moléculas de:",
+    "options": [
+      "Eteno",
+      "Etanol",
+      "Metano",
+      "Ácido etanoico",
+      "Benzeno"
+    ],
+    "answer": 0,
+    "explain": "A adição sucessiva de moléculas de eteno forma a cadeia do polietileno.",
+    "reasoning": "A abertura da ligação dupla C=C permite a formação da cadeia polimérica.",
+    "tip": "Associe polietileno ao monômero eteno.",
+    "whyOptions": [
+      "Correta: A adição sucessiva de moléculas de eteno forma a cadeia do polietileno.",
+      "Incorreta: Etanol não responde adequadamente ao que foi perguntado; A abertura da ligação dupla C=C permite a formação da cadeia polimérica.",
+      "Incorreta: Metano não responde adequadamente ao que foi perguntado; A abertura da ligação dupla C=C permite a formação da cadeia polimérica.",
+      "Incorreta: Ácido etanoico não responde adequadamente ao que foi perguntado; A abertura da ligação dupla C=C permite a formação da cadeia polimérica.",
+      "Incorreta: Benzeno não responde adequadamente ao que foi perguntado; A abertura da ligação dupla C=C permite a formação da cadeia polimérica."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-13-2",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Polímeros",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: O polietileno é produzido pela polimerização de moléculas de: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Eteno",
+      "Etanol",
+      "Metano",
+      "Ácido etanoico",
+      "Benzeno"
+    ],
+    "answer": 0,
+    "explain": "A adição sucessiva de moléculas de eteno forma a cadeia do polietileno.",
+    "reasoning": "A abertura da ligação dupla C=C permite a formação da cadeia polimérica.",
+    "tip": "Associe polietileno ao monômero eteno.",
+    "whyOptions": [
+      "Correta: A adição sucessiva de moléculas de eteno forma a cadeia do polietileno.",
+      "Incorreta: Etanol não responde adequadamente ao que foi perguntado; A abertura da ligação dupla C=C permite a formação da cadeia polimérica.",
+      "Incorreta: Metano não responde adequadamente ao que foi perguntado; A abertura da ligação dupla C=C permite a formação da cadeia polimérica.",
+      "Incorreta: Ácido etanoico não responde adequadamente ao que foi perguntado; A abertura da ligação dupla C=C permite a formação da cadeia polimérica.",
+      "Incorreta: Benzeno não responde adequadamente ao que foi perguntado; A abertura da ligação dupla C=C permite a formação da cadeia polimérica."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-13-3",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Polímeros",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: O polietileno é produzido pela polimerização de moléculas de: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Eteno",
+      "Etanol",
+      "Metano",
+      "Ácido etanoico",
+      "Benzeno"
+    ],
+    "answer": 0,
+    "explain": "A adição sucessiva de moléculas de eteno forma a cadeia do polietileno.",
+    "reasoning": "A abertura da ligação dupla C=C permite a formação da cadeia polimérica.",
+    "tip": "Associe polietileno ao monômero eteno.",
+    "whyOptions": [
+      "Correta: A adição sucessiva de moléculas de eteno forma a cadeia do polietileno.",
+      "Incorreta: Etanol não responde adequadamente ao que foi perguntado; A abertura da ligação dupla C=C permite a formação da cadeia polimérica.",
+      "Incorreta: Metano não responde adequadamente ao que foi perguntado; A abertura da ligação dupla C=C permite a formação da cadeia polimérica.",
+      "Incorreta: Ácido etanoico não responde adequadamente ao que foi perguntado; A abertura da ligação dupla C=C permite a formação da cadeia polimérica.",
+      "Incorreta: Benzeno não responde adequadamente ao que foi perguntado; A abertura da ligação dupla C=C permite a formação da cadeia polimérica."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-qumi-13-4",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Química",
+    "topic": "Polímeros",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: O polietileno é produzido pela polimerização de moléculas de: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Eteno",
+      "Etanol",
+      "Metano",
+      "Ácido etanoico",
+      "Benzeno"
+    ],
+    "answer": 0,
+    "explain": "A adição sucessiva de moléculas de eteno forma a cadeia do polietileno.",
+    "reasoning": "A abertura da ligação dupla C=C permite a formação da cadeia polimérica.",
+    "tip": "Associe polietileno ao monômero eteno.",
+    "whyOptions": [
+      "Correta: A adição sucessiva de moléculas de eteno forma a cadeia do polietileno.",
+      "Incorreta: Etanol não responde adequadamente ao que foi perguntado; A abertura da ligação dupla C=C permite a formação da cadeia polimérica.",
+      "Incorreta: Metano não responde adequadamente ao que foi perguntado; A abertura da ligação dupla C=C permite a formação da cadeia polimérica.",
+      "Incorreta: Ácido etanoico não responde adequadamente ao que foi perguntado; A abertura da ligação dupla C=C permite a formação da cadeia polimérica.",
+      "Incorreta: Benzeno não responde adequadamente ao que foi perguntado; A abertura da ligação dupla C=C permite a formação da cadeia polimérica."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-01-1",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Fotossíntese",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Na fotossíntese, a principal molécula que fornece carbono para a produção de açúcares é:",
+    "options": [
+      "O₂",
+      "CO₂",
+      "N₂",
+      "H₂",
+      "ATP"
+    ],
+    "answer": 1,
+    "explain": "O carbono dos carboidratos produzidos na fotossíntese vem do dióxido de carbono fixado no ciclo de Calvin.",
+    "reasoning": "A planta incorpora carbono inorgânico do CO₂ em moléculas orgânicas.",
+    "tip": "Identifique a fonte de carbono, não a fonte de energia.",
+    "whyOptions": [
+      "Incorreta: O₂ não responde adequadamente ao que foi perguntado; A planta incorpora carbono inorgânico do CO₂ em moléculas orgânicas.",
+      "Correta: O carbono dos carboidratos produzidos na fotossíntese vem do dióxido de carbono fixado no ciclo de Calvin.",
+      "Incorreta: N₂ não responde adequadamente ao que foi perguntado; A planta incorpora carbono inorgânico do CO₂ em moléculas orgânicas.",
+      "Incorreta: H₂ não responde adequadamente ao que foi perguntado; A planta incorpora carbono inorgânico do CO₂ em moléculas orgânicas.",
+      "Incorreta: ATP não responde adequadamente ao que foi perguntado; A planta incorpora carbono inorgânico do CO₂ em moléculas orgânicas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-01-2",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Fotossíntese",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Na fotossíntese, a principal molécula que fornece carbono para a produção de açúcares é: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "O₂",
+      "CO₂",
+      "N₂",
+      "H₂",
+      "ATP"
+    ],
+    "answer": 1,
+    "explain": "O carbono dos carboidratos produzidos na fotossíntese vem do dióxido de carbono fixado no ciclo de Calvin.",
+    "reasoning": "A planta incorpora carbono inorgânico do CO₂ em moléculas orgânicas.",
+    "tip": "Identifique a fonte de carbono, não a fonte de energia.",
+    "whyOptions": [
+      "Incorreta: O₂ não responde adequadamente ao que foi perguntado; A planta incorpora carbono inorgânico do CO₂ em moléculas orgânicas.",
+      "Correta: O carbono dos carboidratos produzidos na fotossíntese vem do dióxido de carbono fixado no ciclo de Calvin.",
+      "Incorreta: N₂ não responde adequadamente ao que foi perguntado; A planta incorpora carbono inorgânico do CO₂ em moléculas orgânicas.",
+      "Incorreta: H₂ não responde adequadamente ao que foi perguntado; A planta incorpora carbono inorgânico do CO₂ em moléculas orgânicas.",
+      "Incorreta: ATP não responde adequadamente ao que foi perguntado; A planta incorpora carbono inorgânico do CO₂ em moléculas orgânicas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-01-3",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Fotossíntese",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Na fotossíntese, a principal molécula que fornece carbono para a produção de açúcares é: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "O₂",
+      "CO₂",
+      "N₂",
+      "H₂",
+      "ATP"
+    ],
+    "answer": 1,
+    "explain": "O carbono dos carboidratos produzidos na fotossíntese vem do dióxido de carbono fixado no ciclo de Calvin.",
+    "reasoning": "A planta incorpora carbono inorgânico do CO₂ em moléculas orgânicas.",
+    "tip": "Identifique a fonte de carbono, não a fonte de energia.",
+    "whyOptions": [
+      "Incorreta: O₂ não responde adequadamente ao que foi perguntado; A planta incorpora carbono inorgânico do CO₂ em moléculas orgânicas.",
+      "Correta: O carbono dos carboidratos produzidos na fotossíntese vem do dióxido de carbono fixado no ciclo de Calvin.",
+      "Incorreta: N₂ não responde adequadamente ao que foi perguntado; A planta incorpora carbono inorgânico do CO₂ em moléculas orgânicas.",
+      "Incorreta: H₂ não responde adequadamente ao que foi perguntado; A planta incorpora carbono inorgânico do CO₂ em moléculas orgânicas.",
+      "Incorreta: ATP não responde adequadamente ao que foi perguntado; A planta incorpora carbono inorgânico do CO₂ em moléculas orgânicas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-01-4",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Fotossíntese",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Na fotossíntese, a principal molécula que fornece carbono para a produção de açúcares é: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "O₂",
+      "CO₂",
+      "N₂",
+      "H₂",
+      "ATP"
+    ],
+    "answer": 1,
+    "explain": "O carbono dos carboidratos produzidos na fotossíntese vem do dióxido de carbono fixado no ciclo de Calvin.",
+    "reasoning": "A planta incorpora carbono inorgânico do CO₂ em moléculas orgânicas.",
+    "tip": "Identifique a fonte de carbono, não a fonte de energia.",
+    "whyOptions": [
+      "Incorreta: O₂ não responde adequadamente ao que foi perguntado; A planta incorpora carbono inorgânico do CO₂ em moléculas orgânicas.",
+      "Correta: O carbono dos carboidratos produzidos na fotossíntese vem do dióxido de carbono fixado no ciclo de Calvin.",
+      "Incorreta: N₂ não responde adequadamente ao que foi perguntado; A planta incorpora carbono inorgânico do CO₂ em moléculas orgânicas.",
+      "Incorreta: H₂ não responde adequadamente ao que foi perguntado; A planta incorpora carbono inorgânico do CO₂ em moléculas orgânicas.",
+      "Incorreta: ATP não responde adequadamente ao que foi perguntado; A planta incorpora carbono inorgânico do CO₂ em moléculas orgânicas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-02-1",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Respiração celular",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A maior parte do ATP da respiração aeróbia é produzida durante:",
+    "options": [
+      "Glicólise",
+      "Fermentação",
+      "Fosforilação oxidativa",
+      "Duplicação do DNA",
+      "Fotólise da água"
+    ],
+    "answer": 2,
+    "explain": "A cadeia transportadora de elétrons e a quimiosmose na membrana interna mitocondrial geram a maior parte do ATP.",
+    "reasoning": "O gradiente de prótons impulsiona a ATP sintase.",
+    "tip": "Associe mitocôndria, gradiente de prótons e ATP sintase.",
+    "whyOptions": [
+      "Incorreta: Glicólise não responde adequadamente ao que foi perguntado; O gradiente de prótons impulsiona a ATP sintase.",
+      "Incorreta: Fermentação não responde adequadamente ao que foi perguntado; O gradiente de prótons impulsiona a ATP sintase.",
+      "Correta: A cadeia transportadora de elétrons e a quimiosmose na membrana interna mitocondrial geram a maior parte do ATP.",
+      "Incorreta: Duplicação do DNA não responde adequadamente ao que foi perguntado; O gradiente de prótons impulsiona a ATP sintase.",
+      "Incorreta: Fotólise da água não responde adequadamente ao que foi perguntado; O gradiente de prótons impulsiona a ATP sintase."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-02-2",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Respiração celular",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A maior parte do ATP da respiração aeróbia é produzida durante: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Glicólise",
+      "Fermentação",
+      "Fosforilação oxidativa",
+      "Duplicação do DNA",
+      "Fotólise da água"
+    ],
+    "answer": 2,
+    "explain": "A cadeia transportadora de elétrons e a quimiosmose na membrana interna mitocondrial geram a maior parte do ATP.",
+    "reasoning": "O gradiente de prótons impulsiona a ATP sintase.",
+    "tip": "Associe mitocôndria, gradiente de prótons e ATP sintase.",
+    "whyOptions": [
+      "Incorreta: Glicólise não responde adequadamente ao que foi perguntado; O gradiente de prótons impulsiona a ATP sintase.",
+      "Incorreta: Fermentação não responde adequadamente ao que foi perguntado; O gradiente de prótons impulsiona a ATP sintase.",
+      "Correta: A cadeia transportadora de elétrons e a quimiosmose na membrana interna mitocondrial geram a maior parte do ATP.",
+      "Incorreta: Duplicação do DNA não responde adequadamente ao que foi perguntado; O gradiente de prótons impulsiona a ATP sintase.",
+      "Incorreta: Fotólise da água não responde adequadamente ao que foi perguntado; O gradiente de prótons impulsiona a ATP sintase."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-02-3",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Respiração celular",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A maior parte do ATP da respiração aeróbia é produzida durante: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Glicólise",
+      "Fermentação",
+      "Fosforilação oxidativa",
+      "Duplicação do DNA",
+      "Fotólise da água"
+    ],
+    "answer": 2,
+    "explain": "A cadeia transportadora de elétrons e a quimiosmose na membrana interna mitocondrial geram a maior parte do ATP.",
+    "reasoning": "O gradiente de prótons impulsiona a ATP sintase.",
+    "tip": "Associe mitocôndria, gradiente de prótons e ATP sintase.",
+    "whyOptions": [
+      "Incorreta: Glicólise não responde adequadamente ao que foi perguntado; O gradiente de prótons impulsiona a ATP sintase.",
+      "Incorreta: Fermentação não responde adequadamente ao que foi perguntado; O gradiente de prótons impulsiona a ATP sintase.",
+      "Correta: A cadeia transportadora de elétrons e a quimiosmose na membrana interna mitocondrial geram a maior parte do ATP.",
+      "Incorreta: Duplicação do DNA não responde adequadamente ao que foi perguntado; O gradiente de prótons impulsiona a ATP sintase.",
+      "Incorreta: Fotólise da água não responde adequadamente ao que foi perguntado; O gradiente de prótons impulsiona a ATP sintase."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-02-4",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Respiração celular",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A maior parte do ATP da respiração aeróbia é produzida durante: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Glicólise",
+      "Fermentação",
+      "Fosforilação oxidativa",
+      "Duplicação do DNA",
+      "Fotólise da água"
+    ],
+    "answer": 2,
+    "explain": "A cadeia transportadora de elétrons e a quimiosmose na membrana interna mitocondrial geram a maior parte do ATP.",
+    "reasoning": "O gradiente de prótons impulsiona a ATP sintase.",
+    "tip": "Associe mitocôndria, gradiente de prótons e ATP sintase.",
+    "whyOptions": [
+      "Incorreta: Glicólise não responde adequadamente ao que foi perguntado; O gradiente de prótons impulsiona a ATP sintase.",
+      "Incorreta: Fermentação não responde adequadamente ao que foi perguntado; O gradiente de prótons impulsiona a ATP sintase.",
+      "Correta: A cadeia transportadora de elétrons e a quimiosmose na membrana interna mitocondrial geram a maior parte do ATP.",
+      "Incorreta: Duplicação do DNA não responde adequadamente ao que foi perguntado; O gradiente de prótons impulsiona a ATP sintase.",
+      "Incorreta: Fotólise da água não responde adequadamente ao que foi perguntado; O gradiente de prótons impulsiona a ATP sintase."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-03-1",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Genética mendeliana",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: No cruzamento Aa × Aa, considerando dominância completa, qual a probabilidade de descendente aa?",
+    "options": [
+      "0%",
+      "25%",
+      "50%",
+      "75%",
+      "100%"
+    ],
+    "answer": 1,
+    "explain": "O quadro de Punnett produz AA, Aa, Aa e aa; um em quatro é aa.",
+    "reasoning": "Cada progenitor transmite A ou a com probabilidade de 1/2.",
+    "tip": "Monte as quatro combinações possíveis.",
+    "whyOptions": [
+      "Incorreta: 0% não responde adequadamente ao que foi perguntado; Cada progenitor transmite A ou a com probabilidade de 1/2.",
+      "Correta: O quadro de Punnett produz AA, Aa, Aa e aa; um em quatro é aa.",
+      "Incorreta: 50% não responde adequadamente ao que foi perguntado; Cada progenitor transmite A ou a com probabilidade de 1/2.",
+      "Incorreta: 75% não responde adequadamente ao que foi perguntado; Cada progenitor transmite A ou a com probabilidade de 1/2.",
+      "Incorreta: 100% não responde adequadamente ao que foi perguntado; Cada progenitor transmite A ou a com probabilidade de 1/2."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-03-2",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Genética mendeliana",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: No cruzamento Aa × Aa, considerando dominância completa, qual a probabilidade de descendente aa? Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "0%",
+      "25%",
+      "50%",
+      "75%",
+      "100%"
+    ],
+    "answer": 1,
+    "explain": "O quadro de Punnett produz AA, Aa, Aa e aa; um em quatro é aa.",
+    "reasoning": "Cada progenitor transmite A ou a com probabilidade de 1/2.",
+    "tip": "Monte as quatro combinações possíveis.",
+    "whyOptions": [
+      "Incorreta: 0% não responde adequadamente ao que foi perguntado; Cada progenitor transmite A ou a com probabilidade de 1/2.",
+      "Correta: O quadro de Punnett produz AA, Aa, Aa e aa; um em quatro é aa.",
+      "Incorreta: 50% não responde adequadamente ao que foi perguntado; Cada progenitor transmite A ou a com probabilidade de 1/2.",
+      "Incorreta: 75% não responde adequadamente ao que foi perguntado; Cada progenitor transmite A ou a com probabilidade de 1/2.",
+      "Incorreta: 100% não responde adequadamente ao que foi perguntado; Cada progenitor transmite A ou a com probabilidade de 1/2."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-03-3",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Genética mendeliana",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: No cruzamento Aa × Aa, considerando dominância completa, qual a probabilidade de descendente aa? A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "0%",
+      "25%",
+      "50%",
+      "75%",
+      "100%"
+    ],
+    "answer": 1,
+    "explain": "O quadro de Punnett produz AA, Aa, Aa e aa; um em quatro é aa.",
+    "reasoning": "Cada progenitor transmite A ou a com probabilidade de 1/2.",
+    "tip": "Monte as quatro combinações possíveis.",
+    "whyOptions": [
+      "Incorreta: 0% não responde adequadamente ao que foi perguntado; Cada progenitor transmite A ou a com probabilidade de 1/2.",
+      "Correta: O quadro de Punnett produz AA, Aa, Aa e aa; um em quatro é aa.",
+      "Incorreta: 50% não responde adequadamente ao que foi perguntado; Cada progenitor transmite A ou a com probabilidade de 1/2.",
+      "Incorreta: 75% não responde adequadamente ao que foi perguntado; Cada progenitor transmite A ou a com probabilidade de 1/2.",
+      "Incorreta: 100% não responde adequadamente ao que foi perguntado; Cada progenitor transmite A ou a com probabilidade de 1/2."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-03-4",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Genética mendeliana",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: No cruzamento Aa × Aa, considerando dominância completa, qual a probabilidade de descendente aa? Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "0%",
+      "25%",
+      "50%",
+      "75%",
+      "100%"
+    ],
+    "answer": 1,
+    "explain": "O quadro de Punnett produz AA, Aa, Aa e aa; um em quatro é aa.",
+    "reasoning": "Cada progenitor transmite A ou a com probabilidade de 1/2.",
+    "tip": "Monte as quatro combinações possíveis.",
+    "whyOptions": [
+      "Incorreta: 0% não responde adequadamente ao que foi perguntado; Cada progenitor transmite A ou a com probabilidade de 1/2.",
+      "Correta: O quadro de Punnett produz AA, Aa, Aa e aa; um em quatro é aa.",
+      "Incorreta: 50% não responde adequadamente ao que foi perguntado; Cada progenitor transmite A ou a com probabilidade de 1/2.",
+      "Incorreta: 75% não responde adequadamente ao que foi perguntado; Cada progenitor transmite A ou a com probabilidade de 1/2.",
+      "Incorreta: 100% não responde adequadamente ao que foi perguntado; Cada progenitor transmite A ou a com probabilidade de 1/2."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-04-1",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Ecologia",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Organismos que produzem matéria orgânica a partir de substâncias inorgânicas são chamados:",
+    "options": [
+      "Consumidores primários",
+      "Decompositores obrigatórios",
+      "Produtores",
+      "Parasitas",
+      "Predadores"
+    ],
+    "answer": 2,
+    "explain": "Produtores, como plantas e algas, formam matéria orgânica e sustentam as cadeias alimentares.",
+    "reasoning": "A produção primária introduz energia química na teia alimentar.",
+    "tip": "Associe produtores à base das cadeias tróficas.",
+    "whyOptions": [
+      "Incorreta: Consumidores primários não responde adequadamente ao que foi perguntado; A produção primária introduz energia química na teia alimentar.",
+      "Incorreta: Decompositores obrigatórios não responde adequadamente ao que foi perguntado; A produção primária introduz energia química na teia alimentar.",
+      "Correta: Produtores, como plantas e algas, formam matéria orgânica e sustentam as cadeias alimentares.",
+      "Incorreta: Parasitas não responde adequadamente ao que foi perguntado; A produção primária introduz energia química na teia alimentar.",
+      "Incorreta: Predadores não responde adequadamente ao que foi perguntado; A produção primária introduz energia química na teia alimentar."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-04-2",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Ecologia",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Organismos que produzem matéria orgânica a partir de substâncias inorgânicas são chamados: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Consumidores primários",
+      "Decompositores obrigatórios",
+      "Produtores",
+      "Parasitas",
+      "Predadores"
+    ],
+    "answer": 2,
+    "explain": "Produtores, como plantas e algas, formam matéria orgânica e sustentam as cadeias alimentares.",
+    "reasoning": "A produção primária introduz energia química na teia alimentar.",
+    "tip": "Associe produtores à base das cadeias tróficas.",
+    "whyOptions": [
+      "Incorreta: Consumidores primários não responde adequadamente ao que foi perguntado; A produção primária introduz energia química na teia alimentar.",
+      "Incorreta: Decompositores obrigatórios não responde adequadamente ao que foi perguntado; A produção primária introduz energia química na teia alimentar.",
+      "Correta: Produtores, como plantas e algas, formam matéria orgânica e sustentam as cadeias alimentares.",
+      "Incorreta: Parasitas não responde adequadamente ao que foi perguntado; A produção primária introduz energia química na teia alimentar.",
+      "Incorreta: Predadores não responde adequadamente ao que foi perguntado; A produção primária introduz energia química na teia alimentar."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-04-3",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Ecologia",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Organismos que produzem matéria orgânica a partir de substâncias inorgânicas são chamados: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Consumidores primários",
+      "Decompositores obrigatórios",
+      "Produtores",
+      "Parasitas",
+      "Predadores"
+    ],
+    "answer": 2,
+    "explain": "Produtores, como plantas e algas, formam matéria orgânica e sustentam as cadeias alimentares.",
+    "reasoning": "A produção primária introduz energia química na teia alimentar.",
+    "tip": "Associe produtores à base das cadeias tróficas.",
+    "whyOptions": [
+      "Incorreta: Consumidores primários não responde adequadamente ao que foi perguntado; A produção primária introduz energia química na teia alimentar.",
+      "Incorreta: Decompositores obrigatórios não responde adequadamente ao que foi perguntado; A produção primária introduz energia química na teia alimentar.",
+      "Correta: Produtores, como plantas e algas, formam matéria orgânica e sustentam as cadeias alimentares.",
+      "Incorreta: Parasitas não responde adequadamente ao que foi perguntado; A produção primária introduz energia química na teia alimentar.",
+      "Incorreta: Predadores não responde adequadamente ao que foi perguntado; A produção primária introduz energia química na teia alimentar."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-04-4",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Ecologia",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Organismos que produzem matéria orgânica a partir de substâncias inorgânicas são chamados: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Consumidores primários",
+      "Decompositores obrigatórios",
+      "Produtores",
+      "Parasitas",
+      "Predadores"
+    ],
+    "answer": 2,
+    "explain": "Produtores, como plantas e algas, formam matéria orgânica e sustentam as cadeias alimentares.",
+    "reasoning": "A produção primária introduz energia química na teia alimentar.",
+    "tip": "Associe produtores à base das cadeias tróficas.",
+    "whyOptions": [
+      "Incorreta: Consumidores primários não responde adequadamente ao que foi perguntado; A produção primária introduz energia química na teia alimentar.",
+      "Incorreta: Decompositores obrigatórios não responde adequadamente ao que foi perguntado; A produção primária introduz energia química na teia alimentar.",
+      "Correta: Produtores, como plantas e algas, formam matéria orgânica e sustentam as cadeias alimentares.",
+      "Incorreta: Parasitas não responde adequadamente ao que foi perguntado; A produção primária introduz energia química na teia alimentar.",
+      "Incorreta: Predadores não responde adequadamente ao que foi perguntado; A produção primária introduz energia química na teia alimentar."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-05-1",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Evolução",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A seleção natural atua diretamente sobre diferenças de:",
+    "options": [
+      "Características hereditárias associadas ao sucesso reprodutivo",
+      "Necessidades conscientes dos indivíduos",
+      "Desejos de mudança dos organismos",
+      "Idade geológica das rochas",
+      "Número de órgãos de cada espécie"
+    ],
+    "answer": 0,
+    "explain": "Variações hereditárias que aumentam o sucesso reprodutivo tendem a se tornar mais frequentes ao longo das gerações.",
+    "reasoning": "A seleção altera frequências de características herdáveis na população.",
+    "tip": "Não confunda seleção natural com esforço individual.",
+    "whyOptions": [
+      "Correta: Variações hereditárias que aumentam o sucesso reprodutivo tendem a se tornar mais frequentes ao longo das gerações.",
+      "Incorreta: Necessidades conscientes dos indivíduos não responde adequadamente ao que foi perguntado; A seleção altera frequências de características herdáveis na população.",
+      "Incorreta: Desejos de mudança dos organismos não responde adequadamente ao que foi perguntado; A seleção altera frequências de características herdáveis na população.",
+      "Incorreta: Idade geológica das rochas não responde adequadamente ao que foi perguntado; A seleção altera frequências de características herdáveis na população.",
+      "Incorreta: Número de órgãos de cada espécie não responde adequadamente ao que foi perguntado; A seleção altera frequências de características herdáveis na população."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-05-2",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Evolução",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A seleção natural atua diretamente sobre diferenças de: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Características hereditárias associadas ao sucesso reprodutivo",
+      "Necessidades conscientes dos indivíduos",
+      "Desejos de mudança dos organismos",
+      "Idade geológica das rochas",
+      "Número de órgãos de cada espécie"
+    ],
+    "answer": 0,
+    "explain": "Variações hereditárias que aumentam o sucesso reprodutivo tendem a se tornar mais frequentes ao longo das gerações.",
+    "reasoning": "A seleção altera frequências de características herdáveis na população.",
+    "tip": "Não confunda seleção natural com esforço individual.",
+    "whyOptions": [
+      "Correta: Variações hereditárias que aumentam o sucesso reprodutivo tendem a se tornar mais frequentes ao longo das gerações.",
+      "Incorreta: Necessidades conscientes dos indivíduos não responde adequadamente ao que foi perguntado; A seleção altera frequências de características herdáveis na população.",
+      "Incorreta: Desejos de mudança dos organismos não responde adequadamente ao que foi perguntado; A seleção altera frequências de características herdáveis na população.",
+      "Incorreta: Idade geológica das rochas não responde adequadamente ao que foi perguntado; A seleção altera frequências de características herdáveis na população.",
+      "Incorreta: Número de órgãos de cada espécie não responde adequadamente ao que foi perguntado; A seleção altera frequências de características herdáveis na população."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-05-3",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Evolução",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A seleção natural atua diretamente sobre diferenças de: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Características hereditárias associadas ao sucesso reprodutivo",
+      "Necessidades conscientes dos indivíduos",
+      "Desejos de mudança dos organismos",
+      "Idade geológica das rochas",
+      "Número de órgãos de cada espécie"
+    ],
+    "answer": 0,
+    "explain": "Variações hereditárias que aumentam o sucesso reprodutivo tendem a se tornar mais frequentes ao longo das gerações.",
+    "reasoning": "A seleção altera frequências de características herdáveis na população.",
+    "tip": "Não confunda seleção natural com esforço individual.",
+    "whyOptions": [
+      "Correta: Variações hereditárias que aumentam o sucesso reprodutivo tendem a se tornar mais frequentes ao longo das gerações.",
+      "Incorreta: Necessidades conscientes dos indivíduos não responde adequadamente ao que foi perguntado; A seleção altera frequências de características herdáveis na população.",
+      "Incorreta: Desejos de mudança dos organismos não responde adequadamente ao que foi perguntado; A seleção altera frequências de características herdáveis na população.",
+      "Incorreta: Idade geológica das rochas não responde adequadamente ao que foi perguntado; A seleção altera frequências de características herdáveis na população.",
+      "Incorreta: Número de órgãos de cada espécie não responde adequadamente ao que foi perguntado; A seleção altera frequências de características herdáveis na população."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-05-4",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Evolução",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A seleção natural atua diretamente sobre diferenças de: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Características hereditárias associadas ao sucesso reprodutivo",
+      "Necessidades conscientes dos indivíduos",
+      "Desejos de mudança dos organismos",
+      "Idade geológica das rochas",
+      "Número de órgãos de cada espécie"
+    ],
+    "answer": 0,
+    "explain": "Variações hereditárias que aumentam o sucesso reprodutivo tendem a se tornar mais frequentes ao longo das gerações.",
+    "reasoning": "A seleção altera frequências de características herdáveis na população.",
+    "tip": "Não confunda seleção natural com esforço individual.",
+    "whyOptions": [
+      "Correta: Variações hereditárias que aumentam o sucesso reprodutivo tendem a se tornar mais frequentes ao longo das gerações.",
+      "Incorreta: Necessidades conscientes dos indivíduos não responde adequadamente ao que foi perguntado; A seleção altera frequências de características herdáveis na população.",
+      "Incorreta: Desejos de mudança dos organismos não responde adequadamente ao que foi perguntado; A seleção altera frequências de características herdáveis na população.",
+      "Incorreta: Idade geológica das rochas não responde adequadamente ao que foi perguntado; A seleção altera frequências de características herdáveis na população.",
+      "Incorreta: Número de órgãos de cada espécie não responde adequadamente ao que foi perguntado; A seleção altera frequências de características herdáveis na população."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-06-1",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Sistema circulatório",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A principal função das hemácias é:",
+    "options": [
+      "Produzir anticorpos",
+      "Transportar oxigênio",
+      "Realizar digestão",
+      "Produzir hormônios",
+      "Filtrar a urina"
+    ],
+    "answer": 1,
+    "explain": "A hemoglobina presente nas hemácias liga-se ao oxigênio e permite seu transporte pelo sangue.",
+    "reasoning": "As hemácias são especializadas no transporte de gases respiratórios.",
+    "tip": "Associe hemoglobina e transporte de oxigênio.",
+    "whyOptions": [
+      "Incorreta: Produzir anticorpos não responde adequadamente ao que foi perguntado; As hemácias são especializadas no transporte de gases respiratórios.",
+      "Correta: A hemoglobina presente nas hemácias liga-se ao oxigênio e permite seu transporte pelo sangue.",
+      "Incorreta: Realizar digestão não responde adequadamente ao que foi perguntado; As hemácias são especializadas no transporte de gases respiratórios.",
+      "Incorreta: Produzir hormônios não responde adequadamente ao que foi perguntado; As hemácias são especializadas no transporte de gases respiratórios.",
+      "Incorreta: Filtrar a urina não responde adequadamente ao que foi perguntado; As hemácias são especializadas no transporte de gases respiratórios."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-06-2",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Sistema circulatório",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A principal função das hemácias é: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Produzir anticorpos",
+      "Transportar oxigênio",
+      "Realizar digestão",
+      "Produzir hormônios",
+      "Filtrar a urina"
+    ],
+    "answer": 1,
+    "explain": "A hemoglobina presente nas hemácias liga-se ao oxigênio e permite seu transporte pelo sangue.",
+    "reasoning": "As hemácias são especializadas no transporte de gases respiratórios.",
+    "tip": "Associe hemoglobina e transporte de oxigênio.",
+    "whyOptions": [
+      "Incorreta: Produzir anticorpos não responde adequadamente ao que foi perguntado; As hemácias são especializadas no transporte de gases respiratórios.",
+      "Correta: A hemoglobina presente nas hemácias liga-se ao oxigênio e permite seu transporte pelo sangue.",
+      "Incorreta: Realizar digestão não responde adequadamente ao que foi perguntado; As hemácias são especializadas no transporte de gases respiratórios.",
+      "Incorreta: Produzir hormônios não responde adequadamente ao que foi perguntado; As hemácias são especializadas no transporte de gases respiratórios.",
+      "Incorreta: Filtrar a urina não responde adequadamente ao que foi perguntado; As hemácias são especializadas no transporte de gases respiratórios."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-06-3",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Sistema circulatório",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A principal função das hemácias é: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Produzir anticorpos",
+      "Transportar oxigênio",
+      "Realizar digestão",
+      "Produzir hormônios",
+      "Filtrar a urina"
+    ],
+    "answer": 1,
+    "explain": "A hemoglobina presente nas hemácias liga-se ao oxigênio e permite seu transporte pelo sangue.",
+    "reasoning": "As hemácias são especializadas no transporte de gases respiratórios.",
+    "tip": "Associe hemoglobina e transporte de oxigênio.",
+    "whyOptions": [
+      "Incorreta: Produzir anticorpos não responde adequadamente ao que foi perguntado; As hemácias são especializadas no transporte de gases respiratórios.",
+      "Correta: A hemoglobina presente nas hemácias liga-se ao oxigênio e permite seu transporte pelo sangue.",
+      "Incorreta: Realizar digestão não responde adequadamente ao que foi perguntado; As hemácias são especializadas no transporte de gases respiratórios.",
+      "Incorreta: Produzir hormônios não responde adequadamente ao que foi perguntado; As hemácias são especializadas no transporte de gases respiratórios.",
+      "Incorreta: Filtrar a urina não responde adequadamente ao que foi perguntado; As hemácias são especializadas no transporte de gases respiratórios."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-06-4",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Sistema circulatório",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A principal função das hemácias é: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Produzir anticorpos",
+      "Transportar oxigênio",
+      "Realizar digestão",
+      "Produzir hormônios",
+      "Filtrar a urina"
+    ],
+    "answer": 1,
+    "explain": "A hemoglobina presente nas hemácias liga-se ao oxigênio e permite seu transporte pelo sangue.",
+    "reasoning": "As hemácias são especializadas no transporte de gases respiratórios.",
+    "tip": "Associe hemoglobina e transporte de oxigênio.",
+    "whyOptions": [
+      "Incorreta: Produzir anticorpos não responde adequadamente ao que foi perguntado; As hemácias são especializadas no transporte de gases respiratórios.",
+      "Correta: A hemoglobina presente nas hemácias liga-se ao oxigênio e permite seu transporte pelo sangue.",
+      "Incorreta: Realizar digestão não responde adequadamente ao que foi perguntado; As hemácias são especializadas no transporte de gases respiratórios.",
+      "Incorreta: Produzir hormônios não responde adequadamente ao que foi perguntado; As hemácias são especializadas no transporte de gases respiratórios.",
+      "Incorreta: Filtrar a urina não responde adequadamente ao que foi perguntado; As hemácias são especializadas no transporte de gases respiratórios."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-07-1",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Sistema nervoso",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A região responsável pela coordenação de equilíbrio e precisão dos movimentos é:",
+    "options": [
+      "Cerebelo",
+      "Hipófise",
+      "Medula óssea",
+      "Pâncreas",
+      "Tireoide"
+    ],
+    "answer": 0,
+    "explain": "O cerebelo integra informações sensoriais e ajusta postura, equilíbrio e coordenação motora.",
+    "reasoning": "Sua atuação torna os movimentos mais precisos e coordenados.",
+    "tip": "Diferencie cerebelo de estruturas endócrinas.",
+    "whyOptions": [
+      "Correta: O cerebelo integra informações sensoriais e ajusta postura, equilíbrio e coordenação motora.",
+      "Incorreta: Hipófise não responde adequadamente ao que foi perguntado; Sua atuação torna os movimentos mais precisos e coordenados.",
+      "Incorreta: Medula óssea não responde adequadamente ao que foi perguntado; Sua atuação torna os movimentos mais precisos e coordenados.",
+      "Incorreta: Pâncreas não responde adequadamente ao que foi perguntado; Sua atuação torna os movimentos mais precisos e coordenados.",
+      "Incorreta: Tireoide não responde adequadamente ao que foi perguntado; Sua atuação torna os movimentos mais precisos e coordenados."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-07-2",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Sistema nervoso",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A região responsável pela coordenação de equilíbrio e precisão dos movimentos é: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Cerebelo",
+      "Hipófise",
+      "Medula óssea",
+      "Pâncreas",
+      "Tireoide"
+    ],
+    "answer": 0,
+    "explain": "O cerebelo integra informações sensoriais e ajusta postura, equilíbrio e coordenação motora.",
+    "reasoning": "Sua atuação torna os movimentos mais precisos e coordenados.",
+    "tip": "Diferencie cerebelo de estruturas endócrinas.",
+    "whyOptions": [
+      "Correta: O cerebelo integra informações sensoriais e ajusta postura, equilíbrio e coordenação motora.",
+      "Incorreta: Hipófise não responde adequadamente ao que foi perguntado; Sua atuação torna os movimentos mais precisos e coordenados.",
+      "Incorreta: Medula óssea não responde adequadamente ao que foi perguntado; Sua atuação torna os movimentos mais precisos e coordenados.",
+      "Incorreta: Pâncreas não responde adequadamente ao que foi perguntado; Sua atuação torna os movimentos mais precisos e coordenados.",
+      "Incorreta: Tireoide não responde adequadamente ao que foi perguntado; Sua atuação torna os movimentos mais precisos e coordenados."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-07-3",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Sistema nervoso",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A região responsável pela coordenação de equilíbrio e precisão dos movimentos é: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Cerebelo",
+      "Hipófise",
+      "Medula óssea",
+      "Pâncreas",
+      "Tireoide"
+    ],
+    "answer": 0,
+    "explain": "O cerebelo integra informações sensoriais e ajusta postura, equilíbrio e coordenação motora.",
+    "reasoning": "Sua atuação torna os movimentos mais precisos e coordenados.",
+    "tip": "Diferencie cerebelo de estruturas endócrinas.",
+    "whyOptions": [
+      "Correta: O cerebelo integra informações sensoriais e ajusta postura, equilíbrio e coordenação motora.",
+      "Incorreta: Hipófise não responde adequadamente ao que foi perguntado; Sua atuação torna os movimentos mais precisos e coordenados.",
+      "Incorreta: Medula óssea não responde adequadamente ao que foi perguntado; Sua atuação torna os movimentos mais precisos e coordenados.",
+      "Incorreta: Pâncreas não responde adequadamente ao que foi perguntado; Sua atuação torna os movimentos mais precisos e coordenados.",
+      "Incorreta: Tireoide não responde adequadamente ao que foi perguntado; Sua atuação torna os movimentos mais precisos e coordenados."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-07-4",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Sistema nervoso",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A região responsável pela coordenação de equilíbrio e precisão dos movimentos é: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Cerebelo",
+      "Hipófise",
+      "Medula óssea",
+      "Pâncreas",
+      "Tireoide"
+    ],
+    "answer": 0,
+    "explain": "O cerebelo integra informações sensoriais e ajusta postura, equilíbrio e coordenação motora.",
+    "reasoning": "Sua atuação torna os movimentos mais precisos e coordenados.",
+    "tip": "Diferencie cerebelo de estruturas endócrinas.",
+    "whyOptions": [
+      "Correta: O cerebelo integra informações sensoriais e ajusta postura, equilíbrio e coordenação motora.",
+      "Incorreta: Hipófise não responde adequadamente ao que foi perguntado; Sua atuação torna os movimentos mais precisos e coordenados.",
+      "Incorreta: Medula óssea não responde adequadamente ao que foi perguntado; Sua atuação torna os movimentos mais precisos e coordenados.",
+      "Incorreta: Pâncreas não responde adequadamente ao que foi perguntado; Sua atuação torna os movimentos mais precisos e coordenados.",
+      "Incorreta: Tireoide não responde adequadamente ao que foi perguntado; Sua atuação torna os movimentos mais precisos e coordenados."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-08-1",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Divisão celular",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A meiose é importante porque:",
+    "options": [
+      "Produz células geneticamente idênticas para crescimento",
+      "Reduz à metade o número de cromossomos e gera variabilidade",
+      "Duplica o número cromossômico em cada geração",
+      "Ocorre apenas em bactérias",
+      "Não envolve divisão nuclear"
+    ],
+    "answer": 1,
+    "explain": "A meiose forma células haploides e contribui para a variabilidade por recombinação e segregação independente.",
+    "reasoning": "A redução cromossômica permite restaurar o número diploide na fecundação.",
+    "tip": "Associe meiose a gametas e variabilidade genética.",
+    "whyOptions": [
+      "Incorreta: Produz células geneticamente idênticas para crescimento não responde adequadamente ao que foi perguntado; A redução cromossômica permite restaurar o número diploide na fecundação.",
+      "Correta: A meiose forma células haploides e contribui para a variabilidade por recombinação e segregação independente.",
+      "Incorreta: Duplica o número cromossômico em cada geração não responde adequadamente ao que foi perguntado; A redução cromossômica permite restaurar o número diploide na fecundação.",
+      "Incorreta: Ocorre apenas em bactérias não responde adequadamente ao que foi perguntado; A redução cromossômica permite restaurar o número diploide na fecundação.",
+      "Incorreta: Não envolve divisão nuclear não responde adequadamente ao que foi perguntado; A redução cromossômica permite restaurar o número diploide na fecundação."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-08-2",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Divisão celular",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A meiose é importante porque: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Produz células geneticamente idênticas para crescimento",
+      "Reduz à metade o número de cromossomos e gera variabilidade",
+      "Duplica o número cromossômico em cada geração",
+      "Ocorre apenas em bactérias",
+      "Não envolve divisão nuclear"
+    ],
+    "answer": 1,
+    "explain": "A meiose forma células haploides e contribui para a variabilidade por recombinação e segregação independente.",
+    "reasoning": "A redução cromossômica permite restaurar o número diploide na fecundação.",
+    "tip": "Associe meiose a gametas e variabilidade genética.",
+    "whyOptions": [
+      "Incorreta: Produz células geneticamente idênticas para crescimento não responde adequadamente ao que foi perguntado; A redução cromossômica permite restaurar o número diploide na fecundação.",
+      "Correta: A meiose forma células haploides e contribui para a variabilidade por recombinação e segregação independente.",
+      "Incorreta: Duplica o número cromossômico em cada geração não responde adequadamente ao que foi perguntado; A redução cromossômica permite restaurar o número diploide na fecundação.",
+      "Incorreta: Ocorre apenas em bactérias não responde adequadamente ao que foi perguntado; A redução cromossômica permite restaurar o número diploide na fecundação.",
+      "Incorreta: Não envolve divisão nuclear não responde adequadamente ao que foi perguntado; A redução cromossômica permite restaurar o número diploide na fecundação."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-08-3",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Divisão celular",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A meiose é importante porque: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Produz células geneticamente idênticas para crescimento",
+      "Reduz à metade o número de cromossomos e gera variabilidade",
+      "Duplica o número cromossômico em cada geração",
+      "Ocorre apenas em bactérias",
+      "Não envolve divisão nuclear"
+    ],
+    "answer": 1,
+    "explain": "A meiose forma células haploides e contribui para a variabilidade por recombinação e segregação independente.",
+    "reasoning": "A redução cromossômica permite restaurar o número diploide na fecundação.",
+    "tip": "Associe meiose a gametas e variabilidade genética.",
+    "whyOptions": [
+      "Incorreta: Produz células geneticamente idênticas para crescimento não responde adequadamente ao que foi perguntado; A redução cromossômica permite restaurar o número diploide na fecundação.",
+      "Correta: A meiose forma células haploides e contribui para a variabilidade por recombinação e segregação independente.",
+      "Incorreta: Duplica o número cromossômico em cada geração não responde adequadamente ao que foi perguntado; A redução cromossômica permite restaurar o número diploide na fecundação.",
+      "Incorreta: Ocorre apenas em bactérias não responde adequadamente ao que foi perguntado; A redução cromossômica permite restaurar o número diploide na fecundação.",
+      "Incorreta: Não envolve divisão nuclear não responde adequadamente ao que foi perguntado; A redução cromossômica permite restaurar o número diploide na fecundação."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-08-4",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Divisão celular",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A meiose é importante porque: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Produz células geneticamente idênticas para crescimento",
+      "Reduz à metade o número de cromossomos e gera variabilidade",
+      "Duplica o número cromossômico em cada geração",
+      "Ocorre apenas em bactérias",
+      "Não envolve divisão nuclear"
+    ],
+    "answer": 1,
+    "explain": "A meiose forma células haploides e contribui para a variabilidade por recombinação e segregação independente.",
+    "reasoning": "A redução cromossômica permite restaurar o número diploide na fecundação.",
+    "tip": "Associe meiose a gametas e variabilidade genética.",
+    "whyOptions": [
+      "Incorreta: Produz células geneticamente idênticas para crescimento não responde adequadamente ao que foi perguntado; A redução cromossômica permite restaurar o número diploide na fecundação.",
+      "Correta: A meiose forma células haploides e contribui para a variabilidade por recombinação e segregação independente.",
+      "Incorreta: Duplica o número cromossômico em cada geração não responde adequadamente ao que foi perguntado; A redução cromossômica permite restaurar o número diploide na fecundação.",
+      "Incorreta: Ocorre apenas em bactérias não responde adequadamente ao que foi perguntado; A redução cromossômica permite restaurar o número diploide na fecundação.",
+      "Incorreta: Não envolve divisão nuclear não responde adequadamente ao que foi perguntado; A redução cromossômica permite restaurar o número diploide na fecundação."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-09-1",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Relações ecológicas",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Na relação em que ambos os organismos se beneficiam, a interação é classificada como:",
+    "options": [
+      "Amensalismo",
+      "Mutualismo",
+      "Predação",
+      "Competição",
+      "Parasitismo"
+    ],
+    "answer": 1,
+    "explain": "No mutualismo, as duas espécies obtêm benefício; em alguns casos, a associação é obrigatória.",
+    "reasoning": "Avalie o efeito da interação sobre cada participante.",
+    "tip": "Dois sinais positivos indicam mutualismo.",
+    "whyOptions": [
+      "Incorreta: Amensalismo não responde adequadamente ao que foi perguntado; Avalie o efeito da interação sobre cada participante.",
+      "Correta: No mutualismo, as duas espécies obtêm benefício; em alguns casos, a associação é obrigatória.",
+      "Incorreta: Predação não responde adequadamente ao que foi perguntado; Avalie o efeito da interação sobre cada participante.",
+      "Incorreta: Competição não responde adequadamente ao que foi perguntado; Avalie o efeito da interação sobre cada participante.",
+      "Incorreta: Parasitismo não responde adequadamente ao que foi perguntado; Avalie o efeito da interação sobre cada participante."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-09-2",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Relações ecológicas",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Na relação em que ambos os organismos se beneficiam, a interação é classificada como: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Amensalismo",
+      "Mutualismo",
+      "Predação",
+      "Competição",
+      "Parasitismo"
+    ],
+    "answer": 1,
+    "explain": "No mutualismo, as duas espécies obtêm benefício; em alguns casos, a associação é obrigatória.",
+    "reasoning": "Avalie o efeito da interação sobre cada participante.",
+    "tip": "Dois sinais positivos indicam mutualismo.",
+    "whyOptions": [
+      "Incorreta: Amensalismo não responde adequadamente ao que foi perguntado; Avalie o efeito da interação sobre cada participante.",
+      "Correta: No mutualismo, as duas espécies obtêm benefício; em alguns casos, a associação é obrigatória.",
+      "Incorreta: Predação não responde adequadamente ao que foi perguntado; Avalie o efeito da interação sobre cada participante.",
+      "Incorreta: Competição não responde adequadamente ao que foi perguntado; Avalie o efeito da interação sobre cada participante.",
+      "Incorreta: Parasitismo não responde adequadamente ao que foi perguntado; Avalie o efeito da interação sobre cada participante."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-09-3",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Relações ecológicas",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Na relação em que ambos os organismos se beneficiam, a interação é classificada como: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Amensalismo",
+      "Mutualismo",
+      "Predação",
+      "Competição",
+      "Parasitismo"
+    ],
+    "answer": 1,
+    "explain": "No mutualismo, as duas espécies obtêm benefício; em alguns casos, a associação é obrigatória.",
+    "reasoning": "Avalie o efeito da interação sobre cada participante.",
+    "tip": "Dois sinais positivos indicam mutualismo.",
+    "whyOptions": [
+      "Incorreta: Amensalismo não responde adequadamente ao que foi perguntado; Avalie o efeito da interação sobre cada participante.",
+      "Correta: No mutualismo, as duas espécies obtêm benefício; em alguns casos, a associação é obrigatória.",
+      "Incorreta: Predação não responde adequadamente ao que foi perguntado; Avalie o efeito da interação sobre cada participante.",
+      "Incorreta: Competição não responde adequadamente ao que foi perguntado; Avalie o efeito da interação sobre cada participante.",
+      "Incorreta: Parasitismo não responde adequadamente ao que foi perguntado; Avalie o efeito da interação sobre cada participante."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-09-4",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Relações ecológicas",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Na relação em que ambos os organismos se beneficiam, a interação é classificada como: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Amensalismo",
+      "Mutualismo",
+      "Predação",
+      "Competição",
+      "Parasitismo"
+    ],
+    "answer": 1,
+    "explain": "No mutualismo, as duas espécies obtêm benefício; em alguns casos, a associação é obrigatória.",
+    "reasoning": "Avalie o efeito da interação sobre cada participante.",
+    "tip": "Dois sinais positivos indicam mutualismo.",
+    "whyOptions": [
+      "Incorreta: Amensalismo não responde adequadamente ao que foi perguntado; Avalie o efeito da interação sobre cada participante.",
+      "Correta: No mutualismo, as duas espécies obtêm benefício; em alguns casos, a associação é obrigatória.",
+      "Incorreta: Predação não responde adequadamente ao que foi perguntado; Avalie o efeito da interação sobre cada participante.",
+      "Incorreta: Competição não responde adequadamente ao que foi perguntado; Avalie o efeito da interação sobre cada participante.",
+      "Incorreta: Parasitismo não responde adequadamente ao que foi perguntado; Avalie o efeito da interação sobre cada participante."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-10-1",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Sistema excretor",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A unidade funcional dos rins responsável pela filtração e formação da urina é:",
+    "options": [
+      "Alvéolo",
+      "Néfron",
+      "Neurônio",
+      "Vilosidade",
+      "Osteócito"
+    ],
+    "answer": 1,
+    "explain": "O néfron realiza filtração glomerular, reabsorção e secreção tubular.",
+    "reasoning": "Esses processos ajustam a composição do filtrado até formar a urina.",
+    "tip": "Associe rim e néfron.",
+    "whyOptions": [
+      "Incorreta: Alvéolo não responde adequadamente ao que foi perguntado; Esses processos ajustam a composição do filtrado até formar a urina.",
+      "Correta: O néfron realiza filtração glomerular, reabsorção e secreção tubular.",
+      "Incorreta: Neurônio não responde adequadamente ao que foi perguntado; Esses processos ajustam a composição do filtrado até formar a urina.",
+      "Incorreta: Vilosidade não responde adequadamente ao que foi perguntado; Esses processos ajustam a composição do filtrado até formar a urina.",
+      "Incorreta: Osteócito não responde adequadamente ao que foi perguntado; Esses processos ajustam a composição do filtrado até formar a urina."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-10-2",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Sistema excretor",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A unidade funcional dos rins responsável pela filtração e formação da urina é: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Alvéolo",
+      "Néfron",
+      "Neurônio",
+      "Vilosidade",
+      "Osteócito"
+    ],
+    "answer": 1,
+    "explain": "O néfron realiza filtração glomerular, reabsorção e secreção tubular.",
+    "reasoning": "Esses processos ajustam a composição do filtrado até formar a urina.",
+    "tip": "Associe rim e néfron.",
+    "whyOptions": [
+      "Incorreta: Alvéolo não responde adequadamente ao que foi perguntado; Esses processos ajustam a composição do filtrado até formar a urina.",
+      "Correta: O néfron realiza filtração glomerular, reabsorção e secreção tubular.",
+      "Incorreta: Neurônio não responde adequadamente ao que foi perguntado; Esses processos ajustam a composição do filtrado até formar a urina.",
+      "Incorreta: Vilosidade não responde adequadamente ao que foi perguntado; Esses processos ajustam a composição do filtrado até formar a urina.",
+      "Incorreta: Osteócito não responde adequadamente ao que foi perguntado; Esses processos ajustam a composição do filtrado até formar a urina."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-10-3",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Sistema excretor",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A unidade funcional dos rins responsável pela filtração e formação da urina é: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Alvéolo",
+      "Néfron",
+      "Neurônio",
+      "Vilosidade",
+      "Osteócito"
+    ],
+    "answer": 1,
+    "explain": "O néfron realiza filtração glomerular, reabsorção e secreção tubular.",
+    "reasoning": "Esses processos ajustam a composição do filtrado até formar a urina.",
+    "tip": "Associe rim e néfron.",
+    "whyOptions": [
+      "Incorreta: Alvéolo não responde adequadamente ao que foi perguntado; Esses processos ajustam a composição do filtrado até formar a urina.",
+      "Correta: O néfron realiza filtração glomerular, reabsorção e secreção tubular.",
+      "Incorreta: Neurônio não responde adequadamente ao que foi perguntado; Esses processos ajustam a composição do filtrado até formar a urina.",
+      "Incorreta: Vilosidade não responde adequadamente ao que foi perguntado; Esses processos ajustam a composição do filtrado até formar a urina.",
+      "Incorreta: Osteócito não responde adequadamente ao que foi perguntado; Esses processos ajustam a composição do filtrado até formar a urina."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-10-4",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Sistema excretor",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A unidade funcional dos rins responsável pela filtração e formação da urina é: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Alvéolo",
+      "Néfron",
+      "Neurônio",
+      "Vilosidade",
+      "Osteócito"
+    ],
+    "answer": 1,
+    "explain": "O néfron realiza filtração glomerular, reabsorção e secreção tubular.",
+    "reasoning": "Esses processos ajustam a composição do filtrado até formar a urina.",
+    "tip": "Associe rim e néfron.",
+    "whyOptions": [
+      "Incorreta: Alvéolo não responde adequadamente ao que foi perguntado; Esses processos ajustam a composição do filtrado até formar a urina.",
+      "Correta: O néfron realiza filtração glomerular, reabsorção e secreção tubular.",
+      "Incorreta: Neurônio não responde adequadamente ao que foi perguntado; Esses processos ajustam a composição do filtrado até formar a urina.",
+      "Incorreta: Vilosidade não responde adequadamente ao que foi perguntado; Esses processos ajustam a composição do filtrado até formar a urina.",
+      "Incorreta: Osteócito não responde adequadamente ao que foi perguntado; Esses processos ajustam a composição do filtrado até formar a urina."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-11-1",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Imunologia",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A vacinação protege principalmente porque estimula:",
+    "options": [
+      "A destruição de todos os microrganismos do ambiente",
+      "A formação de memória imunológica",
+      "A substituição dos glóbulos vermelhos",
+      "A interrupção da circulação sanguínea",
+      "A produção de bile"
+    ],
+    "answer": 1,
+    "explain": "A exposição a antígenos vacinais ativa respostas imunes e pode gerar células de memória.",
+    "reasoning": "Em contato futuro, a resposta específica tende a ser mais rápida e eficaz.",
+    "tip": "Memória imunológica é central na vacinação.",
+    "whyOptions": [
+      "Incorreta: A destruição de todos os microrganismos do ambiente não responde adequadamente ao que foi perguntado; Em contato futuro, a resposta específica tende a ser mais rápida e eficaz.",
+      "Correta: A exposição a antígenos vacinais ativa respostas imunes e pode gerar células de memória.",
+      "Incorreta: A substituição dos glóbulos vermelhos não responde adequadamente ao que foi perguntado; Em contato futuro, a resposta específica tende a ser mais rápida e eficaz.",
+      "Incorreta: A interrupção da circulação sanguínea não responde adequadamente ao que foi perguntado; Em contato futuro, a resposta específica tende a ser mais rápida e eficaz.",
+      "Incorreta: A produção de bile não responde adequadamente ao que foi perguntado; Em contato futuro, a resposta específica tende a ser mais rápida e eficaz."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-11-2",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Imunologia",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A vacinação protege principalmente porque estimula: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "A destruição de todos os microrganismos do ambiente",
+      "A formação de memória imunológica",
+      "A substituição dos glóbulos vermelhos",
+      "A interrupção da circulação sanguínea",
+      "A produção de bile"
+    ],
+    "answer": 1,
+    "explain": "A exposição a antígenos vacinais ativa respostas imunes e pode gerar células de memória.",
+    "reasoning": "Em contato futuro, a resposta específica tende a ser mais rápida e eficaz.",
+    "tip": "Memória imunológica é central na vacinação.",
+    "whyOptions": [
+      "Incorreta: A destruição de todos os microrganismos do ambiente não responde adequadamente ao que foi perguntado; Em contato futuro, a resposta específica tende a ser mais rápida e eficaz.",
+      "Correta: A exposição a antígenos vacinais ativa respostas imunes e pode gerar células de memória.",
+      "Incorreta: A substituição dos glóbulos vermelhos não responde adequadamente ao que foi perguntado; Em contato futuro, a resposta específica tende a ser mais rápida e eficaz.",
+      "Incorreta: A interrupção da circulação sanguínea não responde adequadamente ao que foi perguntado; Em contato futuro, a resposta específica tende a ser mais rápida e eficaz.",
+      "Incorreta: A produção de bile não responde adequadamente ao que foi perguntado; Em contato futuro, a resposta específica tende a ser mais rápida e eficaz."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-11-3",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Imunologia",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A vacinação protege principalmente porque estimula: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "A destruição de todos os microrganismos do ambiente",
+      "A formação de memória imunológica",
+      "A substituição dos glóbulos vermelhos",
+      "A interrupção da circulação sanguínea",
+      "A produção de bile"
+    ],
+    "answer": 1,
+    "explain": "A exposição a antígenos vacinais ativa respostas imunes e pode gerar células de memória.",
+    "reasoning": "Em contato futuro, a resposta específica tende a ser mais rápida e eficaz.",
+    "tip": "Memória imunológica é central na vacinação.",
+    "whyOptions": [
+      "Incorreta: A destruição de todos os microrganismos do ambiente não responde adequadamente ao que foi perguntado; Em contato futuro, a resposta específica tende a ser mais rápida e eficaz.",
+      "Correta: A exposição a antígenos vacinais ativa respostas imunes e pode gerar células de memória.",
+      "Incorreta: A substituição dos glóbulos vermelhos não responde adequadamente ao que foi perguntado; Em contato futuro, a resposta específica tende a ser mais rápida e eficaz.",
+      "Incorreta: A interrupção da circulação sanguínea não responde adequadamente ao que foi perguntado; Em contato futuro, a resposta específica tende a ser mais rápida e eficaz.",
+      "Incorreta: A produção de bile não responde adequadamente ao que foi perguntado; Em contato futuro, a resposta específica tende a ser mais rápida e eficaz."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-11-4",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Imunologia",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A vacinação protege principalmente porque estimula: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "A destruição de todos os microrganismos do ambiente",
+      "A formação de memória imunológica",
+      "A substituição dos glóbulos vermelhos",
+      "A interrupção da circulação sanguínea",
+      "A produção de bile"
+    ],
+    "answer": 1,
+    "explain": "A exposição a antígenos vacinais ativa respostas imunes e pode gerar células de memória.",
+    "reasoning": "Em contato futuro, a resposta específica tende a ser mais rápida e eficaz.",
+    "tip": "Memória imunológica é central na vacinação.",
+    "whyOptions": [
+      "Incorreta: A destruição de todos os microrganismos do ambiente não responde adequadamente ao que foi perguntado; Em contato futuro, a resposta específica tende a ser mais rápida e eficaz.",
+      "Correta: A exposição a antígenos vacinais ativa respostas imunes e pode gerar células de memória.",
+      "Incorreta: A substituição dos glóbulos vermelhos não responde adequadamente ao que foi perguntado; Em contato futuro, a resposta específica tende a ser mais rápida e eficaz.",
+      "Incorreta: A interrupção da circulação sanguínea não responde adequadamente ao que foi perguntado; Em contato futuro, a resposta específica tende a ser mais rápida e eficaz.",
+      "Incorreta: A produção de bile não responde adequadamente ao que foi perguntado; Em contato futuro, a resposta específica tende a ser mais rápida e eficaz."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-12-1",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Fisiologia vegetal",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A abertura dos estômatos permite principalmente:",
+    "options": [
+      "A troca gasosa e a transpiração",
+      "A absorção de sais pelas raízes",
+      "A produção de sementes",
+      "A condução exclusiva de seiva elaborada",
+      "A fixação de nitrogênio em todas as plantas"
+    ],
+    "answer": 0,
+    "explain": "Os estômatos regulam a entrada de CO₂ e a saída de vapor d'água, influenciando fotossíntese e transpiração.",
+    "reasoning": "Células-guarda controlam a abertura do poro estomático.",
+    "tip": "Associe estômato a trocas gasosas.",
+    "whyOptions": [
+      "Correta: Os estômatos regulam a entrada de CO₂ e a saída de vapor d'água, influenciando fotossíntese e transpiração.",
+      "Incorreta: A absorção de sais pelas raízes não responde adequadamente ao que foi perguntado; Células-guarda controlam a abertura do poro estomático.",
+      "Incorreta: A produção de sementes não responde adequadamente ao que foi perguntado; Células-guarda controlam a abertura do poro estomático.",
+      "Incorreta: A condução exclusiva de seiva elaborada não responde adequadamente ao que foi perguntado; Células-guarda controlam a abertura do poro estomático.",
+      "Incorreta: A fixação de nitrogênio em todas as plantas não responde adequadamente ao que foi perguntado; Células-guarda controlam a abertura do poro estomático."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-12-2",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Fisiologia vegetal",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A abertura dos estômatos permite principalmente: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "A troca gasosa e a transpiração",
+      "A absorção de sais pelas raízes",
+      "A produção de sementes",
+      "A condução exclusiva de seiva elaborada",
+      "A fixação de nitrogênio em todas as plantas"
+    ],
+    "answer": 0,
+    "explain": "Os estômatos regulam a entrada de CO₂ e a saída de vapor d'água, influenciando fotossíntese e transpiração.",
+    "reasoning": "Células-guarda controlam a abertura do poro estomático.",
+    "tip": "Associe estômato a trocas gasosas.",
+    "whyOptions": [
+      "Correta: Os estômatos regulam a entrada de CO₂ e a saída de vapor d'água, influenciando fotossíntese e transpiração.",
+      "Incorreta: A absorção de sais pelas raízes não responde adequadamente ao que foi perguntado; Células-guarda controlam a abertura do poro estomático.",
+      "Incorreta: A produção de sementes não responde adequadamente ao que foi perguntado; Células-guarda controlam a abertura do poro estomático.",
+      "Incorreta: A condução exclusiva de seiva elaborada não responde adequadamente ao que foi perguntado; Células-guarda controlam a abertura do poro estomático.",
+      "Incorreta: A fixação de nitrogênio em todas as plantas não responde adequadamente ao que foi perguntado; Células-guarda controlam a abertura do poro estomático."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-12-3",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Fisiologia vegetal",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A abertura dos estômatos permite principalmente: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "A troca gasosa e a transpiração",
+      "A absorção de sais pelas raízes",
+      "A produção de sementes",
+      "A condução exclusiva de seiva elaborada",
+      "A fixação de nitrogênio em todas as plantas"
+    ],
+    "answer": 0,
+    "explain": "Os estômatos regulam a entrada de CO₂ e a saída de vapor d'água, influenciando fotossíntese e transpiração.",
+    "reasoning": "Células-guarda controlam a abertura do poro estomático.",
+    "tip": "Associe estômato a trocas gasosas.",
+    "whyOptions": [
+      "Correta: Os estômatos regulam a entrada de CO₂ e a saída de vapor d'água, influenciando fotossíntese e transpiração.",
+      "Incorreta: A absorção de sais pelas raízes não responde adequadamente ao que foi perguntado; Células-guarda controlam a abertura do poro estomático.",
+      "Incorreta: A produção de sementes não responde adequadamente ao que foi perguntado; Células-guarda controlam a abertura do poro estomático.",
+      "Incorreta: A condução exclusiva de seiva elaborada não responde adequadamente ao que foi perguntado; Células-guarda controlam a abertura do poro estomático.",
+      "Incorreta: A fixação de nitrogênio em todas as plantas não responde adequadamente ao que foi perguntado; Células-guarda controlam a abertura do poro estomático."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-12-4",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Fisiologia vegetal",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A abertura dos estômatos permite principalmente: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "A troca gasosa e a transpiração",
+      "A absorção de sais pelas raízes",
+      "A produção de sementes",
+      "A condução exclusiva de seiva elaborada",
+      "A fixação de nitrogênio em todas as plantas"
+    ],
+    "answer": 0,
+    "explain": "Os estômatos regulam a entrada de CO₂ e a saída de vapor d'água, influenciando fotossíntese e transpiração.",
+    "reasoning": "Células-guarda controlam a abertura do poro estomático.",
+    "tip": "Associe estômato a trocas gasosas.",
+    "whyOptions": [
+      "Correta: Os estômatos regulam a entrada de CO₂ e a saída de vapor d'água, influenciando fotossíntese e transpiração.",
+      "Incorreta: A absorção de sais pelas raízes não responde adequadamente ao que foi perguntado; Células-guarda controlam a abertura do poro estomático.",
+      "Incorreta: A produção de sementes não responde adequadamente ao que foi perguntado; Células-guarda controlam a abertura do poro estomático.",
+      "Incorreta: A condução exclusiva de seiva elaborada não responde adequadamente ao que foi perguntado; Células-guarda controlam a abertura do poro estomático.",
+      "Incorreta: A fixação de nitrogênio em todas as plantas não responde adequadamente ao que foi perguntado; Células-guarda controlam a abertura do poro estomático."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-13-1",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Microbiologia",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Antibióticos são medicamentos destinados a combater principalmente:",
+    "options": [
+      "Infecções bacterianas",
+      "Todas as infecções virais",
+      "Alergias alimentares",
+      "Fraturas ósseas",
+      "Deficiências vitamínicas"
+    ],
+    "answer": 0,
+    "explain": "Antibióticos atuam em alvos bacterianos; não são eficazes contra vírus como os causadores de resfriados.",
+    "reasoning": "O uso inadequado favorece seleção de bactérias resistentes.",
+    "tip": "Diferencie bactéria de vírus.",
+    "whyOptions": [
+      "Correta: Antibióticos atuam em alvos bacterianos; não são eficazes contra vírus como os causadores de resfriados.",
+      "Incorreta: Todas as infecções virais não responde adequadamente ao que foi perguntado; O uso inadequado favorece seleção de bactérias resistentes.",
+      "Incorreta: Alergias alimentares não responde adequadamente ao que foi perguntado; O uso inadequado favorece seleção de bactérias resistentes.",
+      "Incorreta: Fraturas ósseas não responde adequadamente ao que foi perguntado; O uso inadequado favorece seleção de bactérias resistentes.",
+      "Incorreta: Deficiências vitamínicas não responde adequadamente ao que foi perguntado; O uso inadequado favorece seleção de bactérias resistentes."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-13-2",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Microbiologia",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Antibióticos são medicamentos destinados a combater principalmente: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Infecções bacterianas",
+      "Todas as infecções virais",
+      "Alergias alimentares",
+      "Fraturas ósseas",
+      "Deficiências vitamínicas"
+    ],
+    "answer": 0,
+    "explain": "Antibióticos atuam em alvos bacterianos; não são eficazes contra vírus como os causadores de resfriados.",
+    "reasoning": "O uso inadequado favorece seleção de bactérias resistentes.",
+    "tip": "Diferencie bactéria de vírus.",
+    "whyOptions": [
+      "Correta: Antibióticos atuam em alvos bacterianos; não são eficazes contra vírus como os causadores de resfriados.",
+      "Incorreta: Todas as infecções virais não responde adequadamente ao que foi perguntado; O uso inadequado favorece seleção de bactérias resistentes.",
+      "Incorreta: Alergias alimentares não responde adequadamente ao que foi perguntado; O uso inadequado favorece seleção de bactérias resistentes.",
+      "Incorreta: Fraturas ósseas não responde adequadamente ao que foi perguntado; O uso inadequado favorece seleção de bactérias resistentes.",
+      "Incorreta: Deficiências vitamínicas não responde adequadamente ao que foi perguntado; O uso inadequado favorece seleção de bactérias resistentes."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-13-3",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Microbiologia",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Antibióticos são medicamentos destinados a combater principalmente: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Infecções bacterianas",
+      "Todas as infecções virais",
+      "Alergias alimentares",
+      "Fraturas ósseas",
+      "Deficiências vitamínicas"
+    ],
+    "answer": 0,
+    "explain": "Antibióticos atuam em alvos bacterianos; não são eficazes contra vírus como os causadores de resfriados.",
+    "reasoning": "O uso inadequado favorece seleção de bactérias resistentes.",
+    "tip": "Diferencie bactéria de vírus.",
+    "whyOptions": [
+      "Correta: Antibióticos atuam em alvos bacterianos; não são eficazes contra vírus como os causadores de resfriados.",
+      "Incorreta: Todas as infecções virais não responde adequadamente ao que foi perguntado; O uso inadequado favorece seleção de bactérias resistentes.",
+      "Incorreta: Alergias alimentares não responde adequadamente ao que foi perguntado; O uso inadequado favorece seleção de bactérias resistentes.",
+      "Incorreta: Fraturas ósseas não responde adequadamente ao que foi perguntado; O uso inadequado favorece seleção de bactérias resistentes.",
+      "Incorreta: Deficiências vitamínicas não responde adequadamente ao que foi perguntado; O uso inadequado favorece seleção de bactérias resistentes."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-biol-13-4",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Biologia",
+    "topic": "Microbiologia",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Antibióticos são medicamentos destinados a combater principalmente: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Infecções bacterianas",
+      "Todas as infecções virais",
+      "Alergias alimentares",
+      "Fraturas ósseas",
+      "Deficiências vitamínicas"
+    ],
+    "answer": 0,
+    "explain": "Antibióticos atuam em alvos bacterianos; não são eficazes contra vírus como os causadores de resfriados.",
+    "reasoning": "O uso inadequado favorece seleção de bactérias resistentes.",
+    "tip": "Diferencie bactéria de vírus.",
+    "whyOptions": [
+      "Correta: Antibióticos atuam em alvos bacterianos; não são eficazes contra vírus como os causadores de resfriados.",
+      "Incorreta: Todas as infecções virais não responde adequadamente ao que foi perguntado; O uso inadequado favorece seleção de bactérias resistentes.",
+      "Incorreta: Alergias alimentares não responde adequadamente ao que foi perguntado; O uso inadequado favorece seleção de bactérias resistentes.",
+      "Incorreta: Fraturas ósseas não responde adequadamente ao que foi perguntado; O uso inadequado favorece seleção de bactérias resistentes.",
+      "Incorreta: Deficiências vitamínicas não responde adequadamente ao que foi perguntado; O uso inadequado favorece seleção de bactérias resistentes."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-01-1",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Antiguidade clássica",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Na democracia ateniense antiga, a participação política era:",
+    "options": [
+      "Universal a todos os habitantes",
+      "Restrita a cidadãos homens, excluindo mulheres, escravizados e estrangeiros",
+      "Exercida apenas por reis",
+      "Igual à cidadania contemporânea",
+      "Reservada aos comerciantes estrangeiros"
+    ],
+    "answer": 1,
+    "explain": "A cidadania ateniense era limitada e não abrangia toda a população residente.",
+    "reasoning": "A democracia direta coexistia com exclusões sociais e políticas.",
+    "tip": "Evite projetar a cidadania atual sobre a Antiguidade.",
+    "whyOptions": [
+      "Incorreta: Universal a todos os habitantes não responde adequadamente ao que foi perguntado; A democracia direta coexistia com exclusões sociais e políticas.",
+      "Correta: A cidadania ateniense era limitada e não abrangia toda a população residente.",
+      "Incorreta: Exercida apenas por reis não responde adequadamente ao que foi perguntado; A democracia direta coexistia com exclusões sociais e políticas.",
+      "Incorreta: Igual à cidadania contemporânea não responde adequadamente ao que foi perguntado; A democracia direta coexistia com exclusões sociais e políticas.",
+      "Incorreta: Reservada aos comerciantes estrangeiros não responde adequadamente ao que foi perguntado; A democracia direta coexistia com exclusões sociais e políticas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-01-2",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Antiguidade clássica",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Na democracia ateniense antiga, a participação política era: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Universal a todos os habitantes",
+      "Restrita a cidadãos homens, excluindo mulheres, escravizados e estrangeiros",
+      "Exercida apenas por reis",
+      "Igual à cidadania contemporânea",
+      "Reservada aos comerciantes estrangeiros"
+    ],
+    "answer": 1,
+    "explain": "A cidadania ateniense era limitada e não abrangia toda a população residente.",
+    "reasoning": "A democracia direta coexistia com exclusões sociais e políticas.",
+    "tip": "Evite projetar a cidadania atual sobre a Antiguidade.",
+    "whyOptions": [
+      "Incorreta: Universal a todos os habitantes não responde adequadamente ao que foi perguntado; A democracia direta coexistia com exclusões sociais e políticas.",
+      "Correta: A cidadania ateniense era limitada e não abrangia toda a população residente.",
+      "Incorreta: Exercida apenas por reis não responde adequadamente ao que foi perguntado; A democracia direta coexistia com exclusões sociais e políticas.",
+      "Incorreta: Igual à cidadania contemporânea não responde adequadamente ao que foi perguntado; A democracia direta coexistia com exclusões sociais e políticas.",
+      "Incorreta: Reservada aos comerciantes estrangeiros não responde adequadamente ao que foi perguntado; A democracia direta coexistia com exclusões sociais e políticas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-01-3",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Antiguidade clássica",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Na democracia ateniense antiga, a participação política era: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Universal a todos os habitantes",
+      "Restrita a cidadãos homens, excluindo mulheres, escravizados e estrangeiros",
+      "Exercida apenas por reis",
+      "Igual à cidadania contemporânea",
+      "Reservada aos comerciantes estrangeiros"
+    ],
+    "answer": 1,
+    "explain": "A cidadania ateniense era limitada e não abrangia toda a população residente.",
+    "reasoning": "A democracia direta coexistia com exclusões sociais e políticas.",
+    "tip": "Evite projetar a cidadania atual sobre a Antiguidade.",
+    "whyOptions": [
+      "Incorreta: Universal a todos os habitantes não responde adequadamente ao que foi perguntado; A democracia direta coexistia com exclusões sociais e políticas.",
+      "Correta: A cidadania ateniense era limitada e não abrangia toda a população residente.",
+      "Incorreta: Exercida apenas por reis não responde adequadamente ao que foi perguntado; A democracia direta coexistia com exclusões sociais e políticas.",
+      "Incorreta: Igual à cidadania contemporânea não responde adequadamente ao que foi perguntado; A democracia direta coexistia com exclusões sociais e políticas.",
+      "Incorreta: Reservada aos comerciantes estrangeiros não responde adequadamente ao que foi perguntado; A democracia direta coexistia com exclusões sociais e políticas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-01-4",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Antiguidade clássica",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Na democracia ateniense antiga, a participação política era: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Universal a todos os habitantes",
+      "Restrita a cidadãos homens, excluindo mulheres, escravizados e estrangeiros",
+      "Exercida apenas por reis",
+      "Igual à cidadania contemporânea",
+      "Reservada aos comerciantes estrangeiros"
+    ],
+    "answer": 1,
+    "explain": "A cidadania ateniense era limitada e não abrangia toda a população residente.",
+    "reasoning": "A democracia direta coexistia com exclusões sociais e políticas.",
+    "tip": "Evite projetar a cidadania atual sobre a Antiguidade.",
+    "whyOptions": [
+      "Incorreta: Universal a todos os habitantes não responde adequadamente ao que foi perguntado; A democracia direta coexistia com exclusões sociais e políticas.",
+      "Correta: A cidadania ateniense era limitada e não abrangia toda a população residente.",
+      "Incorreta: Exercida apenas por reis não responde adequadamente ao que foi perguntado; A democracia direta coexistia com exclusões sociais e políticas.",
+      "Incorreta: Igual à cidadania contemporânea não responde adequadamente ao que foi perguntado; A democracia direta coexistia com exclusões sociais e políticas.",
+      "Incorreta: Reservada aos comerciantes estrangeiros não responde adequadamente ao que foi perguntado; A democracia direta coexistia com exclusões sociais e políticas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-02-1",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Feudalismo",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Uma característica central da sociedade feudal europeia foi:",
+    "options": [
+      "Predomínio da indústria mecanizada",
+      "Relações de dependência e poder ligadas à terra",
+      "Ausência de hierarquias sociais",
+      "Trabalho assalariado universal",
+      "Estado nacional centralizado em toda a Europa"
+    ],
+    "answer": 1,
+    "explain": "A terra era base da riqueza e as relações de suserania, vassalagem e servidão estruturavam parte da sociedade.",
+    "reasoning": "A produção era predominantemente agrária e descentralizada.",
+    "tip": "Relacione feudalismo, terra e vínculos pessoais.",
+    "whyOptions": [
+      "Incorreta: Predomínio da indústria mecanizada não responde adequadamente ao que foi perguntado; A produção era predominantemente agrária e descentralizada.",
+      "Correta: A terra era base da riqueza e as relações de suserania, vassalagem e servidão estruturavam parte da sociedade.",
+      "Incorreta: Ausência de hierarquias sociais não responde adequadamente ao que foi perguntado; A produção era predominantemente agrária e descentralizada.",
+      "Incorreta: Trabalho assalariado universal não responde adequadamente ao que foi perguntado; A produção era predominantemente agrária e descentralizada.",
+      "Incorreta: Estado nacional centralizado em toda a Europa não responde adequadamente ao que foi perguntado; A produção era predominantemente agrária e descentralizada."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-02-2",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Feudalismo",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Uma característica central da sociedade feudal europeia foi: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Predomínio da indústria mecanizada",
+      "Relações de dependência e poder ligadas à terra",
+      "Ausência de hierarquias sociais",
+      "Trabalho assalariado universal",
+      "Estado nacional centralizado em toda a Europa"
+    ],
+    "answer": 1,
+    "explain": "A terra era base da riqueza e as relações de suserania, vassalagem e servidão estruturavam parte da sociedade.",
+    "reasoning": "A produção era predominantemente agrária e descentralizada.",
+    "tip": "Relacione feudalismo, terra e vínculos pessoais.",
+    "whyOptions": [
+      "Incorreta: Predomínio da indústria mecanizada não responde adequadamente ao que foi perguntado; A produção era predominantemente agrária e descentralizada.",
+      "Correta: A terra era base da riqueza e as relações de suserania, vassalagem e servidão estruturavam parte da sociedade.",
+      "Incorreta: Ausência de hierarquias sociais não responde adequadamente ao que foi perguntado; A produção era predominantemente agrária e descentralizada.",
+      "Incorreta: Trabalho assalariado universal não responde adequadamente ao que foi perguntado; A produção era predominantemente agrária e descentralizada.",
+      "Incorreta: Estado nacional centralizado em toda a Europa não responde adequadamente ao que foi perguntado; A produção era predominantemente agrária e descentralizada."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-02-3",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Feudalismo",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Uma característica central da sociedade feudal europeia foi: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Predomínio da indústria mecanizada",
+      "Relações de dependência e poder ligadas à terra",
+      "Ausência de hierarquias sociais",
+      "Trabalho assalariado universal",
+      "Estado nacional centralizado em toda a Europa"
+    ],
+    "answer": 1,
+    "explain": "A terra era base da riqueza e as relações de suserania, vassalagem e servidão estruturavam parte da sociedade.",
+    "reasoning": "A produção era predominantemente agrária e descentralizada.",
+    "tip": "Relacione feudalismo, terra e vínculos pessoais.",
+    "whyOptions": [
+      "Incorreta: Predomínio da indústria mecanizada não responde adequadamente ao que foi perguntado; A produção era predominantemente agrária e descentralizada.",
+      "Correta: A terra era base da riqueza e as relações de suserania, vassalagem e servidão estruturavam parte da sociedade.",
+      "Incorreta: Ausência de hierarquias sociais não responde adequadamente ao que foi perguntado; A produção era predominantemente agrária e descentralizada.",
+      "Incorreta: Trabalho assalariado universal não responde adequadamente ao que foi perguntado; A produção era predominantemente agrária e descentralizada.",
+      "Incorreta: Estado nacional centralizado em toda a Europa não responde adequadamente ao que foi perguntado; A produção era predominantemente agrária e descentralizada."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-02-4",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Feudalismo",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Uma característica central da sociedade feudal europeia foi: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Predomínio da indústria mecanizada",
+      "Relações de dependência e poder ligadas à terra",
+      "Ausência de hierarquias sociais",
+      "Trabalho assalariado universal",
+      "Estado nacional centralizado em toda a Europa"
+    ],
+    "answer": 1,
+    "explain": "A terra era base da riqueza e as relações de suserania, vassalagem e servidão estruturavam parte da sociedade.",
+    "reasoning": "A produção era predominantemente agrária e descentralizada.",
+    "tip": "Relacione feudalismo, terra e vínculos pessoais.",
+    "whyOptions": [
+      "Incorreta: Predomínio da indústria mecanizada não responde adequadamente ao que foi perguntado; A produção era predominantemente agrária e descentralizada.",
+      "Correta: A terra era base da riqueza e as relações de suserania, vassalagem e servidão estruturavam parte da sociedade.",
+      "Incorreta: Ausência de hierarquias sociais não responde adequadamente ao que foi perguntado; A produção era predominantemente agrária e descentralizada.",
+      "Incorreta: Trabalho assalariado universal não responde adequadamente ao que foi perguntado; A produção era predominantemente agrária e descentralizada.",
+      "Incorreta: Estado nacional centralizado em toda a Europa não responde adequadamente ao que foi perguntado; A produção era predominantemente agrária e descentralizada."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-03-1",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Renascimento",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: O humanismo renascentista valorizou:",
+    "options": [
+      "A rejeição completa da cultura clássica",
+      "A centralidade da experiência humana e o estudo de autores clássicos",
+      "A proibição das artes",
+      "O fim da investigação científica",
+      "A manutenção exclusiva da tradição oral"
+    ],
+    "answer": 1,
+    "explain": "Humanistas retomaram textos clássicos e valorizaram capacidades humanas, educação e investigação.",
+    "reasoning": "O movimento não eliminou a religião, mas ampliou referências intelectuais.",
+    "tip": "Associe humanismo à valorização do ser humano e dos clássicos.",
+    "whyOptions": [
+      "Incorreta: A rejeição completa da cultura clássica não responde adequadamente ao que foi perguntado; O movimento não eliminou a religião, mas ampliou referências intelectuais.",
+      "Correta: Humanistas retomaram textos clássicos e valorizaram capacidades humanas, educação e investigação.",
+      "Incorreta: A proibição das artes não responde adequadamente ao que foi perguntado; O movimento não eliminou a religião, mas ampliou referências intelectuais.",
+      "Incorreta: O fim da investigação científica não responde adequadamente ao que foi perguntado; O movimento não eliminou a religião, mas ampliou referências intelectuais.",
+      "Incorreta: A manutenção exclusiva da tradição oral não responde adequadamente ao que foi perguntado; O movimento não eliminou a religião, mas ampliou referências intelectuais."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-03-2",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Renascimento",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: O humanismo renascentista valorizou: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "A rejeição completa da cultura clássica",
+      "A centralidade da experiência humana e o estudo de autores clássicos",
+      "A proibição das artes",
+      "O fim da investigação científica",
+      "A manutenção exclusiva da tradição oral"
+    ],
+    "answer": 1,
+    "explain": "Humanistas retomaram textos clássicos e valorizaram capacidades humanas, educação e investigação.",
+    "reasoning": "O movimento não eliminou a religião, mas ampliou referências intelectuais.",
+    "tip": "Associe humanismo à valorização do ser humano e dos clássicos.",
+    "whyOptions": [
+      "Incorreta: A rejeição completa da cultura clássica não responde adequadamente ao que foi perguntado; O movimento não eliminou a religião, mas ampliou referências intelectuais.",
+      "Correta: Humanistas retomaram textos clássicos e valorizaram capacidades humanas, educação e investigação.",
+      "Incorreta: A proibição das artes não responde adequadamente ao que foi perguntado; O movimento não eliminou a religião, mas ampliou referências intelectuais.",
+      "Incorreta: O fim da investigação científica não responde adequadamente ao que foi perguntado; O movimento não eliminou a religião, mas ampliou referências intelectuais.",
+      "Incorreta: A manutenção exclusiva da tradição oral não responde adequadamente ao que foi perguntado; O movimento não eliminou a religião, mas ampliou referências intelectuais."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-03-3",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Renascimento",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: O humanismo renascentista valorizou: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "A rejeição completa da cultura clássica",
+      "A centralidade da experiência humana e o estudo de autores clássicos",
+      "A proibição das artes",
+      "O fim da investigação científica",
+      "A manutenção exclusiva da tradição oral"
+    ],
+    "answer": 1,
+    "explain": "Humanistas retomaram textos clássicos e valorizaram capacidades humanas, educação e investigação.",
+    "reasoning": "O movimento não eliminou a religião, mas ampliou referências intelectuais.",
+    "tip": "Associe humanismo à valorização do ser humano e dos clássicos.",
+    "whyOptions": [
+      "Incorreta: A rejeição completa da cultura clássica não responde adequadamente ao que foi perguntado; O movimento não eliminou a religião, mas ampliou referências intelectuais.",
+      "Correta: Humanistas retomaram textos clássicos e valorizaram capacidades humanas, educação e investigação.",
+      "Incorreta: A proibição das artes não responde adequadamente ao que foi perguntado; O movimento não eliminou a religião, mas ampliou referências intelectuais.",
+      "Incorreta: O fim da investigação científica não responde adequadamente ao que foi perguntado; O movimento não eliminou a religião, mas ampliou referências intelectuais.",
+      "Incorreta: A manutenção exclusiva da tradição oral não responde adequadamente ao que foi perguntado; O movimento não eliminou a religião, mas ampliou referências intelectuais."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-03-4",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Renascimento",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: O humanismo renascentista valorizou: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "A rejeição completa da cultura clássica",
+      "A centralidade da experiência humana e o estudo de autores clássicos",
+      "A proibição das artes",
+      "O fim da investigação científica",
+      "A manutenção exclusiva da tradição oral"
+    ],
+    "answer": 1,
+    "explain": "Humanistas retomaram textos clássicos e valorizaram capacidades humanas, educação e investigação.",
+    "reasoning": "O movimento não eliminou a religião, mas ampliou referências intelectuais.",
+    "tip": "Associe humanismo à valorização do ser humano e dos clássicos.",
+    "whyOptions": [
+      "Incorreta: A rejeição completa da cultura clássica não responde adequadamente ao que foi perguntado; O movimento não eliminou a religião, mas ampliou referências intelectuais.",
+      "Correta: Humanistas retomaram textos clássicos e valorizaram capacidades humanas, educação e investigação.",
+      "Incorreta: A proibição das artes não responde adequadamente ao que foi perguntado; O movimento não eliminou a religião, mas ampliou referências intelectuais.",
+      "Incorreta: O fim da investigação científica não responde adequadamente ao que foi perguntado; O movimento não eliminou a religião, mas ampliou referências intelectuais.",
+      "Incorreta: A manutenção exclusiva da tradição oral não responde adequadamente ao que foi perguntado; O movimento não eliminou a religião, mas ampliou referências intelectuais."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-04-1",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Reforma Protestante",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A crítica de Martinho Lutero às indulgências contribuiu para:",
+    "options": [
+      "A formação do budismo",
+      "A Reforma Protestante",
+      "A queda imediata do Império Romano",
+      "A Revolução Francesa",
+      "A unificação italiana"
+    ],
+    "answer": 1,
+    "explain": "As críticas de Lutero em 1517 desencadearam debates que contribuíram para a Reforma no Ocidente cristão.",
+    "reasoning": "A contestação de práticas e autoridades eclesiásticas impulsionou novas igrejas.",
+    "tip": "Relacione indulgências e contestação religiosa.",
+    "whyOptions": [
+      "Incorreta: A formação do budismo não responde adequadamente ao que foi perguntado; A contestação de práticas e autoridades eclesiásticas impulsionou novas igrejas.",
+      "Correta: As críticas de Lutero em 1517 desencadearam debates que contribuíram para a Reforma no Ocidente cristão.",
+      "Incorreta: A queda imediata do Império Romano não responde adequadamente ao que foi perguntado; A contestação de práticas e autoridades eclesiásticas impulsionou novas igrejas.",
+      "Incorreta: A Revolução Francesa não responde adequadamente ao que foi perguntado; A contestação de práticas e autoridades eclesiásticas impulsionou novas igrejas.",
+      "Incorreta: A unificação italiana não responde adequadamente ao que foi perguntado; A contestação de práticas e autoridades eclesiásticas impulsionou novas igrejas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-04-2",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Reforma Protestante",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A crítica de Martinho Lutero às indulgências contribuiu para: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "A formação do budismo",
+      "A Reforma Protestante",
+      "A queda imediata do Império Romano",
+      "A Revolução Francesa",
+      "A unificação italiana"
+    ],
+    "answer": 1,
+    "explain": "As críticas de Lutero em 1517 desencadearam debates que contribuíram para a Reforma no Ocidente cristão.",
+    "reasoning": "A contestação de práticas e autoridades eclesiásticas impulsionou novas igrejas.",
+    "tip": "Relacione indulgências e contestação religiosa.",
+    "whyOptions": [
+      "Incorreta: A formação do budismo não responde adequadamente ao que foi perguntado; A contestação de práticas e autoridades eclesiásticas impulsionou novas igrejas.",
+      "Correta: As críticas de Lutero em 1517 desencadearam debates que contribuíram para a Reforma no Ocidente cristão.",
+      "Incorreta: A queda imediata do Império Romano não responde adequadamente ao que foi perguntado; A contestação de práticas e autoridades eclesiásticas impulsionou novas igrejas.",
+      "Incorreta: A Revolução Francesa não responde adequadamente ao que foi perguntado; A contestação de práticas e autoridades eclesiásticas impulsionou novas igrejas.",
+      "Incorreta: A unificação italiana não responde adequadamente ao que foi perguntado; A contestação de práticas e autoridades eclesiásticas impulsionou novas igrejas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-04-3",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Reforma Protestante",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A crítica de Martinho Lutero às indulgências contribuiu para: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "A formação do budismo",
+      "A Reforma Protestante",
+      "A queda imediata do Império Romano",
+      "A Revolução Francesa",
+      "A unificação italiana"
+    ],
+    "answer": 1,
+    "explain": "As críticas de Lutero em 1517 desencadearam debates que contribuíram para a Reforma no Ocidente cristão.",
+    "reasoning": "A contestação de práticas e autoridades eclesiásticas impulsionou novas igrejas.",
+    "tip": "Relacione indulgências e contestação religiosa.",
+    "whyOptions": [
+      "Incorreta: A formação do budismo não responde adequadamente ao que foi perguntado; A contestação de práticas e autoridades eclesiásticas impulsionou novas igrejas.",
+      "Correta: As críticas de Lutero em 1517 desencadearam debates que contribuíram para a Reforma no Ocidente cristão.",
+      "Incorreta: A queda imediata do Império Romano não responde adequadamente ao que foi perguntado; A contestação de práticas e autoridades eclesiásticas impulsionou novas igrejas.",
+      "Incorreta: A Revolução Francesa não responde adequadamente ao que foi perguntado; A contestação de práticas e autoridades eclesiásticas impulsionou novas igrejas.",
+      "Incorreta: A unificação italiana não responde adequadamente ao que foi perguntado; A contestação de práticas e autoridades eclesiásticas impulsionou novas igrejas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-04-4",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Reforma Protestante",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A crítica de Martinho Lutero às indulgências contribuiu para: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "A formação do budismo",
+      "A Reforma Protestante",
+      "A queda imediata do Império Romano",
+      "A Revolução Francesa",
+      "A unificação italiana"
+    ],
+    "answer": 1,
+    "explain": "As críticas de Lutero em 1517 desencadearam debates que contribuíram para a Reforma no Ocidente cristão.",
+    "reasoning": "A contestação de práticas e autoridades eclesiásticas impulsionou novas igrejas.",
+    "tip": "Relacione indulgências e contestação religiosa.",
+    "whyOptions": [
+      "Incorreta: A formação do budismo não responde adequadamente ao que foi perguntado; A contestação de práticas e autoridades eclesiásticas impulsionou novas igrejas.",
+      "Correta: As críticas de Lutero em 1517 desencadearam debates que contribuíram para a Reforma no Ocidente cristão.",
+      "Incorreta: A queda imediata do Império Romano não responde adequadamente ao que foi perguntado; A contestação de práticas e autoridades eclesiásticas impulsionou novas igrejas.",
+      "Incorreta: A Revolução Francesa não responde adequadamente ao que foi perguntado; A contestação de práticas e autoridades eclesiásticas impulsionou novas igrejas.",
+      "Incorreta: A unificação italiana não responde adequadamente ao que foi perguntado; A contestação de práticas e autoridades eclesiásticas impulsionou novas igrejas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-05-1",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Colonização",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: O pacto colonial estabelecia, em linhas gerais:",
+    "options": [
+      "Livre comércio irrestrito da colônia com qualquer país",
+      "Relações comerciais subordinadas aos interesses da metrópole",
+      "Independência econômica imediata",
+      "Fim da exploração de recursos",
+      "Igualdade política entre colônia e metrópole"
+    ],
+    "answer": 1,
+    "explain": "O sistema colonial buscava canalizar comércio e riquezas para a metrópole, limitando a autonomia econômica colonial.",
+    "reasoning": "O exclusivo metropolitano reforçava a dependência comercial.",
+    "tip": "Associe pacto colonial à lógica mercantilista.",
+    "whyOptions": [
+      "Incorreta: Livre comércio irrestrito da colônia com qualquer país não responde adequadamente ao que foi perguntado; O exclusivo metropolitano reforçava a dependência comercial.",
+      "Correta: O sistema colonial buscava canalizar comércio e riquezas para a metrópole, limitando a autonomia econômica colonial.",
+      "Incorreta: Independência econômica imediata não responde adequadamente ao que foi perguntado; O exclusivo metropolitano reforçava a dependência comercial.",
+      "Incorreta: Fim da exploração de recursos não responde adequadamente ao que foi perguntado; O exclusivo metropolitano reforçava a dependência comercial.",
+      "Incorreta: Igualdade política entre colônia e metrópole não responde adequadamente ao que foi perguntado; O exclusivo metropolitano reforçava a dependência comercial."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-05-2",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Colonização",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: O pacto colonial estabelecia, em linhas gerais: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Livre comércio irrestrito da colônia com qualquer país",
+      "Relações comerciais subordinadas aos interesses da metrópole",
+      "Independência econômica imediata",
+      "Fim da exploração de recursos",
+      "Igualdade política entre colônia e metrópole"
+    ],
+    "answer": 1,
+    "explain": "O sistema colonial buscava canalizar comércio e riquezas para a metrópole, limitando a autonomia econômica colonial.",
+    "reasoning": "O exclusivo metropolitano reforçava a dependência comercial.",
+    "tip": "Associe pacto colonial à lógica mercantilista.",
+    "whyOptions": [
+      "Incorreta: Livre comércio irrestrito da colônia com qualquer país não responde adequadamente ao que foi perguntado; O exclusivo metropolitano reforçava a dependência comercial.",
+      "Correta: O sistema colonial buscava canalizar comércio e riquezas para a metrópole, limitando a autonomia econômica colonial.",
+      "Incorreta: Independência econômica imediata não responde adequadamente ao que foi perguntado; O exclusivo metropolitano reforçava a dependência comercial.",
+      "Incorreta: Fim da exploração de recursos não responde adequadamente ao que foi perguntado; O exclusivo metropolitano reforçava a dependência comercial.",
+      "Incorreta: Igualdade política entre colônia e metrópole não responde adequadamente ao que foi perguntado; O exclusivo metropolitano reforçava a dependência comercial."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-05-3",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Colonização",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: O pacto colonial estabelecia, em linhas gerais: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Livre comércio irrestrito da colônia com qualquer país",
+      "Relações comerciais subordinadas aos interesses da metrópole",
+      "Independência econômica imediata",
+      "Fim da exploração de recursos",
+      "Igualdade política entre colônia e metrópole"
+    ],
+    "answer": 1,
+    "explain": "O sistema colonial buscava canalizar comércio e riquezas para a metrópole, limitando a autonomia econômica colonial.",
+    "reasoning": "O exclusivo metropolitano reforçava a dependência comercial.",
+    "tip": "Associe pacto colonial à lógica mercantilista.",
+    "whyOptions": [
+      "Incorreta: Livre comércio irrestrito da colônia com qualquer país não responde adequadamente ao que foi perguntado; O exclusivo metropolitano reforçava a dependência comercial.",
+      "Correta: O sistema colonial buscava canalizar comércio e riquezas para a metrópole, limitando a autonomia econômica colonial.",
+      "Incorreta: Independência econômica imediata não responde adequadamente ao que foi perguntado; O exclusivo metropolitano reforçava a dependência comercial.",
+      "Incorreta: Fim da exploração de recursos não responde adequadamente ao que foi perguntado; O exclusivo metropolitano reforçava a dependência comercial.",
+      "Incorreta: Igualdade política entre colônia e metrópole não responde adequadamente ao que foi perguntado; O exclusivo metropolitano reforçava a dependência comercial."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-05-4",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Colonização",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: O pacto colonial estabelecia, em linhas gerais: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Livre comércio irrestrito da colônia com qualquer país",
+      "Relações comerciais subordinadas aos interesses da metrópole",
+      "Independência econômica imediata",
+      "Fim da exploração de recursos",
+      "Igualdade política entre colônia e metrópole"
+    ],
+    "answer": 1,
+    "explain": "O sistema colonial buscava canalizar comércio e riquezas para a metrópole, limitando a autonomia econômica colonial.",
+    "reasoning": "O exclusivo metropolitano reforçava a dependência comercial.",
+    "tip": "Associe pacto colonial à lógica mercantilista.",
+    "whyOptions": [
+      "Incorreta: Livre comércio irrestrito da colônia com qualquer país não responde adequadamente ao que foi perguntado; O exclusivo metropolitano reforçava a dependência comercial.",
+      "Correta: O sistema colonial buscava canalizar comércio e riquezas para a metrópole, limitando a autonomia econômica colonial.",
+      "Incorreta: Independência econômica imediata não responde adequadamente ao que foi perguntado; O exclusivo metropolitano reforçava a dependência comercial.",
+      "Incorreta: Fim da exploração de recursos não responde adequadamente ao que foi perguntado; O exclusivo metropolitano reforçava a dependência comercial.",
+      "Incorreta: Igualdade política entre colônia e metrópole não responde adequadamente ao que foi perguntado; O exclusivo metropolitano reforçava a dependência comercial."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-06-1",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Iluminismo",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Pensadores iluministas criticavam o absolutismo e defendiam frequentemente:",
+    "options": [
+      "Poder político sem limites",
+      "Uso da razão e limitação do poder",
+      "Fim de toda educação",
+      "Retorno obrigatório ao feudalismo",
+      "Privilégios hereditários como princípio universal"
+    ],
+    "answer": 1,
+    "explain": "O Iluminismo valorizou razão, direitos e mecanismos para limitar o poder político.",
+    "reasoning": "Ideias de separação de poderes e direitos influenciaram transformações políticas.",
+    "tip": "Associe Iluminismo à razão e crítica ao absolutismo.",
+    "whyOptions": [
+      "Incorreta: Poder político sem limites não responde adequadamente ao que foi perguntado; Ideias de separação de poderes e direitos influenciaram transformações políticas.",
+      "Correta: O Iluminismo valorizou razão, direitos e mecanismos para limitar o poder político.",
+      "Incorreta: Fim de toda educação não responde adequadamente ao que foi perguntado; Ideias de separação de poderes e direitos influenciaram transformações políticas.",
+      "Incorreta: Retorno obrigatório ao feudalismo não responde adequadamente ao que foi perguntado; Ideias de separação de poderes e direitos influenciaram transformações políticas.",
+      "Incorreta: Privilégios hereditários como princípio universal não responde adequadamente ao que foi perguntado; Ideias de separação de poderes e direitos influenciaram transformações políticas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-06-2",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Iluminismo",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Pensadores iluministas criticavam o absolutismo e defendiam frequentemente: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Poder político sem limites",
+      "Uso da razão e limitação do poder",
+      "Fim de toda educação",
+      "Retorno obrigatório ao feudalismo",
+      "Privilégios hereditários como princípio universal"
+    ],
+    "answer": 1,
+    "explain": "O Iluminismo valorizou razão, direitos e mecanismos para limitar o poder político.",
+    "reasoning": "Ideias de separação de poderes e direitos influenciaram transformações políticas.",
+    "tip": "Associe Iluminismo à razão e crítica ao absolutismo.",
+    "whyOptions": [
+      "Incorreta: Poder político sem limites não responde adequadamente ao que foi perguntado; Ideias de separação de poderes e direitos influenciaram transformações políticas.",
+      "Correta: O Iluminismo valorizou razão, direitos e mecanismos para limitar o poder político.",
+      "Incorreta: Fim de toda educação não responde adequadamente ao que foi perguntado; Ideias de separação de poderes e direitos influenciaram transformações políticas.",
+      "Incorreta: Retorno obrigatório ao feudalismo não responde adequadamente ao que foi perguntado; Ideias de separação de poderes e direitos influenciaram transformações políticas.",
+      "Incorreta: Privilégios hereditários como princípio universal não responde adequadamente ao que foi perguntado; Ideias de separação de poderes e direitos influenciaram transformações políticas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-06-3",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Iluminismo",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Pensadores iluministas criticavam o absolutismo e defendiam frequentemente: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Poder político sem limites",
+      "Uso da razão e limitação do poder",
+      "Fim de toda educação",
+      "Retorno obrigatório ao feudalismo",
+      "Privilégios hereditários como princípio universal"
+    ],
+    "answer": 1,
+    "explain": "O Iluminismo valorizou razão, direitos e mecanismos para limitar o poder político.",
+    "reasoning": "Ideias de separação de poderes e direitos influenciaram transformações políticas.",
+    "tip": "Associe Iluminismo à razão e crítica ao absolutismo.",
+    "whyOptions": [
+      "Incorreta: Poder político sem limites não responde adequadamente ao que foi perguntado; Ideias de separação de poderes e direitos influenciaram transformações políticas.",
+      "Correta: O Iluminismo valorizou razão, direitos e mecanismos para limitar o poder político.",
+      "Incorreta: Fim de toda educação não responde adequadamente ao que foi perguntado; Ideias de separação de poderes e direitos influenciaram transformações políticas.",
+      "Incorreta: Retorno obrigatório ao feudalismo não responde adequadamente ao que foi perguntado; Ideias de separação de poderes e direitos influenciaram transformações políticas.",
+      "Incorreta: Privilégios hereditários como princípio universal não responde adequadamente ao que foi perguntado; Ideias de separação de poderes e direitos influenciaram transformações políticas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-06-4",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Iluminismo",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Pensadores iluministas criticavam o absolutismo e defendiam frequentemente: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Poder político sem limites",
+      "Uso da razão e limitação do poder",
+      "Fim de toda educação",
+      "Retorno obrigatório ao feudalismo",
+      "Privilégios hereditários como princípio universal"
+    ],
+    "answer": 1,
+    "explain": "O Iluminismo valorizou razão, direitos e mecanismos para limitar o poder político.",
+    "reasoning": "Ideias de separação de poderes e direitos influenciaram transformações políticas.",
+    "tip": "Associe Iluminismo à razão e crítica ao absolutismo.",
+    "whyOptions": [
+      "Incorreta: Poder político sem limites não responde adequadamente ao que foi perguntado; Ideias de separação de poderes e direitos influenciaram transformações políticas.",
+      "Correta: O Iluminismo valorizou razão, direitos e mecanismos para limitar o poder político.",
+      "Incorreta: Fim de toda educação não responde adequadamente ao que foi perguntado; Ideias de separação de poderes e direitos influenciaram transformações políticas.",
+      "Incorreta: Retorno obrigatório ao feudalismo não responde adequadamente ao que foi perguntado; Ideias de separação de poderes e direitos influenciaram transformações políticas.",
+      "Incorreta: Privilégios hereditários como princípio universal não responde adequadamente ao que foi perguntado; Ideias de separação de poderes e direitos influenciaram transformações políticas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-07-1",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Revolução Francesa",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A convocação dos Estados Gerais em 1789 ocorreu em contexto de:",
+    "options": [
+      "Crise fiscal e tensões sociais",
+      "Expansão econômica sem conflitos",
+      "Fim da monarquia há séculos",
+      "Domínio napoleônico consolidado",
+      "Guerra Fria"
+    ],
+    "answer": 0,
+    "explain": "A crise financeira da monarquia e a desigualdade tributária agravaram tensões entre os grupos sociais.",
+    "reasoning": "A convocação buscava enfrentar a crise, mas abriu disputa política.",
+    "tip": "Relacione crise fiscal, privilégios e mobilização política.",
+    "whyOptions": [
+      "Correta: A crise financeira da monarquia e a desigualdade tributária agravaram tensões entre os grupos sociais.",
+      "Incorreta: Expansão econômica sem conflitos não responde adequadamente ao que foi perguntado; A convocação buscava enfrentar a crise, mas abriu disputa política.",
+      "Incorreta: Fim da monarquia há séculos não responde adequadamente ao que foi perguntado; A convocação buscava enfrentar a crise, mas abriu disputa política.",
+      "Incorreta: Domínio napoleônico consolidado não responde adequadamente ao que foi perguntado; A convocação buscava enfrentar a crise, mas abriu disputa política.",
+      "Incorreta: Guerra Fria não responde adequadamente ao que foi perguntado; A convocação buscava enfrentar a crise, mas abriu disputa política."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-07-2",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Revolução Francesa",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A convocação dos Estados Gerais em 1789 ocorreu em contexto de: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Crise fiscal e tensões sociais",
+      "Expansão econômica sem conflitos",
+      "Fim da monarquia há séculos",
+      "Domínio napoleônico consolidado",
+      "Guerra Fria"
+    ],
+    "answer": 0,
+    "explain": "A crise financeira da monarquia e a desigualdade tributária agravaram tensões entre os grupos sociais.",
+    "reasoning": "A convocação buscava enfrentar a crise, mas abriu disputa política.",
+    "tip": "Relacione crise fiscal, privilégios e mobilização política.",
+    "whyOptions": [
+      "Correta: A crise financeira da monarquia e a desigualdade tributária agravaram tensões entre os grupos sociais.",
+      "Incorreta: Expansão econômica sem conflitos não responde adequadamente ao que foi perguntado; A convocação buscava enfrentar a crise, mas abriu disputa política.",
+      "Incorreta: Fim da monarquia há séculos não responde adequadamente ao que foi perguntado; A convocação buscava enfrentar a crise, mas abriu disputa política.",
+      "Incorreta: Domínio napoleônico consolidado não responde adequadamente ao que foi perguntado; A convocação buscava enfrentar a crise, mas abriu disputa política.",
+      "Incorreta: Guerra Fria não responde adequadamente ao que foi perguntado; A convocação buscava enfrentar a crise, mas abriu disputa política."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-07-3",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Revolução Francesa",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A convocação dos Estados Gerais em 1789 ocorreu em contexto de: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Crise fiscal e tensões sociais",
+      "Expansão econômica sem conflitos",
+      "Fim da monarquia há séculos",
+      "Domínio napoleônico consolidado",
+      "Guerra Fria"
+    ],
+    "answer": 0,
+    "explain": "A crise financeira da monarquia e a desigualdade tributária agravaram tensões entre os grupos sociais.",
+    "reasoning": "A convocação buscava enfrentar a crise, mas abriu disputa política.",
+    "tip": "Relacione crise fiscal, privilégios e mobilização política.",
+    "whyOptions": [
+      "Correta: A crise financeira da monarquia e a desigualdade tributária agravaram tensões entre os grupos sociais.",
+      "Incorreta: Expansão econômica sem conflitos não responde adequadamente ao que foi perguntado; A convocação buscava enfrentar a crise, mas abriu disputa política.",
+      "Incorreta: Fim da monarquia há séculos não responde adequadamente ao que foi perguntado; A convocação buscava enfrentar a crise, mas abriu disputa política.",
+      "Incorreta: Domínio napoleônico consolidado não responde adequadamente ao que foi perguntado; A convocação buscava enfrentar a crise, mas abriu disputa política.",
+      "Incorreta: Guerra Fria não responde adequadamente ao que foi perguntado; A convocação buscava enfrentar a crise, mas abriu disputa política."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-07-4",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Revolução Francesa",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A convocação dos Estados Gerais em 1789 ocorreu em contexto de: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Crise fiscal e tensões sociais",
+      "Expansão econômica sem conflitos",
+      "Fim da monarquia há séculos",
+      "Domínio napoleônico consolidado",
+      "Guerra Fria"
+    ],
+    "answer": 0,
+    "explain": "A crise financeira da monarquia e a desigualdade tributária agravaram tensões entre os grupos sociais.",
+    "reasoning": "A convocação buscava enfrentar a crise, mas abriu disputa política.",
+    "tip": "Relacione crise fiscal, privilégios e mobilização política.",
+    "whyOptions": [
+      "Correta: A crise financeira da monarquia e a desigualdade tributária agravaram tensões entre os grupos sociais.",
+      "Incorreta: Expansão econômica sem conflitos não responde adequadamente ao que foi perguntado; A convocação buscava enfrentar a crise, mas abriu disputa política.",
+      "Incorreta: Fim da monarquia há séculos não responde adequadamente ao que foi perguntado; A convocação buscava enfrentar a crise, mas abriu disputa política.",
+      "Incorreta: Domínio napoleônico consolidado não responde adequadamente ao que foi perguntado; A convocação buscava enfrentar a crise, mas abriu disputa política.",
+      "Incorreta: Guerra Fria não responde adequadamente ao que foi perguntado; A convocação buscava enfrentar a crise, mas abriu disputa política."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-08-1",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Independência do Brasil",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A independência brasileira em 1822 resultou na formação de:",
+    "options": [
+      "Uma república federal",
+      "Uma monarquia constitucional sob D. Pedro I",
+      "Uma colônia francesa",
+      "Uma confederação indígena",
+      "Um governo socialista"
+    ],
+    "answer": 1,
+    "explain": "A ruptura com Portugal manteve a monarquia e colocou D. Pedro I no trono do novo Estado.",
+    "reasoning": "A independência não aboliu de imediato a escravidão nem instaurou uma república.",
+    "tip": "Observe a continuidade monárquica após 1822.",
+    "whyOptions": [
+      "Incorreta: Uma república federal não responde adequadamente ao que foi perguntado; A independência não aboliu de imediato a escravidão nem instaurou uma república.",
+      "Correta: A ruptura com Portugal manteve a monarquia e colocou D. Pedro I no trono do novo Estado.",
+      "Incorreta: Uma colônia francesa não responde adequadamente ao que foi perguntado; A independência não aboliu de imediato a escravidão nem instaurou uma república.",
+      "Incorreta: Uma confederação indígena não responde adequadamente ao que foi perguntado; A independência não aboliu de imediato a escravidão nem instaurou uma república.",
+      "Incorreta: Um governo socialista não responde adequadamente ao que foi perguntado; A independência não aboliu de imediato a escravidão nem instaurou uma república."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-08-2",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Independência do Brasil",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A independência brasileira em 1822 resultou na formação de: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Uma república federal",
+      "Uma monarquia constitucional sob D. Pedro I",
+      "Uma colônia francesa",
+      "Uma confederação indígena",
+      "Um governo socialista"
+    ],
+    "answer": 1,
+    "explain": "A ruptura com Portugal manteve a monarquia e colocou D. Pedro I no trono do novo Estado.",
+    "reasoning": "A independência não aboliu de imediato a escravidão nem instaurou uma república.",
+    "tip": "Observe a continuidade monárquica após 1822.",
+    "whyOptions": [
+      "Incorreta: Uma república federal não responde adequadamente ao que foi perguntado; A independência não aboliu de imediato a escravidão nem instaurou uma república.",
+      "Correta: A ruptura com Portugal manteve a monarquia e colocou D. Pedro I no trono do novo Estado.",
+      "Incorreta: Uma colônia francesa não responde adequadamente ao que foi perguntado; A independência não aboliu de imediato a escravidão nem instaurou uma república.",
+      "Incorreta: Uma confederação indígena não responde adequadamente ao que foi perguntado; A independência não aboliu de imediato a escravidão nem instaurou uma república.",
+      "Incorreta: Um governo socialista não responde adequadamente ao que foi perguntado; A independência não aboliu de imediato a escravidão nem instaurou uma república."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-08-3",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Independência do Brasil",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A independência brasileira em 1822 resultou na formação de: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Uma república federal",
+      "Uma monarquia constitucional sob D. Pedro I",
+      "Uma colônia francesa",
+      "Uma confederação indígena",
+      "Um governo socialista"
+    ],
+    "answer": 1,
+    "explain": "A ruptura com Portugal manteve a monarquia e colocou D. Pedro I no trono do novo Estado.",
+    "reasoning": "A independência não aboliu de imediato a escravidão nem instaurou uma república.",
+    "tip": "Observe a continuidade monárquica após 1822.",
+    "whyOptions": [
+      "Incorreta: Uma república federal não responde adequadamente ao que foi perguntado; A independência não aboliu de imediato a escravidão nem instaurou uma república.",
+      "Correta: A ruptura com Portugal manteve a monarquia e colocou D. Pedro I no trono do novo Estado.",
+      "Incorreta: Uma colônia francesa não responde adequadamente ao que foi perguntado; A independência não aboliu de imediato a escravidão nem instaurou uma república.",
+      "Incorreta: Uma confederação indígena não responde adequadamente ao que foi perguntado; A independência não aboliu de imediato a escravidão nem instaurou uma república.",
+      "Incorreta: Um governo socialista não responde adequadamente ao que foi perguntado; A independência não aboliu de imediato a escravidão nem instaurou uma república."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-08-4",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Independência do Brasil",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A independência brasileira em 1822 resultou na formação de: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Uma república federal",
+      "Uma monarquia constitucional sob D. Pedro I",
+      "Uma colônia francesa",
+      "Uma confederação indígena",
+      "Um governo socialista"
+    ],
+    "answer": 1,
+    "explain": "A ruptura com Portugal manteve a monarquia e colocou D. Pedro I no trono do novo Estado.",
+    "reasoning": "A independência não aboliu de imediato a escravidão nem instaurou uma república.",
+    "tip": "Observe a continuidade monárquica após 1822.",
+    "whyOptions": [
+      "Incorreta: Uma república federal não responde adequadamente ao que foi perguntado; A independência não aboliu de imediato a escravidão nem instaurou uma república.",
+      "Correta: A ruptura com Portugal manteve a monarquia e colocou D. Pedro I no trono do novo Estado.",
+      "Incorreta: Uma colônia francesa não responde adequadamente ao que foi perguntado; A independência não aboliu de imediato a escravidão nem instaurou uma república.",
+      "Incorreta: Uma confederação indígena não responde adequadamente ao que foi perguntado; A independência não aboliu de imediato a escravidão nem instaurou uma república.",
+      "Incorreta: Um governo socialista não responde adequadamente ao que foi perguntado; A independência não aboliu de imediato a escravidão nem instaurou uma república."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-09-1",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Abolição",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A Lei Áurea, de 1888, determinou:",
+    "options": [
+      "A reforma agrária imediata",
+      "A abolição jurídica da escravidão no Brasil",
+      "O voto feminino",
+      "A proclamação da República",
+      "A indenização universal aos libertos"
+    ],
+    "answer": 1,
+    "explain": "A lei extinguiu juridicamente a escravidão, mas não criou políticas amplas de inclusão social dos libertos.",
+    "reasoning": "A liberdade legal não eliminou desigualdades estruturais.",
+    "tip": "Diferencie abolição legal de igualdade social.",
+    "whyOptions": [
+      "Incorreta: A reforma agrária imediata não responde adequadamente ao que foi perguntado; A liberdade legal não eliminou desigualdades estruturais.",
+      "Correta: A lei extinguiu juridicamente a escravidão, mas não criou políticas amplas de inclusão social dos libertos.",
+      "Incorreta: O voto feminino não responde adequadamente ao que foi perguntado; A liberdade legal não eliminou desigualdades estruturais.",
+      "Incorreta: A proclamação da República não responde adequadamente ao que foi perguntado; A liberdade legal não eliminou desigualdades estruturais.",
+      "Incorreta: A indenização universal aos libertos não responde adequadamente ao que foi perguntado; A liberdade legal não eliminou desigualdades estruturais."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-09-2",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Abolição",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A Lei Áurea, de 1888, determinou: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "A reforma agrária imediata",
+      "A abolição jurídica da escravidão no Brasil",
+      "O voto feminino",
+      "A proclamação da República",
+      "A indenização universal aos libertos"
+    ],
+    "answer": 1,
+    "explain": "A lei extinguiu juridicamente a escravidão, mas não criou políticas amplas de inclusão social dos libertos.",
+    "reasoning": "A liberdade legal não eliminou desigualdades estruturais.",
+    "tip": "Diferencie abolição legal de igualdade social.",
+    "whyOptions": [
+      "Incorreta: A reforma agrária imediata não responde adequadamente ao que foi perguntado; A liberdade legal não eliminou desigualdades estruturais.",
+      "Correta: A lei extinguiu juridicamente a escravidão, mas não criou políticas amplas de inclusão social dos libertos.",
+      "Incorreta: O voto feminino não responde adequadamente ao que foi perguntado; A liberdade legal não eliminou desigualdades estruturais.",
+      "Incorreta: A proclamação da República não responde adequadamente ao que foi perguntado; A liberdade legal não eliminou desigualdades estruturais.",
+      "Incorreta: A indenização universal aos libertos não responde adequadamente ao que foi perguntado; A liberdade legal não eliminou desigualdades estruturais."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-09-3",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Abolição",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A Lei Áurea, de 1888, determinou: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "A reforma agrária imediata",
+      "A abolição jurídica da escravidão no Brasil",
+      "O voto feminino",
+      "A proclamação da República",
+      "A indenização universal aos libertos"
+    ],
+    "answer": 1,
+    "explain": "A lei extinguiu juridicamente a escravidão, mas não criou políticas amplas de inclusão social dos libertos.",
+    "reasoning": "A liberdade legal não eliminou desigualdades estruturais.",
+    "tip": "Diferencie abolição legal de igualdade social.",
+    "whyOptions": [
+      "Incorreta: A reforma agrária imediata não responde adequadamente ao que foi perguntado; A liberdade legal não eliminou desigualdades estruturais.",
+      "Correta: A lei extinguiu juridicamente a escravidão, mas não criou políticas amplas de inclusão social dos libertos.",
+      "Incorreta: O voto feminino não responde adequadamente ao que foi perguntado; A liberdade legal não eliminou desigualdades estruturais.",
+      "Incorreta: A proclamação da República não responde adequadamente ao que foi perguntado; A liberdade legal não eliminou desigualdades estruturais.",
+      "Incorreta: A indenização universal aos libertos não responde adequadamente ao que foi perguntado; A liberdade legal não eliminou desigualdades estruturais."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-09-4",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Abolição",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A Lei Áurea, de 1888, determinou: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "A reforma agrária imediata",
+      "A abolição jurídica da escravidão no Brasil",
+      "O voto feminino",
+      "A proclamação da República",
+      "A indenização universal aos libertos"
+    ],
+    "answer": 1,
+    "explain": "A lei extinguiu juridicamente a escravidão, mas não criou políticas amplas de inclusão social dos libertos.",
+    "reasoning": "A liberdade legal não eliminou desigualdades estruturais.",
+    "tip": "Diferencie abolição legal de igualdade social.",
+    "whyOptions": [
+      "Incorreta: A reforma agrária imediata não responde adequadamente ao que foi perguntado; A liberdade legal não eliminou desigualdades estruturais.",
+      "Correta: A lei extinguiu juridicamente a escravidão, mas não criou políticas amplas de inclusão social dos libertos.",
+      "Incorreta: O voto feminino não responde adequadamente ao que foi perguntado; A liberdade legal não eliminou desigualdades estruturais.",
+      "Incorreta: A proclamação da República não responde adequadamente ao que foi perguntado; A liberdade legal não eliminou desigualdades estruturais.",
+      "Incorreta: A indenização universal aos libertos não responde adequadamente ao que foi perguntado; A liberdade legal não eliminou desigualdades estruturais."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-10-1",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "República Velha",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A política dos governadores, na Primeira República, articulava:",
+    "options": [
+      "Poder central e oligarquias estaduais",
+      "Sindicatos operários e governo socialista",
+      "Monarquia e Igreja medieval",
+      "Exército romano e Senado",
+      "Movimentos de independência africanos"
+    ],
+    "answer": 0,
+    "explain": "O arranjo sustentava alianças entre o governo federal e elites estaduais, fortalecendo oligarquias.",
+    "reasoning": "A política institucional apoiava-se em acordos e controle eleitoral local.",
+    "tip": "Associe política dos governadores ao poder oligárquico.",
+    "whyOptions": [
+      "Correta: O arranjo sustentava alianças entre o governo federal e elites estaduais, fortalecendo oligarquias.",
+      "Incorreta: Sindicatos operários e governo socialista não responde adequadamente ao que foi perguntado; A política institucional apoiava-se em acordos e controle eleitoral local.",
+      "Incorreta: Monarquia e Igreja medieval não responde adequadamente ao que foi perguntado; A política institucional apoiava-se em acordos e controle eleitoral local.",
+      "Incorreta: Exército romano e Senado não responde adequadamente ao que foi perguntado; A política institucional apoiava-se em acordos e controle eleitoral local.",
+      "Incorreta: Movimentos de independência africanos não responde adequadamente ao que foi perguntado; A política institucional apoiava-se em acordos e controle eleitoral local."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-10-2",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "República Velha",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A política dos governadores, na Primeira República, articulava: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Poder central e oligarquias estaduais",
+      "Sindicatos operários e governo socialista",
+      "Monarquia e Igreja medieval",
+      "Exército romano e Senado",
+      "Movimentos de independência africanos"
+    ],
+    "answer": 0,
+    "explain": "O arranjo sustentava alianças entre o governo federal e elites estaduais, fortalecendo oligarquias.",
+    "reasoning": "A política institucional apoiava-se em acordos e controle eleitoral local.",
+    "tip": "Associe política dos governadores ao poder oligárquico.",
+    "whyOptions": [
+      "Correta: O arranjo sustentava alianças entre o governo federal e elites estaduais, fortalecendo oligarquias.",
+      "Incorreta: Sindicatos operários e governo socialista não responde adequadamente ao que foi perguntado; A política institucional apoiava-se em acordos e controle eleitoral local.",
+      "Incorreta: Monarquia e Igreja medieval não responde adequadamente ao que foi perguntado; A política institucional apoiava-se em acordos e controle eleitoral local.",
+      "Incorreta: Exército romano e Senado não responde adequadamente ao que foi perguntado; A política institucional apoiava-se em acordos e controle eleitoral local.",
+      "Incorreta: Movimentos de independência africanos não responde adequadamente ao que foi perguntado; A política institucional apoiava-se em acordos e controle eleitoral local."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-10-3",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "República Velha",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A política dos governadores, na Primeira República, articulava: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Poder central e oligarquias estaduais",
+      "Sindicatos operários e governo socialista",
+      "Monarquia e Igreja medieval",
+      "Exército romano e Senado",
+      "Movimentos de independência africanos"
+    ],
+    "answer": 0,
+    "explain": "O arranjo sustentava alianças entre o governo federal e elites estaduais, fortalecendo oligarquias.",
+    "reasoning": "A política institucional apoiava-se em acordos e controle eleitoral local.",
+    "tip": "Associe política dos governadores ao poder oligárquico.",
+    "whyOptions": [
+      "Correta: O arranjo sustentava alianças entre o governo federal e elites estaduais, fortalecendo oligarquias.",
+      "Incorreta: Sindicatos operários e governo socialista não responde adequadamente ao que foi perguntado; A política institucional apoiava-se em acordos e controle eleitoral local.",
+      "Incorreta: Monarquia e Igreja medieval não responde adequadamente ao que foi perguntado; A política institucional apoiava-se em acordos e controle eleitoral local.",
+      "Incorreta: Exército romano e Senado não responde adequadamente ao que foi perguntado; A política institucional apoiava-se em acordos e controle eleitoral local.",
+      "Incorreta: Movimentos de independência africanos não responde adequadamente ao que foi perguntado; A política institucional apoiava-se em acordos e controle eleitoral local."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-10-4",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "República Velha",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A política dos governadores, na Primeira República, articulava: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Poder central e oligarquias estaduais",
+      "Sindicatos operários e governo socialista",
+      "Monarquia e Igreja medieval",
+      "Exército romano e Senado",
+      "Movimentos de independência africanos"
+    ],
+    "answer": 0,
+    "explain": "O arranjo sustentava alianças entre o governo federal e elites estaduais, fortalecendo oligarquias.",
+    "reasoning": "A política institucional apoiava-se em acordos e controle eleitoral local.",
+    "tip": "Associe política dos governadores ao poder oligárquico.",
+    "whyOptions": [
+      "Correta: O arranjo sustentava alianças entre o governo federal e elites estaduais, fortalecendo oligarquias.",
+      "Incorreta: Sindicatos operários e governo socialista não responde adequadamente ao que foi perguntado; A política institucional apoiava-se em acordos e controle eleitoral local.",
+      "Incorreta: Monarquia e Igreja medieval não responde adequadamente ao que foi perguntado; A política institucional apoiava-se em acordos e controle eleitoral local.",
+      "Incorreta: Exército romano e Senado não responde adequadamente ao que foi perguntado; A política institucional apoiava-se em acordos e controle eleitoral local.",
+      "Incorreta: Movimentos de independência africanos não responde adequadamente ao que foi perguntado; A política institucional apoiava-se em acordos e controle eleitoral local."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-11-1",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Era Vargas",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A legislação trabalhista criada durante a Era Vargas contribuiu para:",
+    "options": [
+      "A regulamentação de relações de trabalho urbano",
+      "A extinção de todas as empresas privadas",
+      "A proibição de sindicatos em qualquer forma",
+      "O fim da industrialização",
+      "A restauração do sistema colonial"
+    ],
+    "answer": 0,
+    "explain": "O Estado ampliou normas trabalhistas e mecanismos de regulação, ao mesmo tempo em que buscou controlar a organização sindical.",
+    "reasoning": "A política trabalhista combinou direitos regulamentados e tutela estatal.",
+    "tip": "Considere simultaneamente legislação e controle corporativo.",
+    "whyOptions": [
+      "Correta: O Estado ampliou normas trabalhistas e mecanismos de regulação, ao mesmo tempo em que buscou controlar a organização sindical.",
+      "Incorreta: A extinção de todas as empresas privadas não responde adequadamente ao que foi perguntado; A política trabalhista combinou direitos regulamentados e tutela estatal.",
+      "Incorreta: A proibição de sindicatos em qualquer forma não responde adequadamente ao que foi perguntado; A política trabalhista combinou direitos regulamentados e tutela estatal.",
+      "Incorreta: O fim da industrialização não responde adequadamente ao que foi perguntado; A política trabalhista combinou direitos regulamentados e tutela estatal.",
+      "Incorreta: A restauração do sistema colonial não responde adequadamente ao que foi perguntado; A política trabalhista combinou direitos regulamentados e tutela estatal."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-11-2",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Era Vargas",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A legislação trabalhista criada durante a Era Vargas contribuiu para: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "A regulamentação de relações de trabalho urbano",
+      "A extinção de todas as empresas privadas",
+      "A proibição de sindicatos em qualquer forma",
+      "O fim da industrialização",
+      "A restauração do sistema colonial"
+    ],
+    "answer": 0,
+    "explain": "O Estado ampliou normas trabalhistas e mecanismos de regulação, ao mesmo tempo em que buscou controlar a organização sindical.",
+    "reasoning": "A política trabalhista combinou direitos regulamentados e tutela estatal.",
+    "tip": "Considere simultaneamente legislação e controle corporativo.",
+    "whyOptions": [
+      "Correta: O Estado ampliou normas trabalhistas e mecanismos de regulação, ao mesmo tempo em que buscou controlar a organização sindical.",
+      "Incorreta: A extinção de todas as empresas privadas não responde adequadamente ao que foi perguntado; A política trabalhista combinou direitos regulamentados e tutela estatal.",
+      "Incorreta: A proibição de sindicatos em qualquer forma não responde adequadamente ao que foi perguntado; A política trabalhista combinou direitos regulamentados e tutela estatal.",
+      "Incorreta: O fim da industrialização não responde adequadamente ao que foi perguntado; A política trabalhista combinou direitos regulamentados e tutela estatal.",
+      "Incorreta: A restauração do sistema colonial não responde adequadamente ao que foi perguntado; A política trabalhista combinou direitos regulamentados e tutela estatal."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-11-3",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Era Vargas",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A legislação trabalhista criada durante a Era Vargas contribuiu para: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "A regulamentação de relações de trabalho urbano",
+      "A extinção de todas as empresas privadas",
+      "A proibição de sindicatos em qualquer forma",
+      "O fim da industrialização",
+      "A restauração do sistema colonial"
+    ],
+    "answer": 0,
+    "explain": "O Estado ampliou normas trabalhistas e mecanismos de regulação, ao mesmo tempo em que buscou controlar a organização sindical.",
+    "reasoning": "A política trabalhista combinou direitos regulamentados e tutela estatal.",
+    "tip": "Considere simultaneamente legislação e controle corporativo.",
+    "whyOptions": [
+      "Correta: O Estado ampliou normas trabalhistas e mecanismos de regulação, ao mesmo tempo em que buscou controlar a organização sindical.",
+      "Incorreta: A extinção de todas as empresas privadas não responde adequadamente ao que foi perguntado; A política trabalhista combinou direitos regulamentados e tutela estatal.",
+      "Incorreta: A proibição de sindicatos em qualquer forma não responde adequadamente ao que foi perguntado; A política trabalhista combinou direitos regulamentados e tutela estatal.",
+      "Incorreta: O fim da industrialização não responde adequadamente ao que foi perguntado; A política trabalhista combinou direitos regulamentados e tutela estatal.",
+      "Incorreta: A restauração do sistema colonial não responde adequadamente ao que foi perguntado; A política trabalhista combinou direitos regulamentados e tutela estatal."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-11-4",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Era Vargas",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A legislação trabalhista criada durante a Era Vargas contribuiu para: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "A regulamentação de relações de trabalho urbano",
+      "A extinção de todas as empresas privadas",
+      "A proibição de sindicatos em qualquer forma",
+      "O fim da industrialização",
+      "A restauração do sistema colonial"
+    ],
+    "answer": 0,
+    "explain": "O Estado ampliou normas trabalhistas e mecanismos de regulação, ao mesmo tempo em que buscou controlar a organização sindical.",
+    "reasoning": "A política trabalhista combinou direitos regulamentados e tutela estatal.",
+    "tip": "Considere simultaneamente legislação e controle corporativo.",
+    "whyOptions": [
+      "Correta: O Estado ampliou normas trabalhistas e mecanismos de regulação, ao mesmo tempo em que buscou controlar a organização sindical.",
+      "Incorreta: A extinção de todas as empresas privadas não responde adequadamente ao que foi perguntado; A política trabalhista combinou direitos regulamentados e tutela estatal.",
+      "Incorreta: A proibição de sindicatos em qualquer forma não responde adequadamente ao que foi perguntado; A política trabalhista combinou direitos regulamentados e tutela estatal.",
+      "Incorreta: O fim da industrialização não responde adequadamente ao que foi perguntado; A política trabalhista combinou direitos regulamentados e tutela estatal.",
+      "Incorreta: A restauração do sistema colonial não responde adequadamente ao que foi perguntado; A política trabalhista combinou direitos regulamentados e tutela estatal."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-12-1",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Guerra Fria",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A Guerra Fria foi marcada principalmente pela rivalidade entre:",
+    "options": [
+      "Brasil e Argentina",
+      "Estados Unidos e União Soviética",
+      "França e Espanha",
+      "China e Japão no século XIX",
+      "Roma e Cartago"
+    ],
+    "answer": 1,
+    "explain": "As duas superpotências disputaram influência política, econômica, militar e tecnológica sem guerra direta total entre si.",
+    "reasoning": "A bipolaridade organizou alianças e conflitos indiretos em várias regiões.",
+    "tip": "Associe Guerra Fria à ordem bipolar.",
+    "whyOptions": [
+      "Incorreta: Brasil e Argentina não responde adequadamente ao que foi perguntado; A bipolaridade organizou alianças e conflitos indiretos em várias regiões.",
+      "Correta: As duas superpotências disputaram influência política, econômica, militar e tecnológica sem guerra direta total entre si.",
+      "Incorreta: França e Espanha não responde adequadamente ao que foi perguntado; A bipolaridade organizou alianças e conflitos indiretos em várias regiões.",
+      "Incorreta: China e Japão no século XIX não responde adequadamente ao que foi perguntado; A bipolaridade organizou alianças e conflitos indiretos em várias regiões.",
+      "Incorreta: Roma e Cartago não responde adequadamente ao que foi perguntado; A bipolaridade organizou alianças e conflitos indiretos em várias regiões."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-12-2",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Guerra Fria",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A Guerra Fria foi marcada principalmente pela rivalidade entre: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Brasil e Argentina",
+      "Estados Unidos e União Soviética",
+      "França e Espanha",
+      "China e Japão no século XIX",
+      "Roma e Cartago"
+    ],
+    "answer": 1,
+    "explain": "As duas superpotências disputaram influência política, econômica, militar e tecnológica sem guerra direta total entre si.",
+    "reasoning": "A bipolaridade organizou alianças e conflitos indiretos em várias regiões.",
+    "tip": "Associe Guerra Fria à ordem bipolar.",
+    "whyOptions": [
+      "Incorreta: Brasil e Argentina não responde adequadamente ao que foi perguntado; A bipolaridade organizou alianças e conflitos indiretos em várias regiões.",
+      "Correta: As duas superpotências disputaram influência política, econômica, militar e tecnológica sem guerra direta total entre si.",
+      "Incorreta: França e Espanha não responde adequadamente ao que foi perguntado; A bipolaridade organizou alianças e conflitos indiretos em várias regiões.",
+      "Incorreta: China e Japão no século XIX não responde adequadamente ao que foi perguntado; A bipolaridade organizou alianças e conflitos indiretos em várias regiões.",
+      "Incorreta: Roma e Cartago não responde adequadamente ao que foi perguntado; A bipolaridade organizou alianças e conflitos indiretos em várias regiões."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-12-3",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Guerra Fria",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A Guerra Fria foi marcada principalmente pela rivalidade entre: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Brasil e Argentina",
+      "Estados Unidos e União Soviética",
+      "França e Espanha",
+      "China e Japão no século XIX",
+      "Roma e Cartago"
+    ],
+    "answer": 1,
+    "explain": "As duas superpotências disputaram influência política, econômica, militar e tecnológica sem guerra direta total entre si.",
+    "reasoning": "A bipolaridade organizou alianças e conflitos indiretos em várias regiões.",
+    "tip": "Associe Guerra Fria à ordem bipolar.",
+    "whyOptions": [
+      "Incorreta: Brasil e Argentina não responde adequadamente ao que foi perguntado; A bipolaridade organizou alianças e conflitos indiretos em várias regiões.",
+      "Correta: As duas superpotências disputaram influência política, econômica, militar e tecnológica sem guerra direta total entre si.",
+      "Incorreta: França e Espanha não responde adequadamente ao que foi perguntado; A bipolaridade organizou alianças e conflitos indiretos em várias regiões.",
+      "Incorreta: China e Japão no século XIX não responde adequadamente ao que foi perguntado; A bipolaridade organizou alianças e conflitos indiretos em várias regiões.",
+      "Incorreta: Roma e Cartago não responde adequadamente ao que foi perguntado; A bipolaridade organizou alianças e conflitos indiretos em várias regiões."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-12-4",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Guerra Fria",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A Guerra Fria foi marcada principalmente pela rivalidade entre: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Brasil e Argentina",
+      "Estados Unidos e União Soviética",
+      "França e Espanha",
+      "China e Japão no século XIX",
+      "Roma e Cartago"
+    ],
+    "answer": 1,
+    "explain": "As duas superpotências disputaram influência política, econômica, militar e tecnológica sem guerra direta total entre si.",
+    "reasoning": "A bipolaridade organizou alianças e conflitos indiretos em várias regiões.",
+    "tip": "Associe Guerra Fria à ordem bipolar.",
+    "whyOptions": [
+      "Incorreta: Brasil e Argentina não responde adequadamente ao que foi perguntado; A bipolaridade organizou alianças e conflitos indiretos em várias regiões.",
+      "Correta: As duas superpotências disputaram influência política, econômica, militar e tecnológica sem guerra direta total entre si.",
+      "Incorreta: França e Espanha não responde adequadamente ao que foi perguntado; A bipolaridade organizou alianças e conflitos indiretos em várias regiões.",
+      "Incorreta: China e Japão no século XIX não responde adequadamente ao que foi perguntado; A bipolaridade organizou alianças e conflitos indiretos em várias regiões.",
+      "Incorreta: Roma e Cartago não responde adequadamente ao que foi perguntado; A bipolaridade organizou alianças e conflitos indiretos em várias regiões."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-13-1",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Descolonização",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Os processos de descolonização afro-asiática após a Segunda Guerra Mundial foram impulsionados por:",
+    "options": [
+      "Fortalecimento do colonialismo europeu",
+      "Nacionalismos locais e enfraquecimento das potências coloniais",
+      "Fim de todos os conflitos internacionais",
+      "Retorno do feudalismo",
+      "Expansão do Império Romano"
+    ],
+    "answer": 1,
+    "explain": "Movimentos nacionalistas ganharam força em um contexto de desgaste europeu e nova ordem internacional.",
+    "reasoning": "A reivindicação de autodeterminação foi central em muitos processos.",
+    "tip": "Relacione nacionalismo, guerra e autodeterminação.",
+    "whyOptions": [
+      "Incorreta: Fortalecimento do colonialismo europeu não responde adequadamente ao que foi perguntado; A reivindicação de autodeterminação foi central em muitos processos.",
+      "Correta: Movimentos nacionalistas ganharam força em um contexto de desgaste europeu e nova ordem internacional.",
+      "Incorreta: Fim de todos os conflitos internacionais não responde adequadamente ao que foi perguntado; A reivindicação de autodeterminação foi central em muitos processos.",
+      "Incorreta: Retorno do feudalismo não responde adequadamente ao que foi perguntado; A reivindicação de autodeterminação foi central em muitos processos.",
+      "Incorreta: Expansão do Império Romano não responde adequadamente ao que foi perguntado; A reivindicação de autodeterminação foi central em muitos processos."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-13-2",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Descolonização",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Os processos de descolonização afro-asiática após a Segunda Guerra Mundial foram impulsionados por: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Fortalecimento do colonialismo europeu",
+      "Nacionalismos locais e enfraquecimento das potências coloniais",
+      "Fim de todos os conflitos internacionais",
+      "Retorno do feudalismo",
+      "Expansão do Império Romano"
+    ],
+    "answer": 1,
+    "explain": "Movimentos nacionalistas ganharam força em um contexto de desgaste europeu e nova ordem internacional.",
+    "reasoning": "A reivindicação de autodeterminação foi central em muitos processos.",
+    "tip": "Relacione nacionalismo, guerra e autodeterminação.",
+    "whyOptions": [
+      "Incorreta: Fortalecimento do colonialismo europeu não responde adequadamente ao que foi perguntado; A reivindicação de autodeterminação foi central em muitos processos.",
+      "Correta: Movimentos nacionalistas ganharam força em um contexto de desgaste europeu e nova ordem internacional.",
+      "Incorreta: Fim de todos os conflitos internacionais não responde adequadamente ao que foi perguntado; A reivindicação de autodeterminação foi central em muitos processos.",
+      "Incorreta: Retorno do feudalismo não responde adequadamente ao que foi perguntado; A reivindicação de autodeterminação foi central em muitos processos.",
+      "Incorreta: Expansão do Império Romano não responde adequadamente ao que foi perguntado; A reivindicação de autodeterminação foi central em muitos processos."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-13-3",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Descolonização",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Os processos de descolonização afro-asiática após a Segunda Guerra Mundial foram impulsionados por: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Fortalecimento do colonialismo europeu",
+      "Nacionalismos locais e enfraquecimento das potências coloniais",
+      "Fim de todos os conflitos internacionais",
+      "Retorno do feudalismo",
+      "Expansão do Império Romano"
+    ],
+    "answer": 1,
+    "explain": "Movimentos nacionalistas ganharam força em um contexto de desgaste europeu e nova ordem internacional.",
+    "reasoning": "A reivindicação de autodeterminação foi central em muitos processos.",
+    "tip": "Relacione nacionalismo, guerra e autodeterminação.",
+    "whyOptions": [
+      "Incorreta: Fortalecimento do colonialismo europeu não responde adequadamente ao que foi perguntado; A reivindicação de autodeterminação foi central em muitos processos.",
+      "Correta: Movimentos nacionalistas ganharam força em um contexto de desgaste europeu e nova ordem internacional.",
+      "Incorreta: Fim de todos os conflitos internacionais não responde adequadamente ao que foi perguntado; A reivindicação de autodeterminação foi central em muitos processos.",
+      "Incorreta: Retorno do feudalismo não responde adequadamente ao que foi perguntado; A reivindicação de autodeterminação foi central em muitos processos.",
+      "Incorreta: Expansão do Império Romano não responde adequadamente ao que foi perguntado; A reivindicação de autodeterminação foi central em muitos processos."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-hist-13-4",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "História",
+    "topic": "Descolonização",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Os processos de descolonização afro-asiática após a Segunda Guerra Mundial foram impulsionados por: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Fortalecimento do colonialismo europeu",
+      "Nacionalismos locais e enfraquecimento das potências coloniais",
+      "Fim de todos os conflitos internacionais",
+      "Retorno do feudalismo",
+      "Expansão do Império Romano"
+    ],
+    "answer": 1,
+    "explain": "Movimentos nacionalistas ganharam força em um contexto de desgaste europeu e nova ordem internacional.",
+    "reasoning": "A reivindicação de autodeterminação foi central em muitos processos.",
+    "tip": "Relacione nacionalismo, guerra e autodeterminação.",
+    "whyOptions": [
+      "Incorreta: Fortalecimento do colonialismo europeu não responde adequadamente ao que foi perguntado; A reivindicação de autodeterminação foi central em muitos processos.",
+      "Correta: Movimentos nacionalistas ganharam força em um contexto de desgaste europeu e nova ordem internacional.",
+      "Incorreta: Fim de todos os conflitos internacionais não responde adequadamente ao que foi perguntado; A reivindicação de autodeterminação foi central em muitos processos.",
+      "Incorreta: Retorno do feudalismo não responde adequadamente ao que foi perguntado; A reivindicação de autodeterminação foi central em muitos processos.",
+      "Incorreta: Expansão do Império Romano não responde adequadamente ao que foi perguntado; A reivindicação de autodeterminação foi central em muitos processos."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-01-1",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Cartografia",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Em um mapa de escala 1:100.000, 1 cm representa no terreno:",
+    "options": [
+      "100 m",
+      "500 m",
+      "1 km",
+      "10 km",
+      "100 km"
+    ],
+    "answer": 2,
+    "explain": "100.000 cm equivalem a 1.000 m, ou 1 km.",
+    "reasoning": "Converta a distância do mapa para centímetros reais e depois para quilômetros.",
+    "tip": "A escala numérica compara unidades iguais.",
+    "whyOptions": [
+      "Incorreta: 100 m não responde adequadamente ao que foi perguntado; Converta a distância do mapa para centímetros reais e depois para quilômetros.",
+      "Incorreta: 500 m não responde adequadamente ao que foi perguntado; Converta a distância do mapa para centímetros reais e depois para quilômetros.",
+      "Correta: 100.000 cm equivalem a 1.000 m, ou 1 km.",
+      "Incorreta: 10 km não responde adequadamente ao que foi perguntado; Converta a distância do mapa para centímetros reais e depois para quilômetros.",
+      "Incorreta: 100 km não responde adequadamente ao que foi perguntado; Converta a distância do mapa para centímetros reais e depois para quilômetros."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-01-2",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Cartografia",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Em um mapa de escala 1:100.000, 1 cm representa no terreno: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "100 m",
+      "500 m",
+      "1 km",
+      "10 km",
+      "100 km"
+    ],
+    "answer": 2,
+    "explain": "100.000 cm equivalem a 1.000 m, ou 1 km.",
+    "reasoning": "Converta a distância do mapa para centímetros reais e depois para quilômetros.",
+    "tip": "A escala numérica compara unidades iguais.",
+    "whyOptions": [
+      "Incorreta: 100 m não responde adequadamente ao que foi perguntado; Converta a distância do mapa para centímetros reais e depois para quilômetros.",
+      "Incorreta: 500 m não responde adequadamente ao que foi perguntado; Converta a distância do mapa para centímetros reais e depois para quilômetros.",
+      "Correta: 100.000 cm equivalem a 1.000 m, ou 1 km.",
+      "Incorreta: 10 km não responde adequadamente ao que foi perguntado; Converta a distância do mapa para centímetros reais e depois para quilômetros.",
+      "Incorreta: 100 km não responde adequadamente ao que foi perguntado; Converta a distância do mapa para centímetros reais e depois para quilômetros."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-01-3",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Cartografia",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Em um mapa de escala 1:100.000, 1 cm representa no terreno: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "100 m",
+      "500 m",
+      "1 km",
+      "10 km",
+      "100 km"
+    ],
+    "answer": 2,
+    "explain": "100.000 cm equivalem a 1.000 m, ou 1 km.",
+    "reasoning": "Converta a distância do mapa para centímetros reais e depois para quilômetros.",
+    "tip": "A escala numérica compara unidades iguais.",
+    "whyOptions": [
+      "Incorreta: 100 m não responde adequadamente ao que foi perguntado; Converta a distância do mapa para centímetros reais e depois para quilômetros.",
+      "Incorreta: 500 m não responde adequadamente ao que foi perguntado; Converta a distância do mapa para centímetros reais e depois para quilômetros.",
+      "Correta: 100.000 cm equivalem a 1.000 m, ou 1 km.",
+      "Incorreta: 10 km não responde adequadamente ao que foi perguntado; Converta a distância do mapa para centímetros reais e depois para quilômetros.",
+      "Incorreta: 100 km não responde adequadamente ao que foi perguntado; Converta a distância do mapa para centímetros reais e depois para quilômetros."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-01-4",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Cartografia",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Em um mapa de escala 1:100.000, 1 cm representa no terreno: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "100 m",
+      "500 m",
+      "1 km",
+      "10 km",
+      "100 km"
+    ],
+    "answer": 2,
+    "explain": "100.000 cm equivalem a 1.000 m, ou 1 km.",
+    "reasoning": "Converta a distância do mapa para centímetros reais e depois para quilômetros.",
+    "tip": "A escala numérica compara unidades iguais.",
+    "whyOptions": [
+      "Incorreta: 100 m não responde adequadamente ao que foi perguntado; Converta a distância do mapa para centímetros reais e depois para quilômetros.",
+      "Incorreta: 500 m não responde adequadamente ao que foi perguntado; Converta a distância do mapa para centímetros reais e depois para quilômetros.",
+      "Correta: 100.000 cm equivalem a 1.000 m, ou 1 km.",
+      "Incorreta: 10 km não responde adequadamente ao que foi perguntado; Converta a distância do mapa para centímetros reais e depois para quilômetros.",
+      "Incorreta: 100 km não responde adequadamente ao que foi perguntado; Converta a distância do mapa para centímetros reais e depois para quilômetros."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-02-1",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Clima",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A amplitude térmica anual tende a ser menor em áreas litorâneas porque:",
+    "options": [
+      "O oceano aquece e esfria mais lentamente que a terra",
+      "O mar não recebe radiação solar",
+      "A umidade elimina as estações",
+      "O vento impede qualquer variação",
+      "A latitude deixa de influenciar"
+    ],
+    "answer": 0,
+    "explain": "A água tem elevada capacidade térmica e modera variações de temperatura nas áreas costeiras.",
+    "reasoning": "A influência marítima reduz extremos térmicos.",
+    "tip": "Associe maritimidade à moderação térmica.",
+    "whyOptions": [
+      "Correta: A água tem elevada capacidade térmica e modera variações de temperatura nas áreas costeiras.",
+      "Incorreta: O mar não recebe radiação solar não responde adequadamente ao que foi perguntado; A influência marítima reduz extremos térmicos.",
+      "Incorreta: A umidade elimina as estações não responde adequadamente ao que foi perguntado; A influência marítima reduz extremos térmicos.",
+      "Incorreta: O vento impede qualquer variação não responde adequadamente ao que foi perguntado; A influência marítima reduz extremos térmicos.",
+      "Incorreta: A latitude deixa de influenciar não responde adequadamente ao que foi perguntado; A influência marítima reduz extremos térmicos."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-02-2",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Clima",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A amplitude térmica anual tende a ser menor em áreas litorâneas porque: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "O oceano aquece e esfria mais lentamente que a terra",
+      "O mar não recebe radiação solar",
+      "A umidade elimina as estações",
+      "O vento impede qualquer variação",
+      "A latitude deixa de influenciar"
+    ],
+    "answer": 0,
+    "explain": "A água tem elevada capacidade térmica e modera variações de temperatura nas áreas costeiras.",
+    "reasoning": "A influência marítima reduz extremos térmicos.",
+    "tip": "Associe maritimidade à moderação térmica.",
+    "whyOptions": [
+      "Correta: A água tem elevada capacidade térmica e modera variações de temperatura nas áreas costeiras.",
+      "Incorreta: O mar não recebe radiação solar não responde adequadamente ao que foi perguntado; A influência marítima reduz extremos térmicos.",
+      "Incorreta: A umidade elimina as estações não responde adequadamente ao que foi perguntado; A influência marítima reduz extremos térmicos.",
+      "Incorreta: O vento impede qualquer variação não responde adequadamente ao que foi perguntado; A influência marítima reduz extremos térmicos.",
+      "Incorreta: A latitude deixa de influenciar não responde adequadamente ao que foi perguntado; A influência marítima reduz extremos térmicos."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-02-3",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Clima",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A amplitude térmica anual tende a ser menor em áreas litorâneas porque: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "O oceano aquece e esfria mais lentamente que a terra",
+      "O mar não recebe radiação solar",
+      "A umidade elimina as estações",
+      "O vento impede qualquer variação",
+      "A latitude deixa de influenciar"
+    ],
+    "answer": 0,
+    "explain": "A água tem elevada capacidade térmica e modera variações de temperatura nas áreas costeiras.",
+    "reasoning": "A influência marítima reduz extremos térmicos.",
+    "tip": "Associe maritimidade à moderação térmica.",
+    "whyOptions": [
+      "Correta: A água tem elevada capacidade térmica e modera variações de temperatura nas áreas costeiras.",
+      "Incorreta: O mar não recebe radiação solar não responde adequadamente ao que foi perguntado; A influência marítima reduz extremos térmicos.",
+      "Incorreta: A umidade elimina as estações não responde adequadamente ao que foi perguntado; A influência marítima reduz extremos térmicos.",
+      "Incorreta: O vento impede qualquer variação não responde adequadamente ao que foi perguntado; A influência marítima reduz extremos térmicos.",
+      "Incorreta: A latitude deixa de influenciar não responde adequadamente ao que foi perguntado; A influência marítima reduz extremos térmicos."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-02-4",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Clima",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A amplitude térmica anual tende a ser menor em áreas litorâneas porque: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "O oceano aquece e esfria mais lentamente que a terra",
+      "O mar não recebe radiação solar",
+      "A umidade elimina as estações",
+      "O vento impede qualquer variação",
+      "A latitude deixa de influenciar"
+    ],
+    "answer": 0,
+    "explain": "A água tem elevada capacidade térmica e modera variações de temperatura nas áreas costeiras.",
+    "reasoning": "A influência marítima reduz extremos térmicos.",
+    "tip": "Associe maritimidade à moderação térmica.",
+    "whyOptions": [
+      "Correta: A água tem elevada capacidade térmica e modera variações de temperatura nas áreas costeiras.",
+      "Incorreta: O mar não recebe radiação solar não responde adequadamente ao que foi perguntado; A influência marítima reduz extremos térmicos.",
+      "Incorreta: A umidade elimina as estações não responde adequadamente ao que foi perguntado; A influência marítima reduz extremos térmicos.",
+      "Incorreta: O vento impede qualquer variação não responde adequadamente ao que foi perguntado; A influência marítima reduz extremos térmicos.",
+      "Incorreta: A latitude deixa de influenciar não responde adequadamente ao que foi perguntado; A influência marítima reduz extremos térmicos."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-03-1",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Urbanização",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: O crescimento urbano sem planejamento pode ampliar:",
+    "options": [
+      "A oferta automática de saneamento",
+      "A segregação socioespacial e a ocupação de áreas de risco",
+      "A distribuição igualitária de renda",
+      "A eliminação do trânsito",
+      "A redução inevitável das periferias"
+    ],
+    "answer": 1,
+    "explain": "Quando infraestrutura e habitação não acompanham a expansão urbana, aumentam desigualdades e vulnerabilidades.",
+    "reasoning": "A urbanização desigual produz periferização e pressão sobre serviços.",
+    "tip": "Relacione planejamento urbano e acesso à infraestrutura.",
+    "whyOptions": [
+      "Incorreta: A oferta automática de saneamento não responde adequadamente ao que foi perguntado; A urbanização desigual produz periferização e pressão sobre serviços.",
+      "Correta: Quando infraestrutura e habitação não acompanham a expansão urbana, aumentam desigualdades e vulnerabilidades.",
+      "Incorreta: A distribuição igualitária de renda não responde adequadamente ao que foi perguntado; A urbanização desigual produz periferização e pressão sobre serviços.",
+      "Incorreta: A eliminação do trânsito não responde adequadamente ao que foi perguntado; A urbanização desigual produz periferização e pressão sobre serviços.",
+      "Incorreta: A redução inevitável das periferias não responde adequadamente ao que foi perguntado; A urbanização desigual produz periferização e pressão sobre serviços."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-03-2",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Urbanização",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: O crescimento urbano sem planejamento pode ampliar: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "A oferta automática de saneamento",
+      "A segregação socioespacial e a ocupação de áreas de risco",
+      "A distribuição igualitária de renda",
+      "A eliminação do trânsito",
+      "A redução inevitável das periferias"
+    ],
+    "answer": 1,
+    "explain": "Quando infraestrutura e habitação não acompanham a expansão urbana, aumentam desigualdades e vulnerabilidades.",
+    "reasoning": "A urbanização desigual produz periferização e pressão sobre serviços.",
+    "tip": "Relacione planejamento urbano e acesso à infraestrutura.",
+    "whyOptions": [
+      "Incorreta: A oferta automática de saneamento não responde adequadamente ao que foi perguntado; A urbanização desigual produz periferização e pressão sobre serviços.",
+      "Correta: Quando infraestrutura e habitação não acompanham a expansão urbana, aumentam desigualdades e vulnerabilidades.",
+      "Incorreta: A distribuição igualitária de renda não responde adequadamente ao que foi perguntado; A urbanização desigual produz periferização e pressão sobre serviços.",
+      "Incorreta: A eliminação do trânsito não responde adequadamente ao que foi perguntado; A urbanização desigual produz periferização e pressão sobre serviços.",
+      "Incorreta: A redução inevitável das periferias não responde adequadamente ao que foi perguntado; A urbanização desigual produz periferização e pressão sobre serviços."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-03-3",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Urbanização",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: O crescimento urbano sem planejamento pode ampliar: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "A oferta automática de saneamento",
+      "A segregação socioespacial e a ocupação de áreas de risco",
+      "A distribuição igualitária de renda",
+      "A eliminação do trânsito",
+      "A redução inevitável das periferias"
+    ],
+    "answer": 1,
+    "explain": "Quando infraestrutura e habitação não acompanham a expansão urbana, aumentam desigualdades e vulnerabilidades.",
+    "reasoning": "A urbanização desigual produz periferização e pressão sobre serviços.",
+    "tip": "Relacione planejamento urbano e acesso à infraestrutura.",
+    "whyOptions": [
+      "Incorreta: A oferta automática de saneamento não responde adequadamente ao que foi perguntado; A urbanização desigual produz periferização e pressão sobre serviços.",
+      "Correta: Quando infraestrutura e habitação não acompanham a expansão urbana, aumentam desigualdades e vulnerabilidades.",
+      "Incorreta: A distribuição igualitária de renda não responde adequadamente ao que foi perguntado; A urbanização desigual produz periferização e pressão sobre serviços.",
+      "Incorreta: A eliminação do trânsito não responde adequadamente ao que foi perguntado; A urbanização desigual produz periferização e pressão sobre serviços.",
+      "Incorreta: A redução inevitável das periferias não responde adequadamente ao que foi perguntado; A urbanização desigual produz periferização e pressão sobre serviços."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-03-4",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Urbanização",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: O crescimento urbano sem planejamento pode ampliar: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "A oferta automática de saneamento",
+      "A segregação socioespacial e a ocupação de áreas de risco",
+      "A distribuição igualitária de renda",
+      "A eliminação do trânsito",
+      "A redução inevitável das periferias"
+    ],
+    "answer": 1,
+    "explain": "Quando infraestrutura e habitação não acompanham a expansão urbana, aumentam desigualdades e vulnerabilidades.",
+    "reasoning": "A urbanização desigual produz periferização e pressão sobre serviços.",
+    "tip": "Relacione planejamento urbano e acesso à infraestrutura.",
+    "whyOptions": [
+      "Incorreta: A oferta automática de saneamento não responde adequadamente ao que foi perguntado; A urbanização desigual produz periferização e pressão sobre serviços.",
+      "Correta: Quando infraestrutura e habitação não acompanham a expansão urbana, aumentam desigualdades e vulnerabilidades.",
+      "Incorreta: A distribuição igualitária de renda não responde adequadamente ao que foi perguntado; A urbanização desigual produz periferização e pressão sobre serviços.",
+      "Incorreta: A eliminação do trânsito não responde adequadamente ao que foi perguntado; A urbanização desigual produz periferização e pressão sobre serviços.",
+      "Incorreta: A redução inevitável das periferias não responde adequadamente ao que foi perguntado; A urbanização desigual produz periferização e pressão sobre serviços."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-04-1",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Globalização",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Uma característica da globalização contemporânea é:",
+    "options": [
+      "Redução absoluta dos fluxos de informação",
+      "Intensificação das conexões econômicas, culturais e informacionais",
+      "Fim das empresas transnacionais",
+      "Isolamento completo dos mercados",
+      "Desaparecimento das redes digitais"
+    ],
+    "answer": 1,
+    "explain": "A globalização amplia a circulação de capitais, mercadorias, informações e referências culturais, embora de forma desigual.",
+    "reasoning": "As redes conectam lugares em diferentes escalas.",
+    "tip": "Considere fluxos e desigualdades.",
+    "whyOptions": [
+      "Incorreta: Redução absoluta dos fluxos de informação não responde adequadamente ao que foi perguntado; As redes conectam lugares em diferentes escalas.",
+      "Correta: A globalização amplia a circulação de capitais, mercadorias, informações e referências culturais, embora de forma desigual.",
+      "Incorreta: Fim das empresas transnacionais não responde adequadamente ao que foi perguntado; As redes conectam lugares em diferentes escalas.",
+      "Incorreta: Isolamento completo dos mercados não responde adequadamente ao que foi perguntado; As redes conectam lugares em diferentes escalas.",
+      "Incorreta: Desaparecimento das redes digitais não responde adequadamente ao que foi perguntado; As redes conectam lugares em diferentes escalas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-04-2",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Globalização",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Uma característica da globalização contemporânea é: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Redução absoluta dos fluxos de informação",
+      "Intensificação das conexões econômicas, culturais e informacionais",
+      "Fim das empresas transnacionais",
+      "Isolamento completo dos mercados",
+      "Desaparecimento das redes digitais"
+    ],
+    "answer": 1,
+    "explain": "A globalização amplia a circulação de capitais, mercadorias, informações e referências culturais, embora de forma desigual.",
+    "reasoning": "As redes conectam lugares em diferentes escalas.",
+    "tip": "Considere fluxos e desigualdades.",
+    "whyOptions": [
+      "Incorreta: Redução absoluta dos fluxos de informação não responde adequadamente ao que foi perguntado; As redes conectam lugares em diferentes escalas.",
+      "Correta: A globalização amplia a circulação de capitais, mercadorias, informações e referências culturais, embora de forma desigual.",
+      "Incorreta: Fim das empresas transnacionais não responde adequadamente ao que foi perguntado; As redes conectam lugares em diferentes escalas.",
+      "Incorreta: Isolamento completo dos mercados não responde adequadamente ao que foi perguntado; As redes conectam lugares em diferentes escalas.",
+      "Incorreta: Desaparecimento das redes digitais não responde adequadamente ao que foi perguntado; As redes conectam lugares em diferentes escalas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-04-3",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Globalização",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Uma característica da globalização contemporânea é: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Redução absoluta dos fluxos de informação",
+      "Intensificação das conexões econômicas, culturais e informacionais",
+      "Fim das empresas transnacionais",
+      "Isolamento completo dos mercados",
+      "Desaparecimento das redes digitais"
+    ],
+    "answer": 1,
+    "explain": "A globalização amplia a circulação de capitais, mercadorias, informações e referências culturais, embora de forma desigual.",
+    "reasoning": "As redes conectam lugares em diferentes escalas.",
+    "tip": "Considere fluxos e desigualdades.",
+    "whyOptions": [
+      "Incorreta: Redução absoluta dos fluxos de informação não responde adequadamente ao que foi perguntado; As redes conectam lugares em diferentes escalas.",
+      "Correta: A globalização amplia a circulação de capitais, mercadorias, informações e referências culturais, embora de forma desigual.",
+      "Incorreta: Fim das empresas transnacionais não responde adequadamente ao que foi perguntado; As redes conectam lugares em diferentes escalas.",
+      "Incorreta: Isolamento completo dos mercados não responde adequadamente ao que foi perguntado; As redes conectam lugares em diferentes escalas.",
+      "Incorreta: Desaparecimento das redes digitais não responde adequadamente ao que foi perguntado; As redes conectam lugares em diferentes escalas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-04-4",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Globalização",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Uma característica da globalização contemporânea é: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Redução absoluta dos fluxos de informação",
+      "Intensificação das conexões econômicas, culturais e informacionais",
+      "Fim das empresas transnacionais",
+      "Isolamento completo dos mercados",
+      "Desaparecimento das redes digitais"
+    ],
+    "answer": 1,
+    "explain": "A globalização amplia a circulação de capitais, mercadorias, informações e referências culturais, embora de forma desigual.",
+    "reasoning": "As redes conectam lugares em diferentes escalas.",
+    "tip": "Considere fluxos e desigualdades.",
+    "whyOptions": [
+      "Incorreta: Redução absoluta dos fluxos de informação não responde adequadamente ao que foi perguntado; As redes conectam lugares em diferentes escalas.",
+      "Correta: A globalização amplia a circulação de capitais, mercadorias, informações e referências culturais, embora de forma desigual.",
+      "Incorreta: Fim das empresas transnacionais não responde adequadamente ao que foi perguntado; As redes conectam lugares em diferentes escalas.",
+      "Incorreta: Isolamento completo dos mercados não responde adequadamente ao que foi perguntado; As redes conectam lugares em diferentes escalas.",
+      "Incorreta: Desaparecimento das redes digitais não responde adequadamente ao que foi perguntado; As redes conectam lugares em diferentes escalas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-05-1",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Relevo",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: O intemperismo corresponde:",
+    "options": [
+      "Ao desgaste e à alteração das rochas no próprio local",
+      "Ao transporte de sedimentos exclusivamente por rios",
+      "À formação de magma",
+      "À movimentação das placas tectônicas",
+      "À deposição marinha apenas"
+    ],
+    "answer": 0,
+    "explain": "Intemperismo desagrega ou altera rochas por processos físicos, químicos e biológicos.",
+    "reasoning": "Erosão envolve remoção e transporte; intemperismo atua na alteração da rocha.",
+    "tip": "Diferencie alteração in situ de transporte.",
+    "whyOptions": [
+      "Correta: Intemperismo desagrega ou altera rochas por processos físicos, químicos e biológicos.",
+      "Incorreta: Ao transporte de sedimentos exclusivamente por rios não responde adequadamente ao que foi perguntado; Erosão envolve remoção e transporte; intemperismo atua na alteração da rocha.",
+      "Incorreta: À formação de magma não responde adequadamente ao que foi perguntado; Erosão envolve remoção e transporte; intemperismo atua na alteração da rocha.",
+      "Incorreta: À movimentação das placas tectônicas não responde adequadamente ao que foi perguntado; Erosão envolve remoção e transporte; intemperismo atua na alteração da rocha.",
+      "Incorreta: À deposição marinha apenas não responde adequadamente ao que foi perguntado; Erosão envolve remoção e transporte; intemperismo atua na alteração da rocha."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-05-2",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Relevo",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: O intemperismo corresponde: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Ao desgaste e à alteração das rochas no próprio local",
+      "Ao transporte de sedimentos exclusivamente por rios",
+      "À formação de magma",
+      "À movimentação das placas tectônicas",
+      "À deposição marinha apenas"
+    ],
+    "answer": 0,
+    "explain": "Intemperismo desagrega ou altera rochas por processos físicos, químicos e biológicos.",
+    "reasoning": "Erosão envolve remoção e transporte; intemperismo atua na alteração da rocha.",
+    "tip": "Diferencie alteração in situ de transporte.",
+    "whyOptions": [
+      "Correta: Intemperismo desagrega ou altera rochas por processos físicos, químicos e biológicos.",
+      "Incorreta: Ao transporte de sedimentos exclusivamente por rios não responde adequadamente ao que foi perguntado; Erosão envolve remoção e transporte; intemperismo atua na alteração da rocha.",
+      "Incorreta: À formação de magma não responde adequadamente ao que foi perguntado; Erosão envolve remoção e transporte; intemperismo atua na alteração da rocha.",
+      "Incorreta: À movimentação das placas tectônicas não responde adequadamente ao que foi perguntado; Erosão envolve remoção e transporte; intemperismo atua na alteração da rocha.",
+      "Incorreta: À deposição marinha apenas não responde adequadamente ao que foi perguntado; Erosão envolve remoção e transporte; intemperismo atua na alteração da rocha."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-05-3",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Relevo",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: O intemperismo corresponde: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Ao desgaste e à alteração das rochas no próprio local",
+      "Ao transporte de sedimentos exclusivamente por rios",
+      "À formação de magma",
+      "À movimentação das placas tectônicas",
+      "À deposição marinha apenas"
+    ],
+    "answer": 0,
+    "explain": "Intemperismo desagrega ou altera rochas por processos físicos, químicos e biológicos.",
+    "reasoning": "Erosão envolve remoção e transporte; intemperismo atua na alteração da rocha.",
+    "tip": "Diferencie alteração in situ de transporte.",
+    "whyOptions": [
+      "Correta: Intemperismo desagrega ou altera rochas por processos físicos, químicos e biológicos.",
+      "Incorreta: Ao transporte de sedimentos exclusivamente por rios não responde adequadamente ao que foi perguntado; Erosão envolve remoção e transporte; intemperismo atua na alteração da rocha.",
+      "Incorreta: À formação de magma não responde adequadamente ao que foi perguntado; Erosão envolve remoção e transporte; intemperismo atua na alteração da rocha.",
+      "Incorreta: À movimentação das placas tectônicas não responde adequadamente ao que foi perguntado; Erosão envolve remoção e transporte; intemperismo atua na alteração da rocha.",
+      "Incorreta: À deposição marinha apenas não responde adequadamente ao que foi perguntado; Erosão envolve remoção e transporte; intemperismo atua na alteração da rocha."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-05-4",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Relevo",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: O intemperismo corresponde: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Ao desgaste e à alteração das rochas no próprio local",
+      "Ao transporte de sedimentos exclusivamente por rios",
+      "À formação de magma",
+      "À movimentação das placas tectônicas",
+      "À deposição marinha apenas"
+    ],
+    "answer": 0,
+    "explain": "Intemperismo desagrega ou altera rochas por processos físicos, químicos e biológicos.",
+    "reasoning": "Erosão envolve remoção e transporte; intemperismo atua na alteração da rocha.",
+    "tip": "Diferencie alteração in situ de transporte.",
+    "whyOptions": [
+      "Correta: Intemperismo desagrega ou altera rochas por processos físicos, químicos e biológicos.",
+      "Incorreta: Ao transporte de sedimentos exclusivamente por rios não responde adequadamente ao que foi perguntado; Erosão envolve remoção e transporte; intemperismo atua na alteração da rocha.",
+      "Incorreta: À formação de magma não responde adequadamente ao que foi perguntado; Erosão envolve remoção e transporte; intemperismo atua na alteração da rocha.",
+      "Incorreta: À movimentação das placas tectônicas não responde adequadamente ao que foi perguntado; Erosão envolve remoção e transporte; intemperismo atua na alteração da rocha.",
+      "Incorreta: À deposição marinha apenas não responde adequadamente ao que foi perguntado; Erosão envolve remoção e transporte; intemperismo atua na alteração da rocha."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-06-1",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Hidrografia",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Uma bacia hidrográfica é:",
+    "options": [
+      "Uma área drenada por um rio principal e seus afluentes",
+      "Apenas o leito de um rio",
+      "Um conjunto de oceanos",
+      "Uma região sem divisores de água",
+      "Uma área definida exclusivamente pelo clima"
+    ],
+    "answer": 0,
+    "explain": "A bacia reúne a área cujas águas escoam para um mesmo sistema fluvial.",
+    "reasoning": "Divisores de água delimitam bacias vizinhas.",
+    "tip": "Associe bacia a drenagem e afluentes.",
+    "whyOptions": [
+      "Correta: A bacia reúne a área cujas águas escoam para um mesmo sistema fluvial.",
+      "Incorreta: Apenas o leito de um rio não responde adequadamente ao que foi perguntado; Divisores de água delimitam bacias vizinhas.",
+      "Incorreta: Um conjunto de oceanos não responde adequadamente ao que foi perguntado; Divisores de água delimitam bacias vizinhas.",
+      "Incorreta: Uma região sem divisores de água não responde adequadamente ao que foi perguntado; Divisores de água delimitam bacias vizinhas.",
+      "Incorreta: Uma área definida exclusivamente pelo clima não responde adequadamente ao que foi perguntado; Divisores de água delimitam bacias vizinhas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-06-2",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Hidrografia",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Uma bacia hidrográfica é: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Uma área drenada por um rio principal e seus afluentes",
+      "Apenas o leito de um rio",
+      "Um conjunto de oceanos",
+      "Uma região sem divisores de água",
+      "Uma área definida exclusivamente pelo clima"
+    ],
+    "answer": 0,
+    "explain": "A bacia reúne a área cujas águas escoam para um mesmo sistema fluvial.",
+    "reasoning": "Divisores de água delimitam bacias vizinhas.",
+    "tip": "Associe bacia a drenagem e afluentes.",
+    "whyOptions": [
+      "Correta: A bacia reúne a área cujas águas escoam para um mesmo sistema fluvial.",
+      "Incorreta: Apenas o leito de um rio não responde adequadamente ao que foi perguntado; Divisores de água delimitam bacias vizinhas.",
+      "Incorreta: Um conjunto de oceanos não responde adequadamente ao que foi perguntado; Divisores de água delimitam bacias vizinhas.",
+      "Incorreta: Uma região sem divisores de água não responde adequadamente ao que foi perguntado; Divisores de água delimitam bacias vizinhas.",
+      "Incorreta: Uma área definida exclusivamente pelo clima não responde adequadamente ao que foi perguntado; Divisores de água delimitam bacias vizinhas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-06-3",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Hidrografia",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Uma bacia hidrográfica é: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Uma área drenada por um rio principal e seus afluentes",
+      "Apenas o leito de um rio",
+      "Um conjunto de oceanos",
+      "Uma região sem divisores de água",
+      "Uma área definida exclusivamente pelo clima"
+    ],
+    "answer": 0,
+    "explain": "A bacia reúne a área cujas águas escoam para um mesmo sistema fluvial.",
+    "reasoning": "Divisores de água delimitam bacias vizinhas.",
+    "tip": "Associe bacia a drenagem e afluentes.",
+    "whyOptions": [
+      "Correta: A bacia reúne a área cujas águas escoam para um mesmo sistema fluvial.",
+      "Incorreta: Apenas o leito de um rio não responde adequadamente ao que foi perguntado; Divisores de água delimitam bacias vizinhas.",
+      "Incorreta: Um conjunto de oceanos não responde adequadamente ao que foi perguntado; Divisores de água delimitam bacias vizinhas.",
+      "Incorreta: Uma região sem divisores de água não responde adequadamente ao que foi perguntado; Divisores de água delimitam bacias vizinhas.",
+      "Incorreta: Uma área definida exclusivamente pelo clima não responde adequadamente ao que foi perguntado; Divisores de água delimitam bacias vizinhas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-06-4",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Hidrografia",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Uma bacia hidrográfica é: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Uma área drenada por um rio principal e seus afluentes",
+      "Apenas o leito de um rio",
+      "Um conjunto de oceanos",
+      "Uma região sem divisores de água",
+      "Uma área definida exclusivamente pelo clima"
+    ],
+    "answer": 0,
+    "explain": "A bacia reúne a área cujas águas escoam para um mesmo sistema fluvial.",
+    "reasoning": "Divisores de água delimitam bacias vizinhas.",
+    "tip": "Associe bacia a drenagem e afluentes.",
+    "whyOptions": [
+      "Correta: A bacia reúne a área cujas águas escoam para um mesmo sistema fluvial.",
+      "Incorreta: Apenas o leito de um rio não responde adequadamente ao que foi perguntado; Divisores de água delimitam bacias vizinhas.",
+      "Incorreta: Um conjunto de oceanos não responde adequadamente ao que foi perguntado; Divisores de água delimitam bacias vizinhas.",
+      "Incorreta: Uma região sem divisores de água não responde adequadamente ao que foi perguntado; Divisores de água delimitam bacias vizinhas.",
+      "Incorreta: Uma área definida exclusivamente pelo clima não responde adequadamente ao que foi perguntado; Divisores de água delimitam bacias vizinhas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-07-1",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Agricultura",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A concentração fundiária significa:",
+    "options": [
+      "Distribuição igualitária de pequenas propriedades",
+      "Grande parcela das terras nas mãos de poucos proprietários",
+      "Ausência de propriedade rural",
+      "Predomínio exclusivo da agricultura familiar",
+      "Fim dos conflitos no campo"
+    ],
+    "answer": 1,
+    "explain": "A concentração fundiária expressa desigualdade na distribuição da propriedade da terra.",
+    "reasoning": "A estrutura fundiária influencia conflitos e acesso a recursos.",
+    "tip": "Observe quem controla a terra e em que proporção.",
+    "whyOptions": [
+      "Incorreta: Distribuição igualitária de pequenas propriedades não responde adequadamente ao que foi perguntado; A estrutura fundiária influencia conflitos e acesso a recursos.",
+      "Correta: A concentração fundiária expressa desigualdade na distribuição da propriedade da terra.",
+      "Incorreta: Ausência de propriedade rural não responde adequadamente ao que foi perguntado; A estrutura fundiária influencia conflitos e acesso a recursos.",
+      "Incorreta: Predomínio exclusivo da agricultura familiar não responde adequadamente ao que foi perguntado; A estrutura fundiária influencia conflitos e acesso a recursos.",
+      "Incorreta: Fim dos conflitos no campo não responde adequadamente ao que foi perguntado; A estrutura fundiária influencia conflitos e acesso a recursos."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-07-2",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Agricultura",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A concentração fundiária significa: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Distribuição igualitária de pequenas propriedades",
+      "Grande parcela das terras nas mãos de poucos proprietários",
+      "Ausência de propriedade rural",
+      "Predomínio exclusivo da agricultura familiar",
+      "Fim dos conflitos no campo"
+    ],
+    "answer": 1,
+    "explain": "A concentração fundiária expressa desigualdade na distribuição da propriedade da terra.",
+    "reasoning": "A estrutura fundiária influencia conflitos e acesso a recursos.",
+    "tip": "Observe quem controla a terra e em que proporção.",
+    "whyOptions": [
+      "Incorreta: Distribuição igualitária de pequenas propriedades não responde adequadamente ao que foi perguntado; A estrutura fundiária influencia conflitos e acesso a recursos.",
+      "Correta: A concentração fundiária expressa desigualdade na distribuição da propriedade da terra.",
+      "Incorreta: Ausência de propriedade rural não responde adequadamente ao que foi perguntado; A estrutura fundiária influencia conflitos e acesso a recursos.",
+      "Incorreta: Predomínio exclusivo da agricultura familiar não responde adequadamente ao que foi perguntado; A estrutura fundiária influencia conflitos e acesso a recursos.",
+      "Incorreta: Fim dos conflitos no campo não responde adequadamente ao que foi perguntado; A estrutura fundiária influencia conflitos e acesso a recursos."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-07-3",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Agricultura",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A concentração fundiária significa: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Distribuição igualitária de pequenas propriedades",
+      "Grande parcela das terras nas mãos de poucos proprietários",
+      "Ausência de propriedade rural",
+      "Predomínio exclusivo da agricultura familiar",
+      "Fim dos conflitos no campo"
+    ],
+    "answer": 1,
+    "explain": "A concentração fundiária expressa desigualdade na distribuição da propriedade da terra.",
+    "reasoning": "A estrutura fundiária influencia conflitos e acesso a recursos.",
+    "tip": "Observe quem controla a terra e em que proporção.",
+    "whyOptions": [
+      "Incorreta: Distribuição igualitária de pequenas propriedades não responde adequadamente ao que foi perguntado; A estrutura fundiária influencia conflitos e acesso a recursos.",
+      "Correta: A concentração fundiária expressa desigualdade na distribuição da propriedade da terra.",
+      "Incorreta: Ausência de propriedade rural não responde adequadamente ao que foi perguntado; A estrutura fundiária influencia conflitos e acesso a recursos.",
+      "Incorreta: Predomínio exclusivo da agricultura familiar não responde adequadamente ao que foi perguntado; A estrutura fundiária influencia conflitos e acesso a recursos.",
+      "Incorreta: Fim dos conflitos no campo não responde adequadamente ao que foi perguntado; A estrutura fundiária influencia conflitos e acesso a recursos."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-07-4",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Agricultura",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A concentração fundiária significa: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Distribuição igualitária de pequenas propriedades",
+      "Grande parcela das terras nas mãos de poucos proprietários",
+      "Ausência de propriedade rural",
+      "Predomínio exclusivo da agricultura familiar",
+      "Fim dos conflitos no campo"
+    ],
+    "answer": 1,
+    "explain": "A concentração fundiária expressa desigualdade na distribuição da propriedade da terra.",
+    "reasoning": "A estrutura fundiária influencia conflitos e acesso a recursos.",
+    "tip": "Observe quem controla a terra e em que proporção.",
+    "whyOptions": [
+      "Incorreta: Distribuição igualitária de pequenas propriedades não responde adequadamente ao que foi perguntado; A estrutura fundiária influencia conflitos e acesso a recursos.",
+      "Correta: A concentração fundiária expressa desigualdade na distribuição da propriedade da terra.",
+      "Incorreta: Ausência de propriedade rural não responde adequadamente ao que foi perguntado; A estrutura fundiária influencia conflitos e acesso a recursos.",
+      "Incorreta: Predomínio exclusivo da agricultura familiar não responde adequadamente ao que foi perguntado; A estrutura fundiária influencia conflitos e acesso a recursos.",
+      "Incorreta: Fim dos conflitos no campo não responde adequadamente ao que foi perguntado; A estrutura fundiária influencia conflitos e acesso a recursos."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-08-1",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Demografia",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A taxa de natalidade corresponde ao número de nascimentos em relação:",
+    "options": [
+      "À população total, em determinado período",
+      "Apenas ao número de idosos",
+      "À área territorial em km²",
+      "Ao total de imigrantes",
+      "À população economicamente ativa somente"
+    ],
+    "answer": 0,
+    "explain": "A taxa bruta de natalidade relaciona nascimentos ocorridos no período à população média, usualmente por mil habitantes.",
+    "reasoning": "É um indicador demográfico, não uma contagem absoluta.",
+    "tip": "Diferencie taxa de número absoluto.",
+    "whyOptions": [
+      "Correta: A taxa bruta de natalidade relaciona nascimentos ocorridos no período à população média, usualmente por mil habitantes.",
+      "Incorreta: Apenas ao número de idosos não responde adequadamente ao que foi perguntado; É um indicador demográfico, não uma contagem absoluta.",
+      "Incorreta: À área territorial em km² não responde adequadamente ao que foi perguntado; É um indicador demográfico, não uma contagem absoluta.",
+      "Incorreta: Ao total de imigrantes não responde adequadamente ao que foi perguntado; É um indicador demográfico, não uma contagem absoluta.",
+      "Incorreta: À população economicamente ativa somente não responde adequadamente ao que foi perguntado; É um indicador demográfico, não uma contagem absoluta."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-08-2",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Demografia",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A taxa de natalidade corresponde ao número de nascimentos em relação: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "À população total, em determinado período",
+      "Apenas ao número de idosos",
+      "À área territorial em km²",
+      "Ao total de imigrantes",
+      "À população economicamente ativa somente"
+    ],
+    "answer": 0,
+    "explain": "A taxa bruta de natalidade relaciona nascimentos ocorridos no período à população média, usualmente por mil habitantes.",
+    "reasoning": "É um indicador demográfico, não uma contagem absoluta.",
+    "tip": "Diferencie taxa de número absoluto.",
+    "whyOptions": [
+      "Correta: A taxa bruta de natalidade relaciona nascimentos ocorridos no período à população média, usualmente por mil habitantes.",
+      "Incorreta: Apenas ao número de idosos não responde adequadamente ao que foi perguntado; É um indicador demográfico, não uma contagem absoluta.",
+      "Incorreta: À área territorial em km² não responde adequadamente ao que foi perguntado; É um indicador demográfico, não uma contagem absoluta.",
+      "Incorreta: Ao total de imigrantes não responde adequadamente ao que foi perguntado; É um indicador demográfico, não uma contagem absoluta.",
+      "Incorreta: À população economicamente ativa somente não responde adequadamente ao que foi perguntado; É um indicador demográfico, não uma contagem absoluta."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-08-3",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Demografia",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A taxa de natalidade corresponde ao número de nascimentos em relação: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "À população total, em determinado período",
+      "Apenas ao número de idosos",
+      "À área territorial em km²",
+      "Ao total de imigrantes",
+      "À população economicamente ativa somente"
+    ],
+    "answer": 0,
+    "explain": "A taxa bruta de natalidade relaciona nascimentos ocorridos no período à população média, usualmente por mil habitantes.",
+    "reasoning": "É um indicador demográfico, não uma contagem absoluta.",
+    "tip": "Diferencie taxa de número absoluto.",
+    "whyOptions": [
+      "Correta: A taxa bruta de natalidade relaciona nascimentos ocorridos no período à população média, usualmente por mil habitantes.",
+      "Incorreta: Apenas ao número de idosos não responde adequadamente ao que foi perguntado; É um indicador demográfico, não uma contagem absoluta.",
+      "Incorreta: À área territorial em km² não responde adequadamente ao que foi perguntado; É um indicador demográfico, não uma contagem absoluta.",
+      "Incorreta: Ao total de imigrantes não responde adequadamente ao que foi perguntado; É um indicador demográfico, não uma contagem absoluta.",
+      "Incorreta: À população economicamente ativa somente não responde adequadamente ao que foi perguntado; É um indicador demográfico, não uma contagem absoluta."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-08-4",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Demografia",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A taxa de natalidade corresponde ao número de nascimentos em relação: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "À população total, em determinado período",
+      "Apenas ao número de idosos",
+      "À área territorial em km²",
+      "Ao total de imigrantes",
+      "À população economicamente ativa somente"
+    ],
+    "answer": 0,
+    "explain": "A taxa bruta de natalidade relaciona nascimentos ocorridos no período à população média, usualmente por mil habitantes.",
+    "reasoning": "É um indicador demográfico, não uma contagem absoluta.",
+    "tip": "Diferencie taxa de número absoluto.",
+    "whyOptions": [
+      "Correta: A taxa bruta de natalidade relaciona nascimentos ocorridos no período à população média, usualmente por mil habitantes.",
+      "Incorreta: Apenas ao número de idosos não responde adequadamente ao que foi perguntado; É um indicador demográfico, não uma contagem absoluta.",
+      "Incorreta: À área territorial em km² não responde adequadamente ao que foi perguntado; É um indicador demográfico, não uma contagem absoluta.",
+      "Incorreta: Ao total de imigrantes não responde adequadamente ao que foi perguntado; É um indicador demográfico, não uma contagem absoluta.",
+      "Incorreta: À população economicamente ativa somente não responde adequadamente ao que foi perguntado; É um indicador demográfico, não uma contagem absoluta."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-09-1",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Energia",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Uma vantagem da energia eólica é:",
+    "options": [
+      "Não depender de ventos",
+      "Emitir grandes quantidades de CO₂ na operação",
+      "Ser uma fonte renovável durante a geração",
+      "Exigir combustão de carvão",
+      "Produzir energia apenas à noite"
+    ],
+    "answer": 2,
+    "explain": "O vento é renovável e a geração eólica não exige combustão de combustível durante a operação.",
+    "reasoning": "Há impactos territoriais e ambientais, mas a fonte é renovável.",
+    "tip": "Diferencie renovabilidade de ausência total de impactos.",
+    "whyOptions": [
+      "Incorreta: Não depender de ventos não responde adequadamente ao que foi perguntado; Há impactos territoriais e ambientais, mas a fonte é renovável.",
+      "Incorreta: Emitir grandes quantidades de CO₂ na operação não responde adequadamente ao que foi perguntado; Há impactos territoriais e ambientais, mas a fonte é renovável.",
+      "Correta: O vento é renovável e a geração eólica não exige combustão de combustível durante a operação.",
+      "Incorreta: Exigir combustão de carvão não responde adequadamente ao que foi perguntado; Há impactos territoriais e ambientais, mas a fonte é renovável.",
+      "Incorreta: Produzir energia apenas à noite não responde adequadamente ao que foi perguntado; Há impactos territoriais e ambientais, mas a fonte é renovável."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-09-2",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Energia",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Uma vantagem da energia eólica é: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Não depender de ventos",
+      "Emitir grandes quantidades de CO₂ na operação",
+      "Ser uma fonte renovável durante a geração",
+      "Exigir combustão de carvão",
+      "Produzir energia apenas à noite"
+    ],
+    "answer": 2,
+    "explain": "O vento é renovável e a geração eólica não exige combustão de combustível durante a operação.",
+    "reasoning": "Há impactos territoriais e ambientais, mas a fonte é renovável.",
+    "tip": "Diferencie renovabilidade de ausência total de impactos.",
+    "whyOptions": [
+      "Incorreta: Não depender de ventos não responde adequadamente ao que foi perguntado; Há impactos territoriais e ambientais, mas a fonte é renovável.",
+      "Incorreta: Emitir grandes quantidades de CO₂ na operação não responde adequadamente ao que foi perguntado; Há impactos territoriais e ambientais, mas a fonte é renovável.",
+      "Correta: O vento é renovável e a geração eólica não exige combustão de combustível durante a operação.",
+      "Incorreta: Exigir combustão de carvão não responde adequadamente ao que foi perguntado; Há impactos territoriais e ambientais, mas a fonte é renovável.",
+      "Incorreta: Produzir energia apenas à noite não responde adequadamente ao que foi perguntado; Há impactos territoriais e ambientais, mas a fonte é renovável."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-09-3",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Energia",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Uma vantagem da energia eólica é: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Não depender de ventos",
+      "Emitir grandes quantidades de CO₂ na operação",
+      "Ser uma fonte renovável durante a geração",
+      "Exigir combustão de carvão",
+      "Produzir energia apenas à noite"
+    ],
+    "answer": 2,
+    "explain": "O vento é renovável e a geração eólica não exige combustão de combustível durante a operação.",
+    "reasoning": "Há impactos territoriais e ambientais, mas a fonte é renovável.",
+    "tip": "Diferencie renovabilidade de ausência total de impactos.",
+    "whyOptions": [
+      "Incorreta: Não depender de ventos não responde adequadamente ao que foi perguntado; Há impactos territoriais e ambientais, mas a fonte é renovável.",
+      "Incorreta: Emitir grandes quantidades de CO₂ na operação não responde adequadamente ao que foi perguntado; Há impactos territoriais e ambientais, mas a fonte é renovável.",
+      "Correta: O vento é renovável e a geração eólica não exige combustão de combustível durante a operação.",
+      "Incorreta: Exigir combustão de carvão não responde adequadamente ao que foi perguntado; Há impactos territoriais e ambientais, mas a fonte é renovável.",
+      "Incorreta: Produzir energia apenas à noite não responde adequadamente ao que foi perguntado; Há impactos territoriais e ambientais, mas a fonte é renovável."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-09-4",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Energia",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Uma vantagem da energia eólica é: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Não depender de ventos",
+      "Emitir grandes quantidades de CO₂ na operação",
+      "Ser uma fonte renovável durante a geração",
+      "Exigir combustão de carvão",
+      "Produzir energia apenas à noite"
+    ],
+    "answer": 2,
+    "explain": "O vento é renovável e a geração eólica não exige combustão de combustível durante a operação.",
+    "reasoning": "Há impactos territoriais e ambientais, mas a fonte é renovável.",
+    "tip": "Diferencie renovabilidade de ausência total de impactos.",
+    "whyOptions": [
+      "Incorreta: Não depender de ventos não responde adequadamente ao que foi perguntado; Há impactos territoriais e ambientais, mas a fonte é renovável.",
+      "Incorreta: Emitir grandes quantidades de CO₂ na operação não responde adequadamente ao que foi perguntado; Há impactos territoriais e ambientais, mas a fonte é renovável.",
+      "Correta: O vento é renovável e a geração eólica não exige combustão de combustível durante a operação.",
+      "Incorreta: Exigir combustão de carvão não responde adequadamente ao que foi perguntado; Há impactos territoriais e ambientais, mas a fonte é renovável.",
+      "Incorreta: Produzir energia apenas à noite não responde adequadamente ao que foi perguntado; Há impactos territoriais e ambientais, mas a fonte é renovável."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-10-1",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Indústria",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A desconcentração industrial pode ocorrer quando empresas:",
+    "options": [
+      "Transferem unidades para regiões com custos e condições mais favoráveis",
+      "Eliminam toda a produção",
+      "Deixam de usar infraestrutura",
+      "Se instalam apenas em áreas sem trabalhadores",
+      "Abandonam o mercado consumidor"
+    ],
+    "answer": 0,
+    "explain": "Empresas podem deslocar unidades em busca de incentivos, logística, mão de obra e custos menores.",
+    "reasoning": "A localização industrial responde a fatores econômicos e territoriais.",
+    "tip": "Analise custos, infraestrutura e incentivos.",
+    "whyOptions": [
+      "Correta: Empresas podem deslocar unidades em busca de incentivos, logística, mão de obra e custos menores.",
+      "Incorreta: Eliminam toda a produção não responde adequadamente ao que foi perguntado; A localização industrial responde a fatores econômicos e territoriais.",
+      "Incorreta: Deixam de usar infraestrutura não responde adequadamente ao que foi perguntado; A localização industrial responde a fatores econômicos e territoriais.",
+      "Incorreta: Se instalam apenas em áreas sem trabalhadores não responde adequadamente ao que foi perguntado; A localização industrial responde a fatores econômicos e territoriais.",
+      "Incorreta: Abandonam o mercado consumidor não responde adequadamente ao que foi perguntado; A localização industrial responde a fatores econômicos e territoriais."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-10-2",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Indústria",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A desconcentração industrial pode ocorrer quando empresas: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Transferem unidades para regiões com custos e condições mais favoráveis",
+      "Eliminam toda a produção",
+      "Deixam de usar infraestrutura",
+      "Se instalam apenas em áreas sem trabalhadores",
+      "Abandonam o mercado consumidor"
+    ],
+    "answer": 0,
+    "explain": "Empresas podem deslocar unidades em busca de incentivos, logística, mão de obra e custos menores.",
+    "reasoning": "A localização industrial responde a fatores econômicos e territoriais.",
+    "tip": "Analise custos, infraestrutura e incentivos.",
+    "whyOptions": [
+      "Correta: Empresas podem deslocar unidades em busca de incentivos, logística, mão de obra e custos menores.",
+      "Incorreta: Eliminam toda a produção não responde adequadamente ao que foi perguntado; A localização industrial responde a fatores econômicos e territoriais.",
+      "Incorreta: Deixam de usar infraestrutura não responde adequadamente ao que foi perguntado; A localização industrial responde a fatores econômicos e territoriais.",
+      "Incorreta: Se instalam apenas em áreas sem trabalhadores não responde adequadamente ao que foi perguntado; A localização industrial responde a fatores econômicos e territoriais.",
+      "Incorreta: Abandonam o mercado consumidor não responde adequadamente ao que foi perguntado; A localização industrial responde a fatores econômicos e territoriais."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-10-3",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Indústria",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A desconcentração industrial pode ocorrer quando empresas: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Transferem unidades para regiões com custos e condições mais favoráveis",
+      "Eliminam toda a produção",
+      "Deixam de usar infraestrutura",
+      "Se instalam apenas em áreas sem trabalhadores",
+      "Abandonam o mercado consumidor"
+    ],
+    "answer": 0,
+    "explain": "Empresas podem deslocar unidades em busca de incentivos, logística, mão de obra e custos menores.",
+    "reasoning": "A localização industrial responde a fatores econômicos e territoriais.",
+    "tip": "Analise custos, infraestrutura e incentivos.",
+    "whyOptions": [
+      "Correta: Empresas podem deslocar unidades em busca de incentivos, logística, mão de obra e custos menores.",
+      "Incorreta: Eliminam toda a produção não responde adequadamente ao que foi perguntado; A localização industrial responde a fatores econômicos e territoriais.",
+      "Incorreta: Deixam de usar infraestrutura não responde adequadamente ao que foi perguntado; A localização industrial responde a fatores econômicos e territoriais.",
+      "Incorreta: Se instalam apenas em áreas sem trabalhadores não responde adequadamente ao que foi perguntado; A localização industrial responde a fatores econômicos e territoriais.",
+      "Incorreta: Abandonam o mercado consumidor não responde adequadamente ao que foi perguntado; A localização industrial responde a fatores econômicos e territoriais."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-10-4",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Indústria",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A desconcentração industrial pode ocorrer quando empresas: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Transferem unidades para regiões com custos e condições mais favoráveis",
+      "Eliminam toda a produção",
+      "Deixam de usar infraestrutura",
+      "Se instalam apenas em áreas sem trabalhadores",
+      "Abandonam o mercado consumidor"
+    ],
+    "answer": 0,
+    "explain": "Empresas podem deslocar unidades em busca de incentivos, logística, mão de obra e custos menores.",
+    "reasoning": "A localização industrial responde a fatores econômicos e territoriais.",
+    "tip": "Analise custos, infraestrutura e incentivos.",
+    "whyOptions": [
+      "Correta: Empresas podem deslocar unidades em busca de incentivos, logística, mão de obra e custos menores.",
+      "Incorreta: Eliminam toda a produção não responde adequadamente ao que foi perguntado; A localização industrial responde a fatores econômicos e territoriais.",
+      "Incorreta: Deixam de usar infraestrutura não responde adequadamente ao que foi perguntado; A localização industrial responde a fatores econômicos e territoriais.",
+      "Incorreta: Se instalam apenas em áreas sem trabalhadores não responde adequadamente ao que foi perguntado; A localização industrial responde a fatores econômicos e territoriais.",
+      "Incorreta: Abandonam o mercado consumidor não responde adequadamente ao que foi perguntado; A localização industrial responde a fatores econômicos e territoriais."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-11-1",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Biomas brasileiros",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: O Cerrado apresenta, em geral:",
+    "options": [
+      "Vegetação adaptada à sazonalidade e a solos frequentemente ácidos",
+      "Floresta temperada de coníferas",
+      "Predomínio de tundra",
+      "Ausência de estação seca",
+      "Vegetação exclusivamente aquática"
+    ],
+    "answer": 0,
+    "explain": "O Cerrado reúne formações savânicas com adaptações à estação seca, ao fogo e às condições dos solos.",
+    "reasoning": "Sua biodiversidade inclui árvores retorcidas, gramíneas e matas de galeria.",
+    "tip": "Associe Cerrado a sazonalidade e mosaico vegetal.",
+    "whyOptions": [
+      "Correta: O Cerrado reúne formações savânicas com adaptações à estação seca, ao fogo e às condições dos solos.",
+      "Incorreta: Floresta temperada de coníferas não responde adequadamente ao que foi perguntado; Sua biodiversidade inclui árvores retorcidas, gramíneas e matas de galeria.",
+      "Incorreta: Predomínio de tundra não responde adequadamente ao que foi perguntado; Sua biodiversidade inclui árvores retorcidas, gramíneas e matas de galeria.",
+      "Incorreta: Ausência de estação seca não responde adequadamente ao que foi perguntado; Sua biodiversidade inclui árvores retorcidas, gramíneas e matas de galeria.",
+      "Incorreta: Vegetação exclusivamente aquática não responde adequadamente ao que foi perguntado; Sua biodiversidade inclui árvores retorcidas, gramíneas e matas de galeria."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-11-2",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Biomas brasileiros",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: O Cerrado apresenta, em geral: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Vegetação adaptada à sazonalidade e a solos frequentemente ácidos",
+      "Floresta temperada de coníferas",
+      "Predomínio de tundra",
+      "Ausência de estação seca",
+      "Vegetação exclusivamente aquática"
+    ],
+    "answer": 0,
+    "explain": "O Cerrado reúne formações savânicas com adaptações à estação seca, ao fogo e às condições dos solos.",
+    "reasoning": "Sua biodiversidade inclui árvores retorcidas, gramíneas e matas de galeria.",
+    "tip": "Associe Cerrado a sazonalidade e mosaico vegetal.",
+    "whyOptions": [
+      "Correta: O Cerrado reúne formações savânicas com adaptações à estação seca, ao fogo e às condições dos solos.",
+      "Incorreta: Floresta temperada de coníferas não responde adequadamente ao que foi perguntado; Sua biodiversidade inclui árvores retorcidas, gramíneas e matas de galeria.",
+      "Incorreta: Predomínio de tundra não responde adequadamente ao que foi perguntado; Sua biodiversidade inclui árvores retorcidas, gramíneas e matas de galeria.",
+      "Incorreta: Ausência de estação seca não responde adequadamente ao que foi perguntado; Sua biodiversidade inclui árvores retorcidas, gramíneas e matas de galeria.",
+      "Incorreta: Vegetação exclusivamente aquática não responde adequadamente ao que foi perguntado; Sua biodiversidade inclui árvores retorcidas, gramíneas e matas de galeria."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-11-3",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Biomas brasileiros",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: O Cerrado apresenta, em geral: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Vegetação adaptada à sazonalidade e a solos frequentemente ácidos",
+      "Floresta temperada de coníferas",
+      "Predomínio de tundra",
+      "Ausência de estação seca",
+      "Vegetação exclusivamente aquática"
+    ],
+    "answer": 0,
+    "explain": "O Cerrado reúne formações savânicas com adaptações à estação seca, ao fogo e às condições dos solos.",
+    "reasoning": "Sua biodiversidade inclui árvores retorcidas, gramíneas e matas de galeria.",
+    "tip": "Associe Cerrado a sazonalidade e mosaico vegetal.",
+    "whyOptions": [
+      "Correta: O Cerrado reúne formações savânicas com adaptações à estação seca, ao fogo e às condições dos solos.",
+      "Incorreta: Floresta temperada de coníferas não responde adequadamente ao que foi perguntado; Sua biodiversidade inclui árvores retorcidas, gramíneas e matas de galeria.",
+      "Incorreta: Predomínio de tundra não responde adequadamente ao que foi perguntado; Sua biodiversidade inclui árvores retorcidas, gramíneas e matas de galeria.",
+      "Incorreta: Ausência de estação seca não responde adequadamente ao que foi perguntado; Sua biodiversidade inclui árvores retorcidas, gramíneas e matas de galeria.",
+      "Incorreta: Vegetação exclusivamente aquática não responde adequadamente ao que foi perguntado; Sua biodiversidade inclui árvores retorcidas, gramíneas e matas de galeria."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-11-4",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Biomas brasileiros",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: O Cerrado apresenta, em geral: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Vegetação adaptada à sazonalidade e a solos frequentemente ácidos",
+      "Floresta temperada de coníferas",
+      "Predomínio de tundra",
+      "Ausência de estação seca",
+      "Vegetação exclusivamente aquática"
+    ],
+    "answer": 0,
+    "explain": "O Cerrado reúne formações savânicas com adaptações à estação seca, ao fogo e às condições dos solos.",
+    "reasoning": "Sua biodiversidade inclui árvores retorcidas, gramíneas e matas de galeria.",
+    "tip": "Associe Cerrado a sazonalidade e mosaico vegetal.",
+    "whyOptions": [
+      "Correta: O Cerrado reúne formações savânicas com adaptações à estação seca, ao fogo e às condições dos solos.",
+      "Incorreta: Floresta temperada de coníferas não responde adequadamente ao que foi perguntado; Sua biodiversidade inclui árvores retorcidas, gramíneas e matas de galeria.",
+      "Incorreta: Predomínio de tundra não responde adequadamente ao que foi perguntado; Sua biodiversidade inclui árvores retorcidas, gramíneas e matas de galeria.",
+      "Incorreta: Ausência de estação seca não responde adequadamente ao que foi perguntado; Sua biodiversidade inclui árvores retorcidas, gramíneas e matas de galeria.",
+      "Incorreta: Vegetação exclusivamente aquática não responde adequadamente ao que foi perguntado; Sua biodiversidade inclui árvores retorcidas, gramíneas e matas de galeria."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-12-1",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Geopolítica",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: O conceito de território envolve principalmente:",
+    "options": [
+      "Apenas paisagens naturais sem relações de poder",
+      "Espaço apropriado e organizado por relações de poder",
+      "Somente áreas sem população",
+      "Uma unidade exclusivamente climática",
+      "Qualquer mapa sem fronteiras"
+    ],
+    "answer": 1,
+    "explain": "Território é espaço marcado por apropriação, controle e relações de poder em diferentes escalas.",
+    "reasoning": "Fronteiras e usos do espaço expressam relações políticas e sociais.",
+    "tip": "Associe território a poder e controle.",
+    "whyOptions": [
+      "Incorreta: Apenas paisagens naturais sem relações de poder não responde adequadamente ao que foi perguntado; Fronteiras e usos do espaço expressam relações políticas e sociais.",
+      "Correta: Território é espaço marcado por apropriação, controle e relações de poder em diferentes escalas.",
+      "Incorreta: Somente áreas sem população não responde adequadamente ao que foi perguntado; Fronteiras e usos do espaço expressam relações políticas e sociais.",
+      "Incorreta: Uma unidade exclusivamente climática não responde adequadamente ao que foi perguntado; Fronteiras e usos do espaço expressam relações políticas e sociais.",
+      "Incorreta: Qualquer mapa sem fronteiras não responde adequadamente ao que foi perguntado; Fronteiras e usos do espaço expressam relações políticas e sociais."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-12-2",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Geopolítica",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: O conceito de território envolve principalmente: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Apenas paisagens naturais sem relações de poder",
+      "Espaço apropriado e organizado por relações de poder",
+      "Somente áreas sem população",
+      "Uma unidade exclusivamente climática",
+      "Qualquer mapa sem fronteiras"
+    ],
+    "answer": 1,
+    "explain": "Território é espaço marcado por apropriação, controle e relações de poder em diferentes escalas.",
+    "reasoning": "Fronteiras e usos do espaço expressam relações políticas e sociais.",
+    "tip": "Associe território a poder e controle.",
+    "whyOptions": [
+      "Incorreta: Apenas paisagens naturais sem relações de poder não responde adequadamente ao que foi perguntado; Fronteiras e usos do espaço expressam relações políticas e sociais.",
+      "Correta: Território é espaço marcado por apropriação, controle e relações de poder em diferentes escalas.",
+      "Incorreta: Somente áreas sem população não responde adequadamente ao que foi perguntado; Fronteiras e usos do espaço expressam relações políticas e sociais.",
+      "Incorreta: Uma unidade exclusivamente climática não responde adequadamente ao que foi perguntado; Fronteiras e usos do espaço expressam relações políticas e sociais.",
+      "Incorreta: Qualquer mapa sem fronteiras não responde adequadamente ao que foi perguntado; Fronteiras e usos do espaço expressam relações políticas e sociais."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-12-3",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Geopolítica",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: O conceito de território envolve principalmente: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Apenas paisagens naturais sem relações de poder",
+      "Espaço apropriado e organizado por relações de poder",
+      "Somente áreas sem população",
+      "Uma unidade exclusivamente climática",
+      "Qualquer mapa sem fronteiras"
+    ],
+    "answer": 1,
+    "explain": "Território é espaço marcado por apropriação, controle e relações de poder em diferentes escalas.",
+    "reasoning": "Fronteiras e usos do espaço expressam relações políticas e sociais.",
+    "tip": "Associe território a poder e controle.",
+    "whyOptions": [
+      "Incorreta: Apenas paisagens naturais sem relações de poder não responde adequadamente ao que foi perguntado; Fronteiras e usos do espaço expressam relações políticas e sociais.",
+      "Correta: Território é espaço marcado por apropriação, controle e relações de poder em diferentes escalas.",
+      "Incorreta: Somente áreas sem população não responde adequadamente ao que foi perguntado; Fronteiras e usos do espaço expressam relações políticas e sociais.",
+      "Incorreta: Uma unidade exclusivamente climática não responde adequadamente ao que foi perguntado; Fronteiras e usos do espaço expressam relações políticas e sociais.",
+      "Incorreta: Qualquer mapa sem fronteiras não responde adequadamente ao que foi perguntado; Fronteiras e usos do espaço expressam relações políticas e sociais."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-12-4",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Geopolítica",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: O conceito de território envolve principalmente: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Apenas paisagens naturais sem relações de poder",
+      "Espaço apropriado e organizado por relações de poder",
+      "Somente áreas sem população",
+      "Uma unidade exclusivamente climática",
+      "Qualquer mapa sem fronteiras"
+    ],
+    "answer": 1,
+    "explain": "Território é espaço marcado por apropriação, controle e relações de poder em diferentes escalas.",
+    "reasoning": "Fronteiras e usos do espaço expressam relações políticas e sociais.",
+    "tip": "Associe território a poder e controle.",
+    "whyOptions": [
+      "Incorreta: Apenas paisagens naturais sem relações de poder não responde adequadamente ao que foi perguntado; Fronteiras e usos do espaço expressam relações políticas e sociais.",
+      "Correta: Território é espaço marcado por apropriação, controle e relações de poder em diferentes escalas.",
+      "Incorreta: Somente áreas sem população não responde adequadamente ao que foi perguntado; Fronteiras e usos do espaço expressam relações políticas e sociais.",
+      "Incorreta: Uma unidade exclusivamente climática não responde adequadamente ao que foi perguntado; Fronteiras e usos do espaço expressam relações políticas e sociais.",
+      "Incorreta: Qualquer mapa sem fronteiras não responde adequadamente ao que foi perguntado; Fronteiras e usos do espaço expressam relações políticas e sociais."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-13-1",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Problemas ambientais",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A eutrofização de lagos é frequentemente provocada pelo excesso de:",
+    "options": [
+      "Nutrientes como nitrogênio e fósforo",
+      "Oxigênio dissolvido apenas",
+      "Areia quartzosa",
+      "Sal marinho em qualquer concentração",
+      "Gás hélio"
+    ],
+    "answer": 0,
+    "explain": "O aporte excessivo de nutrientes favorece proliferação de algas e pode reduzir o oxigênio dissolvido durante a decomposição.",
+    "reasoning": "Esgoto e fertilizantes podem aumentar a carga de nutrientes.",
+    "tip": "Relacione nutrientes, algas e queda de oxigênio.",
+    "whyOptions": [
+      "Correta: O aporte excessivo de nutrientes favorece proliferação de algas e pode reduzir o oxigênio dissolvido durante a decomposição.",
+      "Incorreta: Oxigênio dissolvido apenas não responde adequadamente ao que foi perguntado; Esgoto e fertilizantes podem aumentar a carga de nutrientes.",
+      "Incorreta: Areia quartzosa não responde adequadamente ao que foi perguntado; Esgoto e fertilizantes podem aumentar a carga de nutrientes.",
+      "Incorreta: Sal marinho em qualquer concentração não responde adequadamente ao que foi perguntado; Esgoto e fertilizantes podem aumentar a carga de nutrientes.",
+      "Incorreta: Gás hélio não responde adequadamente ao que foi perguntado; Esgoto e fertilizantes podem aumentar a carga de nutrientes."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-13-2",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Problemas ambientais",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A eutrofização de lagos é frequentemente provocada pelo excesso de: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Nutrientes como nitrogênio e fósforo",
+      "Oxigênio dissolvido apenas",
+      "Areia quartzosa",
+      "Sal marinho em qualquer concentração",
+      "Gás hélio"
+    ],
+    "answer": 0,
+    "explain": "O aporte excessivo de nutrientes favorece proliferação de algas e pode reduzir o oxigênio dissolvido durante a decomposição.",
+    "reasoning": "Esgoto e fertilizantes podem aumentar a carga de nutrientes.",
+    "tip": "Relacione nutrientes, algas e queda de oxigênio.",
+    "whyOptions": [
+      "Correta: O aporte excessivo de nutrientes favorece proliferação de algas e pode reduzir o oxigênio dissolvido durante a decomposição.",
+      "Incorreta: Oxigênio dissolvido apenas não responde adequadamente ao que foi perguntado; Esgoto e fertilizantes podem aumentar a carga de nutrientes.",
+      "Incorreta: Areia quartzosa não responde adequadamente ao que foi perguntado; Esgoto e fertilizantes podem aumentar a carga de nutrientes.",
+      "Incorreta: Sal marinho em qualquer concentração não responde adequadamente ao que foi perguntado; Esgoto e fertilizantes podem aumentar a carga de nutrientes.",
+      "Incorreta: Gás hélio não responde adequadamente ao que foi perguntado; Esgoto e fertilizantes podem aumentar a carga de nutrientes."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-13-3",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Problemas ambientais",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A eutrofização de lagos é frequentemente provocada pelo excesso de: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Nutrientes como nitrogênio e fósforo",
+      "Oxigênio dissolvido apenas",
+      "Areia quartzosa",
+      "Sal marinho em qualquer concentração",
+      "Gás hélio"
+    ],
+    "answer": 0,
+    "explain": "O aporte excessivo de nutrientes favorece proliferação de algas e pode reduzir o oxigênio dissolvido durante a decomposição.",
+    "reasoning": "Esgoto e fertilizantes podem aumentar a carga de nutrientes.",
+    "tip": "Relacione nutrientes, algas e queda de oxigênio.",
+    "whyOptions": [
+      "Correta: O aporte excessivo de nutrientes favorece proliferação de algas e pode reduzir o oxigênio dissolvido durante a decomposição.",
+      "Incorreta: Oxigênio dissolvido apenas não responde adequadamente ao que foi perguntado; Esgoto e fertilizantes podem aumentar a carga de nutrientes.",
+      "Incorreta: Areia quartzosa não responde adequadamente ao que foi perguntado; Esgoto e fertilizantes podem aumentar a carga de nutrientes.",
+      "Incorreta: Sal marinho em qualquer concentração não responde adequadamente ao que foi perguntado; Esgoto e fertilizantes podem aumentar a carga de nutrientes.",
+      "Incorreta: Gás hélio não responde adequadamente ao que foi perguntado; Esgoto e fertilizantes podem aumentar a carga de nutrientes."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-geog-13-4",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Geografia",
+    "topic": "Problemas ambientais",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A eutrofização de lagos é frequentemente provocada pelo excesso de: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Nutrientes como nitrogênio e fósforo",
+      "Oxigênio dissolvido apenas",
+      "Areia quartzosa",
+      "Sal marinho em qualquer concentração",
+      "Gás hélio"
+    ],
+    "answer": 0,
+    "explain": "O aporte excessivo de nutrientes favorece proliferação de algas e pode reduzir o oxigênio dissolvido durante a decomposição.",
+    "reasoning": "Esgoto e fertilizantes podem aumentar a carga de nutrientes.",
+    "tip": "Relacione nutrientes, algas e queda de oxigênio.",
+    "whyOptions": [
+      "Correta: O aporte excessivo de nutrientes favorece proliferação de algas e pode reduzir o oxigênio dissolvido durante a decomposição.",
+      "Incorreta: Oxigênio dissolvido apenas não responde adequadamente ao que foi perguntado; Esgoto e fertilizantes podem aumentar a carga de nutrientes.",
+      "Incorreta: Areia quartzosa não responde adequadamente ao que foi perguntado; Esgoto e fertilizantes podem aumentar a carga de nutrientes.",
+      "Incorreta: Sal marinho em qualquer concentração não responde adequadamente ao que foi perguntado; Esgoto e fertilizantes podem aumentar a carga de nutrientes.",
+      "Incorreta: Gás hélio não responde adequadamente ao que foi perguntado; Esgoto e fertilizantes podem aumentar a carga de nutrientes."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-01-1",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Interpretação textual",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Em um texto argumentativo, a tese corresponde:",
+    "options": [
+      "Ao assunto isolado, sem posicionamento",
+      "À ideia central defendida pelo autor",
+      "A uma citação sem função",
+      "Ao título obrigatoriamente",
+      "À lista de referências"
+    ],
+    "answer": 1,
+    "explain": "A tese apresenta o posicionamento que o texto procura sustentar por meio de argumentos.",
+    "reasoning": "Identifique o ponto de vista que organiza a argumentação.",
+    "tip": "Pergunte: o que o autor pretende defender?",
+    "whyOptions": [
+      "Incorreta: Ao assunto isolado, sem posicionamento não responde adequadamente ao que foi perguntado; Identifique o ponto de vista que organiza a argumentação.",
+      "Correta: A tese apresenta o posicionamento que o texto procura sustentar por meio de argumentos.",
+      "Incorreta: A uma citação sem função não responde adequadamente ao que foi perguntado; Identifique o ponto de vista que organiza a argumentação.",
+      "Incorreta: Ao título obrigatoriamente não responde adequadamente ao que foi perguntado; Identifique o ponto de vista que organiza a argumentação.",
+      "Incorreta: À lista de referências não responde adequadamente ao que foi perguntado; Identifique o ponto de vista que organiza a argumentação."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-01-2",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Interpretação textual",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Em um texto argumentativo, a tese corresponde: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Ao assunto isolado, sem posicionamento",
+      "À ideia central defendida pelo autor",
+      "A uma citação sem função",
+      "Ao título obrigatoriamente",
+      "À lista de referências"
+    ],
+    "answer": 1,
+    "explain": "A tese apresenta o posicionamento que o texto procura sustentar por meio de argumentos.",
+    "reasoning": "Identifique o ponto de vista que organiza a argumentação.",
+    "tip": "Pergunte: o que o autor pretende defender?",
+    "whyOptions": [
+      "Incorreta: Ao assunto isolado, sem posicionamento não responde adequadamente ao que foi perguntado; Identifique o ponto de vista que organiza a argumentação.",
+      "Correta: A tese apresenta o posicionamento que o texto procura sustentar por meio de argumentos.",
+      "Incorreta: A uma citação sem função não responde adequadamente ao que foi perguntado; Identifique o ponto de vista que organiza a argumentação.",
+      "Incorreta: Ao título obrigatoriamente não responde adequadamente ao que foi perguntado; Identifique o ponto de vista que organiza a argumentação.",
+      "Incorreta: À lista de referências não responde adequadamente ao que foi perguntado; Identifique o ponto de vista que organiza a argumentação."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-01-3",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Interpretação textual",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Em um texto argumentativo, a tese corresponde: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Ao assunto isolado, sem posicionamento",
+      "À ideia central defendida pelo autor",
+      "A uma citação sem função",
+      "Ao título obrigatoriamente",
+      "À lista de referências"
+    ],
+    "answer": 1,
+    "explain": "A tese apresenta o posicionamento que o texto procura sustentar por meio de argumentos.",
+    "reasoning": "Identifique o ponto de vista que organiza a argumentação.",
+    "tip": "Pergunte: o que o autor pretende defender?",
+    "whyOptions": [
+      "Incorreta: Ao assunto isolado, sem posicionamento não responde adequadamente ao que foi perguntado; Identifique o ponto de vista que organiza a argumentação.",
+      "Correta: A tese apresenta o posicionamento que o texto procura sustentar por meio de argumentos.",
+      "Incorreta: A uma citação sem função não responde adequadamente ao que foi perguntado; Identifique o ponto de vista que organiza a argumentação.",
+      "Incorreta: Ao título obrigatoriamente não responde adequadamente ao que foi perguntado; Identifique o ponto de vista que organiza a argumentação.",
+      "Incorreta: À lista de referências não responde adequadamente ao que foi perguntado; Identifique o ponto de vista que organiza a argumentação."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-01-4",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Interpretação textual",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Em um texto argumentativo, a tese corresponde: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Ao assunto isolado, sem posicionamento",
+      "À ideia central defendida pelo autor",
+      "A uma citação sem função",
+      "Ao título obrigatoriamente",
+      "À lista de referências"
+    ],
+    "answer": 1,
+    "explain": "A tese apresenta o posicionamento que o texto procura sustentar por meio de argumentos.",
+    "reasoning": "Identifique o ponto de vista que organiza a argumentação.",
+    "tip": "Pergunte: o que o autor pretende defender?",
+    "whyOptions": [
+      "Incorreta: Ao assunto isolado, sem posicionamento não responde adequadamente ao que foi perguntado; Identifique o ponto de vista que organiza a argumentação.",
+      "Correta: A tese apresenta o posicionamento que o texto procura sustentar por meio de argumentos.",
+      "Incorreta: A uma citação sem função não responde adequadamente ao que foi perguntado; Identifique o ponto de vista que organiza a argumentação.",
+      "Incorreta: Ao título obrigatoriamente não responde adequadamente ao que foi perguntado; Identifique o ponto de vista que organiza a argumentação.",
+      "Incorreta: À lista de referências não responde adequadamente ao que foi perguntado; Identifique o ponto de vista que organiza a argumentação."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-02-1",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Figuras de linguagem",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Na frase 'o tempo voou durante as férias', ocorre:",
+    "options": [
+      "Hipérbole literal",
+      "Metáfora",
+      "Eufemismo",
+      "Antítese",
+      "Pleonasmo"
+    ],
+    "answer": 1,
+    "explain": "O tempo não voa literalmente; a expressão metafórica indica passagem percebida como rápida.",
+    "reasoning": "Há transferência de sentido por semelhança ou associação.",
+    "tip": "Observe quando a expressão não deve ser entendida literalmente.",
+    "whyOptions": [
+      "Incorreta: Hipérbole literal não responde adequadamente ao que foi perguntado; Há transferência de sentido por semelhança ou associação.",
+      "Correta: O tempo não voa literalmente; a expressão metafórica indica passagem percebida como rápida.",
+      "Incorreta: Eufemismo não responde adequadamente ao que foi perguntado; Há transferência de sentido por semelhança ou associação.",
+      "Incorreta: Antítese não responde adequadamente ao que foi perguntado; Há transferência de sentido por semelhança ou associação.",
+      "Incorreta: Pleonasmo não responde adequadamente ao que foi perguntado; Há transferência de sentido por semelhança ou associação."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-02-2",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Figuras de linguagem",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Na frase 'o tempo voou durante as férias', ocorre: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Hipérbole literal",
+      "Metáfora",
+      "Eufemismo",
+      "Antítese",
+      "Pleonasmo"
+    ],
+    "answer": 1,
+    "explain": "O tempo não voa literalmente; a expressão metafórica indica passagem percebida como rápida.",
+    "reasoning": "Há transferência de sentido por semelhança ou associação.",
+    "tip": "Observe quando a expressão não deve ser entendida literalmente.",
+    "whyOptions": [
+      "Incorreta: Hipérbole literal não responde adequadamente ao que foi perguntado; Há transferência de sentido por semelhança ou associação.",
+      "Correta: O tempo não voa literalmente; a expressão metafórica indica passagem percebida como rápida.",
+      "Incorreta: Eufemismo não responde adequadamente ao que foi perguntado; Há transferência de sentido por semelhança ou associação.",
+      "Incorreta: Antítese não responde adequadamente ao que foi perguntado; Há transferência de sentido por semelhança ou associação.",
+      "Incorreta: Pleonasmo não responde adequadamente ao que foi perguntado; Há transferência de sentido por semelhança ou associação."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-02-3",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Figuras de linguagem",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Na frase 'o tempo voou durante as férias', ocorre: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Hipérbole literal",
+      "Metáfora",
+      "Eufemismo",
+      "Antítese",
+      "Pleonasmo"
+    ],
+    "answer": 1,
+    "explain": "O tempo não voa literalmente; a expressão metafórica indica passagem percebida como rápida.",
+    "reasoning": "Há transferência de sentido por semelhança ou associação.",
+    "tip": "Observe quando a expressão não deve ser entendida literalmente.",
+    "whyOptions": [
+      "Incorreta: Hipérbole literal não responde adequadamente ao que foi perguntado; Há transferência de sentido por semelhança ou associação.",
+      "Correta: O tempo não voa literalmente; a expressão metafórica indica passagem percebida como rápida.",
+      "Incorreta: Eufemismo não responde adequadamente ao que foi perguntado; Há transferência de sentido por semelhança ou associação.",
+      "Incorreta: Antítese não responde adequadamente ao que foi perguntado; Há transferência de sentido por semelhança ou associação.",
+      "Incorreta: Pleonasmo não responde adequadamente ao que foi perguntado; Há transferência de sentido por semelhança ou associação."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-02-4",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Figuras de linguagem",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Na frase 'o tempo voou durante as férias', ocorre: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Hipérbole literal",
+      "Metáfora",
+      "Eufemismo",
+      "Antítese",
+      "Pleonasmo"
+    ],
+    "answer": 1,
+    "explain": "O tempo não voa literalmente; a expressão metafórica indica passagem percebida como rápida.",
+    "reasoning": "Há transferência de sentido por semelhança ou associação.",
+    "tip": "Observe quando a expressão não deve ser entendida literalmente.",
+    "whyOptions": [
+      "Incorreta: Hipérbole literal não responde adequadamente ao que foi perguntado; Há transferência de sentido por semelhança ou associação.",
+      "Correta: O tempo não voa literalmente; a expressão metafórica indica passagem percebida como rápida.",
+      "Incorreta: Eufemismo não responde adequadamente ao que foi perguntado; Há transferência de sentido por semelhança ou associação.",
+      "Incorreta: Antítese não responde adequadamente ao que foi perguntado; Há transferência de sentido por semelhança ou associação.",
+      "Incorreta: Pleonasmo não responde adequadamente ao que foi perguntado; Há transferência de sentido por semelhança ou associação."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-03-1",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Variação linguística",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: O uso de variedades regionais da língua demonstra que:",
+    "options": [
+      "Existe apenas uma forma legítima de falar",
+      "A língua varia conforme fatores sociais, históricos e geográficos",
+      "Toda variação é erro",
+      "A escrita formal elimina a oralidade",
+      "A língua permanece imutável"
+    ],
+    "answer": 1,
+    "explain": "As línguas são heterogêneas e variam conforme região, grupo, situação e época.",
+    "reasoning": "Adequação depende do contexto comunicativo.",
+    "tip": "Diferencie variação de inadequação ao contexto.",
+    "whyOptions": [
+      "Incorreta: Existe apenas uma forma legítima de falar não responde adequadamente ao que foi perguntado; Adequação depende do contexto comunicativo.",
+      "Correta: As línguas são heterogêneas e variam conforme região, grupo, situação e época.",
+      "Incorreta: Toda variação é erro não responde adequadamente ao que foi perguntado; Adequação depende do contexto comunicativo.",
+      "Incorreta: A escrita formal elimina a oralidade não responde adequadamente ao que foi perguntado; Adequação depende do contexto comunicativo.",
+      "Incorreta: A língua permanece imutável não responde adequadamente ao que foi perguntado; Adequação depende do contexto comunicativo."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-03-2",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Variação linguística",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: O uso de variedades regionais da língua demonstra que: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Existe apenas uma forma legítima de falar",
+      "A língua varia conforme fatores sociais, históricos e geográficos",
+      "Toda variação é erro",
+      "A escrita formal elimina a oralidade",
+      "A língua permanece imutável"
+    ],
+    "answer": 1,
+    "explain": "As línguas são heterogêneas e variam conforme região, grupo, situação e época.",
+    "reasoning": "Adequação depende do contexto comunicativo.",
+    "tip": "Diferencie variação de inadequação ao contexto.",
+    "whyOptions": [
+      "Incorreta: Existe apenas uma forma legítima de falar não responde adequadamente ao que foi perguntado; Adequação depende do contexto comunicativo.",
+      "Correta: As línguas são heterogêneas e variam conforme região, grupo, situação e época.",
+      "Incorreta: Toda variação é erro não responde adequadamente ao que foi perguntado; Adequação depende do contexto comunicativo.",
+      "Incorreta: A escrita formal elimina a oralidade não responde adequadamente ao que foi perguntado; Adequação depende do contexto comunicativo.",
+      "Incorreta: A língua permanece imutável não responde adequadamente ao que foi perguntado; Adequação depende do contexto comunicativo."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-03-3",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Variação linguística",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: O uso de variedades regionais da língua demonstra que: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Existe apenas uma forma legítima de falar",
+      "A língua varia conforme fatores sociais, históricos e geográficos",
+      "Toda variação é erro",
+      "A escrita formal elimina a oralidade",
+      "A língua permanece imutável"
+    ],
+    "answer": 1,
+    "explain": "As línguas são heterogêneas e variam conforme região, grupo, situação e época.",
+    "reasoning": "Adequação depende do contexto comunicativo.",
+    "tip": "Diferencie variação de inadequação ao contexto.",
+    "whyOptions": [
+      "Incorreta: Existe apenas uma forma legítima de falar não responde adequadamente ao que foi perguntado; Adequação depende do contexto comunicativo.",
+      "Correta: As línguas são heterogêneas e variam conforme região, grupo, situação e época.",
+      "Incorreta: Toda variação é erro não responde adequadamente ao que foi perguntado; Adequação depende do contexto comunicativo.",
+      "Incorreta: A escrita formal elimina a oralidade não responde adequadamente ao que foi perguntado; Adequação depende do contexto comunicativo.",
+      "Incorreta: A língua permanece imutável não responde adequadamente ao que foi perguntado; Adequação depende do contexto comunicativo."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-03-4",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Variação linguística",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: O uso de variedades regionais da língua demonstra que: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Existe apenas uma forma legítima de falar",
+      "A língua varia conforme fatores sociais, históricos e geográficos",
+      "Toda variação é erro",
+      "A escrita formal elimina a oralidade",
+      "A língua permanece imutável"
+    ],
+    "answer": 1,
+    "explain": "As línguas são heterogêneas e variam conforme região, grupo, situação e época.",
+    "reasoning": "Adequação depende do contexto comunicativo.",
+    "tip": "Diferencie variação de inadequação ao contexto.",
+    "whyOptions": [
+      "Incorreta: Existe apenas uma forma legítima de falar não responde adequadamente ao que foi perguntado; Adequação depende do contexto comunicativo.",
+      "Correta: As línguas são heterogêneas e variam conforme região, grupo, situação e época.",
+      "Incorreta: Toda variação é erro não responde adequadamente ao que foi perguntado; Adequação depende do contexto comunicativo.",
+      "Incorreta: A escrita formal elimina a oralidade não responde adequadamente ao que foi perguntado; Adequação depende do contexto comunicativo.",
+      "Incorreta: A língua permanece imutável não responde adequadamente ao que foi perguntado; Adequação depende do contexto comunicativo."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-04-1",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Gêneros textuais",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Uma notícia jornalística tem como finalidade predominante:",
+    "options": [
+      "Narrar fatos de interesse público com linguagem informativa",
+      "Defender uma opinião pessoal sem evidências",
+      "Ensinar uma receita",
+      "Criar um mundo ficcional",
+      "Convocar uma assembleia necessariamente"
+    ],
+    "answer": 0,
+    "explain": "A notícia busca informar sobre acontecimentos, apresentando dados relevantes e contextualização.",
+    "reasoning": "O gênero prioriza informação e atualidade.",
+    "tip": "Considere finalidade e circulação do gênero.",
+    "whyOptions": [
+      "Correta: A notícia busca informar sobre acontecimentos, apresentando dados relevantes e contextualização.",
+      "Incorreta: Defender uma opinião pessoal sem evidências não responde adequadamente ao que foi perguntado; O gênero prioriza informação e atualidade.",
+      "Incorreta: Ensinar uma receita não responde adequadamente ao que foi perguntado; O gênero prioriza informação e atualidade.",
+      "Incorreta: Criar um mundo ficcional não responde adequadamente ao que foi perguntado; O gênero prioriza informação e atualidade.",
+      "Incorreta: Convocar uma assembleia necessariamente não responde adequadamente ao que foi perguntado; O gênero prioriza informação e atualidade."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-04-2",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Gêneros textuais",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Uma notícia jornalística tem como finalidade predominante: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Narrar fatos de interesse público com linguagem informativa",
+      "Defender uma opinião pessoal sem evidências",
+      "Ensinar uma receita",
+      "Criar um mundo ficcional",
+      "Convocar uma assembleia necessariamente"
+    ],
+    "answer": 0,
+    "explain": "A notícia busca informar sobre acontecimentos, apresentando dados relevantes e contextualização.",
+    "reasoning": "O gênero prioriza informação e atualidade.",
+    "tip": "Considere finalidade e circulação do gênero.",
+    "whyOptions": [
+      "Correta: A notícia busca informar sobre acontecimentos, apresentando dados relevantes e contextualização.",
+      "Incorreta: Defender uma opinião pessoal sem evidências não responde adequadamente ao que foi perguntado; O gênero prioriza informação e atualidade.",
+      "Incorreta: Ensinar uma receita não responde adequadamente ao que foi perguntado; O gênero prioriza informação e atualidade.",
+      "Incorreta: Criar um mundo ficcional não responde adequadamente ao que foi perguntado; O gênero prioriza informação e atualidade.",
+      "Incorreta: Convocar uma assembleia necessariamente não responde adequadamente ao que foi perguntado; O gênero prioriza informação e atualidade."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-04-3",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Gêneros textuais",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Uma notícia jornalística tem como finalidade predominante: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Narrar fatos de interesse público com linguagem informativa",
+      "Defender uma opinião pessoal sem evidências",
+      "Ensinar uma receita",
+      "Criar um mundo ficcional",
+      "Convocar uma assembleia necessariamente"
+    ],
+    "answer": 0,
+    "explain": "A notícia busca informar sobre acontecimentos, apresentando dados relevantes e contextualização.",
+    "reasoning": "O gênero prioriza informação e atualidade.",
+    "tip": "Considere finalidade e circulação do gênero.",
+    "whyOptions": [
+      "Correta: A notícia busca informar sobre acontecimentos, apresentando dados relevantes e contextualização.",
+      "Incorreta: Defender uma opinião pessoal sem evidências não responde adequadamente ao que foi perguntado; O gênero prioriza informação e atualidade.",
+      "Incorreta: Ensinar uma receita não responde adequadamente ao que foi perguntado; O gênero prioriza informação e atualidade.",
+      "Incorreta: Criar um mundo ficcional não responde adequadamente ao que foi perguntado; O gênero prioriza informação e atualidade.",
+      "Incorreta: Convocar uma assembleia necessariamente não responde adequadamente ao que foi perguntado; O gênero prioriza informação e atualidade."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-04-4",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Gêneros textuais",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Uma notícia jornalística tem como finalidade predominante: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Narrar fatos de interesse público com linguagem informativa",
+      "Defender uma opinião pessoal sem evidências",
+      "Ensinar uma receita",
+      "Criar um mundo ficcional",
+      "Convocar uma assembleia necessariamente"
+    ],
+    "answer": 0,
+    "explain": "A notícia busca informar sobre acontecimentos, apresentando dados relevantes e contextualização.",
+    "reasoning": "O gênero prioriza informação e atualidade.",
+    "tip": "Considere finalidade e circulação do gênero.",
+    "whyOptions": [
+      "Correta: A notícia busca informar sobre acontecimentos, apresentando dados relevantes e contextualização.",
+      "Incorreta: Defender uma opinião pessoal sem evidências não responde adequadamente ao que foi perguntado; O gênero prioriza informação e atualidade.",
+      "Incorreta: Ensinar uma receita não responde adequadamente ao que foi perguntado; O gênero prioriza informação e atualidade.",
+      "Incorreta: Criar um mundo ficcional não responde adequadamente ao que foi perguntado; O gênero prioriza informação e atualidade.",
+      "Incorreta: Convocar uma assembleia necessariamente não responde adequadamente ao que foi perguntado; O gênero prioriza informação e atualidade."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-05-1",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Coesão",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Conectivos como 'portanto' e 'logo' geralmente estabelecem relação de:",
+    "options": [
+      "Oposição",
+      "Conclusão",
+      "Alternância",
+      "Condição",
+      "Comparação"
+    ],
+    "answer": 1,
+    "explain": "Esses conectivos introduzem uma conclusão ou consequência inferida do que foi apresentado.",
+    "reasoning": "A relação semântica orienta a progressão argumentativa.",
+    "tip": "Observe a relação lógica entre as orações.",
+    "whyOptions": [
+      "Incorreta: Oposição não responde adequadamente ao que foi perguntado; A relação semântica orienta a progressão argumentativa.",
+      "Correta: Esses conectivos introduzem uma conclusão ou consequência inferida do que foi apresentado.",
+      "Incorreta: Alternância não responde adequadamente ao que foi perguntado; A relação semântica orienta a progressão argumentativa.",
+      "Incorreta: Condição não responde adequadamente ao que foi perguntado; A relação semântica orienta a progressão argumentativa.",
+      "Incorreta: Comparação não responde adequadamente ao que foi perguntado; A relação semântica orienta a progressão argumentativa."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-05-2",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Coesão",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Conectivos como 'portanto' e 'logo' geralmente estabelecem relação de: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Oposição",
+      "Conclusão",
+      "Alternância",
+      "Condição",
+      "Comparação"
+    ],
+    "answer": 1,
+    "explain": "Esses conectivos introduzem uma conclusão ou consequência inferida do que foi apresentado.",
+    "reasoning": "A relação semântica orienta a progressão argumentativa.",
+    "tip": "Observe a relação lógica entre as orações.",
+    "whyOptions": [
+      "Incorreta: Oposição não responde adequadamente ao que foi perguntado; A relação semântica orienta a progressão argumentativa.",
+      "Correta: Esses conectivos introduzem uma conclusão ou consequência inferida do que foi apresentado.",
+      "Incorreta: Alternância não responde adequadamente ao que foi perguntado; A relação semântica orienta a progressão argumentativa.",
+      "Incorreta: Condição não responde adequadamente ao que foi perguntado; A relação semântica orienta a progressão argumentativa.",
+      "Incorreta: Comparação não responde adequadamente ao que foi perguntado; A relação semântica orienta a progressão argumentativa."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-05-3",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Coesão",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Conectivos como 'portanto' e 'logo' geralmente estabelecem relação de: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Oposição",
+      "Conclusão",
+      "Alternância",
+      "Condição",
+      "Comparação"
+    ],
+    "answer": 1,
+    "explain": "Esses conectivos introduzem uma conclusão ou consequência inferida do que foi apresentado.",
+    "reasoning": "A relação semântica orienta a progressão argumentativa.",
+    "tip": "Observe a relação lógica entre as orações.",
+    "whyOptions": [
+      "Incorreta: Oposição não responde adequadamente ao que foi perguntado; A relação semântica orienta a progressão argumentativa.",
+      "Correta: Esses conectivos introduzem uma conclusão ou consequência inferida do que foi apresentado.",
+      "Incorreta: Alternância não responde adequadamente ao que foi perguntado; A relação semântica orienta a progressão argumentativa.",
+      "Incorreta: Condição não responde adequadamente ao que foi perguntado; A relação semântica orienta a progressão argumentativa.",
+      "Incorreta: Comparação não responde adequadamente ao que foi perguntado; A relação semântica orienta a progressão argumentativa."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-05-4",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Coesão",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Conectivos como 'portanto' e 'logo' geralmente estabelecem relação de: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Oposição",
+      "Conclusão",
+      "Alternância",
+      "Condição",
+      "Comparação"
+    ],
+    "answer": 1,
+    "explain": "Esses conectivos introduzem uma conclusão ou consequência inferida do que foi apresentado.",
+    "reasoning": "A relação semântica orienta a progressão argumentativa.",
+    "tip": "Observe a relação lógica entre as orações.",
+    "whyOptions": [
+      "Incorreta: Oposição não responde adequadamente ao que foi perguntado; A relação semântica orienta a progressão argumentativa.",
+      "Correta: Esses conectivos introduzem uma conclusão ou consequência inferida do que foi apresentado.",
+      "Incorreta: Alternância não responde adequadamente ao que foi perguntado; A relação semântica orienta a progressão argumentativa.",
+      "Incorreta: Condição não responde adequadamente ao que foi perguntado; A relação semântica orienta a progressão argumentativa.",
+      "Incorreta: Comparação não responde adequadamente ao que foi perguntado; A relação semântica orienta a progressão argumentativa."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-06-1",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Modernismo brasileiro",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A primeira fase do Modernismo brasileiro caracterizou-se por:",
+    "options": [
+      "Busca de ruptura estética e valorização de temas nacionais",
+      "Retorno rígido ao padrão parnasiano",
+      "Imitação exclusiva da literatura medieval",
+      "Proibição de linguagem coloquial",
+      "Ausência de experimentação formal"
+    ],
+    "answer": 0,
+    "explain": "A fase inicial modernista contestou padrões tradicionais e explorou linguagem, identidade e temas brasileiros.",
+    "reasoning": "A Semana de 1922 simboliza a ruptura com convenções acadêmicas.",
+    "tip": "Associe 1922 a renovação estética.",
+    "whyOptions": [
+      "Correta: A fase inicial modernista contestou padrões tradicionais e explorou linguagem, identidade e temas brasileiros.",
+      "Incorreta: Retorno rígido ao padrão parnasiano não responde adequadamente ao que foi perguntado; A Semana de 1922 simboliza a ruptura com convenções acadêmicas.",
+      "Incorreta: Imitação exclusiva da literatura medieval não responde adequadamente ao que foi perguntado; A Semana de 1922 simboliza a ruptura com convenções acadêmicas.",
+      "Incorreta: Proibição de linguagem coloquial não responde adequadamente ao que foi perguntado; A Semana de 1922 simboliza a ruptura com convenções acadêmicas.",
+      "Incorreta: Ausência de experimentação formal não responde adequadamente ao que foi perguntado; A Semana de 1922 simboliza a ruptura com convenções acadêmicas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-06-2",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Modernismo brasileiro",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A primeira fase do Modernismo brasileiro caracterizou-se por: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Busca de ruptura estética e valorização de temas nacionais",
+      "Retorno rígido ao padrão parnasiano",
+      "Imitação exclusiva da literatura medieval",
+      "Proibição de linguagem coloquial",
+      "Ausência de experimentação formal"
+    ],
+    "answer": 0,
+    "explain": "A fase inicial modernista contestou padrões tradicionais e explorou linguagem, identidade e temas brasileiros.",
+    "reasoning": "A Semana de 1922 simboliza a ruptura com convenções acadêmicas.",
+    "tip": "Associe 1922 a renovação estética.",
+    "whyOptions": [
+      "Correta: A fase inicial modernista contestou padrões tradicionais e explorou linguagem, identidade e temas brasileiros.",
+      "Incorreta: Retorno rígido ao padrão parnasiano não responde adequadamente ao que foi perguntado; A Semana de 1922 simboliza a ruptura com convenções acadêmicas.",
+      "Incorreta: Imitação exclusiva da literatura medieval não responde adequadamente ao que foi perguntado; A Semana de 1922 simboliza a ruptura com convenções acadêmicas.",
+      "Incorreta: Proibição de linguagem coloquial não responde adequadamente ao que foi perguntado; A Semana de 1922 simboliza a ruptura com convenções acadêmicas.",
+      "Incorreta: Ausência de experimentação formal não responde adequadamente ao que foi perguntado; A Semana de 1922 simboliza a ruptura com convenções acadêmicas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-06-3",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Modernismo brasileiro",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A primeira fase do Modernismo brasileiro caracterizou-se por: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Busca de ruptura estética e valorização de temas nacionais",
+      "Retorno rígido ao padrão parnasiano",
+      "Imitação exclusiva da literatura medieval",
+      "Proibição de linguagem coloquial",
+      "Ausência de experimentação formal"
+    ],
+    "answer": 0,
+    "explain": "A fase inicial modernista contestou padrões tradicionais e explorou linguagem, identidade e temas brasileiros.",
+    "reasoning": "A Semana de 1922 simboliza a ruptura com convenções acadêmicas.",
+    "tip": "Associe 1922 a renovação estética.",
+    "whyOptions": [
+      "Correta: A fase inicial modernista contestou padrões tradicionais e explorou linguagem, identidade e temas brasileiros.",
+      "Incorreta: Retorno rígido ao padrão parnasiano não responde adequadamente ao que foi perguntado; A Semana de 1922 simboliza a ruptura com convenções acadêmicas.",
+      "Incorreta: Imitação exclusiva da literatura medieval não responde adequadamente ao que foi perguntado; A Semana de 1922 simboliza a ruptura com convenções acadêmicas.",
+      "Incorreta: Proibição de linguagem coloquial não responde adequadamente ao que foi perguntado; A Semana de 1922 simboliza a ruptura com convenções acadêmicas.",
+      "Incorreta: Ausência de experimentação formal não responde adequadamente ao que foi perguntado; A Semana de 1922 simboliza a ruptura com convenções acadêmicas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-06-4",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Modernismo brasileiro",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A primeira fase do Modernismo brasileiro caracterizou-se por: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Busca de ruptura estética e valorização de temas nacionais",
+      "Retorno rígido ao padrão parnasiano",
+      "Imitação exclusiva da literatura medieval",
+      "Proibição de linguagem coloquial",
+      "Ausência de experimentação formal"
+    ],
+    "answer": 0,
+    "explain": "A fase inicial modernista contestou padrões tradicionais e explorou linguagem, identidade e temas brasileiros.",
+    "reasoning": "A Semana de 1922 simboliza a ruptura com convenções acadêmicas.",
+    "tip": "Associe 1922 a renovação estética.",
+    "whyOptions": [
+      "Correta: A fase inicial modernista contestou padrões tradicionais e explorou linguagem, identidade e temas brasileiros.",
+      "Incorreta: Retorno rígido ao padrão parnasiano não responde adequadamente ao que foi perguntado; A Semana de 1922 simboliza a ruptura com convenções acadêmicas.",
+      "Incorreta: Imitação exclusiva da literatura medieval não responde adequadamente ao que foi perguntado; A Semana de 1922 simboliza a ruptura com convenções acadêmicas.",
+      "Incorreta: Proibição de linguagem coloquial não responde adequadamente ao que foi perguntado; A Semana de 1922 simboliza a ruptura com convenções acadêmicas.",
+      "Incorreta: Ausência de experimentação formal não responde adequadamente ao que foi perguntado; A Semana de 1922 simboliza a ruptura com convenções acadêmicas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-07-1",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Funções da linguagem",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Quando a mensagem enfatiza o próprio código linguístico, predomina a função:",
+    "options": [
+      "Referencial",
+      "Metalinguística",
+      "Fática",
+      "Conativa",
+      "Emotiva"
+    ],
+    "answer": 1,
+    "explain": "Na função metalinguística, a linguagem é usada para explicar ou analisar a própria linguagem.",
+    "reasoning": "Dicionários e gramáticas são exemplos frequentes.",
+    "tip": "Observe se o código está sendo explicado por ele mesmo.",
+    "whyOptions": [
+      "Incorreta: Referencial não responde adequadamente ao que foi perguntado; Dicionários e gramáticas são exemplos frequentes.",
+      "Correta: Na função metalinguística, a linguagem é usada para explicar ou analisar a própria linguagem.",
+      "Incorreta: Fática não responde adequadamente ao que foi perguntado; Dicionários e gramáticas são exemplos frequentes.",
+      "Incorreta: Conativa não responde adequadamente ao que foi perguntado; Dicionários e gramáticas são exemplos frequentes.",
+      "Incorreta: Emotiva não responde adequadamente ao que foi perguntado; Dicionários e gramáticas são exemplos frequentes."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-07-2",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Funções da linguagem",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Quando a mensagem enfatiza o próprio código linguístico, predomina a função: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Referencial",
+      "Metalinguística",
+      "Fática",
+      "Conativa",
+      "Emotiva"
+    ],
+    "answer": 1,
+    "explain": "Na função metalinguística, a linguagem é usada para explicar ou analisar a própria linguagem.",
+    "reasoning": "Dicionários e gramáticas são exemplos frequentes.",
+    "tip": "Observe se o código está sendo explicado por ele mesmo.",
+    "whyOptions": [
+      "Incorreta: Referencial não responde adequadamente ao que foi perguntado; Dicionários e gramáticas são exemplos frequentes.",
+      "Correta: Na função metalinguística, a linguagem é usada para explicar ou analisar a própria linguagem.",
+      "Incorreta: Fática não responde adequadamente ao que foi perguntado; Dicionários e gramáticas são exemplos frequentes.",
+      "Incorreta: Conativa não responde adequadamente ao que foi perguntado; Dicionários e gramáticas são exemplos frequentes.",
+      "Incorreta: Emotiva não responde adequadamente ao que foi perguntado; Dicionários e gramáticas são exemplos frequentes."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-07-3",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Funções da linguagem",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Quando a mensagem enfatiza o próprio código linguístico, predomina a função: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Referencial",
+      "Metalinguística",
+      "Fática",
+      "Conativa",
+      "Emotiva"
+    ],
+    "answer": 1,
+    "explain": "Na função metalinguística, a linguagem é usada para explicar ou analisar a própria linguagem.",
+    "reasoning": "Dicionários e gramáticas são exemplos frequentes.",
+    "tip": "Observe se o código está sendo explicado por ele mesmo.",
+    "whyOptions": [
+      "Incorreta: Referencial não responde adequadamente ao que foi perguntado; Dicionários e gramáticas são exemplos frequentes.",
+      "Correta: Na função metalinguística, a linguagem é usada para explicar ou analisar a própria linguagem.",
+      "Incorreta: Fática não responde adequadamente ao que foi perguntado; Dicionários e gramáticas são exemplos frequentes.",
+      "Incorreta: Conativa não responde adequadamente ao que foi perguntado; Dicionários e gramáticas são exemplos frequentes.",
+      "Incorreta: Emotiva não responde adequadamente ao que foi perguntado; Dicionários e gramáticas são exemplos frequentes."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-07-4",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Funções da linguagem",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Quando a mensagem enfatiza o próprio código linguístico, predomina a função: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Referencial",
+      "Metalinguística",
+      "Fática",
+      "Conativa",
+      "Emotiva"
+    ],
+    "answer": 1,
+    "explain": "Na função metalinguística, a linguagem é usada para explicar ou analisar a própria linguagem.",
+    "reasoning": "Dicionários e gramáticas são exemplos frequentes.",
+    "tip": "Observe se o código está sendo explicado por ele mesmo.",
+    "whyOptions": [
+      "Incorreta: Referencial não responde adequadamente ao que foi perguntado; Dicionários e gramáticas são exemplos frequentes.",
+      "Correta: Na função metalinguística, a linguagem é usada para explicar ou analisar a própria linguagem.",
+      "Incorreta: Fática não responde adequadamente ao que foi perguntado; Dicionários e gramáticas são exemplos frequentes.",
+      "Incorreta: Conativa não responde adequadamente ao que foi perguntado; Dicionários e gramáticas são exemplos frequentes.",
+      "Incorreta: Emotiva não responde adequadamente ao que foi perguntado; Dicionários e gramáticas são exemplos frequentes."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-08-1",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Argumentação",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Um dado estatístico em um artigo de opinião pode funcionar como:",
+    "options": [
+      "Recurso de sustentação de um argumento",
+      "Elemento que elimina a necessidade de tese",
+      "Prova automática de qualquer afirmação",
+      "Recurso exclusivamente poético",
+      "Substituto de toda contextualização"
+    ],
+    "answer": 0,
+    "explain": "Dados pertinentes podem fortalecer a argumentação, desde que interpretados e relacionados à tese.",
+    "reasoning": "A evidência precisa ser confiável e relevante para o ponto defendido.",
+    "tip": "Verifique a relação entre dado e argumento.",
+    "whyOptions": [
+      "Correta: Dados pertinentes podem fortalecer a argumentação, desde que interpretados e relacionados à tese.",
+      "Incorreta: Elemento que elimina a necessidade de tese não responde adequadamente ao que foi perguntado; A evidência precisa ser confiável e relevante para o ponto defendido.",
+      "Incorreta: Prova automática de qualquer afirmação não responde adequadamente ao que foi perguntado; A evidência precisa ser confiável e relevante para o ponto defendido.",
+      "Incorreta: Recurso exclusivamente poético não responde adequadamente ao que foi perguntado; A evidência precisa ser confiável e relevante para o ponto defendido.",
+      "Incorreta: Substituto de toda contextualização não responde adequadamente ao que foi perguntado; A evidência precisa ser confiável e relevante para o ponto defendido."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-08-2",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Argumentação",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Um dado estatístico em um artigo de opinião pode funcionar como: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Recurso de sustentação de um argumento",
+      "Elemento que elimina a necessidade de tese",
+      "Prova automática de qualquer afirmação",
+      "Recurso exclusivamente poético",
+      "Substituto de toda contextualização"
+    ],
+    "answer": 0,
+    "explain": "Dados pertinentes podem fortalecer a argumentação, desde que interpretados e relacionados à tese.",
+    "reasoning": "A evidência precisa ser confiável e relevante para o ponto defendido.",
+    "tip": "Verifique a relação entre dado e argumento.",
+    "whyOptions": [
+      "Correta: Dados pertinentes podem fortalecer a argumentação, desde que interpretados e relacionados à tese.",
+      "Incorreta: Elemento que elimina a necessidade de tese não responde adequadamente ao que foi perguntado; A evidência precisa ser confiável e relevante para o ponto defendido.",
+      "Incorreta: Prova automática de qualquer afirmação não responde adequadamente ao que foi perguntado; A evidência precisa ser confiável e relevante para o ponto defendido.",
+      "Incorreta: Recurso exclusivamente poético não responde adequadamente ao que foi perguntado; A evidência precisa ser confiável e relevante para o ponto defendido.",
+      "Incorreta: Substituto de toda contextualização não responde adequadamente ao que foi perguntado; A evidência precisa ser confiável e relevante para o ponto defendido."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-08-3",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Argumentação",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Um dado estatístico em um artigo de opinião pode funcionar como: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Recurso de sustentação de um argumento",
+      "Elemento que elimina a necessidade de tese",
+      "Prova automática de qualquer afirmação",
+      "Recurso exclusivamente poético",
+      "Substituto de toda contextualização"
+    ],
+    "answer": 0,
+    "explain": "Dados pertinentes podem fortalecer a argumentação, desde que interpretados e relacionados à tese.",
+    "reasoning": "A evidência precisa ser confiável e relevante para o ponto defendido.",
+    "tip": "Verifique a relação entre dado e argumento.",
+    "whyOptions": [
+      "Correta: Dados pertinentes podem fortalecer a argumentação, desde que interpretados e relacionados à tese.",
+      "Incorreta: Elemento que elimina a necessidade de tese não responde adequadamente ao que foi perguntado; A evidência precisa ser confiável e relevante para o ponto defendido.",
+      "Incorreta: Prova automática de qualquer afirmação não responde adequadamente ao que foi perguntado; A evidência precisa ser confiável e relevante para o ponto defendido.",
+      "Incorreta: Recurso exclusivamente poético não responde adequadamente ao que foi perguntado; A evidência precisa ser confiável e relevante para o ponto defendido.",
+      "Incorreta: Substituto de toda contextualização não responde adequadamente ao que foi perguntado; A evidência precisa ser confiável e relevante para o ponto defendido."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-08-4",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Argumentação",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Um dado estatístico em um artigo de opinião pode funcionar como: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Recurso de sustentação de um argumento",
+      "Elemento que elimina a necessidade de tese",
+      "Prova automática de qualquer afirmação",
+      "Recurso exclusivamente poético",
+      "Substituto de toda contextualização"
+    ],
+    "answer": 0,
+    "explain": "Dados pertinentes podem fortalecer a argumentação, desde que interpretados e relacionados à tese.",
+    "reasoning": "A evidência precisa ser confiável e relevante para o ponto defendido.",
+    "tip": "Verifique a relação entre dado e argumento.",
+    "whyOptions": [
+      "Correta: Dados pertinentes podem fortalecer a argumentação, desde que interpretados e relacionados à tese.",
+      "Incorreta: Elemento que elimina a necessidade de tese não responde adequadamente ao que foi perguntado; A evidência precisa ser confiável e relevante para o ponto defendido.",
+      "Incorreta: Prova automática de qualquer afirmação não responde adequadamente ao que foi perguntado; A evidência precisa ser confiável e relevante para o ponto defendido.",
+      "Incorreta: Recurso exclusivamente poético não responde adequadamente ao que foi perguntado; A evidência precisa ser confiável e relevante para o ponto defendido.",
+      "Incorreta: Substituto de toda contextualização não responde adequadamente ao que foi perguntado; A evidência precisa ser confiável e relevante para o ponto defendido."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-09-1",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Literatura",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: O narrador em primeira pessoa caracteriza-se por:",
+    "options": [
+      "Relatar sem participar nem se identificar",
+      "Narrar a partir de uma voz que usa marcas de primeira pessoa",
+      "Conhecer necessariamente todos os pensamentos",
+      "Ser sempre o autor real",
+      "Eliminar a subjetividade"
+    ],
+    "answer": 1,
+    "explain": "O narrador-personagem ou observador em primeira pessoa participa da narração e apresenta perspectiva própria.",
+    "reasoning": "A focalização pode limitar informações ao que esse narrador sabe.",
+    "tip": "Diferencie autor e narrador.",
+    "whyOptions": [
+      "Incorreta: Relatar sem participar nem se identificar não responde adequadamente ao que foi perguntado; A focalização pode limitar informações ao que esse narrador sabe.",
+      "Correta: O narrador-personagem ou observador em primeira pessoa participa da narração e apresenta perspectiva própria.",
+      "Incorreta: Conhecer necessariamente todos os pensamentos não responde adequadamente ao que foi perguntado; A focalização pode limitar informações ao que esse narrador sabe.",
+      "Incorreta: Ser sempre o autor real não responde adequadamente ao que foi perguntado; A focalização pode limitar informações ao que esse narrador sabe.",
+      "Incorreta: Eliminar a subjetividade não responde adequadamente ao que foi perguntado; A focalização pode limitar informações ao que esse narrador sabe."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-09-2",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Literatura",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: O narrador em primeira pessoa caracteriza-se por: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Relatar sem participar nem se identificar",
+      "Narrar a partir de uma voz que usa marcas de primeira pessoa",
+      "Conhecer necessariamente todos os pensamentos",
+      "Ser sempre o autor real",
+      "Eliminar a subjetividade"
+    ],
+    "answer": 1,
+    "explain": "O narrador-personagem ou observador em primeira pessoa participa da narração e apresenta perspectiva própria.",
+    "reasoning": "A focalização pode limitar informações ao que esse narrador sabe.",
+    "tip": "Diferencie autor e narrador.",
+    "whyOptions": [
+      "Incorreta: Relatar sem participar nem se identificar não responde adequadamente ao que foi perguntado; A focalização pode limitar informações ao que esse narrador sabe.",
+      "Correta: O narrador-personagem ou observador em primeira pessoa participa da narração e apresenta perspectiva própria.",
+      "Incorreta: Conhecer necessariamente todos os pensamentos não responde adequadamente ao que foi perguntado; A focalização pode limitar informações ao que esse narrador sabe.",
+      "Incorreta: Ser sempre o autor real não responde adequadamente ao que foi perguntado; A focalização pode limitar informações ao que esse narrador sabe.",
+      "Incorreta: Eliminar a subjetividade não responde adequadamente ao que foi perguntado; A focalização pode limitar informações ao que esse narrador sabe."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-09-3",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Literatura",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: O narrador em primeira pessoa caracteriza-se por: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Relatar sem participar nem se identificar",
+      "Narrar a partir de uma voz que usa marcas de primeira pessoa",
+      "Conhecer necessariamente todos os pensamentos",
+      "Ser sempre o autor real",
+      "Eliminar a subjetividade"
+    ],
+    "answer": 1,
+    "explain": "O narrador-personagem ou observador em primeira pessoa participa da narração e apresenta perspectiva própria.",
+    "reasoning": "A focalização pode limitar informações ao que esse narrador sabe.",
+    "tip": "Diferencie autor e narrador.",
+    "whyOptions": [
+      "Incorreta: Relatar sem participar nem se identificar não responde adequadamente ao que foi perguntado; A focalização pode limitar informações ao que esse narrador sabe.",
+      "Correta: O narrador-personagem ou observador em primeira pessoa participa da narração e apresenta perspectiva própria.",
+      "Incorreta: Conhecer necessariamente todos os pensamentos não responde adequadamente ao que foi perguntado; A focalização pode limitar informações ao que esse narrador sabe.",
+      "Incorreta: Ser sempre o autor real não responde adequadamente ao que foi perguntado; A focalização pode limitar informações ao que esse narrador sabe.",
+      "Incorreta: Eliminar a subjetividade não responde adequadamente ao que foi perguntado; A focalização pode limitar informações ao que esse narrador sabe."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-09-4",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Literatura",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: O narrador em primeira pessoa caracteriza-se por: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Relatar sem participar nem se identificar",
+      "Narrar a partir de uma voz que usa marcas de primeira pessoa",
+      "Conhecer necessariamente todos os pensamentos",
+      "Ser sempre o autor real",
+      "Eliminar a subjetividade"
+    ],
+    "answer": 1,
+    "explain": "O narrador-personagem ou observador em primeira pessoa participa da narração e apresenta perspectiva própria.",
+    "reasoning": "A focalização pode limitar informações ao que esse narrador sabe.",
+    "tip": "Diferencie autor e narrador.",
+    "whyOptions": [
+      "Incorreta: Relatar sem participar nem se identificar não responde adequadamente ao que foi perguntado; A focalização pode limitar informações ao que esse narrador sabe.",
+      "Correta: O narrador-personagem ou observador em primeira pessoa participa da narração e apresenta perspectiva própria.",
+      "Incorreta: Conhecer necessariamente todos os pensamentos não responde adequadamente ao que foi perguntado; A focalização pode limitar informações ao que esse narrador sabe.",
+      "Incorreta: Ser sempre o autor real não responde adequadamente ao que foi perguntado; A focalização pode limitar informações ao que esse narrador sabe.",
+      "Incorreta: Eliminar a subjetividade não responde adequadamente ao que foi perguntado; A focalização pode limitar informações ao que esse narrador sabe."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-10-1",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Publicidade",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: O uso de verbos no imperativo em anúncios busca frequentemente:",
+    "options": [
+      "Criar uma ordem ou convite dirigido ao público",
+      "Apagar o interlocutor",
+      "Construir apenas descrição científica",
+      "Indicar passado concluído",
+      "Evitar qualquer persuasão"
+    ],
+    "answer": 0,
+    "explain": "O imperativo pode convocar o leitor à ação e reforçar a função persuasiva do anúncio.",
+    "reasoning": "A publicidade procura influenciar atitudes e escolhas.",
+    "tip": "Observe a relação entre linguagem e intenção.",
+    "whyOptions": [
+      "Correta: O imperativo pode convocar o leitor à ação e reforçar a função persuasiva do anúncio.",
+      "Incorreta: Apagar o interlocutor não responde adequadamente ao que foi perguntado; A publicidade procura influenciar atitudes e escolhas.",
+      "Incorreta: Construir apenas descrição científica não responde adequadamente ao que foi perguntado; A publicidade procura influenciar atitudes e escolhas.",
+      "Incorreta: Indicar passado concluído não responde adequadamente ao que foi perguntado; A publicidade procura influenciar atitudes e escolhas.",
+      "Incorreta: Evitar qualquer persuasão não responde adequadamente ao que foi perguntado; A publicidade procura influenciar atitudes e escolhas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-10-2",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Publicidade",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: O uso de verbos no imperativo em anúncios busca frequentemente: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Criar uma ordem ou convite dirigido ao público",
+      "Apagar o interlocutor",
+      "Construir apenas descrição científica",
+      "Indicar passado concluído",
+      "Evitar qualquer persuasão"
+    ],
+    "answer": 0,
+    "explain": "O imperativo pode convocar o leitor à ação e reforçar a função persuasiva do anúncio.",
+    "reasoning": "A publicidade procura influenciar atitudes e escolhas.",
+    "tip": "Observe a relação entre linguagem e intenção.",
+    "whyOptions": [
+      "Correta: O imperativo pode convocar o leitor à ação e reforçar a função persuasiva do anúncio.",
+      "Incorreta: Apagar o interlocutor não responde adequadamente ao que foi perguntado; A publicidade procura influenciar atitudes e escolhas.",
+      "Incorreta: Construir apenas descrição científica não responde adequadamente ao que foi perguntado; A publicidade procura influenciar atitudes e escolhas.",
+      "Incorreta: Indicar passado concluído não responde adequadamente ao que foi perguntado; A publicidade procura influenciar atitudes e escolhas.",
+      "Incorreta: Evitar qualquer persuasão não responde adequadamente ao que foi perguntado; A publicidade procura influenciar atitudes e escolhas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-10-3",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Publicidade",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: O uso de verbos no imperativo em anúncios busca frequentemente: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Criar uma ordem ou convite dirigido ao público",
+      "Apagar o interlocutor",
+      "Construir apenas descrição científica",
+      "Indicar passado concluído",
+      "Evitar qualquer persuasão"
+    ],
+    "answer": 0,
+    "explain": "O imperativo pode convocar o leitor à ação e reforçar a função persuasiva do anúncio.",
+    "reasoning": "A publicidade procura influenciar atitudes e escolhas.",
+    "tip": "Observe a relação entre linguagem e intenção.",
+    "whyOptions": [
+      "Correta: O imperativo pode convocar o leitor à ação e reforçar a função persuasiva do anúncio.",
+      "Incorreta: Apagar o interlocutor não responde adequadamente ao que foi perguntado; A publicidade procura influenciar atitudes e escolhas.",
+      "Incorreta: Construir apenas descrição científica não responde adequadamente ao que foi perguntado; A publicidade procura influenciar atitudes e escolhas.",
+      "Incorreta: Indicar passado concluído não responde adequadamente ao que foi perguntado; A publicidade procura influenciar atitudes e escolhas.",
+      "Incorreta: Evitar qualquer persuasão não responde adequadamente ao que foi perguntado; A publicidade procura influenciar atitudes e escolhas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-10-4",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Publicidade",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: O uso de verbos no imperativo em anúncios busca frequentemente: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Criar uma ordem ou convite dirigido ao público",
+      "Apagar o interlocutor",
+      "Construir apenas descrição científica",
+      "Indicar passado concluído",
+      "Evitar qualquer persuasão"
+    ],
+    "answer": 0,
+    "explain": "O imperativo pode convocar o leitor à ação e reforçar a função persuasiva do anúncio.",
+    "reasoning": "A publicidade procura influenciar atitudes e escolhas.",
+    "tip": "Observe a relação entre linguagem e intenção.",
+    "whyOptions": [
+      "Correta: O imperativo pode convocar o leitor à ação e reforçar a função persuasiva do anúncio.",
+      "Incorreta: Apagar o interlocutor não responde adequadamente ao que foi perguntado; A publicidade procura influenciar atitudes e escolhas.",
+      "Incorreta: Construir apenas descrição científica não responde adequadamente ao que foi perguntado; A publicidade procura influenciar atitudes e escolhas.",
+      "Incorreta: Indicar passado concluído não responde adequadamente ao que foi perguntado; A publicidade procura influenciar atitudes e escolhas.",
+      "Incorreta: Evitar qualquer persuasão não responde adequadamente ao que foi perguntado; A publicidade procura influenciar atitudes e escolhas."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-11-1",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Intertextualidade",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Há intertextualidade quando um texto:",
+    "options": [
+      "Dialoga ou retoma outro texto ou referência cultural",
+      "Não possui qualquer relação cultural",
+      "Usa apenas palavras estrangeiras",
+      "É necessariamente uma cópia integral",
+      "Não apresenta contexto"
+    ],
+    "answer": 0,
+    "explain": "A intertextualidade ocorre por citação, alusão, paródia e outras formas de diálogo entre textos.",
+    "reasoning": "Reconhecer a referência amplia a interpretação.",
+    "tip": "Procure ecos, reformulações e alusões.",
+    "whyOptions": [
+      "Correta: A intertextualidade ocorre por citação, alusão, paródia e outras formas de diálogo entre textos.",
+      "Incorreta: Não possui qualquer relação cultural não responde adequadamente ao que foi perguntado; Reconhecer a referência amplia a interpretação.",
+      "Incorreta: Usa apenas palavras estrangeiras não responde adequadamente ao que foi perguntado; Reconhecer a referência amplia a interpretação.",
+      "Incorreta: É necessariamente uma cópia integral não responde adequadamente ao que foi perguntado; Reconhecer a referência amplia a interpretação.",
+      "Incorreta: Não apresenta contexto não responde adequadamente ao que foi perguntado; Reconhecer a referência amplia a interpretação."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-11-2",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Intertextualidade",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Há intertextualidade quando um texto: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Dialoga ou retoma outro texto ou referência cultural",
+      "Não possui qualquer relação cultural",
+      "Usa apenas palavras estrangeiras",
+      "É necessariamente uma cópia integral",
+      "Não apresenta contexto"
+    ],
+    "answer": 0,
+    "explain": "A intertextualidade ocorre por citação, alusão, paródia e outras formas de diálogo entre textos.",
+    "reasoning": "Reconhecer a referência amplia a interpretação.",
+    "tip": "Procure ecos, reformulações e alusões.",
+    "whyOptions": [
+      "Correta: A intertextualidade ocorre por citação, alusão, paródia e outras formas de diálogo entre textos.",
+      "Incorreta: Não possui qualquer relação cultural não responde adequadamente ao que foi perguntado; Reconhecer a referência amplia a interpretação.",
+      "Incorreta: Usa apenas palavras estrangeiras não responde adequadamente ao que foi perguntado; Reconhecer a referência amplia a interpretação.",
+      "Incorreta: É necessariamente uma cópia integral não responde adequadamente ao que foi perguntado; Reconhecer a referência amplia a interpretação.",
+      "Incorreta: Não apresenta contexto não responde adequadamente ao que foi perguntado; Reconhecer a referência amplia a interpretação."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-11-3",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Intertextualidade",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Há intertextualidade quando um texto: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Dialoga ou retoma outro texto ou referência cultural",
+      "Não possui qualquer relação cultural",
+      "Usa apenas palavras estrangeiras",
+      "É necessariamente uma cópia integral",
+      "Não apresenta contexto"
+    ],
+    "answer": 0,
+    "explain": "A intertextualidade ocorre por citação, alusão, paródia e outras formas de diálogo entre textos.",
+    "reasoning": "Reconhecer a referência amplia a interpretação.",
+    "tip": "Procure ecos, reformulações e alusões.",
+    "whyOptions": [
+      "Correta: A intertextualidade ocorre por citação, alusão, paródia e outras formas de diálogo entre textos.",
+      "Incorreta: Não possui qualquer relação cultural não responde adequadamente ao que foi perguntado; Reconhecer a referência amplia a interpretação.",
+      "Incorreta: Usa apenas palavras estrangeiras não responde adequadamente ao que foi perguntado; Reconhecer a referência amplia a interpretação.",
+      "Incorreta: É necessariamente uma cópia integral não responde adequadamente ao que foi perguntado; Reconhecer a referência amplia a interpretação.",
+      "Incorreta: Não apresenta contexto não responde adequadamente ao que foi perguntado; Reconhecer a referência amplia a interpretação."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-11-4",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Intertextualidade",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Há intertextualidade quando um texto: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Dialoga ou retoma outro texto ou referência cultural",
+      "Não possui qualquer relação cultural",
+      "Usa apenas palavras estrangeiras",
+      "É necessariamente uma cópia integral",
+      "Não apresenta contexto"
+    ],
+    "answer": 0,
+    "explain": "A intertextualidade ocorre por citação, alusão, paródia e outras formas de diálogo entre textos.",
+    "reasoning": "Reconhecer a referência amplia a interpretação.",
+    "tip": "Procure ecos, reformulações e alusões.",
+    "whyOptions": [
+      "Correta: A intertextualidade ocorre por citação, alusão, paródia e outras formas de diálogo entre textos.",
+      "Incorreta: Não possui qualquer relação cultural não responde adequadamente ao que foi perguntado; Reconhecer a referência amplia a interpretação.",
+      "Incorreta: Usa apenas palavras estrangeiras não responde adequadamente ao que foi perguntado; Reconhecer a referência amplia a interpretação.",
+      "Incorreta: É necessariamente uma cópia integral não responde adequadamente ao que foi perguntado; Reconhecer a referência amplia a interpretação.",
+      "Incorreta: Não apresenta contexto não responde adequadamente ao que foi perguntado; Reconhecer a referência amplia a interpretação."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-12-1",
+    "exam": "EXATO",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Semântica",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: A palavra 'manga' pode designar fruta ou parte de uma roupa. Esse fenômeno é:",
+    "options": [
+      "Polissemia",
+      "Pleonasmo",
+      "Onomatopeia",
+      "Hipérbato",
+      "Antonomásia"
+    ],
+    "answer": 0,
+    "explain": "Uma mesma forma lexical apresenta sentidos diferentes, definidos pelo contexto.",
+    "reasoning": "O contexto seleciona a acepção adequada.",
+    "tip": "Use as palavras vizinhas para identificar o sentido.",
+    "whyOptions": [
+      "Correta: Uma mesma forma lexical apresenta sentidos diferentes, definidos pelo contexto.",
+      "Incorreta: Pleonasmo não responde adequadamente ao que foi perguntado; O contexto seleciona a acepção adequada.",
+      "Incorreta: Onomatopeia não responde adequadamente ao que foi perguntado; O contexto seleciona a acepção adequada.",
+      "Incorreta: Hipérbato não responde adequadamente ao que foi perguntado; O contexto seleciona a acepção adequada.",
+      "Incorreta: Antonomásia não responde adequadamente ao que foi perguntado; O contexto seleciona a acepção adequada."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-12-2",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Semântica",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: A palavra 'manga' pode designar fruta ou parte de uma roupa. Esse fenômeno é: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Polissemia",
+      "Pleonasmo",
+      "Onomatopeia",
+      "Hipérbato",
+      "Antonomásia"
+    ],
+    "answer": 0,
+    "explain": "Uma mesma forma lexical apresenta sentidos diferentes, definidos pelo contexto.",
+    "reasoning": "O contexto seleciona a acepção adequada.",
+    "tip": "Use as palavras vizinhas para identificar o sentido.",
+    "whyOptions": [
+      "Correta: Uma mesma forma lexical apresenta sentidos diferentes, definidos pelo contexto.",
+      "Incorreta: Pleonasmo não responde adequadamente ao que foi perguntado; O contexto seleciona a acepção adequada.",
+      "Incorreta: Onomatopeia não responde adequadamente ao que foi perguntado; O contexto seleciona a acepção adequada.",
+      "Incorreta: Hipérbato não responde adequadamente ao que foi perguntado; O contexto seleciona a acepção adequada.",
+      "Incorreta: Antonomásia não responde adequadamente ao que foi perguntado; O contexto seleciona a acepção adequada."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-12-3",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Semântica",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: A palavra 'manga' pode designar fruta ou parte de uma roupa. Esse fenômeno é: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Polissemia",
+      "Pleonasmo",
+      "Onomatopeia",
+      "Hipérbato",
+      "Antonomásia"
+    ],
+    "answer": 0,
+    "explain": "Uma mesma forma lexical apresenta sentidos diferentes, definidos pelo contexto.",
+    "reasoning": "O contexto seleciona a acepção adequada.",
+    "tip": "Use as palavras vizinhas para identificar o sentido.",
+    "whyOptions": [
+      "Correta: Uma mesma forma lexical apresenta sentidos diferentes, definidos pelo contexto.",
+      "Incorreta: Pleonasmo não responde adequadamente ao que foi perguntado; O contexto seleciona a acepção adequada.",
+      "Incorreta: Onomatopeia não responde adequadamente ao que foi perguntado; O contexto seleciona a acepção adequada.",
+      "Incorreta: Hipérbato não responde adequadamente ao que foi perguntado; O contexto seleciona a acepção adequada.",
+      "Incorreta: Antonomásia não responde adequadamente ao que foi perguntado; O contexto seleciona a acepção adequada."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-12-4",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Semântica",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: A palavra 'manga' pode designar fruta ou parte de uma roupa. Esse fenômeno é: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Polissemia",
+      "Pleonasmo",
+      "Onomatopeia",
+      "Hipérbato",
+      "Antonomásia"
+    ],
+    "answer": 0,
+    "explain": "Uma mesma forma lexical apresenta sentidos diferentes, definidos pelo contexto.",
+    "reasoning": "O contexto seleciona a acepção adequada.",
+    "tip": "Use as palavras vizinhas para identificar o sentido.",
+    "whyOptions": [
+      "Correta: Uma mesma forma lexical apresenta sentidos diferentes, definidos pelo contexto.",
+      "Incorreta: Pleonasmo não responde adequadamente ao que foi perguntado; O contexto seleciona a acepção adequada.",
+      "Incorreta: Onomatopeia não responde adequadamente ao que foi perguntado; O contexto seleciona a acepção adequada.",
+      "Incorreta: Hipérbato não responde adequadamente ao que foi perguntado; O contexto seleciona a acepção adequada.",
+      "Incorreta: Antonomásia não responde adequadamente ao que foi perguntado; O contexto seleciona a acepção adequada."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-13-1",
+    "exam": "UNITINS",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Leitura crítica",
+    "difficultyRank": 1,
+    "prompt": "Nível básico: Ao comparar duas fontes sobre o mesmo acontecimento, é importante avaliar:",
+    "options": [
+      "Autoria, data, evidências e finalidade",
+      "Somente a cor do site",
+      "A quantidade de anúncios",
+      "Se o título é mais longo",
+      "A popularidade isolada"
+    ],
+    "answer": 0,
+    "explain": "A análise crítica considera procedência, atualização, evidências e possíveis interesses envolvidos.",
+    "reasoning": "Fontes diferentes podem selecionar e interpretar fatos de modos distintos.",
+    "tip": "Verifique autoria, evidência e contexto.",
+    "whyOptions": [
+      "Correta: A análise crítica considera procedência, atualização, evidências e possíveis interesses envolvidos.",
+      "Incorreta: Somente a cor do site não responde adequadamente ao que foi perguntado; Fontes diferentes podem selecionar e interpretar fatos de modos distintos.",
+      "Incorreta: A quantidade de anúncios não responde adequadamente ao que foi perguntado; Fontes diferentes podem selecionar e interpretar fatos de modos distintos.",
+      "Incorreta: Se o título é mais longo não responde adequadamente ao que foi perguntado; Fontes diferentes podem selecionar e interpretar fatos de modos distintos.",
+      "Incorreta: A popularidade isolada não responde adequadamente ao que foi perguntado; Fontes diferentes podem selecionar e interpretar fatos de modos distintos."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-13-2",
+    "exam": "ENEM",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Leitura crítica",
+    "difficultyRank": 2,
+    "prompt": "Nível intermediário: Ao comparar duas fontes sobre o mesmo acontecimento, é importante avaliar: Considere também a relação entre as grandezas ou ideias envolvidas.",
+    "options": [
+      "Autoria, data, evidências e finalidade",
+      "Somente a cor do site",
+      "A quantidade de anúncios",
+      "Se o título é mais longo",
+      "A popularidade isolada"
+    ],
+    "answer": 0,
+    "explain": "A análise crítica considera procedência, atualização, evidências e possíveis interesses envolvidos.",
+    "reasoning": "Fontes diferentes podem selecionar e interpretar fatos de modos distintos.",
+    "tip": "Verifique autoria, evidência e contexto.",
+    "whyOptions": [
+      "Correta: A análise crítica considera procedência, atualização, evidências e possíveis interesses envolvidos.",
+      "Incorreta: Somente a cor do site não responde adequadamente ao que foi perguntado; Fontes diferentes podem selecionar e interpretar fatos de modos distintos.",
+      "Incorreta: A quantidade de anúncios não responde adequadamente ao que foi perguntado; Fontes diferentes podem selecionar e interpretar fatos de modos distintos.",
+      "Incorreta: Se o título é mais longo não responde adequadamente ao que foi perguntado; Fontes diferentes podem selecionar e interpretar fatos de modos distintos.",
+      "Incorreta: A popularidade isolada não responde adequadamente ao que foi perguntado; Fontes diferentes podem selecionar e interpretar fatos de modos distintos."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-13-3",
+    "exam": "FUVEST",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Leitura crítica",
+    "difficultyRank": 3,
+    "prompt": "Nível avançado: Ao comparar duas fontes sobre o mesmo acontecimento, é importante avaliar: A resposta exige aplicar o conceito ao contexto, e não apenas memorizar sua definição.",
+    "options": [
+      "Autoria, data, evidências e finalidade",
+      "Somente a cor do site",
+      "A quantidade de anúncios",
+      "Se o título é mais longo",
+      "A popularidade isolada"
+    ],
+    "answer": 0,
+    "explain": "A análise crítica considera procedência, atualização, evidências e possíveis interesses envolvidos.",
+    "reasoning": "Fontes diferentes podem selecionar e interpretar fatos de modos distintos.",
+    "tip": "Verifique autoria, evidência e contexto.",
+    "whyOptions": [
+      "Correta: A análise crítica considera procedência, atualização, evidências e possíveis interesses envolvidos.",
+      "Incorreta: Somente a cor do site não responde adequadamente ao que foi perguntado; Fontes diferentes podem selecionar e interpretar fatos de modos distintos.",
+      "Incorreta: A quantidade de anúncios não responde adequadamente ao que foi perguntado; Fontes diferentes podem selecionar e interpretar fatos de modos distintos.",
+      "Incorreta: Se o título é mais longo não responde adequadamente ao que foi perguntado; Fontes diferentes podem selecionar e interpretar fatos de modos distintos.",
+      "Incorreta: A popularidade isolada não responde adequadamente ao que foi perguntado; Fontes diferentes podem selecionar e interpretar fatos de modos distintos."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
+  },
+  {
+    "id": "mq500-ling-13-4",
+    "exam": "ITA",
+    "year": "Treino",
+    "subject": "Linguagens",
+    "topic": "Leitura crítica",
+    "difficultyRank": 4,
+    "prompt": "Nível desafio: Ao comparar duas fontes sobre o mesmo acontecimento, é importante avaliar: Além de reconhecer o conceito, avalie cuidadosamente as alternativas e a consequência apresentada.",
+    "options": [
+      "Autoria, data, evidências e finalidade",
+      "Somente a cor do site",
+      "A quantidade de anúncios",
+      "Se o título é mais longo",
+      "A popularidade isolada"
+    ],
+    "answer": 0,
+    "explain": "A análise crítica considera procedência, atualização, evidências e possíveis interesses envolvidos.",
+    "reasoning": "Fontes diferentes podem selecionar e interpretar fatos de modos distintos.",
+    "tip": "Verifique autoria, evidência e contexto.",
+    "whyOptions": [
+      "Correta: A análise crítica considera procedência, atualização, evidências e possíveis interesses envolvidos.",
+      "Incorreta: Somente a cor do site não responde adequadamente ao que foi perguntado; Fontes diferentes podem selecionar e interpretar fatos de modos distintos.",
+      "Incorreta: A quantidade de anúncios não responde adequadamente ao que foi perguntado; Fontes diferentes podem selecionar e interpretar fatos de modos distintos.",
+      "Incorreta: Se o título é mais longo não responde adequadamente ao que foi perguntado; Fontes diferentes podem selecionar e interpretar fatos de modos distintos.",
+      "Incorreta: A popularidade isolada não responde adequadamente ao que foi perguntado; Fontes diferentes podem selecionar e interpretar fatos de modos distintos."
+    ],
+    "originType": "authorial",
+    "sourceUrl": ""
   }
-  ,
-  {"id":"mq-new-enem-math-001","exam":"ENEM","year":"Treino","subject":"Matemática","topic":"Razão e proporcionalidade","difficultyRank":1,"prompt":"Uma escola organizou uma campanha de arrecadação. A cada 3 caixas de alimentos recebidas, consegue montar 12 kits iguais. Mantida essa proporção, quantos kits podem ser montados com 8 caixas?","options":["24","28","30","32","36"],"answer":3,"explain":"Se 3 caixas permitem montar 12 kits, cada caixa corresponde a 4 kits. Com 8 caixas, são 8 × 4 = 32 kits.","reasoning":"A relação é diretamente proporcional: ao multiplicar a quantidade de caixas por 8/3, a quantidade de kits também é multiplicada por 8/3. Assim, 12 × 8/3 = 32.","tip":"Encontre primeiro o valor correspondente a uma unidade.","whyOptions":["Incorreta: 24 corresponde a 6 caixas na proporção dada.","Incorreta: não resulta da razão 4 kits por caixa.","Incorreta: não respeita a proporção constante.","Correta: 12 ÷ 3 = 4 e 4 × 8 = 32.","Incorreta: 36 corresponderia a 9 caixas."],"originType":"adapted","sourceUrl":""},
-  {"id":"mq-new-exato-bio-001","exam":"EXATO","year":"Treino","subject":"Biologia","topic":"Ecologia e cadeias alimentares","difficultyRank":1,"prompt":"Em uma cadeia alimentar formada por capim, gafanhoto, sapo e cobra, qual organismo ocupa o nível de consumidor secundário?","options":["Capim","Gafanhoto","Sapo","Cobra","Todos ocupam o mesmo nível"],"answer":2,"explain":"O sapo alimenta-se do gafanhoto, que é consumidor primário. Portanto, o sapo é consumidor secundário.","reasoning":"O capim é produtor. O gafanhoto consome o produtor e é consumidor primário. O sapo consome o gafanhoto, ocupando o nível seguinte.","tip":"Comece identificando o produtor e avance um nível a cada relação de alimentação.","whyOptions":["Incorreta: o capim é produtor.","Incorreta: o gafanhoto é consumidor primário.","Correta: o sapo alimenta-se do consumidor primário.","Incorreta: a cobra é consumidor terciário nessa cadeia simplificada.","Incorreta: os organismos ocupam níveis tróficos diferentes."],"originType":"adapted","sourceUrl":""},
-  {"id":"mq-new-fuvest-chem-001","exam":"FUVEST","year":"Treino","subject":"Química","topic":"Ligações químicas e propriedades","difficultyRank":2,"prompt":"À temperatura ambiente, o cloreto de sódio é sólido e apresenta temperatura de fusão elevada. Essas propriedades são explicadas principalmente pela presença de:","options":["Moléculas apolares unidas por forças fracas.","Íons organizados em uma rede cristalina com fortes atrações eletrostáticas.","Átomos metálicos livres em uma estrutura flexível.","Moléculas com ligações de hidrogênio entre si.","Átomos isolados ligados apenas por forças gravitacionais."],"answer":1,"explain":"O NaCl forma um retículo iônico. A atração eletrostática entre íons de cargas opostas exige muita energia para romper a organização cristalina.","reasoning":"Sódio tende a formar Na⁺ e cloro tende a formar Cl⁻. A atração entre esses íons produz um sólido iônico com alto ponto de fusão.","tip":"Sólidos iônicos costumam ter altos pontos de fusão por causa das atrações entre íons.","whyOptions":["Incorreta: não descreve a estrutura iônica do NaCl.","Correta: a rede cristalina é mantida por atrações eletrostáticas intensas.","Incorreta: NaCl não é um sólido metálico.","Incorreta: a ligação predominante não é uma rede de moléculas com pontes de hidrogênio.","Incorreta: forças gravitacionais são desprezíveis nesse contexto."],"originType":"adapted","sourceUrl":""},
-  {"id":"mq-new-ita-phys-001","exam":"ITA","year":"Treino","subject":"Física","topic":"Leis de Newton e atrito","difficultyRank":4,"prompt":"Um bloco de massa 4 kg desliza sobre uma superfície horizontal. O coeficiente de atrito cinético é 0,25 e adote g = 10 m/s². Uma força horizontal constante de 18 N atua no sentido do movimento. Qual é a aceleração do bloco?","options":["0,5 m/s²","1,0 m/s²","2,0 m/s²","2,5 m/s²","4,5 m/s²"],"answer":2,"explain":"A força de atrito vale μN = 0,25 × 40 = 10 N. A força resultante é 18 − 10 = 8 N. Pela segunda lei de Newton, a = 8/4 = 2 m/s².","reasoning":"Na vertical, N = mg = 40 N. O atrito cinético se opõe ao movimento. Na horizontal, a resultante é a força aplicada menos o atrito.","tip":"Faça primeiro o diagrama de forças e calcule a normal antes do atrito.","whyOptions":["Incorreta: resulta de subtrair uma força de atrito incorreta e dividir por 4.","Incorreta: corresponde a uma resultante de 4 N.","Correta: a resultante é 8 N e a massa é 4 kg.","Incorreta: corresponde a uma resultante de 10 N.","Incorreta: desconsidera ou trata incorretamente o atrito."],"originType":"adapted","sourceUrl":""},
-  {"id":"mq-new-unitins-port-001","exam":"UNITINS","year":"Treino","subject":"Linguagens","topic":"Interpretação de texto e inferência","difficultyRank":1,"prompt":"Leia a frase: “Embora a praça tenha sido reformada, os moradores ainda evitam frequentá-la à noite, pois a iluminação continua precária.” Qual conclusão é sustentada pelo trecho?","options":["A reforma resolveu todos os problemas da praça.","A iluminação é apontada como um fator que afeta o uso noturno da praça.","Os moradores preferem praças sem reformas.","A praça permanece fechada durante a noite.","A reforma foi realizada exclusivamente para melhorar a iluminação."],"answer":1,"explain":"O trecho afirma que, apesar da reforma, a iluminação continua precária e os moradores evitam a praça à noite. Logo, a iluminação é apresentada como um fator relacionado à baixa frequência noturna.","reasoning":"A conjunção “embora” estabelece contraste entre a reforma e a permanência de um problema. A expressão “pois” introduz a justificativa para o comportamento dos moradores.","tip":"Diferencie o que o texto afirma daquilo que seria apenas uma suposição.","whyOptions":["Incorreta: o texto informa que um problema continua existindo.","Correta: essa relação aparece explicitamente na justificativa apresentada.","Incorreta: não há informação sobre preferência por praças sem reforma.","Incorreta: evitar frequentar não significa que o local esteja fechado.","Incorreta: o trecho não informa o objetivo exclusivo da reforma."],"originType":"adapted","sourceUrl":""},
-  {"id":"mq-new-enem-phys-002","exam":"ENEM","year":"Treino","subject":"Física","topic":"Potência e consumo de energia","difficultyRank":2,"prompt":"Uma lâmpada de potência 60 W fica acesa durante 5 horas por dia, ao longo de 20 dias. Qual é a energia consumida nesse período, em kWh?","options":["0,6 kWh","3,0 kWh","6,0 kWh","30 kWh","60 kWh"],"answer":2,"explain":"O tempo total é 5 × 20 = 100 h. A potência é 60 W = 0,06 kW. Logo, E = 0,06 × 100 = 6 kWh.","reasoning":"A energia elétrica é calculada por E = P × t. É necessário converter watts para quilowatts e somar o tempo de funcionamento de todos os dias.","tip":"Converta a potência para kW e multiplique pelo tempo total em horas.","whyOptions":["Incorreta: considera apenas 10 horas de funcionamento.","Incorreta: considera 50 horas, não 100.","Correta: 0,06 kW × 100 h = 6 kWh.","Incorreta: trata 60 W como 0,6 kW.","Incorreta: erro de conversão de potência por fator 10."],"originType":"adapted","sourceUrl":""},
-  {"id":"mq-new-exato-math-002","exam":"EXATO","year":"Treino","subject":"Matemática","topic":"Equação do primeiro grau","difficultyRank":1,"prompt":"Uma papelaria vende cadernos pelo mesmo preço unitário. Ao comprar 4 cadernos e uma caneta de R$ 6,00, uma pessoa paga R$ 38,00. Qual é o preço de cada caderno?","options":["R$ 6,00","R$ 7,00","R$ 8,00","R$ 9,00","R$ 10,00"],"answer":2,"explain":"Se x é o preço de cada caderno, 4x + 6 = 38. Então 4x = 32 e x = 8.","reasoning":"A compra é representada por quatro cadernos de preço x mais uma caneta de R$ 6. Subtraindo 6 do total e dividindo por 4, encontramos o preço unitário.","tip":"Transforme cada parte da compra em um termo da equação.","whyOptions":["Incorreta: quatro cadernos custariam R$ 24, totalizando R$ 30.","Incorreta: quatro cadernos custariam R$ 28, totalizando R$ 34.","Correta: 4 × 8 + 6 = 38.","Incorreta: quatro cadernos custariam R$ 36, totalizando R$ 42.","Incorreta: quatro cadernos custariam R$ 40, totalizando R$ 46."],"originType":"adapted","sourceUrl":""},
-  {"id":"mq-new-fuvest-bio-002","exam":"FUVEST","year":"Treino","subject":"Biologia","topic":"Genética mendeliana","difficultyRank":3,"prompt":"Em uma espécie, o alelo A determina uma característica dominante sobre a. No cruzamento Aa × Aa, qual é a probabilidade de um descendente apresentar o fenótipo recessivo?","options":["0%","25%","50%","75%","100%"],"answer":1,"explain":"O cruzamento produz AA, Aa, Aa e aa em proporções iguais. Apenas aa apresenta o fenótipo recessivo, correspondendo a 1/4 ou 25%.","reasoning":"Cada progenitor heterozigoto produz gametas A e a com probabilidade de 1/2. A combinação aa ocorre quando ambos fornecem o alelo recessivo: 1/2 × 1/2 = 1/4.","tip":"Monte o quadro de Punnett e conte os genótipos que expressam o fenótipo pedido.","whyOptions":["Incorreta: o genótipo aa pode ocorrer.","Correta: uma das quatro combinações é aa.","Incorreta: metade dos descendentes é heterozigota, não recessiva.","Incorreta: 75% apresentam o fenótipo dominante.","Incorreta: nem todos os descendentes recebem dois alelos recessivos."],"originType":"adapted","sourceUrl":""},
-  {"id":"mq-new-ita-math-001","exam":"ITA","year":"Treino","subject":"Matemática","topic":"Função quadrática e máximo","difficultyRank":4,"prompt":"A altura de um objeto, em metros, é dada por h(t) = −2t² + 8t + 1, para t em segundos. Qual é a altura máxima atingida?","options":["1 m","5 m","8 m","9 m","17 m"],"answer":3,"explain":"A parábola tem concavidade para baixo. O vértice ocorre em t = −b/(2a) = −8/(−4) = 2 s. Então h(2) = −8 + 16 + 1 = 9 m.","reasoning":"Como a < 0, o vértice representa o máximo. Calcula-se a abscissa do vértice e substitui-se na função para obter a altura máxima.","tip":"Em uma função quadrática com a negativo, o valor no vértice é o máximo.","whyOptions":["Incorreta: é a altura inicial, h(0).","Incorreta: não corresponde à substituição do tempo do vértice.","Incorreta: resulta de erro no cálculo do vértice ou na substituição.","Correta: o vértice ocorre em t = 2 s e h(2) = 9 m.","Incorreta: ignora o termo quadrático ou soma termos sem respeitar os sinais."],"originType":"adapted","sourceUrl":""},
-  {"id":"mq-new-unitins-geo-001","exam":"UNITINS","year":"Treino","subject":"Geografia","topic":"Urbanização e mobilidade","difficultyRank":2,"prompt":"Em uma cidade, a expansão de bairros residenciais ocorreu sem crescimento proporcional da rede de transporte coletivo. Uma consequência provável desse processo é:","options":["A redução automática dos deslocamentos diários.","O aumento da dependência de transporte individual e do tempo de deslocamento.","O desaparecimento das desigualdades de acesso à cidade.","A eliminação da necessidade de planejamento urbano.","A diminuição da distância entre moradia e emprego."],"answer":1,"explain":"Quando a expansão urbana não é acompanhada por transporte coletivo adequado, moradores podem depender mais de veículos individuais e enfrentar deslocamentos mais longos.","reasoning":"A distribuição desigual de moradia, emprego e serviços, somada à oferta insuficiente de transporte, amplia custos e tempos de deslocamento e pode aprofundar desigualdades socioespaciais.","tip":"Relacione crescimento urbano, infraestrutura e acesso aos serviços.","whyOptions":["Incorreta: a expansão sem transporte adequado tende a dificultar deslocamentos.","Correta: a falta de oferta coletiva pode aumentar a dependência do transporte individual.","Incorreta: desigualdades podem ser ampliadas, não eliminadas.","Incorreta: o cenário torna o planejamento ainda mais necessário.","Incorreta: a expansão pode aumentar a separação entre moradia e emprego."],"originType":"adapted","sourceUrl":""},
-  {"id":"mq-new-enem-chem-003","exam":"ENEM","year":"Treino","subject":"Química","topic":"pH e acidez","difficultyRank":2,"prompt":"Duas soluções aquosas, a 25 °C, apresentam pH 3 e pH 5. Considerando a definição de pH, a concentração de íons H⁺ na solução de pH 3 é:","options":["Duas vezes maior.","Dez vezes maior.","Cem vezes maior.","Mil vezes maior.","Cem vezes menor."],"answer":2,"explain":"pH = −log[H⁺]. A diferença de duas unidades de pH corresponde a uma razão de 10² = 100 na concentração de H⁺. A solução de pH 3 tem 100 vezes mais H⁺.","reasoning":"Para pH 3, [H⁺] = 10⁻³ mol/L. Para pH 5, [H⁺] = 10⁻⁵ mol/L. A razão é 10⁻³/10⁻⁵ = 10².","tip":"Cada unidade de pH representa uma variação de fator 10 na concentração de H⁺.","whyOptions":["Incorreta: a escala é logarítmica, não linear.","Incorreta: uma unidade de pH representa fator 10; são duas unidades.","Correta: duas unidades correspondem a fator 100.","Incorreta: fator 1.000 corresponderia a três unidades de pH.","Incorreta: a solução de menor pH tem maior concentração de H⁺."],"originType":"adapted","sourceUrl":""},
-  {"id":"mq-new-fuvest-port-001","exam":"FUVEST","year":"Treino","subject":"Linguagens","topic":"Figuras de linguagem e efeito de sentido","difficultyRank":2,"prompt":"Na frase “A cidade acordou antes do sol”, atribuída a um texto literário, a expressão “a cidade acordou” produz principalmente o efeito de:","options":["Personificação, atribuindo uma ação humana à cidade.","Hipérbole, apresentando uma quantidade impossível.","Eufemismo, suavizando uma informação desagradável.","Antítese, aproximando ideias opostas.","Ironia, afirmando o contrário do que se pretende comunicar."],"answer":0,"explain":"A cidade é apresentada como se fosse uma pessoa capaz de acordar. Esse recurso é chamado personificação ou prosopopeia.","reasoning":"Atribuir comportamento, sentimento ou ação humana a um ser inanimado ou abstrato cria personificação. O efeito pode tornar a cena mais expressiva e dinâmica.","tip":"Observe se algo não humano recebe uma ação ou característica humana.","whyOptions":["Correta: “acordar” é uma ação humana atribuída à cidade.","Incorreta: não há exagero quantitativo como recurso central.","Incorreta: não há suavização de uma ideia desagradável.","Incorreta: não aparecem ideias opostas em contraste.","Incorreta: não há indicação de sentido contrário ou sarcasmo."],"originType":"adapted","sourceUrl":""},
-  {"id":"mq-new-ita-chem-001","exam":"ITA","year":"Treino","subject":"Química","topic":"Estequiometria e reagente limitante","difficultyRank":4,"prompt":"Considere a reação N₂ + 3 H₂ → 2 NH₃. Misturam-se 2 mol de N₂ e 3 mol de H₂. Admitindo reação completa, qual quantidade máxima de NH₃ pode ser formada?","options":["1 mol","2 mol","3 mol","4 mol","6 mol"],"answer":2,"explain":"A proporção exige 3 mol de H₂ para cada 1 mol de N₂. Os 3 mol de H₂ reagem com 1 mol de N₂ e formam 2 mol de NH₃. Portanto, o máximo é 2 mol, não 3 mol.","reasoning":"H₂ é o reagente limitante: 3 mol de H₂ correspondem a 1 avanço estequiométrico, produzindo 2 mol de NH₃. O N₂ está em excesso.","tip":"Compare a quantidade disponível com a proporção dos coeficientes antes de calcular o produto.","whyOptions":["Incorreta: subestima a quantidade produzida.","Correta: 3 mol de H₂ produzem 2 mol de NH₃ pela proporção 3:2.","Incorreta: confunde a quantidade de H₂ consumida com a de NH₃ formada.","Incorreta: exigiria mais H₂ do que o disponível.","Incorreta: excede o máximo permitido pelo reagente limitante."],"originType":"adapted","sourceUrl":""},
-  {"id":"mq-new-exato-hist-001","exam":"EXATO","year":"Treino","subject":"História","topic":"Revolução Industrial","difficultyRank":3,"prompt":"A mecanização da produção durante a Revolução Industrial alterou profundamente as relações de trabalho. Uma consequência desse processo foi:","options":["O fim imediato do trabalho assalariado.","A expansão do sistema fabril e a concentração de trabalhadores nas cidades.","A substituição de todas as cidades por comunidades agrícolas.","A eliminação dos conflitos entre patrões e trabalhadores.","O desaparecimento do comércio internacional."],"answer":1,"explain":"A produção mecanizada favoreceu o sistema fabril e estimulou a urbanização, com concentração de trabalhadores próximos aos centros industriais.","reasoning":"A industrialização reorganizou a produção, ampliou o trabalho assalariado nas fábricas e contribuiu para o crescimento urbano. Também gerou conflitos trabalhistas e novas desigualdades.","tip":"Relacione mecanização, fábricas, urbanização e formação do operariado.","whyOptions":["Incorreta: o trabalho assalariado se expandiu.","Correta: fábricas e urbanização foram marcas importantes da industrialização.","Incorreta: a industrialização fortaleceu centros urbanos.","Incorreta: conflitos trabalhistas continuaram e se transformaram.","Incorreta: o comércio internacional se expandiu em diversos contextos."],"originType":"adapted","sourceUrl":""}
 ];
