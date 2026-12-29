@@ -72,6 +72,8 @@ with tempfile.TemporaryDirectory() as tmp:
             path.write_text(source, encoding="utf-8")
             subprocess.run(["node", "--check", str(path)], check=True)
     subprocess.run(["node", "--check", str(ENGINE)], check=True)
+    for extra in [ROOT / "assets" / "accessibility.js", ROOT / "assets" / "sync.js", ROOT / "service-worker.js"]:
+        subprocess.run(["node", "--check", str(extra)], check=True)
     subprocess.run(["node", str(TESTS)], check=True)
 
 curriculum = json.loads(CURRICULUM.read_text(encoding="utf-8"))
