@@ -785,5 +785,509 @@ window.MQ_OFFICIAL_QUESTIONS = [
     ],
     "originType": "adapted",
     "sourceUrl": "https://www.unitins.br/Concursos/download/arquivos/%5B638857777074915175%5Dgabaritovestibulardefinitivo.pdf"
-  }
+  },
+{
+  "id": "ita-style-math-01",
+  "exam": "ITA",
+  "year": "Estilo",
+  "subject": "Matemática",
+  "topic": "Equações e raízes",
+  "difficultyRank": 2,
+  "prompt": "Se x é um número real positivo e x + 1/x = 3, qual é o valor de x² + 1/x²?",
+  "options": [
+    "5",
+    "7",
+    "9",
+    "11",
+    "13"
+  ],
+  "answer": 1,
+  "explain": "Elevando a igualdade ao quadrado: x² + 2 + 1/x² = 9. Logo, x² + 1/x² = 7.",
+  "reasoning": "Use (a+b)² = a² + 2ab + b², com a=x e b=1/x. Como ab=1, subtraímos 2 do resultado 9.",
+  "tip": "Ao elevar uma soma ao quadrado, não esqueça o termo 2ab.",
+  "whyOptions": [
+    "Incorreta: resulta de subtrair quatro em vez de dois.",
+    "Correta: 9 − 2 = 7.",
+    "Incorreta: é o quadrado do lado direito sem ajustar o termo cruzado.",
+    "Incorreta: excede o resultado algébrico.",
+    "Incorreta: não decorre da identidade aplicada."
+  ],
+  "originType": "style"
+},
+{
+  "id": "ita-style-math-02",
+  "exam": "ITA",
+  "year": "Estilo",
+  "subject": "Matemática",
+  "topic": "Trigonometria",
+  "difficultyRank": 3,
+  "prompt": "Sabendo que sen θ = 3/5 e que θ pertence ao primeiro quadrante, qual é cos(2θ)?",
+  "options": [
+    "−7/25",
+    "−1/25",
+    "7/25",
+    "16/25",
+    "24/25"
+  ],
+  "answer": 2,
+  "explain": "cos(2θ)=1−2sen²θ=1−2(9/25)=7/25.",
+  "reasoning": "A identidade do ângulo duplo permite calcular cos(2θ) diretamente, sem determinar θ.",
+  "tip": "Use cos(2θ)=1−2sen²θ quando o seno é conhecido.",
+  "whyOptions": [
+    "Incorreta: sinal negativo não corresponde ao valor calculado.",
+    "Incorreta: resulta de uma aplicação incorreta da identidade.",
+    "Correta: 25/25 − 18/25 = 7/25.",
+    "Incorreta: confunde com cos²θ.",
+    "Incorreta: é um produto associado a senθ cosθ."
+  ],
+  "originType": "style"
+},
+{
+  "id": "ita-style-math-03",
+  "exam": "ITA",
+  "year": "Estilo",
+  "subject": "Matemática",
+  "topic": "Logaritmos",
+  "difficultyRank": 4,
+  "prompt": "Para x>0, a equação log₂(x)+log₂(x−2)=3 possui qual solução?",
+  "options": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "answer": 2,
+  "explain": "log₂[x(x−2)]=3, então x²−2x=8. As raízes são 4 e −2; pelo domínio x>2, x=4.",
+  "reasoning": "Antes de aceitar as raízes, verifique o domínio dos dois logaritmos: x>0 e x−2>0.",
+  "tip": "Em equações logarítmicas, verifique o domínio antes e depois de resolver.",
+  "whyOptions": [
+    "Incorreta: zera o argumento x−2 e não pertence ao domínio.",
+    "Incorreta: não satisfaz o produto igual a 8.",
+    "Correta: 4·2=8 e os dois argumentos são positivos.",
+    "Incorreta: o produto 5·3 é 15.",
+    "Incorreta: o produto 6·4 é 24."
+  ],
+  "originType": "style"
+},
+{
+  "id": "ita-style-phys-01",
+  "exam": "ITA",
+  "year": "Estilo",
+  "subject": "Física",
+  "topic": "Movimento uniformemente variado",
+  "difficultyRank": 2,
+  "prompt": "Um móvel parte do repouso com aceleração constante de 2 m/s². Qual distância percorre nos primeiros 4 s?",
+  "options": [
+    "4 m",
+    "8 m",
+    "12 m",
+    "16 m",
+    "32 m"
+  ],
+  "answer": 3,
+  "explain": "Δs=(a·t²)/2=(2·16)/2=16 m.",
+  "reasoning": "Como a velocidade inicial é zero, a equação horária fica Δs=at²/2.",
+  "tip": "Partindo do repouso, use Δs=at²/2 para aceleração constante.",
+  "whyOptions": [
+    "Incorreta: não considera o tempo ao quadrado.",
+    "Incorreta: equivale a usar t em vez de t²/2.",
+    "Incorreta: não resulta da equação horária.",
+    "Correta: 2×16÷2=16 m.",
+    "Incorreta: esquece a divisão por dois."
+  ],
+  "originType": "style"
+},
+{
+  "id": "ita-style-phys-02",
+  "exam": "ITA",
+  "year": "Estilo",
+  "subject": "Física",
+  "topic": "Conservação de energia",
+  "difficultyRank": 3,
+  "prompt": "Um corpo é abandonado do repouso a 5 m de altura. Desprezando perdas e adotando g=10 m/s², qual é sua velocidade imediatamente antes de atingir o nível de referência?",
+  "options": [
+    "5 m/s",
+    "10 m/s",
+    "√50 m/s",
+    "20 m/s",
+    "50 m/s"
+  ],
+  "answer": 1,
+  "explain": "mgh=mv²/2, portanto v=√(2gh)=√100=10 m/s.",
+  "reasoning": "A massa cancela na conservação da energia mecânica. A energia potencial gravitacional transforma-se em cinética.",
+  "tip": "Iguale mgh a mv²/2 e isole a velocidade.",
+  "whyOptions": [
+    "Incorreta: corresponde à metade da velocidade correta.",
+    "Correta: √(2×10×5)=10 m/s.",
+    "Incorreta: √50≈7,1 m/s.",
+    "Incorreta: o valor é o dobro do correto.",
+    "Incorreta: confunde energia com velocidade."
+  ],
+  "originType": "style"
+},
+{
+  "id": "ita-style-phys-03",
+  "exam": "ITA",
+  "year": "Estilo",
+  "subject": "Física",
+  "topic": "Eletrodinâmica",
+  "difficultyRank": 4,
+  "prompt": "Três resistores de 6 Ω, 3 Ω e 2 Ω são ligados em paralelo. Qual é a resistência equivalente?",
+  "options": [
+    "0,5 Ω",
+    "1 Ω",
+    "2 Ω",
+    "3 Ω",
+    "11 Ω"
+  ],
+  "answer": 1,
+  "explain": "1/Req=1/6+1/3+1/2=1. Logo, Req=1 Ω.",
+  "reasoning": "Some os inversos das resistências em paralelo e, ao final, tome o inverso da soma.",
+  "tip": "Em paralelo, some 1/R; não some diretamente os valores.",
+  "whyOptions": [
+    "Incorreta: seria uma resistência equivalente menor que o cálculo permite.",
+    "Correta: a soma dos inversos é 1 Ω⁻¹.",
+    "Incorreta: não corresponde ao inverso da soma.",
+    "Incorreta: aproximação indevida da menor resistência.",
+    "Incorreta: soma direta, válida para série."
+  ],
+  "originType": "style"
+},
+{
+  "id": "ita-style-chem-01",
+  "exam": "ITA",
+  "year": "Estilo",
+  "subject": "Química",
+  "topic": "Equilíbrio químico",
+  "difficultyRank": 3,
+  "prompt": "Para N₂(g)+3H₂(g) ⇌ 2NH₃(g), o aumento da pressão, a temperatura constante, favorece qual sentido?",
+  "options": [
+    "O sentido dos reagentes, pois há mais mols gasosos à direita.",
+    "O sentido dos produtos, pois há menos mols gasosos à direita.",
+    "Nenhum, pois pressão não afeta equilíbrio gasoso.",
+    "A decomposição da amônia, independentemente das condições.",
+    "A reação para completamente."
+  ],
+  "answer": 1,
+  "explain": "Há 4 mols gasosos nos reagentes e 2 nos produtos. O aumento da pressão favorece o lado com menor quantidade de mols gasosos.",
+  "reasoning": "Pelo princípio de Le Chatelier, o sistema responde ao aumento da pressão deslocando o equilíbrio para o lado que reduz a pressão, neste caso o lado com menos partículas gasosas.",
+  "tip": "Conte os coeficientes dos gases em cada lado da equação.",
+  "whyOptions": [
+    "Incorreta: o lado esquerdo tem mais mols gasosos.",
+    "Correta: a formação de NH₃ reduz a quantidade total de mols gasosos.",
+    "Incorreta: pressão pode deslocar equilíbrios gasosos.",
+    "Incorreta: o sentido depende das condições e da perturbação.",
+    "Incorreta: equilíbrio dinâmico não significa interrupção da reação."
+  ],
+  "originType": "style"
+},
+{
+  "id": "ita-style-chem-02",
+  "exam": "ITA",
+  "year": "Estilo",
+  "subject": "Química",
+  "topic": "Termoquímica",
+  "difficultyRank": 4,
+  "prompt": "Uma reação apresenta ΔH=−120 kJ para a equação como escrita. O que se conclui?",
+  "options": [
+    "A reação é endotérmica e absorve 120 kJ.",
+    "A reação é exotérmica e libera 120 kJ.",
+    "A reação não troca energia com o ambiente.",
+    "A energia de ativação é −120 kJ.",
+    "A entropia necessariamente diminui."
+  ],
+  "answer": 1,
+  "explain": "ΔH negativo indica processo exotérmico; para a reação como escrita, há liberação de 120 kJ.",
+  "reasoning": "A variação de entalpia compara a entalpia dos produtos e dos reagentes. Valor negativo significa produtos com menor entalpia.",
+  "tip": "ΔH<0: exotérmica; ΔH>0: endotérmica.",
+  "whyOptions": [
+    "Incorreta: sinal negativo não indica absorção.",
+    "Correta: a reação libera calor nas condições consideradas.",
+    "Incorreta: há troca de energia indicada pela entalpia.",
+    "Incorreta: energia de ativação não é dada por ΔH.",
+    "Incorreta: ΔH sozinho não determina a variação de entropia."
+  ],
+  "originType": "style"
+},
+{
+  "id": "ita-style-bio-01",
+  "exam": "ITA",
+  "year": "Estilo",
+  "subject": "Biologia",
+  "topic": "Genética molecular",
+  "difficultyRank": 3,
+  "prompt": "Durante a tradução, qual molécula transporta aminoácidos até o ribossomo e reconhece códons por meio do anticódon?",
+  "options": [
+    "RNA mensageiro",
+    "RNA transportador",
+    "RNA ribossômico",
+    "DNA polimerase",
+    "RNA primase"
+  ],
+  "answer": 1,
+  "explain": "O RNA transportador (RNAt) carrega aminoácidos e apresenta anticódon complementar ao códon do RNAm.",
+  "reasoning": "A tradução ocorre no ribossomo. O RNAm fornece a sequência de códons e o RNAt entrega os aminoácidos correspondentes.",
+  "tip": "RNAm leva a mensagem; RNAt transporta aminoácidos.",
+  "whyOptions": [
+    "Incorreta: RNAm contém os códons que serão lidos.",
+    "Correta: RNAt associa anticódon e aminoácido.",
+    "Incorreta: RNAr integra estrutural e funcionalmente o ribossomo.",
+    "Incorreta: DNA polimerase atua na replicação do DNA.",
+    "Incorreta: primase participa da síntese de iniciadores na replicação."
+  ],
+  "originType": "style"
+},
+{
+  "id": "ita-style-bio-02",
+  "exam": "ITA",
+  "year": "Estilo",
+  "subject": "Biologia",
+  "topic": "Fisiologia humana",
+  "difficultyRank": 4,
+  "prompt": "Em condições normais, qual alteração tende a aumentar a liberação de ADH pela neuro-hipófise?",
+  "options": [
+    "Redução da osmolaridade plasmática",
+    "Aumento da osmolaridade plasmática",
+    "Aumento do volume sanguíneo",
+    "Redução da concentração de solutos no plasma",
+    "Inibição da sede acompanhada de excesso de água"
+  ],
+  "answer": 1,
+  "explain": "O aumento da osmolaridade plasmática estimula a liberação de ADH, favorecendo a reabsorção de água nos rins.",
+  "reasoning": "O ADH ajuda a conservar água e a restaurar a osmolaridade. A secreção também responde a alterações de volume e pressão sanguínea.",
+  "tip": "ADH aumenta quando o organismo precisa conservar água.",
+  "whyOptions": [
+    "Incorreta: menor osmolaridade tende a reduzir ADH.",
+    "Correta: maior osmolaridade estimula a secreção de ADH.",
+    "Incorreta: aumento do volume tende a reduzir o estímulo para ADH.",
+    "Incorreta: menor concentração de solutos reduz o estímulo osmótico.",
+    "Incorreta: excesso de água tende a reduzir a liberação de ADH."
+  ],
+  "originType": "style"
+},
+{
+  "id": "ita-style-math-04",
+  "exam": "ITA",
+  "year": "Estilo",
+  "subject": "Matemática",
+  "topic": "Análise combinatória",
+  "difficultyRank": 4,
+  "prompt": "Quantos números de três algarismos distintos podem ser formados com os dígitos 1, 2, 3, 4 e 5?",
+  "options": [
+    "15",
+    "30",
+    "45",
+    "60",
+    "125"
+  ],
+  "answer": 3,
+  "explain": "Há 5 escolhas para a centena, 4 para a dezena e 3 para a unidade: 5·4·3=60.",
+  "reasoning": "Como os algarismos devem ser distintos, cada escolha reduz em uma unidade as opções seguintes. O zero não está disponível, então não há restrição adicional para a centena.",
+  "tip": "Em escolhas sucessivas sem repetição, use o princípio multiplicativo.",
+  "whyOptions": [
+    "Incorreta: não considera todas as posições.",
+    "Incorreta: subconta as permutações possíveis.",
+    "Incorreta: não corresponde ao produto 5·4·3.",
+    "Correta: 60 números distintos.",
+    "Incorreta: permite repetição e inclui combinações inválidas."
+  ],
+  "originType": "style"
+},
+{
+  "id": "ita-style-phys-04",
+  "exam": "ITA",
+  "year": "Estilo",
+  "subject": "Física",
+  "topic": "Óptica geométrica",
+  "difficultyRank": 3,
+  "prompt": "Um objeto está a 30 cm de uma lente convergente de distância focal 10 cm. Pela equação de Gauss, a imagem forma-se a que distância da lente?",
+  "options": [
+    "5 cm",
+    "10 cm",
+    "15 cm",
+    "20 cm",
+    "30 cm"
+  ],
+  "answer": 2,
+  "explain": "1/f=1/p+1/p'. Assim, 1/10=1/30+1/p', logo 1/p'=1/15 e p'=15 cm.",
+  "reasoning": "A equação de Gauss relaciona distância focal, distância do objeto e distância da imagem. Como p é maior que f, a imagem é real.",
+  "tip": "Isole 1/p' e só depois inverta o resultado.",
+  "whyOptions": [
+    "Incorreta: não satisfaz a equação de Gauss.",
+    "Incorreta: iguala indevidamente p' a f.",
+    "Correta: p'=15 cm.",
+    "Incorreta: substituição algébrica incorreta.",
+    "Incorreta: repete a distância do objeto."
+  ],
+  "originType": "style"
+},
+{
+  "id": "en24-style-lang-01",
+  "exam": "ENEM",
+  "year": "Treino",
+  "subject": "Linguagens",
+  "topic": "Inferência e finalidade textual",
+  "difficultyRank": 1,
+  "prompt": "Uma campanha pública apresenta dados sobre desperdício de alimentos e termina com a orientação: “Planeje as compras e aproveite integralmente os alimentos”. A estratégia central é:",
+  "options": [
+    "Relatar uma experiência individual sem defender uma ação.",
+    "Informar e persuadir o leitor a mudar hábitos de consumo.",
+    "Criar humor por meio de uma situação fictícia.",
+    "Descrever tecnicamente o funcionamento de um eletrodoméstico.",
+    "Narrar acontecimentos em ordem cronológica."
+  ],
+  "answer": 1,
+  "explain": "A campanha combina informação e apelo persuasivo para incentivar práticas de consumo mais responsáveis.",
+  "reasoning": "A presença de dados sustenta a mensagem, enquanto o imperativo orienta o comportamento do leitor.",
+  "tip": "Observe a relação entre dados apresentados e ação recomendada.",
+  "whyOptions": [
+    "Incorreta: há orientação explícita ao público.",
+    "Correta: informar e estimular mudança de hábito são objetivos complementares.",
+    "Incorreta: não há construção humorística.",
+    "Incorreta: o tema não é um aparelho.",
+    "Incorreta: não há sequência narrativa."
+  ],
+  "originType": "adapted"
+},
+{
+  "id": "en24-style-math-01",
+  "exam": "ENEM",
+  "year": "Treino",
+  "subject": "Matemática",
+  "topic": "Função afim",
+  "difficultyRank": 2,
+  "prompt": "Um serviço cobra taxa fixa de R$ 12,00 mais R$ 3,00 por unidade utilizada. Qual expressão representa o custo C(x) para x unidades?",
+  "options": [
+    "C(x)=12x+3",
+    "C(x)=3x−12",
+    "C(x)=12+3x",
+    "C(x)=15x",
+    "C(x)=12−3x"
+  ],
+  "answer": 2,
+  "explain": "A taxa fixa é 12 e a parcela variável é 3x. Portanto, C(x)=12+3x.",
+  "reasoning": "Uma função afim pode ser escrita como ax+b: a representa o custo por unidade e b a taxa inicial.",
+  "tip": "Separe a parte fixa da parte que depende de x.",
+  "whyOptions": [
+    "Incorreta: troca os papéis dos coeficientes.",
+    "Incorreta: subtrai a taxa fixa.",
+    "Correta: soma a taxa fixa ao custo variável.",
+    "Incorreta: multiplica a taxa fixa por x e ignora a estrutura.",
+    "Incorreta: representa custo decrescente."
+  ],
+  "originType": "adapted"
+},
+{
+  "id": "fu25-style-math-01",
+  "exam": "FUVEST",
+  "year": "Treino",
+  "subject": "Matemática",
+  "topic": "Progressão geométrica",
+  "difficultyRank": 3,
+  "prompt": "Em uma progressão geométrica, o primeiro termo é 3 e a razão é 2. Qual é o sexto termo?",
+  "options": [
+    "24",
+    "48",
+    "64",
+    "96",
+    "192"
+  ],
+  "answer": 3,
+  "explain": "a₆=a₁·q⁵=3·2⁵=96.",
+  "reasoning": "Do primeiro ao sexto termo há cinco multiplicações pela razão.",
+  "tip": "O expoente é n−1, não n.",
+  "whyOptions": [
+    "Incorreta: corresponde ao quarto termo.",
+    "Incorreta: corresponde ao quinto termo.",
+    "Incorreta: não inclui o primeiro termo 3.",
+    "Correta: 3×32=96.",
+    "Incorreta: corresponde ao termo seguinte."
+  ],
+  "originType": "adapted"
+},
+{
+  "id": "fu25-style-chem-01",
+  "exam": "FUVEST",
+  "year": "Treino",
+  "subject": "Química",
+  "topic": "Soluções e concentração",
+  "difficultyRank": 2,
+  "prompt": "Dissolvem-se 20 g de NaCl para preparar 500 mL de solução. Qual é a concentração comum em g/L?",
+  "options": [
+    "10 g/L",
+    "20 g/L",
+    "40 g/L",
+    "50 g/L",
+    "100 g/L"
+  ],
+  "answer": 2,
+  "explain": "C=m/V=20 g/0,5 L=40 g/L.",
+  "reasoning": "Converta o volume para litros e divida a massa do soluto pelo volume da solução.",
+  "tip": "Concentração comum é massa em gramas dividida pelo volume em litros.",
+  "whyOptions": [
+    "Incorreta: divide por 2 L.",
+    "Incorreta: não converte corretamente o volume.",
+    "Correta: 20/0,5=40 g/L.",
+    "Incorreta: corresponde a outra massa ou volume.",
+    "Incorreta: duplica o resultado."
+  ],
+  "originType": "adapted"
+},
+{
+  "id": "unit25-style-bio-01",
+  "exam": "UNITINS",
+  "year": "Treino",
+  "subject": "Biologia",
+  "topic": "Fisiologia vegetal",
+  "difficultyRank": 2,
+  "prompt": "A abertura dos estômatos permite principalmente:",
+  "options": [
+    "A entrada de CO₂ e a saída de vapor de água.",
+    "A absorção direta de sais minerais pelas folhas.",
+    "A produção de glicose sem energia luminosa.",
+    "A condução de seiva elaborada pelas raízes.",
+    "A fixação de nitrogênio atmosférico em todas as plantas."
+  ],
+  "answer": 0,
+  "explain": "Os estômatos regulam as trocas gasosas e a transpiração. A abertura facilita a entrada de CO₂ para a fotossíntese.",
+  "reasoning": "As células-guarda controlam a abertura do poro estomático, equilibrando captação de CO₂ e perda de água.",
+  "tip": "Estômatos: trocas gasosas e controle da transpiração.",
+  "whyOptions": [
+    "Correta: CO₂ entra e vapor d'água pode sair.",
+    "Incorreta: sais são absorvidos principalmente pelas raízes.",
+    "Incorreta: fotossíntese depende de energia luminosa.",
+    "Incorreta: seiva elaborada é distribuída pelo floema.",
+    "Incorreta: fixação de nitrogênio não ocorre em todas as plantas."
+  ],
+  "originType": "adapted"
+},
+{
+  "id": "ex26-style-math-01",
+  "exam": "EXATO",
+  "year": "Treino",
+  "subject": "Matemática",
+  "topic": "Sistema linear",
+  "difficultyRank": 3,
+  "prompt": "Em uma lanchonete, 2 sucos e 1 sanduíche custam R$ 19, enquanto 1 suco e 1 sanduíche custam R$ 12. Qual é o preço de um suco?",
+  "options": [
+    "R$ 5",
+    "R$ 6",
+    "R$ 7",
+    "R$ 8",
+    "R$ 9"
+  ],
+  "answer": 2,
+  "explain": "Subtraindo as equações (2s+a=19)−(s+a=12), obtém-se s=7.",
+  "reasoning": "A subtração elimina o preço do sanduíche e deixa diretamente o preço do suco.",
+  "tip": "Em sistemas, procure somar ou subtrair equações para eliminar uma incógnita.",
+  "whyOptions": [
+    "Incorreta: não satisfaz as duas compras.",
+    "Incorreta: produziria total de 18 na primeira compra.",
+    "Correta: 2×7+5=19 e 7+5=12.",
+    "Incorreta: não satisfaz a diferença entre os totais.",
+    "Incorreta: excede a diferença de R$ 7."
+  ],
+  "originType": "adapted"
+}
 ];
