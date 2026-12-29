@@ -10,7 +10,7 @@
     {id:"analytics",name:"Desempenho",description:"Tentativas, acertos e sessões registradas",url:"workspace.html#analytics",state:"available"},
     {id:"essay",name:"Redação",description:"Editor e autoavaliação por competências",url:"index.html#essay",state:"available"},
     {id:"review",name:"Revisão e flashcards",description:"Cartões e repetição espaçada local",url:"workspace.html#review",state:"available"},
-    {id:"teacher",name:"Painel do professor",description:"Planejamento de turmas · protótipo local",url:"teacher.html",state:"prototype"}
+    {id:"tutor",name:"Modo Tutor",description:"Orientação pessoal e acompanhamento do aprendizado",url:"tutor.html",state:"available"}
   ];
   const events=new EventTarget();
   function read(key,fallback){try{const raw=localStorage.getItem(PREFIX+key);return raw===null?fallback:JSON.parse(raw)}catch(_){return fallback}}
