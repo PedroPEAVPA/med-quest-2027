@@ -30,7 +30,7 @@
   const first=host.querySelector(".quiz-q");if(first)host.insertBefore(panel,first);else host.appendChild(panel);
   ["mqSubject","mqLevel","mqExam","mqMode"].forEach(id=>$(id).addEventListener("change",()=>{state.subject=$("mqSubject").value;state.level=$("mqLevel").value;state.exam=$("mqExam").value;state.mode=$("mqMode").value;start()}));
   $("mqStart").addEventListener("click",start);$("mqHistoryToggle").addEventListener("click",()=>toggle("mqHistory",renderHistory));$("mqErrorsToggle").addEventListener("click",()=>toggle("mqErrors",renderErrors));
-  $("mqQuestionArea").addEventListener("change",e=>{if(e.target.name==="mqAnswer")state.selected=Number(e.target.value)});
+  $("mqQuestionArea").addEventListener("change",e=>{if(e.target.name==="mqAnswer"){state.selected=Number(e.target.value);const submitButton=$("mqSubmit");if(submitButton)submitButton.disabled=false;}});
   $("mqQuestionArea").addEventListener("click",e=>{if(e.target.id==="mqSubmit")submit();if(e.target.id==="mqNext")next();if(e.target.id==="mqClearError")clearError(e.target.dataset.id)});
   renderStats();start();
  }
